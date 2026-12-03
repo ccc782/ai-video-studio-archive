@@ -1,0 +1,69 @@
+==========================================================================================
+## subdraft 697D288B-203F-4cef-8E40-F7742141E221  (2375785 B)
+==========================================================================================
+- 顶层键 (36): canvas_config, color_space, config, cover, create_time, draft_type, duration, extra_info, fps, free_render_index_mode_on, function_assistant_info, group_container, id, is_drop_frame_timecode, keyframe_graph_list, keyframes, last_modified_platform, lyrics_effects, materials, mixed_track_mode_on, mutable_config, name, new_version, path, platform, relationships, render_index_track_mode_on, retouch_cover, smart_ads_info, source, static_cover_image_path, time_marks, tracks, uneven_animation_template_info, update_time, version
+- duration=0 fps=30.0 canvas={"background": null, "height": 0, "ratio": "original", "width": 0}
+- id=25DEBA1A-6920-4044-84B3-E6FB58814EFA draft_type=video
+- materials 表 56 张，非空: 
+  - `canvases`: 1 条, 首条键=['album_image', 'blur', 'color', 'id', 'image', 'image_id', 'image_name', 'source_platform', 'team_id', 'type']
+  - `drafts`: 1 条, 首条键=['aimusic_mv_template_info', 'category_id', 'category_name', 'combination_id', 'combination_type', 'draft', 'draft_config_path', 'draft_cover_path', 'draft_file_path', 'formula_id', 'id', 'name', 'precompile_combination', 'type']
+  - `material_colors`: 1 条, 首条键=['gradient_angle', 'gradient_colors', 'gradient_percents', 'height', 'id', 'is_color_clip', 'is_gradient', 'solid_color', 'width']
+  - `placeholder_infos`: 1 条, 首条键=['error_path', 'error_text', 'id', 'meta_type', 'res_path', 'res_text', 'type']
+  - `sound_channel_mappings`: 1 条, 首条键=['audio_channel_mapping', 'id', 'is_config_open', 'type']
+  - `speeds`: 1 条, 首条键=['curve_speed', 'id', 'mode', 'speed', 'type']
+  - `videos`: 1 条, 首条键=['aigc_history_id', 'aigc_item_id', 'aigc_type', 'audio_fade', 'beauty_body_auto_preset', 'beauty_body_preset_id', 'beauty_face_auto_preset', 'beauty_face_auto_preset_infos', 'beauty_face_preset_infos', 'cartoon_path', 'category_id', 'category_name', 'check_flag', 'content_feature_info']
+  - `vocal_separations`: 1 条, 首条键=['choice', 'enter_from', 'final_algorithm', 'id', 'production_path', 'removed_sounds', 'time_range', 'type']
+- tracks 1 条:
+  | # | type | flag | attribute | is_default_name | name | segments |
+  |---:|---|---:|---|---|---|---:|
+  | 0 | `video` | 0 | 0 | True |  | 1 |
+- speeds 表 speed 值分布: {1.0: 1}
+- 每轨首段 time 结构:
+  - `video`.segments[0]: source={"duration": 873000000, "start": 0} target={"duration": 873000000, "start": 0} speed=1.0 material_id=FF2D5897 extra=["11CDEA46-CA78-4d1d-A7BD-1F1EE616ABB3", "17C815B3-9AE0-4fca-BE53-62CA23B70659", "3E17055B-1702-49d1-AAAE-0876993D58BC",
+- 引用去重:
+  - `video`: 1 segs / 1 distinct material_id (top: [('FF2D5897', 1)])
+
+==========================================================================================
+## subdraft D15F83FA-D315-4d91-9DFE-9B3DF757A6B9  (171906 B)
+==========================================================================================
+- 顶层键 (36): canvas_config, color_space, config, cover, create_time, draft_type, duration, extra_info, fps, free_render_index_mode_on, function_assistant_info, group_container, id, is_drop_frame_timecode, keyframe_graph_list, keyframes, last_modified_platform, lyrics_effects, materials, mixed_track_mode_on, mutable_config, name, new_version, path, platform, relationships, render_index_track_mode_on, retouch_cover, smart_ads_info, source, static_cover_image_path, time_marks, tracks, uneven_animation_template_info, update_time, version
+- duration=0 fps=30.0 canvas={"background": null, "height": 0, "ratio": "original", "width": 0}
+- id=8FF47495-C004-47fc-8AB2-292D1FBF4278 draft_type=video
+- materials 表 56 张，非空: 
+  - `canvases`: 1 条, 首条键=['album_image', 'blur', 'color', 'id', 'image', 'image_id', 'image_name', 'source_platform', 'team_id', 'type']
+  - `drafts`: 1 条, 首条键=['aimusic_mv_template_info', 'category_id', 'category_name', 'combination_id', 'combination_type', 'draft', 'draft_config_path', 'draft_cover_path', 'draft_file_path', 'formula_id', 'id', 'name', 'precompile_combination', 'type']
+  - `material_colors`: 1 条, 首条键=['gradient_angle', 'gradient_colors', 'gradient_percents', 'height', 'id', 'is_color_clip', 'is_gradient', 'solid_color', 'width']
+  - `placeholder_infos`: 1 条, 首条键=['error_path', 'error_text', 'id', 'meta_type', 'res_path', 'res_text', 'type']
+  - `sound_channel_mappings`: 1 条, 首条键=['audio_channel_mapping', 'id', 'is_config_open', 'type']
+  - `speeds`: 1 条, 首条键=['curve_speed', 'id', 'mode', 'speed', 'type']
+  - `videos`: 1 条, 首条键=['aigc_history_id', 'aigc_item_id', 'aigc_type', 'audio_fade', 'beauty_body_auto_preset', 'beauty_body_preset_id', 'beauty_face_auto_preset', 'beauty_face_auto_preset_infos', 'beauty_face_preset_infos', 'cartoon_path', 'category_id', 'category_name', 'check_flag', 'content_feature_info']
+  - `vocal_separations`: 1 条, 首条键=['choice', 'enter_from', 'final_algorithm', 'id', 'production_path', 'removed_sounds', 'time_range', 'type']
+- tracks 1 条:
+  | # | type | flag | attribute | is_default_name | name | segments |
+  |---:|---|---:|---|---|---|---:|
+  | 0 | `video` | 0 | 0 | True |  | 1 |
+- speeds 表 speed 值分布: {1.0: 1}
+- 每轨首段 time 结构:
+  - `video`.segments[0]: source={"duration": 21633333, "start": 0} target={"duration": 21633333, "start": 0} speed=1.0 material_id=01B16C9F extra=["D3CBA0F0-DAC7-47b1-A73D-A0884232080F", "1B3EA068-50A2-4ecf-AAAE-82FB42E99379", "65820A2F-3211-4893-97B0-BEFA7CFC18CC",
+- 引用去重:
+  - `video`: 1 segs / 1 distinct material_id (top: [('01B16C9F', 1)])
+
+==========================================================================================
+## 批量剪辑视频\draft_info.json  (295636 B)
+==========================================================================================
+- 顶层键 (29): id, name, path, source, version, new_version, canvas_config, fps, duration, color_space, tracks, materials, config, platform, last_modified_platform, keyframes, keyframe_graph_list, cover, create_time, update_time, extra_info, free_render_index_mode_on, render_index_track_mode_on, group_container, mutable_config, relationships, retouch_cover, static_cover_image_path, time_marks
+- duration=64033334 canvas={"width": 1920, "height": 1080, "ratio": "original"} fps=30
+- 非空材料表:
+  - `audios`: 2 条
+  - `material_animations`: 43 条
+  - `speeds`: 35 条
+  - `texts`: 43 条
+  - `videos`: 1 条
+- tracks:
+  - #0 type=video flag=0 attribute=0 name='' segs=25 键=['id', 'type', 'name', 'is_default_name', 'attribute', 'flag', 'segments']
+  - #1 type=audio flag=0 attribute=0 name='' segs=4 键=['id', 'type', 'name', 'is_default_name', 'attribute', 'flag', 'segments']
+  - #2 type=audio flag=0 attribute=0 name='' segs=6 键=['id', 'type', 'name', 'is_default_name', 'attribute', 'flag', 'segments']
+  - #3 type=text flag=0 attribute=0 name='' segs=43 键=['id', 'type', 'name', 'is_default_name', 'attribute', 'flag', 'segments']
+- speeds 值分布: {1: 35}
+
+## 11月24日 draft_content 读取失败: Expecting value: line 1 column 1 (char 0)

@@ -1,0 +1,242 @@
+{
+    "effect": [
+        {
+            "name": "inputA",
+            "viewport": [
+                0,
+                0,
+                0.5,
+                0.5
+            ],
+            "autoChangeViewport": 4,
+            "vertexShader": "resource1/shader/VerticalA.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/VerticalA.frag",
+            "fUniforms": [
+                {
+                    "name": "inputImageTexture",
+                    "type": 103,
+                    "inputTextureIndex": 0
+                },
+                {
+                    "name": "progress",
+                    "type": 3007,
+                    "timeType": 2,
+                    "keyframes": [
+                        {
+                            "time": 0.0,
+                            "value": 0.0,
+                            "function": "Linear"
+                        },
+                        {
+                            "time": 1.0,
+                            "value": 1.0,
+                            "function": "Linear"
+                        }
+                    ]
+                }
+            ],
+            "vertexShaderGLES2": "resource1/shader/VerticalA.vert",
+            "vertexShaderMetal": "resource1/shader/VerticalA.vert.metal",
+            "fragmentShaderGLES2": "resource1/shader/VerticalA.frag",
+            "fragmentShaderMetal": "resource1/shader/VerticalA.frag.metal"
+        },
+        {
+            "name": "inputB",
+            "viewport": [
+                0,
+                0,
+                0.5,
+                0.5
+            ],
+            "autoChangeViewport": 4,
+            "vertexShader": "resource1/shader/VerticalB.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/VerticalB.frag",
+            "fUniforms": [
+                {
+                    "name": "inputImageTexture2",
+                    "type": 103,
+                    "inputTextureIndex": 1
+                },
+                {
+                    "name": "progress",
+                    "type": 3007,
+                    "timeType": 2,
+                    "keyframes": [
+                        {
+                            "time": 0.0,
+                            "value": 0.0,
+                            "function": "Linear"
+                        },
+                        {
+                            "time": 1.0,
+                            "value": 1.0,
+                            "function": "Linear"
+                        }
+                    ]
+                }
+            ],
+            "vertexShaderGLES2": "resource1/shader/VerticalB.vert",
+            "vertexShaderMetal": "resource1/shader/VerticalB.vert.metal",
+            "fragmentShaderGLES2": "resource1/shader/VerticalB.frag",
+            "fragmentShaderMetal": "resource1/shader/VerticalB.frag.metal"
+        },
+        {
+            "name": "gaussianA",
+            "viewport": [
+                0,
+                0,
+                0.5,
+                0.5
+            ],
+            "autoChangeViewport": 4,
+            "inputEffect": [
+                "inputA"
+            ],
+            "vertexShader": "resource1/shader/VerticalGaussionA.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/VerticalGaussionA.frag",
+            "fUniforms": [
+                {
+                    "name": "inputImageTexture",
+                    "type": 1000,
+                    "inputEffectIndex": 0
+                },
+                {
+                    "name": "inputWidth",
+                    "type": 200
+                },
+                {
+                    "name": "inputHeight",
+                    "type": 201
+                },
+                {
+                    "name": "progress",
+                    "type": 3007,
+                    "timeType": 2,
+                    "keyframes": [
+                        {
+                            "time": 0.0,
+                            "value": 0.0,
+                            "function": "Linear"
+                        },
+                        {
+                            "time": 1.0,
+                            "value": 1.0,
+                            "function": "Linear"
+                        }
+                    ]
+                }
+            ],
+            "vertexShaderGLES2": "resource1/shader/VerticalGaussionA.vert",
+            "vertexShaderMetal": "resource1/shader/VerticalGaussionA.vert.metal",
+            "fragmentShaderGLES2": "resource1/shader/VerticalGaussionA.frag",
+            "fragmentShaderMetal": "resource1/shader/VerticalGaussionA.frag.metal"
+        },
+        {
+            "name": "gaussianB",
+            "viewport": [
+                0,
+                0,
+                0.5,
+                0.5
+            ],
+            "autoChangeViewport": 4,
+            "inputEffect": [
+                "inputB"
+            ],
+            "vertexShader": "resource1/shader/VerticalGaussionB.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/VerticalGaussionB.frag",
+            "fUniforms": [
+                {
+                    "name": "inputImageTexture",
+                    "type": 1000,
+                    "inputEffectIndex": 0
+                },
+                {
+                    "name": "inputWidth",
+                    "type": 200
+                },
+                {
+                    "name": "inputHeight",
+                    "type": 201
+                },
+                {
+                    "name": "progress",
+                    "type": 3007,
+                    "timeType": 2,
+                    "keyframes": [
+                        {
+                            "time": 0.0,
+                            "value": 0.0,
+                            "function": "Linear"
+                        },
+                        {
+                            "time": 1.0,
+                            "value": 1.0,
+                            "function": "Linear"
+                        }
+                    ]
+                }
+            ],
+            "vertexShaderGLES2": "resource1/shader/VerticalGaussionB.vert",
+            "vertexShaderMetal": "resource1/shader/VerticalGaussionB.vert.metal",
+            "fragmentShaderGLES2": "resource1/shader/VerticalGaussionB.frag",
+            "fragmentShaderMetal": "resource1/shader/VerticalGaussionB.frag.metal"
+        },
+        {
+            "name": "Mix",
+            "inputEffect": [
+                "gaussianA",
+                "gaussianB"
+            ],
+            "vertexShader": "resource1/shader/VerticalMix.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/VerticalMix.frag",
+            "fUniforms": [
+                {
+                    "name": "TexA",
+                    "type": 1000,
+                    "inputEffectIndex": 0
+                },
+                {
+                    "name": "TexB",
+                    "type": 1000,
+                    "inputEffectIndex": 1
+                },
+                {
+                    "name": "inputWidth",
+                    "type": 200
+                },
+                {
+                    "name": "inputHeight",
+                    "type": 201
+                },
+                {
+                    "name": "progress",
+                    "type": 3007,
+                    "timeType": 2,
+                    "keyframes": [
+                        {
+                            "time": 0.0,
+                            "value": 0.0,
+                            "function": "Linear"
+                        },
+                        {
+                            "time": 1.0,
+                            "value": 1.0,
+                            "function": "Linear"
+                        }
+                    ]
+                }
+            ],
+            "vertexShaderGLES2": "resource1/shader/VerticalMix.vert",
+            "vertexShaderMetal": "resource1/shader/VerticalMix.vert.metal",
+            "fragmentShaderGLES2": "resource1/shader/VerticalMix.frag",
+            "fragmentShaderMetal": "resource1/shader/VerticalMix.frag.metal"
+        }
+    ],
+    "version": 1.0
+}

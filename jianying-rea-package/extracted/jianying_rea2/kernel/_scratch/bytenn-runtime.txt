@@ -1,0 +1,27 @@
+=== 推理相关 DLL ===
+  QnnHtp.dll                                        4.39 MB
+  QnnHtpV73Stub.dll                                 0.67 MB
+  QnnSystem.dll                                     4.63 MB
+  bytenn_dsp.dll                                    0.25 MB
+  bytenn_openvinowrapper.dll                        0.13 MB
+  nuro.dll                                          0.91 MB
+  onnxruntime.dll                                  12.03 MB
+  onnxruntime_providers_cuda.dll                  695.47 MB
+  onnxruntime_providers_shared.dll                  0.02 MB
+  openvino.dll                                     13.64 MB
+  openvino_intel_npu_plugin.dll                     2.70 MB
+  openvino_ir_frontend.dll                          0.42 MB
+
+=== bytenn_dsp.dll 264728 B ===
+  bytenn: 24
+  quant: 1
+  DSP: 21
+  HVX: 4
+  ByteNN: 2
+
+=== bytenn_openvinowrapper.dll 134680 B ===
+  bytenn: 2
+  NPU: 6
+
+=== nuro.dll 954904 B ===
+  converter: 1

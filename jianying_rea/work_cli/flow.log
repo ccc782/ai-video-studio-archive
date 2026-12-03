@@ -1,0 +1,116 @@
+﻿=== P0 基线：定位文本片段 ===
+{
+ "attributes": {
+  "alignment": 1,
+  "background_color": "",
+  "border_color": "",
+  "border_width": 0.08,
+  "caption_template": "",
+  "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"\",\"path\":\"\"},\"range\":[0,6],\"size\":15}],\"text\":\"新文案XYZ\"}",
+  "font": "",
+  "font_color": "",
+  "font_size": 15.0,
+  "is_lyric_effect": false,
+  "letter_spacing": 0.0,
+  "line_spacing": 0.2,
+  "lyrics_template": "",
+  "meta_type": "text",
+  "shadow_alpha": 0.8,
+  "shadow_angle": -45.0,
+  "shadow_color": "",
+  "shadow_distance": 8.0,
+  "shadow_smoothing": 0.0,
+  "text_alpha": 1.0,
+  "type_setting": 0
+ },
+ "id": "B4638F99-3F2B-40C5-A09C-420B225B901D",
+ "layout": {
+  "layer": 14000,
+  "position_x": 0.0,
+  "position_y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0
+ },
+ "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+ "timeline": {
+  "duration.ms": 3000,
+  "end.ms": 3000,
+  "start.ms": 0
+ },
+ "type": "text"
+}
+
+=== P1 plan-patch（子系统桩）===
+
+### plan-patch  (rc=0)
+{"code":"OK","command":"draft plan-patch","message":"","ok":true,"result":{"baseRevision":0,"lyraCommands":[{"args":["--params","scope=summary"],"subcommand":"extract"}],"lyraDraftRef":"local://cli_probe_a","operations":[],"runId":"local-run","schemaVersion":1,"summary":"planned draft patch; apply requires PC confirmation and a real lyra-cli runtime","targetProjectId":"cli_probe_a","type":"draft_patch"},"runId":"local-run"}
+-> plan-patch 输出的 lyraCommands = [{"args": ["--params", "scope=summary"], "subcommand": "extract"}]
+
+=== P2 validate-patch（对 plan 输出）===
+
+### validate(plan)  (rc=0)
+{"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+
+=== P3 手工装配可执行 artifact（把 lyraCommands 改成真实文本改写）===
+
+### validate(real)  (rc=0)
+{"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+
+=== P4 apply-patch ===
+
+### apply  (rc=0)
+{"code":"OK","command":"draft apply-patch","message":"","ok":true,"result":{"applied":true,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://cli_probe_a","--update","text=1;content=补丁后XYZ","--target","seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D"],"exitCode":0,"stderr":"","stdout":"{\"err_code\":0,\"err_msg\":\"success\",\"result\":{\"affected_segments\":[{\"operator\":\"update\",\"segment_id\":\"B4638F99-3F2B-40C5-A09C-420B225B901D\",\"segment_type\":\"segment_text\",\"target_time_range\":{\"duration\":3000000,\"start\":0},\"track_index\":2}]}}","subcommand":"edit"}],"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+
+=== P5 复核：重新 extract ===
+{
+ "attributes": {
+  "alignment": 1,
+  "background_color": "",
+  "border_color": "",
+  "border_width": 0.08,
+  "caption_template": "",
+  "content": "{\"styles\":[{\"fill\":{\"content\":{\"render_type\":\"solid\",\"solid\":{\"color\":[1,1,1]}}},\"font\":{\"id\":\"\",\"path\":\"\"},\"range\":[0,6],\"size\":15}],\"text\":\"补丁后XYZ\"}",
+  "font": "",
+  "font_color": "",
+  "font_size": 15.0,
+  "is_lyric_effect": false,
+  "letter_spacing": 0.0,
+  "line_spacing": 0.2,
+  "lyrics_template": "",
+  "meta_type": "text",
+  "shadow_alpha": 0.8,
+  "shadow_angle": -45.0,
+  "shadow_color": "",
+  "shadow_distance": 8.0,
+  "shadow_smoothing": 0.0,
+  "text_alpha": 1.0,
+  "type_setting": 0
+ },
+ "id": "B4638F99-3F2B-40C5-A09C-420B225B901D",
+ "layout": {
+  "layer": 14000,
+  "position_x": 0.0,
+  "position_y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0
+ },
+ "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+ "timeline": {
+  "duration.ms": 3000,
+  "end.ms": 3000,
+  "start.ms": 0
+ },
+ "type": "text"
+}
+
+=== P6 幂等/重复应用同一 patch ===
+
+### apply again  (rc=0)
+{"code":"OK","command":"draft apply-patch","message":"","ok":true,"result":{"applied":true,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://cli_probe_a","--update","text=1;content=补丁后XYZ","--target","seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D"],"exitCode":0,"stderr":"","stdout":"{\"err_code\":0,\"err_msg\":\"success\",\"result\":{\"affected_segments\":[{\"operator\":\"update\",\"segment_id\":\"B4638F99-3F2B-40C5-A09C-420B225B901D\",\"segment_type\":\"segment_text\",\"target_time_range\":{\"duration\":3000000,\"start\":0},\"track_index\":2}]}}","subcommand":"edit"}],"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+
+=== P7 空操作 patch（lyraCommands 为空）===
+
+### apply empty cmds  (rc=2)
+{"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"draft_patch.lyraCommands must contain at least one command for real lyra apply","ok":false,"result":{"applied":false,"baseRevision":0,"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}

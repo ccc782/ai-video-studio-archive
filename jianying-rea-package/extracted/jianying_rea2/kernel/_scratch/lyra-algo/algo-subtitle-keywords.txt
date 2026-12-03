@@ -1,0 +1,29 @@
+﻿Detect and apply intelligent subtitle keyword highlights.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Optional target segment id (raw id, no seg_id= prefix)
+          --language TEXT     Recognition language (BCP-47 code), e.g. zh / en / ja-JP
+          --apply TEXT        Apply detected keyword ranges to the draft: true / false (default
+                              true)
+          --replace           Replace existing keyword ranges on the selected subtitle segments
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Detect keyword highlights for all subtitle segments and apply them
+  $ lyra-cli draft algo subtitle-keywords --language zh
+  # Detect a selected subtitle segment and replace existing highlights
+  $ lyra-cli draft algo subtitle-keywords --language zh --replace --seg-id <UUID>
+  # Only return detected ranges without modifying the draft
+  $ lyra-cli draft algo subtitle-keywords --language en --apply false --seg-id <UUID>

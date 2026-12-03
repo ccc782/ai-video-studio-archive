@@ -1,0 +1,262 @@
+
+########## current/studioagent/skills exists=True
+
+=== _lib  9 files / 0.04 MB
+       8907 B  skill-model-survivor-binding.mjs
+       5987 B  skill-model-partition-binding.mjs
+       5251 B  skill-model-kept-speech.mjs
+       3742 B  processor-script-sdk.mjs
+       3668 B  skill-model-take-groups.mjs
+       3639 B  skill-model-sequence-binding.mjs
+       3517 B  skill-model-take-group-issues.mjs
+       3217 B  skill-model-decision-blocks.mjs
+       2071 B  skill-model-id-binding.mjs
+
+=== aigc-text-to-singlefilm-v2  1 files / 0.01 MB
+      10980 B  SKILL.md
+
+=== audio-rhythm  1 files / 0.00 MB
+        904 B  SKILL.md
+
+=== audio-voice-first  1 files / 0.00 MB
+       1276 B  SKILL.md
+
+=== bgm_matching_v2  1 files / 0.00 MB
+       1986 B  SKILL.md
+
+=== brand-guidelines  1 files / 0.00 MB
+        908 B  SKILL.md
+
+=== grid-image-generation  1 files / 0.00 MB
+       4990 B  SKILL.md
+
+=== jianying.agent.aigc_sop  1 files / 0.00 MB
+       3158 B  SKILL.md
+
+=== jianying.agent.bgm_matching  1 files / 0.01 MB
+       8688 B  SKILL.md
+
+=== jianying.agent.subtitle_text_correction  1 files / 0.01 MB
+      10137 B  SKILL.md
+
+=== jianying.hub.studio_edit_reference_recall_v2  7 files / 0.05 MB
+      16479 B  references\rules\text.md
+      12750 B  SKILL.md
+       6223 B  references\rules\visual.md
+       5839 B  references\rules\audio.md
+       5466 B  references\presets\visual.md
+       3955 B  references\presets\text.md
+       1761 B  references\presets\audio.md
+
+=== jianying.studio.code2video  3 files / 0.03 MB
+      26749 B  SKILL.md
+       3821 B  references\scene.md
+       1914 B  scripts\code-video.mjs
+
+=== jianying.studio.editing-guidance  7 files / 0.05 MB
+      17619 B  references\media-processing.md
+      15063 B  references\timeline-operations.md
+      10077 B  references\material-recall.md
+       4682 B  references\script-and-audio.md
+       4187 B  references\parameter-defaults.md
+       3993 B  references\asset-analysis.md
+       1967 B  SKILL.md
+
+=== jianying.studio.roughcut  2 files / 0.03 MB
+      23260 B  SKILL.md
+      11297 B  references\tool-handoff.md
+
+=== jianying.studio.spoken_video_cut  1 files / 0.00 MB
+       1588 B  SKILL.md
+
+=== jianying.studio.spoken_video_packaging  2 files / 0.01 MB
+       6980 B  SKILL.md
+       3741 B  references\tool-handoff.md
+
+=== jianying.studio.timeline_prepare  1 files / 0.00 MB
+       4799 B  SKILL.md
+
+=== media-acquisition  8 files / 0.02 MB
+       4875 B  runtime\stageV2Adapter.ts
+       4256 B  runtime\nodeHostAdapter.ts
+       3312 B  runtime\executor.ts
+       2270 B  scripts\main.mjs
+       2057 B  SKILL.md
+       1644 B  runtime\mediaKind.ts
+       1486 B  runtime\contracts.ts
+        443 B  runtime\hostPort.ts
+
+=== media-collection  9 files / 0.04 MB
+      11694 B  runtime\executor.ts
+       6992 B  runtime\network.ts
+       6259 B  runtime\nodeHostAdapter.ts
+       5763 B  runtime\stageV2Adapter.ts
+       3107 B  scripts\main.mjs
+       2785 B  SKILL.md
+       2380 B  runtime\contracts.ts
+       1647 B  runtime\mediaKind.ts
+       1199 B  runtime\hostPort.ts
+
+=== mg-sdk  44 files / 0.23 MB
+      25088 B  SKILL.md
+      17367 B  scripts\package.mjs
+       9352 B  scripts\export-video.mjs
+       9138 B  scripts\canvas-browser-package.mjs
+       8343 B  references\upstream\prompts\01-flat-vector.md
+       8112 B  references\upstream\prompts\19-paperclip.md
+       8066 B  references\upstream\prompts\03-isometric.md
+       8056 B  references\upstream\prompts\09-bauhaus.md
+       8028 B  references\upstream\prompts\10-synthwave.md
+       8018 B  references\upstream\prompts\18-hanazi.md
+       7973 B  references\upstream\prompts\04-3d-render.md
+       7925 B  references\upstream\prompts\12-aurora-glass.md
+       7886 B  references\upstream\prompts\05-cel-boil.md
+       7861 B  references\upstream\prompts\02-line-art.md
+       7851 B  references\upstream\prompts\22-hud.md
+       7835 B  references\upstream\prompts\06-collage.md
+       7713 B  references\upstream\prompts\07-liquid.md
+       7697 B  references\upstream\prompts\20-pixel.md
+       7527 B  references\upstream\prompts\08-morph.md
+       6852 B  scripts\cef-preflight.mjs
+       5360 B  scripts\parameter-preview.mjs
+       4557 B  references\styles.md
+       4221 B  scripts\canvas-package.mjs
+       3727 B  references\upstream\rubric.md
+       3643 B  scripts\authoring.mjs
+
+=== platform-adaptation  1 files / 0.00 MB
+       1069 B  SKILL.md
+
+=== script-logic  1 files / 0.01 MB
+      12838 B  SKILL.md
+
+########## next/studioagent/skills exists=True
+
+=== _lib  9 files / 0.04 MB
+       8907 B  skill-model-survivor-binding.mjs
+       5987 B  skill-model-partition-binding.mjs
+       5251 B  skill-model-kept-speech.mjs
+       3742 B  processor-script-sdk.mjs
+       3668 B  skill-model-take-groups.mjs
+       3639 B  skill-model-sequence-binding.mjs
+       3517 B  skill-model-take-group-issues.mjs
+       3217 B  skill-model-decision-blocks.mjs
+       2071 B  skill-model-id-binding.mjs
+
+=== aigc-text-to-singlefilm-v2  1 files / 0.01 MB
+      10980 B  SKILL.md
+
+=== audio-rhythm  1 files / 0.00 MB
+        904 B  SKILL.md
+
+=== audio-voice-first  1 files / 0.00 MB
+       1276 B  SKILL.md
+
+=== bgm_matching_v2  1 files / 0.00 MB
+       1986 B  SKILL.md
+
+=== brand-guidelines  1 files / 0.00 MB
+        908 B  SKILL.md
+
+=== grid-image-generation  1 files / 0.00 MB
+       4990 B  SKILL.md
+
+=== jianying.agent.aigc_sop  1 files / 0.00 MB
+       3158 B  SKILL.md
+
+=== jianying.agent.bgm_matching  1 files / 0.01 MB
+       8688 B  SKILL.md
+
+=== jianying.agent.subtitle_text_correction  1 files / 0.01 MB
+      10137 B  SKILL.md
+
+=== jianying.hub.studio_edit_reference_recall_v2  7 files / 0.05 MB
+      16479 B  references\rules\text.md
+      12750 B  SKILL.md
+       6223 B  references\rules\visual.md
+       5839 B  references\rules\audio.md
+       5466 B  references\presets\visual.md
+       3955 B  references\presets\text.md
+       1761 B  references\presets\audio.md
+
+=== jianying.studio.code2video  3 files / 0.03 MB
+      26749 B  SKILL.md
+       3821 B  references\scene.md
+       1914 B  scripts\code-video.mjs
+
+=== jianying.studio.editing-guidance  7 files / 0.05 MB
+      17619 B  references\media-processing.md
+      15063 B  references\timeline-operations.md
+      10077 B  references\material-recall.md
+       4682 B  references\script-and-audio.md
+       4187 B  references\parameter-defaults.md
+       3993 B  references\asset-analysis.md
+       1967 B  SKILL.md
+
+=== jianying.studio.roughcut  2 files / 0.03 MB
+      23260 B  SKILL.md
+      11297 B  references\tool-handoff.md
+
+=== jianying.studio.spoken_video_cut  1 files / 0.00 MB
+       1588 B  SKILL.md
+
+=== jianying.studio.spoken_video_packaging  2 files / 0.01 MB
+       6980 B  SKILL.md
+       3741 B  references\tool-handoff.md
+
+=== jianying.studio.timeline_prepare  1 files / 0.00 MB
+       4799 B  SKILL.md
+
+=== media-acquisition  8 files / 0.02 MB
+       4875 B  runtime\stageV2Adapter.ts
+       4256 B  runtime\nodeHostAdapter.ts
+       3312 B  runtime\executor.ts
+       2270 B  scripts\main.mjs
+       2057 B  SKILL.md
+       1644 B  runtime\mediaKind.ts
+       1486 B  runtime\contracts.ts
+        443 B  runtime\hostPort.ts
+
+=== media-collection  9 files / 0.04 MB
+      11694 B  runtime\executor.ts
+       6992 B  runtime\network.ts
+       6259 B  runtime\nodeHostAdapter.ts
+       5763 B  runtime\stageV2Adapter.ts
+       3107 B  scripts\main.mjs
+       2785 B  SKILL.md
+       2380 B  runtime\contracts.ts
+       1647 B  runtime\mediaKind.ts
+       1199 B  runtime\hostPort.ts
+
+=== mg-sdk  44 files / 0.23 MB
+      25088 B  SKILL.md
+      17367 B  scripts\package.mjs
+       9352 B  scripts\export-video.mjs
+       9138 B  scripts\canvas-browser-package.mjs
+       8343 B  references\upstream\prompts\01-flat-vector.md
+       8112 B  references\upstream\prompts\19-paperclip.md
+       8066 B  references\upstream\prompts\03-isometric.md
+       8056 B  references\upstream\prompts\09-bauhaus.md
+       8028 B  references\upstream\prompts\10-synthwave.md
+       8018 B  references\upstream\prompts\18-hanazi.md
+       7973 B  references\upstream\prompts\04-3d-render.md
+       7925 B  references\upstream\prompts\12-aurora-glass.md
+       7886 B  references\upstream\prompts\05-cel-boil.md
+       7861 B  references\upstream\prompts\02-line-art.md
+       7851 B  references\upstream\prompts\22-hud.md
+       7835 B  references\upstream\prompts\06-collage.md
+       7713 B  references\upstream\prompts\07-liquid.md
+       7697 B  references\upstream\prompts\20-pixel.md
+       7527 B  references\upstream\prompts\08-morph.md
+       6852 B  scripts\cef-preflight.mjs
+       5360 B  scripts\parameter-preview.mjs
+       4557 B  references\styles.md
+       4221 B  scripts\canvas-package.mjs
+       3727 B  references\upstream\rubric.md
+       3643 B  scripts\authoring.mjs
+
+=== platform-adaptation  1 files / 0.00 MB
+       1069 B  SKILL.md
+
+=== script-logic  1 files / 0.01 MB
+      12838 B  SKILL.md

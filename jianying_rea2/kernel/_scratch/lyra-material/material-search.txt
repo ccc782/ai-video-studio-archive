@@ -1,0 +1,62 @@
+﻿Search assets by type and natural-language intent.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h, --help                            Print this help message and exit
+      --type TEXT REQUIRED              Material search type key. Supported values are listed in
+                                        SUPPORTED SEARCH TYPES below.
+      --prompt TEXT REQUIRED            Search intent. It can be a word, phrase, or sentence, for example
+                                        a style, object, mood, scene, music, or sound description.
+      --limit INT:POSITIVE              Maximum number of results to return. Default is 10.
+      --need-recommend                  Enable recommendation-augmented ranking for the search results.
+      --filter-commercial               Restrict results to commercially usable assets.
+      --filter-ai-transition            Filter out AI transition results whose metadata marks
+                                        transition_type=ai_transition.
+      --search-scene <search-scene>     Visual/audio search scene, for example `vimo_caption`.
+      --category-list <category-list>   Comma-separated material category IDs for category-scoped search,
+                                        for example `2066,2067`.
+      --channel <online|test|local_test[@ppe-ppe_<env>]> 
+                                        Material request channel. Use `online`, `test`, or `local_test`;
+                                        append `@ppe-ppe_<env>` to route one request to PPE.
+  -v, --version                         Show version information and exit.
+      --jq TEXT                         Pretty-print JSON output; with an optional selector like
+                                        .result.items[0].id, output the selected JSON value instead of
+                                        the full schema envelope.
+
+WHEN TO USE
+  - The user names an exact material, song, filter, effect, sticker, or template.
+  - The target is an exact song, music/BGM style, visual asset, sound effect, template, or named material.
+  - Topic browsing returned no useful candidates.
+
+SEARCH INTENT
+  Keep the prompt material-native: object, mood, scene, style, motion, instrument,
+  tempo, texture, or sound mechanism. Avoid pasting a full editing request as the prompt.
+
+SUPPORTED SEARCH TYPES
+  template, music, sticker, effect, filter, transition, text_template,
+  sound, font, flower, subtitle_template, photo, video,
+  material_package, emoji_sticker, lyric_animation, anim_text,
+  anim_sticker, anim_video, curve_speed, digital_human_template,
+  digital_human_background, digital_human_model, face_effect,
+  face_sticker, auto_face, auto_makeup, matting_stroke,
+  mix_mode, material_lib, style, tone, video_mask,
+  voice_change
+
+EXAMPLES
+  $ lyra-cli material search --type sticker --prompt "cute cat" --limit 5
+  $ lyra-cli material search --type music --prompt "warm acoustic vlog" --limit 5
+  $ lyra-cli material search --type sound --prompt "camera shutter" --limit 5
+  $ lyra-cli material search --type effect --prompt "film grain" --filter-commercial
+  # Search local test material resources.
+  $ lyra-cli material search --type sticker --prompt "local test asset" --channel test
+  # Search a specific animation category.
+  $ lyra-cli material search --type anim_text --prompt "fade in" --category-list 2066 --search-scene vimo_caption
+
+OUTPUT
+  Returns result.items[].resource_id for query, download, or draft handoff.

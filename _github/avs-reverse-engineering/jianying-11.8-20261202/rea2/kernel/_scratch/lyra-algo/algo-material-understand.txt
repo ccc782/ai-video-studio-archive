@@ -1,0 +1,51 @@
+﻿Understand one draft video segment and persist a reusable sidecar snapshot.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --prompt TEXT       Editing-oriented understanding prompt; defaults to people and
+                              visual content
+          --analysis-module TEXT ... 
+                              Analysis module. Repeatable: face-identity, gender,
+                              visual-content
+          --analysis-level TEXT:{low,medium,high} 
+                              Sampling detail level: low / medium / high
+          --frame-interval TEXT 
+                              Frame sampling interval. Use an explicit duration unit:
+                              us/ms/s/min
+          --timeout TEXT      Bounded provider timeout. Use an explicit duration unit:
+                              us/ms/s/min; maximum 10min
+          --content-fingerprint TEXT 
+                              Trusted source content fingerprint override
+          --expected-record-revision TEXT:NONNEGATIVE 
+                              Expected sidecar record revision for CAS
+          --refresh           Ignore a matching sidecar analysis and replace it
+          --allow-partial-cache 
+                              Allow an exact partial analysis snapshot to satisfy the request
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Analyze people, gender and visual content for one draft segment
+  $ lyra-cli draft algo material-understand --seg-id <VIDEO_UUID> \
+      --analysis-module face-identity --analysis-module gender \
+      --analysis-module visual-content
+  # Replace an existing snapshot with bounded provider execution
+  $ lyra-cli draft algo material-understand --seg-id <VIDEO_UUID> \
+      --refresh --analysis-level high --timeout 5min
+
+RESULT CONTRACT
+  - The command writes only the Material Understanding attachment sidecar.
+  - Versioned subject_ref values are returned in analysis.subjects[].
+  - Server callers must not invent or guess VE face_id values.

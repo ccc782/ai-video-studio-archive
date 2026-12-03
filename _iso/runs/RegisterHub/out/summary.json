@@ -1,0 +1,214 @@
+{
+  "evidence": {
+    "evidence_id": "ev_d52f488c1fe0b82a39a509d40aeadc3e5e3a915383e93f2e3018cf295a23488a",
+    "evidence_format": 2,
+    "provider": "rea-javascript-application",
+    "provider_name": "REA JavaScript application analyzer",
+    "operation": "analyze_javascript_application",
+    "authority": "shipped-artifact",
+    "confidence": "derived",
+    "facts_bytes": 14314
+  },
+  "subject": {
+    "name": "src",
+    "identity": {
+      "kind": "file",
+      "sha256": "feff8169be8ba18984a885cd6a7e2c0a36bd7b6e26fff27ed21b1b7050eab6e7",
+      "selection": null,
+      "format": "directory",
+      "architecture": null
+    },
+    "local_path": "C:\\AI Video Studio工程参考\\_iso\\runs\\RegisterHub\\src"
+  },
+  "integrity": {
+    "root_artifact_sha256": "feff8169be8ba18984a885cd6a7e2c0a36bd7b6e26fff27ed21b1b7050eab6e7",
+    "inventory_manifest_id": "agm_ac1e5da72dba2201969707b8a1d5d3a74c35055e3ef16e836c1c886d0724606a",
+    "inventory_graph_sha256": "5c856778e62b7b0326b8a96839a0f5770273ddab96adddb19031c5b2f5f48b04",
+    "integrity_contradictions": []
+  },
+  "scale": {
+    "statistics": {
+      "relevant_files": 1,
+      "nested_asar_containers": 0,
+      "text_bytes_read": 358,
+      "invalid_utf8_files": 0,
+      "parsed_javascript_files": 0,
+      "skipped_javascript_files": 0,
+      "visited_ast_nodes": 0,
+      "findings": 0,
+      "modules": 0,
+      "parse_failures": 0
+    },
+    "application_graph": {
+      "nodes": 2,
+      "edges": 1,
+      "node_kinds": {
+        "artifact": 2
+      },
+      "coverage": {
+        "status": "complete",
+        "truncated": false,
+        "omitted_count": 0,
+        "limits": []
+      }
+    },
+    "semantic_graph": {
+      "nodes": 1,
+      "relations": 0,
+      "relation_kinds": {},
+      "resolutions": {},
+      "coverage": {
+        "status": "unknown",
+        "truncated": false,
+        "omitted_nodes": 0,
+        "omitted_relations": 0,
+        "limits": [],
+        "families": [
+          {
+            "family": "boundary",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "call-flow",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "child-process",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "closure",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "configuration",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "data-flow",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "event",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "object-flow",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "promise-ownership",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "request",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "resource-lifecycle",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          },
+          {
+            "family": "timer",
+            "status": "partial",
+            "retained_relations": 0,
+            "omitted_relations": 0,
+            "unknown_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "electron_boundary": {
+    "scalars": {
+      "browser_windows": 0,
+      "explicit_web_preferences": 0,
+      "preload_entrypoints": 0,
+      "context_bridge_apis": 0,
+      "exposed_api_members": 0,
+      "sender_validation_observations": 0,
+      "utility_processes": 0,
+      "resolved_utility_entrypoints": 0,
+      "native_addon_bindings": 0,
+      "resolved_native_addon_bindings": 0,
+      "protocol_registrations": 0,
+      "v8_cached_data_compilations": 0
+    },
+    "ipc": {
+      "operations": 0,
+      "literal_channels": 0,
+      "dynamic_channel_operations": 0,
+      "renderer_transmissions": 0,
+      "renderer_listeners": 0,
+      "main_handlers": 0,
+      "paired_renderer_transmissions": 0,
+      "ambiguous_renderer_transmissions": 0,
+      "unpaired_literal_renderer_transmissions": 0
+    }
+  },
+  "routes": {
+    "statistics": {
+      "sources_seen": 0,
+      "sources_retained": 0,
+      "route_patterns": 0,
+      "occurrences": 0,
+      "unanchored_literals_excluded": 0
+    },
+    "coverage": {
+      "scope": "provided-code-sources",
+      "source_parsing": "unknown",
+      "candidate_enumeration": "complete",
+      "application_routes": "unknown"
+    },
+    "sources": 0,
+    "routes": 0
+  },
+  "extracted_properties": {
+    "artifact:file_occurrence.path": [
+      "config.example.json"
+    ],
+    "artifact:path": [
+      "config.example.json"
+    ]
+  },
+  "limitations": [
+    "CommonJS and ESM binding relationships were recovered from inert syntax and resolved only within the inventoried artifact container.",
+    "JavaScript and HTML were parsed as inert text; bundle bootstrap code was never executed.",
+    "Static imports, entrypoints, workers, endpoints, and storage relationships do not prove runtime execution.",
+    "Static paths and relationships may remain unresolved when expressions are dynamic or obfuscated.",
+    "Webpack/Rspack factories were recovered from AST literals; REA did not invoke push handlers or bundle bootstrap code."
+  ]
+}

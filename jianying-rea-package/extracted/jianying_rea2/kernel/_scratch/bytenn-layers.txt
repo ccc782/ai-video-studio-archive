@@ -1,0 +1,42 @@
+
+=== 抠像-视频  tt_matting_video_v1.0.model  5.64 MB
+   fc×46, matting×1
+
+=== 抠像-显著性  saliency_matting_v1.0.model  6.74 MB
+   matting×3, norm×2
+
+=== 对象分割  mobilevos_v1.1.model  11.15 MB
+   fc×12, encoder×2, GRU×1, decoder×1
+
+=== 交互抠像  tt_interactive_matting_v1.0.model  10.53 MB
+   fc×62, vit×2, GRU×1, matting×1
+
+=== 美颜  tt_facebeautify_v2.0.model  0.55 MB
+   fc×1
+
+=== 人体解析  tt_human_parsing_for_jianying_v1.0.model  0.73 MB
+   fc×2
+
+=== 补帧  lens_vfi_v1.0.model  10.05 MB
+   fc×85, vit×1
+
+=== 深度  tt_depth_estimation_v3.0.model  1.15 MB
+   fc×10
+
+=== 人脸关键点  tt_facefitting1256_v2.0.model  0.63 MB
+   
+
+=== 手部关键点  tt_hand_kp_v6.0.model  0.33 MB
+   fc×9, vit×1
+
+=== 眼神  tt_eyegrad_v1.0.model  0.93 MB
+   fc×6
+
+=== 人脸特征  tt_freid_v2.0.model  11.82 MB
+   fc×88, ViT×1
+
+=== 降噪  nn_denoise.bytenn  0.24 MB
+   fc×3
+
+=== 追踪  bingo_objectTracking_v1.0.dat  0.16 MB
+   

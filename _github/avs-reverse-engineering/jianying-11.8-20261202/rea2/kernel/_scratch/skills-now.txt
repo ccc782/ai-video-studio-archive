@@ -1,0 +1,56 @@
+
+########## current  exists=True
+  _lib                                                   10 files     0.05 MB  11-27 16:47
+  aigc-film-assets                                        4 files     0.02 MB  11-27 16:47
+  aigc-text-to-singlefilm-v3                              4 files     0.05 MB  11-27 16:47
+  audio-gen                                               1 files     0.02 MB  11-27 16:47
+  audio-rhythm                                            1 files     0.00 MB  11-27 16:47
+  audio-voice-first                                       1 files     0.00 MB  11-27 16:47
+  brand-guidelines                                        1 files     0.00 MB  11-27 16:47
+  canvas-cli                                              6 files     0.09 MB  11-27 16:47
+  editing-review                                          1 files     0.01 MB  11-27 16:47
+  grid-image-generation                                   1 files     0.00 MB  11-27 16:47
+  hub-cli                                                 1 files     0.01 MB  11-27 16:47
+  imagegen                                                1 files     0.01 MB  11-27 16:47
+  jianying.hub.spoken_video_cut_packaging                 1 files     0.01 MB  11-27 16:47
+  jianying.hub.studio_edit_reference_recall_v2            7 files     0.05 MB  11-27 16:47
+  jianying.hub.studio_lyra_xml_timeline_builder_v2       14 files     0.18 MB  11-27 16:47
+  lark-base                                              27 files     0.39 MB  11-27 16:47
+  lark-doc                                               18 files     0.13 MB  11-27 16:47
+  lark-shared                                             1 files     0.00 MB  11-27 16:47
+  mg-sdk                                                 44 files     0.22 MB  11-27 16:47
+  platform-adaptation                                     1 files     0.00 MB  11-27 16:47
+  script-logic                                            1 files     0.01 MB  11-27 16:47
+  skill-creator                                          39 files     0.33 MB  11-27 16:47
+  video-cut-craft                                         5 files     0.04 MB  11-27 16:47
+  video-gen                                               1 files     0.02 MB  11-27 16:47
+  video-workspace-tools                                   2 files     0.01 MB  11-27 16:47
+  web-access                                              1 files     0.01 MB  11-27 16:47
+
+########## next  exists=True
+  _lib                                                   10 files     0.05 MB  11-27 23:48
+  aigc-film-assets                                        4 files     0.02 MB  11-27 23:48
+  aigc-text-to-singlefilm-v3                              4 files     0.05 MB  11-27 23:48
+  audio-gen                                               1 files     0.02 MB  11-27 23:48
+  audio-rhythm                                            1 files     0.00 MB  11-27 23:48
+  audio-voice-first                                       1 files     0.00 MB  11-27 23:48
+  brand-guidelines                                        1 files     0.00 MB  11-27 23:48
+  canvas-cli                                              6 files     0.09 MB  11-27 23:48
+  editing-review                                          1 files     0.01 MB  11-27 23:48
+  grid-image-generation                                   1 files     0.00 MB  11-27 23:48
+  hub-cli                                                 1 files     0.01 MB  11-27 23:48
+  imagegen                                                1 files     0.01 MB  11-27 23:48
+  jianying.hub.spoken_video_cut_packaging                 1 files     0.01 MB  11-27 23:48
+  jianying.hub.studio_edit_reference_recall_v2            7 files     0.05 MB  11-27 23:48
+  jianying.hub.studio_lyra_xml_timeline_builder_v2       14 files     0.18 MB  11-27 23:48
+  lark-base                                              27 files     0.39 MB  11-27 23:48
+  lark-doc                                               18 files     0.13 MB  11-27 23:48
+  lark-shared                                             1 files     0.00 MB  11-27 23:48
+  mg-sdk                                                 44 files     0.22 MB  11-27 23:48
+  platform-adaptation                                     1 files     0.00 MB  11-27 23:48
+  script-logic                                            1 files     0.01 MB  11-27 23:48
+  skill-creator                                          39 files     0.33 MB  11-27 23:48
+  video-cut-craft                                         5 files     0.04 MB  11-27 23:48
+  video-gen                                               1 files     0.02 MB  11-27 23:48
+  video-workspace-tools                                   2 files     0.01 MB  11-27 23:48
+  web-access                                              1 files     0.01 MB  11-27 23:48

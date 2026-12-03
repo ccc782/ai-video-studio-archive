@@ -1,0 +1,36 @@
+49: | 蒙版几何 `width/height/feather/round_corner` | 归一化 0–1；`center_x/center_y` 范围 -1–1，**0,0 才是居中** | 【文档：`references/segment-visual.md` L142、L150-L159】 |
+94: | `<video>` | `subtitle_recognize`, `lyric_recognize`, `alpha`, `animation`, `body_reshape`, `canvas`, `effect`, `face_beauty`, `fade`, `filter`, `mask`, `matting`, `mix_mode`, `speed_curve`, `time`, 
+95: | `<image>` | `alpha`, `animation`, `body_reshape`, `canvas`, `effect`, `face_beauty`, `filter`, `mask`, `matting`, `mix_mode`, `time`, `tracking`, `transform`, `transition` | 位于 main 时 `filter` ≤1 |
+123: | `background_color` | color | — | — | — | 否 | 画布背景色 `#RRGGBB` |
+159: 实测校验【实测：`视频切片`】：主轨 433 段首尾严格相接（`start` 恒等于上一段 `start+duration`，不连续处 = 0），累计 894,633,323 µs = `draft.duration`。所有 `duration` 均为 30fps 整数帧（33333.33 µs/帧：166667=5 帧、233333=7 帧、600000=18 帧）。→ **生成主轨时按帧对齐能
+168: - **写 `duration` 时必须同时写 `start` 或 `align_start_to`**。【文档：`references/timeline.md` L96】
+199: | `ref` | XML 属性（所有 Segment、`mask`、`transition`、`filter`、`effect`、`animation`、`template`、`speed_curve`、`slot`、`speech`、`text_glow_ref`、`brush`/`matting` 的 `mask_ref`/`stroke_ref`） | 协议里唯一的资源引用字段 | ✅ 只
+273: | `text_alignment` | enum | `left/center/right/top/bottom`；横排用 left/center/right，竖排用 top/center/bottom |
+276: | `text_shadow` | boolean | 阴影开关 |
+277: | `text_shadow_color/alpha/angle/distance/smoothing` | color/number | 阴影细节；`alpha` 是 0–100 百分制（与 `text_alpha` 的 0–1 不同） |
+281: 阴影规则【文档：同上 L116、L148】：设距离/角度或首次启用阴影时，同时承接 `text_shadow_distance` 与 `text_shadow_angle`（缺现值参考 8 与 -45），不要仅因开阴影就补写透明度/模糊度。
+295: | `text_outline_color` / `text_outline_width` | 描边颜色 / 滑杆 |
+335: | `align_start_to` | id_ref | `segment_id.left|right`，主轨整体用 `main.left|main.right` | 锚定 |
+336: | `align_end_to` | id_ref | 同上 | 锚定 |
+337: | `align_start_offset` / `align_end_offset` | ms | 左移负、右移正 | 锚定 |
+340: 1. 固定区间：`start` **或** `align_start_to` + `duration`
+341: 2. 锚定区间：`align_start_to` + `align_end_to`（**不得再写 `duration`**）
+343: 反例（必错）：`<time align_start_to="v1.left" align_end_to="v1.right" duration="1000"/>`
+353: - **相对布局**：`justify-self`(start/center/end) + `align-self`(start/center/end) + `padding-*`(%) + `offset_x/offset_y`(%)；默认不写 `layout=relative`
+372: - 右上角留边：`justify-self="end" align-self="start" padding-right="5%" padding-top="5%"`
+373: - 距底 16%：`align-self="end" padding-bottom="16%"`
+374: - 中心下移 10%：`align-self="center" offset_y="-10%"`（不能用单侧 padding-bottom 代替）
+377: ⚠️ `justify-self`/`align-self`/`padding-*`/`max_width`/`max_height`/`overflow` 是 **authoring-only**：apply 后 sync 会归一化成等价的中心对齐/`offset_*`/最终 width/height/scale，**不保证保留原字段**，当几何等价时不算回读缺口。【文档：同上 L59】
+379: `<deform>`（四角变形）：`type="corner_pin"` + `upper_left/upper_right/lower_left/lower_right` 四个 `"x,y"` 数值对成组出现；只支持 video/image/sticker，text/subtitle 必须阻断。【文档：同上 L7-L20】
+381: ### 10.3 `<alpha>` / `<canvas>` / `<mix_mode>`
+387: | `<mix_mode mode ref>` | **仅 multi 里的** video/image（主轨禁止） | `mode` 枚举 `multiply/overlay/screen/darken/lighten/soft_light/hard_light/color_burn/color_dodge/linear_burn/difference/color_filter/off`；`mo
+406: | `round_corner` | 0–1 | **只用于 rectangle** | — |
+425: | `ai_with_stroke` | `mode="ai"`；`feather` 0–100、`expand` -20–20；描边需真实 `stroke_ref` | 模板槽的 feather/expand 是 0–1000 |
+430: 描边滑杆映射【文档：同上 L167】：`stroke_size`→`effects_adjust_size`（缺省 35）、`stroke_distance`→`effects_adjust_distance`、`stroke_texture`→`effects_adjust_texture`。未指定滑杆就省略，别猜。
+432: `<brush>`：【文档：同上 L5-L25】仅 `mode=custom`；`coverage=stroke` 可写 `size`（百分比 0.1%–25%，缺省 2%），`coverage=region` **禁止** `size` 且至少 3 个不同顶点、不自交、非零面积；`action` 只 `select`/`erase`；`precision` 只 `fast`/`precise`；
+454: 【文档：`references/transform.md` L22-L47】`tracker_type`：`motion`（矩形框，用 `center_x/center_y/width/height` + `target_seg_id`）或 `surface`（四角 `left_up_x…right_down_y` + 可选 `surface_name`）。两套字段**不得混用**。`target
+490: | `<subtitle_recognize>` | `draft`（整草稿）、`video`/`audio`/`sound`（单媒体）、`multi`（**仅旧 XML 兼容**） | `id`（必填，唯一，不得与片段 id 冲突）、`language`（默认 Auto）、`translate_language_code`、`keywords`、`keyword_size`、`keyword_s
+491: | `<lyric_recognize>` | `draft`、`video`、`audio`、`multi` | `id`、`target`、`animation_ref` | 每草稿最多 1 个；不支持双语/字体/颜色/字号/阴影/排列；`animation_ref` 必须是 `lyric_animation` 资源 |
+531: 6. `<time>` 不得同时写 `duration` 与 `align_end_to`；用 `align_*` 时必须能解析出 `start < end`。
+567: - 主轨禁止 `mix_mode`
+709: | `samples\complex-002-pip-transition-mask.xml` | 1080×1920/30fps：2 段主轨（v1 尾挂 800ms 转场）+ 画中画图片（矩形蒙版 + 模糊画布 + alpha 0.9）+ BGM（淡入淡出 + 节拍）+ 标题（阴影）+ 字幕（重点词） | 0 error |

@@ -1,0 +1,16 @@
+{
+    "ae_tool": "AEExporter:1.4.25",
+    "bALG_BACH_CONFIG": false,
+    "effect": {
+        "Link": [
+            {
+                "path": "AmazingFeature/",
+                "type": "AmazingFeature",
+                "zorder": 8029,
+                "sub_type": "audio"
+            }
+        ]
+    },
+    "name": "AE2Effect_20250827162741741",
+    "version": "13.4.0"
+}

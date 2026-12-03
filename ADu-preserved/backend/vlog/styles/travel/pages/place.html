@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- 旅行 Vlog · 地点卡：左上角一枚橙色定位针落下回弹，旁边的深色胶囊里展开地名（#name，文楷）和一行小字（#meta：海拔 / 几点，摄像机数码字）。 -->
+<style>
+  @font-face { font-family: "Travel Kai"; src: url("fonts/travel-kai.woff2") format("woff2"); font-display: block; }
+  @font-face { font-family: "Travel Digits"; src: url("fonts/DSEG7Classic-Bold.woff2") format("woff2"); font-display: block; }
+  :root { --paper: #FFF8EC; --ink: #1D2B33; --sun: #FFA040; }
+  html, body { margin: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  body { --u: min(1vw, 1vh); }
+  .stamp { position: absolute; left: calc(var(--u) * 6); top: 15vh; display: flex; align-items: center; }
+  .pin { width: calc(var(--u) * 8); height: calc(var(--u) * 8); flex: none; position: relative; z-index: 2;
+         filter: drop-shadow(0 calc(var(--u) * 0.6) calc(var(--u) * 1) rgba(0, 0, 0, .45)); }
+  .pill { margin-left: calc(var(--u) * -3.2); padding: calc(var(--u) * 1.6) calc(var(--u) * 4.4) calc(var(--u) * 1.6) calc(var(--u) * 4.6);
+          background: rgba(24, 18, 14, .62); border-radius: calc(var(--u) * 6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  #name { color: var(--paper); font: 500 calc(var(--u) * 5.2) / 1.15 "Travel Kai", serif; letter-spacing: .1em; white-space: nowrap; }
+  #meta { margin-top: calc(var(--u) * 0.8); color: var(--sun); font: 700 calc(var(--u) * 2.5) / 1.1 "Travel Digits", "Travel Kai", monospace; letter-spacing: .08em; white-space: nowrap; }
+  #meta:empty { display: none; }
+</style>
+</head>
+<body>
+<div class="stamp" id="stamp">
+  <svg class="pin" id="pin" viewBox="0 0 24 24"><path d="M12 22s7-7.2 7-12.2A7 7 0 0 0 5 9.8C5 14.8 12 22 12 22z" fill="#FFA040"/><circle cx="12" cy="9.8" r="2.7" fill="#FFF8EC"/></svg>
+  <div class="pill" id="pill"><div id="name">理小路</div><div id="meta">海拔 2670 m · 13:06</div></div>
+</div>
+<script>
+const D = 2.8;
+const $ = (id) => document.getElementById(id);
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const out3 = (p) => 1 - (1 - clamp(p)) ** 3;
+const bounce = (p) => { p = clamp(p); const n = 7.5625, d = 2.75;
+  if (p < 1 / d) return n * p * p; if (p < 2 / d) return n * (p -= 1.5 / d) * p + 0.75; if (p < 2.5 / d) return n * (p -= 2.25 / d) * p + 0.9375; return n * (p -= 2.625 / d) * p + 0.984375; };
+window.film = {
+  duration: D,
+  ready: Promise.all(['40px "Travel Kai"', '40px "Travel Digits"'].map((f) => document.fonts.load(f, '海拔 0123'))),
+  frame(t) {
+    const u = Math.min(innerWidth, innerHeight) / 100;
+    const leave = clamp((t - (D - 0.35)) / 0.35);
+    /* the pin drops and bounces, then the pill opens out of it */
+    $('pin').style.transform = `translateY(${(bounce(t / 0.45) - 1) * u * 9}px) scale(${1 - leave * 0.3})`;
+    $('pin').style.opacity = String(clamp(t / 0.08) * (1 - leave));
+    const open = out3((t - 0.3) / 0.45);
+    $('pill').style.clipPath = `inset(-10% ${(1 - open) * 100}% -10% 0 round ${u * 6}px)`;
+    $('pill').style.opacity = String(1 - leave);
+    $('stamp').style.transform = `translateY(${-leave * u * 3}px)`;
+  },
+};
+if (!window.filmHost) window.film.ready.then(() => { const t0 = performance.now(); const loop = () => { film.frame(((performance.now() - t0) / 1000) % D); requestAnimationFrame(loop); }; loop(); });
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+
+### VEFileVerify.dat  26248 B
+hex   : 4656010001080075660000776919a05e37f7a97c0d00246a6e75647a273d0a343e3b260d0e2b677b7361732c3f0e587c0500030e256767646422300727646661
+ascii : FV.....uf..wi..^7..|..$jnudz'=.4>;&..+g{sas,?.X|....%ggdd"0.'dfa
+strings: $jnudz'= | +g{sas,? | %ggdd"0 | 'dfaSUfneLAE/dfb'+ | (ofzn+; | (>}d;6:8>ed14:1al?=% | "dohb!= | +kwn$kz,wc`(dluj$nbe|a$m1'?(7-cce(+
+
+### safe_guard.dat  630 B
+hex   : 01000000d08c9ddf0115d1118c7a00c04fc297eb0100000029dc0e6052af254091e51d6b7dd8860404000000020000000000106600000001000020000000597c
+ascii : .............z..O.......)..`R.%@...k}..............f...... ...Y|
+strings: }pdAB | ?.Aug
+
+### draft.extra  26 B
+hex   : 69060000006900000000656900000000020000007b7d99c065c3
+ascii : i....i....ei........{}..e.
+
+### draft.extra(批量)  13016 B
+hex   : 69060000006901000000656901000000c03200006144304278425530664467346a515556526c467432493346494267616554644165393368614a706232483466
+ascii : i....i....ei.....2..aD0BxBU0fDg4jQUVRlFt2I3FIBgaeTdAe93haJpb2H4f
+strings: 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
+
+### deepagent.db  159744 B
+hex   : 2ab8fe9f950b7d31803bcac3ea5cee4610000202504020205a796c9b9e32585ece4ad262d9097f9e6b9d605c64eb916f2208e4cfa20946edde21d2be2552c593
+ascii : *.....}1.;...\.F....P@  Zyl..2X^.J.b....k.`\d..o".....F..!..%R..
+strings: P@  Zyl | [;^u# | c2PEj | M';>0 | 7l-h@ | .Xe}> | Z\&N7 | $PSA}
+
+### agent_adoption_ledger.db  106496 B
+hex   : 53514c69746520666f726d61742033001000010100402020000000010000001a00000000000000000000000f000000040000000000000000000000010000000c
+ascii : SQLite format 3......@  ........................................
+strings: SQLite format 3 | Windexidx_card_candidates_raw_scopecard_candidates | CREATE INDEX idx_card_candidates_raw_scope ON card_candidates(raw_card_id, project_id, draft_id, tid) | iindexidx_tool_call_results_raw_scopetool_call_results | CREATE INDEX idx_tool_call_results_raw_scope ON tool_call_results(raw_tool_call_id, project_id, draft_id, tid) | /indexidx_section_facts_idssection_facts | CREATE INDEX idx_section_facts_ids ON section_facts(section_id, local_section_id) | /indexidx_adoption_records_tool_call_v12adoption_records
+
+### ptl_1.dat  586659 B
+hex   : 5d4905100c191a07511d1d020d1d1f1316045f475657434b625143070c1c4317313f6a2d3d2e216875755063752a38266d312824233e3f6f2a2a332429526760
+ascii : ]I......Q........._GVWCKbQC...C.1?j-=.!huuPcu*8&m1($#>?o**3$)Rg`
+strings: _GVWCKbQC | 1?j-=.!huuPcu*8&m1($#>?o**3$)Rg`ADFNUE | uDSGOX@JU]EVNP_OCLTFAEYFR | "2&07#+ | #7?<1"% | 4*>P.;3 | }rimrfqwckXl~yja~j | FVQAIVBY[OG:*;3>]BVHP
+
+### ptl_2.idx  6382 B
+hex   : 4c1613020e1c040119240c08120e131a4b77425640474f1206151a361613041f372734715e6072756d657a6e7863222d2920192e33332331387555776c786a6d
+ascii : L........$......KwBV@GO....6....7'4q^`rumeznxc"-) ..33#18uUwlxjm
+strings: KwBV@GO | 7'4q^`rumeznxc"-)  | .33#18uUwlxjm | @MX{ER^PEP@bPRJZNXGykxNnybksu3(riwx+ | "6 '3;(<.)912i | TnCW_DPBE]UJ^HS | ;'/wg~s.<" | %,3kWbv`gs{h|niyqr=X\ENX
+
+### asr-cur-model/model  728440166 B
+hex   : 02000000d112d401000000001e00000000000000000000000900000002000000736202000000626d020000006565020000007373020000006262020000007365
+ascii : ................................sb....bm....ee....ss....bb....se

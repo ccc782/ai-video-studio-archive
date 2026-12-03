@@ -1,0 +1,15 @@
+{
+  "profile": "motiongit.motion-primitives-release/1",
+  "name": "@motiongit/motion-primitives",
+  "version": "0.1.1",
+  "license": "MIT",
+  "file": "motion-primitives-0.1.1.mjs",
+  "bytes": 14218,
+  "sha256": "e16c1d094dc07870f48e0cfd6a48bb4318ae2bf04a9e9a1e088d8609aead0cda",
+  "hosting": {
+    "projectCopy": "vendor/motion-primitives@0.1.1.mjs",
+    "adudir": "__film/lib/motion-primitives/0.1.1.mjs"
+  },
+  "derivedFrom": "0.1.0",
+  "changes": "default GLYPHS holds no sensitive words (no 机密档案泄露…); cjkSecret removed, symbols added"
+}

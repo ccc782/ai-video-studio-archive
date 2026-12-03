@@ -1,0 +1,687 @@
+<!doctype html>
+<html data-chatcut-presentation-pending lang="en" class="light"><head><base href="https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ui/"><script data-landing-caption-chooser>
+(function () {
+  var icon = function (d) { return '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+  // The preview's shape, for the stage (CSS): landscape fills it, portrait sits whole in it.
+  function shape() {
+    var player = document.querySelector(".caption-player");
+    if (!player) return;
+    var ratio = parseFloat(getComputedStyle(player).getPropertyValue("--source-ratio")) || 16 / 9;
+    var next = ratio >= 1 ? "landscape" : "portrait";
+    if (player.dataset.shape !== next) player.dataset.shape = next;
+  }
+  function setup() {
+    shape();
+    var grid = document.querySelector(".caption-style-grid");
+    var chooser = grid && grid.closest(".caption-chooser");
+    if (!grid || !chooser || grid.dataset.lp) return;
+    grid.dataset.lp = "1";
+    var buttons = {};
+    ["l", "r"].forEach(function (side) {
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "lp-btn"; b.hidden = true;
+      b.setAttribute("aria-label", side === "r" ? "More caption styles" : "Previous caption styles");
+      b.innerHTML = icon(side === "r" ? "M6 3.5L10.5 8 6 12.5" : "M10 3.5L5.5 8l4.5 4.5");
+      b.addEventListener("click", function (e) { e.preventDefault(); grid.scrollBy({ left: (side === "r" ? 1 : -1) * grid.clientWidth * 0.85, behavior: "smooth" }); });
+      chooser.appendChild(b); buttons[side] = b;
+    });
+    var sync = function () {
+      var start = grid.scrollLeft < 4, end = grid.scrollLeft + grid.clientWidth > grid.scrollWidth - 4;
+      grid.toggleAttribute("data-scrolled", !start); grid.toggleAttribute("data-end", end);
+      var top = grid.offsetTop + grid.offsetHeight / 2 - 16;
+      buttons.r.style.top = buttons.l.style.top = top + "px";
+      buttons.r.style.right = buttons.l.style.left = "4px";
+      buttons.r.hidden = end; buttons.l.hidden = start;
+    };
+    grid.addEventListener("scroll", sync, { passive: true });
+    addEventListener("resize", sync);
+    // A vertical wheel over the styles moves them sideways; a trackpad's sideways swipe already does.
+    grid.addEventListener("wheel", function (e) { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { grid.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+    sync(); setTimeout(sync, 300);
+  }
+  new MutationObserver(setup).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ["style"] });
+  addEventListener("DOMContentLoaded", setup);
+})();
+</script><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/f9f6cf2a3adf8d21b4282e8c373b3b23/ 'sha256-I9IKqRz7L3tbmzg/mZW17+q+nIg8gXenlSaPu+mUGzY='; style-src https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/f9f6cf2a3adf8d21b4282e8c373b3b23/ 'unsafe-inline'; img-src https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ https: data: blob:; font-src https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/f9f6cf2a3adf8d21b4282e8c373b3b23/ data:; connect-src 'none'; media-src https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ https: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/f9f6cf2a3adf8d21b4282e8c373b3b23/style.css"><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/f9f6cf2a3adf8d21b4282e8c373b3b23/components.css"><script defer src="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/f9f6cf2a3adf8d21b4282e8c373b3b23/components.js"></script><script data-chatcut-bridge>(() => {
+  "use strict";
+  if (window.chatcut) return;
+  let port;
+  let sequence = 0;
+  let closed = false;
+  let documentReady = document.readyState !== "loading";
+  let appearanceReady = false;
+  let connectedLanguage;
+  let presentation = null;
+  let hasHostPresentation = false;
+  const hasSharedHeader = () =>
+    document.querySelector('meta[name="chatcut-skill-shared-header"]')
+      ?.content === "true";
+  const initialVisibility = document.documentElement.style.visibility;
+  if (hasSharedHeader()) document.documentElement.style.visibility = "hidden";
+  const announceRendered = () => {
+    if (
+      documentReady &&
+      appearanceReady &&
+      (!presentation ||
+        !hasSharedHeader() ||
+        document
+          .querySelector("[data-skill-presentation-ready]")
+          ?.getAttribute("data-skill-presentation-ready") ===
+          JSON.stringify(presentation))
+    ) {
+      if (hasSharedHeader()) {
+        document.documentElement.style.visibility = initialVisibility;
+        document.documentElement.removeAttribute(
+          "data-chatcut-presentation-pending",
+        );
+      }
+      parent.postMessage(
+        {
+          needsLocalization: true,
+          protocolVersion: "1",
+          type: "chatcut:rendered",
+        },
+        "*",
+      );
+    }
+  };
+  if (!documentReady)
+    document.addEventListener(
+      "DOMContentLoaded",
+      () => {
+        documentReady = true;
+        applyPublishedPresentation(document.documentElement.lang);
+        announceRendered();
+      },
+      { once: true },
+    );
+  window.addEventListener("chatcut:presentation-rendered", announceRendered);
+
+  function applyPresentation(value, fromHost = false) {
+    if (
+      !value ||
+      typeof value.title !== "string" ||
+      typeof value.description !== "string" ||
+      typeof value.badgeLabel !== "string" ||
+      typeof value.billing?.requiresPro !== "boolean" ||
+      typeof value.billing?.badgeLabel !== "string" ||
+      typeof value.billing?.upgradeLabel !== "string"
+    )
+      return;
+    if (fromHost) hasHostPresentation = true;
+    if (JSON.stringify(presentation) === JSON.stringify(value)) return;
+    if (hasSharedHeader()) document.documentElement.style.visibility = "hidden";
+    presentation = value;
+    window.dispatchEvent(new Event("chatcut:presentation"));
+  }
+
+  function applyPublishedPresentation(language) {
+    if (hasHostPresentation) return;
+    const content = document.querySelector(
+      'meta[name="chatcut-skill-presentation"]',
+    )?.content;
+    if (!content) return;
+    try {
+      const entries = JSON.parse(content);
+      const locale = String(language || "en")
+        .toLowerCase()
+        .split("-")[0];
+      applyPresentation(entries[locale] ?? entries.en);
+    } catch {
+      // Legacy pages without valid presentation metadata retain their own header.
+    }
+  }
+  const pending = new Map();
+  const pickers = new Set();
+  const scrolling = new Map();
+  function showScrollbar(event) {
+    const target =
+      event.target === document ? document.documentElement : event.target;
+    if (!target?.setAttribute) return;
+    clearTimeout(scrolling.get(target));
+    target.setAttribute("data-skill-scrolling", "");
+    scrolling.set(
+      target,
+      setTimeout(() => {
+        target.removeAttribute("data-skill-scrolling");
+        scrolling.delete(target);
+      }, 900),
+    );
+  }
+  window.addEventListener("scroll", showScrollbar, {
+    capture: true,
+    passive: true,
+  });
+  let resolveReady;
+  let rejectReady;
+  const ready = new Promise((resolve, reject) => {
+    resolveReady = resolve;
+    rejectReady = reject;
+  });
+  // A page can render a useful form even when its host never connects.
+  ready.catch(() => {});
+  const announce = () =>
+    parent.postMessage({ protocolVersion: "1", type: "chatcut:ready" }, "*");
+  let handshake = setInterval(announce, 200);
+  function expire() {
+    closed = true;
+    clearInterval(handshake);
+    window.removeEventListener("message", connect);
+    rejectReady(new Error("ChatCut host did not connect"));
+  }
+  let timer = setTimeout(expire, 15000);
+  function bounded(value) {
+    const serialized = JSON.stringify(value);
+    if (!serialized || new TextEncoder().encode(serialized).byteLength > 65536)
+      throw new Error("Message exceeds size limit");
+  }
+  let appliedVariables = new Set();
+  function applyAppearance(theme, cssVariables) {
+    const root = document.documentElement;
+    root.classList.toggle("dark", theme === "dark");
+    const next = new Set();
+    if (
+      cssVariables &&
+      typeof cssVariables === "object" &&
+      !Array.isArray(cssVariables)
+    ) {
+      for (const [name, value] of Object.entries(cssVariables).slice(0, 32)) {
+        if (
+          /^--[a-z][a-z0-9-]*$/.test(name) &&
+          typeof value === "string" &&
+          value.length > 0 &&
+          value.length < 512 &&
+          !/[;{}]/.test(value) &&
+          !/url\s*\(/i.test(value)
+        ) {
+          root.style.setProperty(name, value);
+          next.add(name);
+        }
+      }
+    }
+    for (const name of appliedVariables)
+      if (!next.has(name)) root.style.removeProperty(name);
+    appliedVariables = next;
+  }
+  async function request(method, params) {
+    bounded(params);
+    await ready;
+    if (closed || pending.size >= 16)
+      throw new Error("ChatCut bridge is unavailable");
+    const id = String(++sequence);
+    return new Promise((resolve, reject) => {
+      const timeout = setTimeout(
+        () => {
+          pending.delete(id);
+          reject(new Error("ChatCut request timed out"));
+        },
+        method === "selectMedia" || method === "selectCatalogMedia"
+          ? 300000
+          : 120000,
+      );
+      pending.set(id, { reject, resolve, timeout });
+      port.postMessage({ id, method, params });
+    });
+  }
+  const validatedMedia = new Set();
+  const inspectedMedia = new Map();
+  const validations = new Set();
+  function inputValidation() {
+    const value = document.querySelector(
+      'meta[name="chatcut-skill-input-validation"]',
+    )?.content;
+    if (!value) return null;
+    const policy = JSON.parse(value);
+    return [
+      "editor",
+      "seedance",
+      "seedance-workflow",
+      "video-translation",
+    ].includes(policy.profile)
+      ? policy
+      : null;
+  }
+  function rememberMedia(media) {
+    for (const item of media || [])
+      if (typeof item?.id === "string") validatedMedia.add(item.id);
+    return media;
+  }
+  function inputError(kind, imageLimit = 4) {
+    const language = document.documentElement.lang || "en";
+    if (kind === "size")
+      return /^zh/i.test(language)
+        ? "参考文件不能为空；图片最大为 5 MiB，视频或音频最大为 50 MiB。"
+        : /^es/i.test(language)
+          ? "Usa archivos de referencia no vacíos de hasta 5 MiB para imágenes o 50 MiB para vídeo y audio."
+          : "Use non-empty reference files up to 5 MiB for images or 50 MiB for video/audio.";
+    if (kind === "duration")
+      return /^zh/i.test(language)
+        ? "参考视频或音频加起来超过了 30 秒，请缩短素材后再试。"
+        : /^es/i.test(language)
+          ? "Las referencias de vídeo o audio superan los 30 segundos en total. Acórtalas e inténtalo de nuevo."
+          : "The video or audio references add up to more than 30 seconds. Shorten them and try again.";
+    if (kind === "count")
+      return /^zh/i.test(language)
+        ? `最多使用 ${imageLimit} 张图片，请移除多余的图片后再试。`
+        : /^es/i.test(language)
+          ? `Usa hasta ${imageLimit} imágenes. Quita las que sobren e inténtalo de nuevo.`
+          : `Use up to ${imageLimit} images. Remove the extra images and try again.`;
+    return /^zh/i.test(language)
+      ? "请重新添加素材，我们需要检查一下是否可以使用。"
+      : /^es/i.test(language)
+        ? "Vuelve a añadir los archivos para que podamos comprobarlos."
+        : "Please add the files again so we can check they’re ready to use.";
+  }
+  function validCreditEstimate(value) {
+    return typeof value === "number" && Number.isFinite(value) && value >= 0;
+  }
+  async function checkCredits(options) {
+    if (!validCreditEstimate(options?.estimatedCredits))
+      throw Object.assign(new Error("Invalid credit estimate"), {
+        code: "INVALID_ESTIMATE",
+      });
+    const context = await ready;
+    if (!context.hostCapabilities?.includes("checkCredits"))
+      throw Object.assign(new Error("Credit checks are unavailable"), {
+        code: "UNSUPPORTED_CAPABILITY",
+      });
+    return request("checkCredits", {
+      ...options,
+      estimatedCredits: Math.ceil(options.estimatedCredits),
+    });
+  }
+  async function submit(values, options) {
+    const context = await ready;
+    if (context.desktopDownload) return request("submit", {});
+    const policy = inputValidation();
+    if (policy && policy.profile !== "editor") {
+      const images = Array.isArray(values?.productImages)
+        ? values.productImages
+        : [];
+      const recordings = Array.isArray(values?.recordings)
+        ? values.recordings
+        : [];
+      if (
+        policy.profile === "seedance-workflow" &&
+        new Set(images.map((item) => item.id)).size >
+          (policy.maxReferenceImages === 6 ? 6 : 4)
+      )
+        return Promise.reject(
+          new Error(
+            inputError("count", policy.maxReferenceImages === 6 ? 6 : 4),
+          ),
+        );
+      if (["seedance", "seedance-workflow"].includes(policy.profile)) {
+        for (const kind of ["video", "audio"]) {
+          const seconds = [
+            ...new Set(recordings.map((item) => item.id)),
+          ].reduce((total, id) => {
+            const metadata = inspectedMedia.get(id);
+            return (
+              total +
+              (metadata?.kind === kind ? metadata.durationSeconds || 0 : 0)
+            );
+          }, 0);
+          if (seconds > 30)
+            return Promise.reject(new Error(inputError("duration")));
+        }
+      }
+      if (
+        [...images, ...recordings].some(
+          (item) =>
+            !validatedMedia.has(item.id) &&
+            !(
+              context.hostCapabilities?.includes("resourceReferences") &&
+              /^(resource|catalog-ref|upload-ref):/.test(item.id)
+            ),
+        )
+      )
+        return Promise.reject(new Error(inputError("recheck")));
+    }
+    const estimateAttribute = document
+      .querySelector("[data-skill-estimated-credits]")
+      ?.getAttribute("data-skill-estimated-credits");
+    const estimatedCredits =
+      options?.estimatedCredits ??
+      (estimateAttribute == null ? undefined : Number(estimateAttribute));
+    if (estimatedCredits !== undefined) {
+      if (
+        !validCreditEstimate(estimatedCredits) ||
+        (options?.estimatedCredits === undefined && estimateAttribute === "")
+      )
+        throw Object.assign(new Error("Invalid credit estimate"), {
+          code: "INVALID_ESTIMATE",
+        });
+      if (context.hostCapabilities?.includes("checkCredits")) {
+        const result = await checkCredits({
+          estimatedCredits,
+          showPricing: true,
+        });
+        if (result?.sufficient === false)
+          throw Object.assign(
+            new Error(result.message || "Not enough credits"),
+            { code: "UPGRADE_REQUIRED" },
+          );
+        if (result?.sufficient !== true)
+          throw new Error("Invalid credit check response");
+      }
+    }
+    return request("submit", values);
+  }
+  function selectMedia(options) {
+    const { maxFiles, validateFiles, ...selection } = options || {};
+    const limit = maxFiles ?? 20;
+    const validateCount = (files) => {
+      if (!Number.isInteger(limit) || limit < 1 || limit > 20)
+        throw new Error("The file limit must be between 1 and 20.");
+      if (files.length > limit)
+        throw Object.assign(new Error(`You can select up to ${limit} files.`), {
+          code: "MEDIA_SELECTION_LIMIT",
+        });
+    };
+    const selectValidated = async (files) => {
+      validateCount(files);
+      const policy = inputValidation();
+      let inspections;
+      if (policy) {
+        const validate =
+          window.ChatCutSkillUI?.components?.validateSkillMediaFiles;
+        if (!validate) throw new Error(inputError("recheck"));
+        const controller = new AbortController();
+        validations.add(controller);
+        try {
+          inspections = await validate(files, {
+            ...policy,
+            accept: selection.accept,
+            language: document.documentElement.lang,
+            signal: controller.signal,
+          });
+        } finally {
+          validations.delete(controller);
+        }
+      }
+      if (validateFiles) await validateFiles(files);
+      let hostFiles = files;
+      if (
+        document.querySelector('meta[name="chatcut-skill-media-transfer"]')
+          ?.content === "memory"
+      ) {
+        if (
+          files.some(
+            (file) =>
+              !(file instanceof File) ||
+              !/^(image|video|audio)\//.test(file.type) ||
+              !file.size ||
+              file.size >
+                (file.type.startsWith("image/") ? 5 : 50) * 1024 * 1024,
+          ) ||
+          files.reduce((total, file) => total + file.size, 0) >
+            320 * 1024 * 1024
+        )
+          throw Object.assign(new Error(inputError("size")), {
+            code: "MEDIA_SELECTION_SIZE",
+          });
+        hostFiles = [];
+        for (const file of files) {
+          if (closed) throw new Error("Skill page closed");
+          // Disk-backed Files lose upload access across Electron renderer boundaries.
+          const bytes = await file.arrayBuffer();
+          if (closed) throw new Error("Skill page closed");
+          hostFiles.push(
+            new File([bytes], file.name, {
+              lastModified: file.lastModified,
+              type: file.type,
+            }),
+          );
+        }
+      }
+      const thumbnailer =
+        window.ChatCutSkillUI?.components?.createSkillVideoThumbnails;
+      const selected = rememberMedia(
+        await request("selectMedia", { ...selection, files: hostFiles }),
+      );
+      if (inspections)
+        selected.forEach((media, index) =>
+          inspectedMedia.set(media.id, inspections[index]),
+        );
+      if (!thumbnailer || selected.every((media) => media.thumbnailUrl))
+        return selected;
+      const thumbnails = await thumbnailer(files).catch(() => []);
+      return selected.map((media, index) =>
+        !media.thumbnailUrl && thumbnails[index]
+          ? { ...media, thumbnailUrl: thumbnails[index] }
+          : media,
+      );
+    };
+    if (selection.files !== undefined) {
+      return selectValidated(selection.files);
+    }
+    // Opening here preserves the iframe click's transient user activation.
+    return new Promise((resolve, reject) => {
+      if (closed) {
+        reject(new Error("Skill page closed"));
+        return;
+      }
+      const input = document.createElement("input");
+      input.type = "file";
+      input.accept =
+        typeof selection.accept === "string" ? selection.accept : "";
+      input.multiple = selection.multiple === true;
+      input.hidden = true;
+      const cleanup = () => {
+        input.remove();
+        pickers.delete(cancel);
+      };
+      const cancel = () => {
+        cleanup();
+        reject(new Error("Skill page closed"));
+      };
+      pickers.add(cancel);
+      input.addEventListener(
+        "cancel",
+        () => {
+          cleanup();
+          resolve([]);
+        },
+        { once: true },
+      );
+      input.addEventListener(
+        "change",
+        () => {
+          const files = Array.from(input.files || []);
+          cleanup();
+          if (!files.length) {
+            resolve([]);
+            return;
+          }
+          selectValidated(files).then(resolve, reject);
+        },
+        { once: true },
+      );
+      document.body.append(input);
+      input.click();
+    });
+  }
+  function connect(event) {
+    if (
+      closed ||
+      event.source !== parent ||
+      event.data?.protocolVersion !== "1"
+    )
+      return;
+    if (event.data.type === "chatcut:appearance") {
+      applyAppearance(event.data.theme, event.data.cssVariables);
+      applyPresentation(event.data.presentation, true);
+      return;
+    }
+    if (port) return;
+    if (event.data.type === "chatcut:preload") {
+      clearTimeout(timer);
+      clearInterval(handshake);
+      applyAppearance(event.data.theme, event.data.cssVariables);
+      document.documentElement.lang = event.data.language || "en";
+      applyPresentation(event.data.presentation, true);
+      applyPublishedPresentation(event.data.language);
+      appearanceReady = true;
+      parent.postMessage(
+        { protocolVersion: "1", type: "chatcut:preloaded" },
+        "*",
+      );
+      announceRendered();
+      return;
+    }
+    if (event.data.type === "chatcut:activate") {
+      clearTimeout(timer);
+      clearInterval(handshake);
+      timer = setTimeout(expire, 15000);
+      handshake = setInterval(announce, 200);
+      announce();
+      return;
+    }
+    if (event.data.type !== "chatcut:connect" || event.ports.length !== 1)
+      return;
+    const context = event.data.context;
+    try {
+      bounded(context);
+    } catch {
+      return;
+    }
+    port = event.ports[0];
+    clearTimeout(timer);
+    clearInterval(handshake);
+    port.onmessage = ({ data }) => {
+      if (!data || typeof data.id !== "string") return;
+      try {
+        bounded(data);
+      } catch {
+        return;
+      }
+      const task = pending.get(data.id);
+      if (!task) return;
+      pending.delete(data.id);
+      clearTimeout(task.timeout);
+      if (data.error)
+        task.reject(
+          Object.assign(
+            new Error(String(data.error.message || "ChatCut request failed")),
+            { code: data.error.code },
+          ),
+        );
+      else task.resolve(data.result);
+    };
+    port.start();
+    applyAppearance(context.theme, context.cssVariables);
+    connectedLanguage = context.language || "en";
+    document.documentElement.lang = connectedLanguage;
+    applyPresentation(context.presentation, true);
+    applyPublishedPresentation(context.language);
+    appearanceReady = true;
+    announceRendered();
+    performance.mark("chatcut:bridge-ready");
+    resolveReady(context);
+  }
+  window.chatcut = Object.freeze({
+    checkCredits,
+    getMediaCatalog: (options) => request("getMediaCatalog", options),
+    getNarratorVoices: () => request("getNarratorVoices", {}),
+    loadPreview: (options) => request("loadPreview", options),
+    openPricing: () => request("openPricing", {}),
+    // Called after the skill's localized React tree commits. The host keeps
+    // the English pre-render hidden until it receives this acknowledgement.
+    pageLocalized: (language) => {
+      if (closed || !port || language !== connectedLanguage) return;
+      parent.postMessage(
+        { language, protocolVersion: "1", type: "chatcut:localized" },
+        "*",
+      );
+    },
+    get presentation() {
+      return presentation;
+    },
+    ready,
+    saveDraft: (values) => request("saveDraft", values),
+    selectCatalogMedia: async (options) =>
+      rememberMedia(await request("selectCatalogMedia", options)),
+    selectMedia,
+    submit,
+  });
+  window.addEventListener("message", connect);
+  window.addEventListener(
+    "pagehide",
+    () => {
+      closed = true;
+      for (const controller of validations) controller.abort();
+      validations.clear();
+      clearTimeout(timer);
+      clearInterval(handshake);
+      window.removeEventListener("scroll", showScrollbar, true);
+      window.removeEventListener("message", connect);
+      window.removeEventListener(
+        "chatcut:presentation-rendered",
+        announceRendered,
+      );
+      for (const [target, timeout] of scrolling) {
+        clearTimeout(timeout);
+        target.removeAttribute("data-skill-scrolling");
+      }
+      scrolling.clear();
+      port?.close();
+      for (const cancel of pickers) cancel();
+      for (const task of pending.values()) {
+        clearTimeout(task.timeout);
+        task.reject(new Error("Skill page closed"));
+      }
+      pending.clear();
+    },
+    { once: true },
+  );
+  announce();
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="chatcut-skill-presentation" content="{&quot;en&quot;:{&quot;badgeLabel&quot;:&quot;Skill&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;Upgrade to ChatCut Pro&quot;},&quot;description&quot;:&quot;Upload your talking-head video. ChatCut automatically recognizes the speech, generates captions and applies your selected caption style.&quot;,&quot;title&quot;:&quot;Add captions&quot;},&quot;zh&quot;:{&quot;badgeLabel&quot;:&quot;技能&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;升级到 ChatCut Pro&quot;},&quot;description&quot;:&quot;上传口播视频，ChatCut 会自动识别语音、生成字幕，并套用你选中的字幕样式&quot;,&quot;title&quot;:&quot;添加字幕&quot;},&quot;es&quot;:{&quot;badgeLabel&quot;:&quot;Habilidad&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;Mejorar a ChatCut Pro&quot;},&quot;description&quot;:&quot;Sube tu vídeo hablando a cámara. ChatCut reconoce automáticamente la voz, genera subtítulos y aplica el estilo de subtítulos que hayas elegido.&quot;,&quot;title&quot;:&quot;Añadir subtítulos&quot;}}"><meta name="chatcut-skill-input-validation" content="{&quot;profile&quot;:&quot;editor&quot;}"><title>Add captions</title><script src="https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ui/page.js" defer></script><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ui/page.css">
+<link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ui/prepared-fonts.css">
+<link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/4826bcba-748d-46f6-8d39-78fe9c837657/6094587a-ab7c-4473-8235-76808311b3e9/d5c87ef344914e6a810eef788e81d193/ui/candidate-fonts.css">
+<meta name="chatcut-skill-shared-header" content="true"><style>html[data-chatcut-presentation-pending]{visibility:hidden}</style><style data-landing-restyle>
+html, body { background: transparent !important; }
+.cc-skill-layout { grid-template-rows: minmax(0, 1fr) !important; height: 100dvh; min-height: 0 !important; padding: 0 !important; }
+.cc-skill-layout-heading { display: none !important; }
+.cc-skill-layout-preview { grid-row: 1; align-items: flex-start !important; justify-content: flex-start !important; padding: 0 !important; }
+.cc-skill-layout-example { width: 100% !important; }
+.cc-skill-example-image, .cc-skill-layout-example .cc-video-media { border-radius: 20px !important; }
+.cc-skill-layout-panel { grid-row: 1 !important; border-radius: 20px !important; }
+/* Same pair as the other Video Editing pages (SkillHost: 420px card, 22px gap):
+   the preview alone at 16:9, no transport row or note under it. */
+.cc-skill-layout { grid-template-columns: minmax(0, 1fr) 420px !important; column-gap: 22px !important; }
+.cc-video-transport, .caption-preview-note { display: none !important; }
+/* The preview a 16:9 box at the top of the left column, like the other Video
+   Editing pages; the video at its own shape inside it (--source-ratio, set by
+   the form): a landscape one fills it, a portrait upload shows whole, centred
+   on a light ground. */
+.caption-preview-panel, .caption-preview-body { height: auto !important; }
+.caption-player { position: relative; width: 100% !important; height: auto !important; aspect-ratio: 16 / 9; display: grid !important; place-items: center; border-radius: 20px; background: #f1efea; overflow: hidden; container-type: size; }
+.caption-frame { aspect-ratio: var(--source-ratio) !important; width: min(100cqw, 100cqh * var(--source-ratio)) !important; height: auto !important; border-radius: 0 !important; }
+.caption-frame .cc-video-media, .caption-frame > video { object-fit: contain !important; }
+/* A landscape video fills the whole stage (cropped a little at the sides, no
+   bars above and below); a portrait one stays whole in the middle.
+   CAPTION_SCRIPT sets data-shape from --source-ratio. */
+.caption-player[data-shape="landscape"] .caption-frame { width: 100% !important; height: 100% !important; aspect-ratio: auto !important; }
+.caption-player[data-shape="landscape"] .caption-frame .cc-video-media, .caption-player[data-shape="landscape"] .caption-frame > video { inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; }
+.skill-file-grid[data-single] .skill-file-tile, .skill-file-grid[data-single] .skill-file-add { aspect-ratio: auto !important; height: 60px !important; }
+.cc-skill-layout-panel { padding-top: 18px !important; }
+.cc-skill-layout-fields { overflow: hidden !important; gap: 10px !important; padding-bottom: 4px !important; }
+.cc-skill-layout-footer { padding: 8px 20px 18px !important; }
+.cc-skill-layout-fields textarea { min-height: 44px !important; height: 44px !important; resize: none; }
+/* No vertical scroll in the card (2026-10-20, review A+B): the caption styles in
+   two rows of small cards that scroll sideways; the edge fades where there is
+   more, with a round arrow that pages (CAPTION_SCRIPT sets data-scrolled/data-end). */
+.caption-chooser { position: relative; }
+.caption-style-grid { grid-auto-flow: column !important; grid-template-columns: none !important; grid-template-rows: repeat(2, auto) !important; grid-auto-columns: 116px !important; gap: 8px !important; overflow-x: auto !important; overflow-y: hidden !important; padding: 2px 2px 4px !important; scrollbar-width: none; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; --fl: 0px; --fr: 44px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent); mask-image: linear-gradient(90deg, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent); }
+.caption-style-grid::-webkit-scrollbar { display: none; }
+.caption-style-grid[data-scrolled] { --fl: 32px; }
+.caption-style-grid[data-end] { --fr: 0px; }
+.caption-style-card { scroll-snap-align: start; height: auto !important; }
+.caption-card-label { font-size: 12px !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lp-btn { all: unset; box-sizing: border-box; position: absolute; z-index: 2; width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid rgb(0 0 0 / .08); border-radius: 50%; background: #fff; box-shadow: 0 4px 14px -4px rgb(0 0 0 / .25); color: #1a1a1a; cursor: pointer; transition: opacity .2s, transform .15s; }
+.lp-btn:hover { transform: scale(1.06); }
+.lp-btn[hidden] { display: grid; opacity: 0; pointer-events: none; }
+@media (max-width: 700px) { .cc-skill-layout { height: auto; } }
+</style></head><body data-page="skill"><div id="skill-root"><form autoComplete="off"><div class="cc-skill-layout"><header class="cc-skill-layout-heading"><div class="cc-skill-layout-title-row"><h1>Add captions</h1></div><p>Watch each caption style in motion, then apply your favorite.</p></header><div class="cc-skill-layout-preview"><figure class="cc-skill-layout-example" data-skill-preview-mode="off" style="--cc-skill-example-ratio:1.7777777777777777;--cc-skill-transport-height:44px"><div class="caption-preview-panel"><div class="caption-preview-body"><div class="caption-preview-heading"><span>Soft Focus</span><span>Sample captions</span></div><div class="caption-player" style="--source-ratio:1.7777777777777777"><div class="cc-video-frame caption-frame"><div class="caption-loading" role="status"><span>Loading video…</span></div></div><div aria-hidden="true" class="cc-video-transport"></div></div><p class="caption-preview-note">Upload a video to preview caption styles on your own footage. The preview text is only a sample. Click “Apply this style” to generate captions from your video’s speech in the selected style.</p></div></div></figure></div><div class="cc-skill-layout-panel"><div class="cc-skill-layout-fields"><input autoComplete="off" accept="video/*,audio/*" hidden="" type="file"/><fieldset aria-required="true" class="skill-field" disabled=""><legend class="skill-field-label" id="source-label">Your video<span aria-hidden="true" class="skill-field-required">*</span></legend><div class="skill-file-grid" data-single="true" id="source"><button class="skill-file-add" disabled="" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg><span>Upload or drop a video</span></button></div></fieldset><div class="caption-chooser"><div class="caption-field-label" id="caption-style-label">Caption style<!-- --> <span>49</span></div><div class="caption-category-tabs" role="tablist" aria-label="Caption style"><button type="button" role="tab" id="category-featured" aria-selected="true" aria-controls="caption-catalog">Featured</button><button type="button" role="tab" id="category-regular" aria-selected="false" aria-controls="caption-catalog">Regular</button><button type="button" role="tab" id="category-dynamic" aria-selected="false" aria-controls="caption-catalog">Dynamic</button></div><div id="caption-catalog" role="tabpanel" aria-labelledby="category-featured" class="caption-catalog-scroll"><div class="caption-style-grid" role="radiogroup" aria-label="Caption style"><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Soft Focus" type="radio" name="captionStyle" checked="" value="b4fb54e9-4d79-46fa-8bd6-c90129884158"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="b4fb54e9-4d79-46fa-8bd6-c90129884158" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Soft Focus</span><span>✓</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Kinetic Poster" type="radio" name="captionStyle" value="c9461db0-3c60-46ca-8538-e3da87bb447c"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="c9461db0-3c60-46ca-8538-e3da87bb447c" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Kinetic Poster</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="White Outline" type="radio" name="captionStyle" value="12b48d77-4c70-485f-8fd8-f5b6342b46ef"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="12b48d77-4c70-485f-8fd8-f5b6342b46ef" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">White Outline</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Golden Serif" type="radio" name="captionStyle" value="9e16f47d-d8e1-4d8d-bd2a-774b7e461e3a"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="9e16f47d-d8e1-4d8d-bd2a-774b7e461e3a" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Golden Serif</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Night Monologue" type="radio" name="captionStyle" value="7cb37924-69de-4a42-8d86-7722975d924e"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="7cb37924-69de-4a42-8d86-7722975d924e" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Night Monologue</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Heavy Sans" type="radio" name="captionStyle" value="d0805ad2-32a5-4dec-9c86-efdc17c8bfcd"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="d0805ad2-32a5-4dec-9c86-efdc17c8bfcd" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Heavy Sans</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Story Yellow" type="radio" name="captionStyle" value="1752d136-427e-4e6f-91f4-1ad4cbf251e4"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="1752d136-427e-4e6f-91f4-1ad4cbf251e4" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Story Yellow</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Chalk" type="radio" name="captionStyle" value="0a804168-15b2-4142-abba-376ebeda1a90"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="0a804168-15b2-4142-abba-376ebeda1a90" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Chalk</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Deyi Card" type="radio" name="captionStyle" value="d97e1d07-00a6-4d09-bf4d-3202f2eeb2f6"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="d97e1d07-00a6-4d09-bf4d-3202f2eeb2f6" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Deyi Card</span></span></div></label><label class="caption-style-card" data-preset-card=""><input autoComplete="off" aria-label="Paper Cutout · Ransom Cut-out" type="radio" name="captionStyle" value="f7048a86-d664-441d-b446-1eac00dee8bd"/><div aria-hidden="true" class="caption-card-content"><div class="inspector-preview" aria-hidden="true" aria-busy="true" data-caption-layer="f7048a86-d664-441d-b446-1eac00dee8bd" data-caption-language="en" data-caption-variant="en"><div class="prepared-caption"><div class="prepared-caption-scene"></div></div><div class="caption-preview-loading"><div aria-busy="true" aria-label="Loading caption styles…" class="aspect-[5/2] w-full" data-preset-preview-skeleton="" role="status"><div class="animate-pulse bg-surface-tint-hover size-full rounded" data-slot="skeleton" aria-hidden="true"></div></div></div></div><span class="caption-card-label"><span class="caption-name">Paper Cutout · Ransom Cut-out</span></span></div></label></div></div></div><div class="skill-field"><label class="skill-field-label" for="notes" id="notes-label">Additional direction</label><textarea class="border-input placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 flex field-sizing-content min-h-16 w-full rounded-md border bg-transparent px-3 py-2 text-base shadow-xs transition-[color,box-shadow] outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50 md:text-sm skill-field-input skill-field-textarea" data-slot="textarea" autoComplete="off" id="notes" maxLength="2500" placeholder="Anything else to keep in mind? (optional)" rows="4"></textarea></div></div><footer class="cc-skill-layout-footer"><button class="focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive inline-flex shrink-0 items-center justify-center gap-2 rounded-sm text-sm font-medium whitespace-nowrap transition-all duration-150 outline-none focus-visible:ring-[3px] active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4 h-9 px-4 py-2 has-[&gt;svg]:px-3 bg-primary text-primary-foreground hover:bg-primary/90 shadow-xs cc-skill-button main-action full-action" data-slot="button" disabled="" type="submit" data-variant="default"><span>Apply this style</span></button></footer></div></div></form></div></body></html>

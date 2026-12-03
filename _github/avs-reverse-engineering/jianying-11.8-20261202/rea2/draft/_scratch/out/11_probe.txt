@@ -1,0 +1,202 @@
+### draft_info.`config`
+```json
+{
+ "adjust_max_index": 1,
+ "attachment_info": [],
+ "combination_max_index": 1,
+ "export_range": null,
+ "extract_audio_last_index": 1,
+ "lyrics_recognition_id": "",
+ "lyrics_sync": true,
+ "lyrics_taskinfo": [],
+ "maintrack_adsorb": false,
+ "material_save_mode": 0,
+ "multi_language_current": "none",
+ "multi_language_list": [],
+ "multi_language_main": "none",
+ "multi_language_mode": "none",
+ "original_sound_last_index": 1,
+ "record_audio_last_index": 1,
+ "sticker_max_index": 1,
+ "subtitle_keywords_config": null,
+ "subtitle_recognition_id": "",
+ "subtitle_sync": true,
+ "subtitle_taskinfo": [],
+ "system_font_list": [],
+ "video_mute": false,
+ "zoom_info_params": null
+}
+```
+### draft_info.`extra_info`
+```json
+null
+```
+### draft_info.`mutable_config`
+```json
+null
+```
+### draft_info.`cover`
+```json
+null
+```
+### draft_info.`time_marks`
+```json
+null
+```
+### draft_info.`keyframes`
+```json
+{
+ "adjusts": [],
+ "audios": [],
+ "effects": [],
+ "filters": [],
+ "handwrites": [],
+ "stickers": [],
+ "texts": [],
+ "videos": []
+}
+```
+### draft_info.`keyframe_graph_list`
+```json
+[]
+```
+### draft_info.`relationships`
+```json
+[]
+```
+### draft_info.`group_container`
+```json
+null
+```
+### draft_info.`retouch_cover`
+```json
+null
+```
+### draft_info.`static_cover_image_path`
+```json
+""
+```
+### draft_info.`free_render_index_mode_on`
+```json
+false
+```
+### draft_info.`render_index_track_mode_on`
+```json
+false
+```
+### draft_info.`last_modified_platform`
+```json
+{
+ "app_id": 3704,
+ "app_source": "lv",
+ "app_version": "5.9.0",
+ "os": "windows"
+}
+```
+### draft_info.`platform`
+```json
+{
+ "app_id": 3704,
+ "app_source": "lv",
+ "app_version": "5.9.0",
+ "os": "windows"
+}
+```
+### draft_info.`color_space`
+```json
+0
+```
+### draft_info.`version`
+```json
+360000
+```
+### draft_info.`new_version`
+```json
+"110.0.0"
+```
+### draft_info.`source`
+```json
+"default"
+```
+### draft_info.`create_time`
+```json
+0
+```
+### draft_info.`update_time`
+```json
+0
+```
+
+# draft.extra 探针
+- `视频切片` size=26
+  - raw ascii: b'i\x06\x00\x00\x00i\x00\x00\x00\x00ei\x00\x00\x00\x00\x02\x00\x00\x00{}\x99\xc0e\xc3'
+  - base64 失败: Invalid base64-encoded string: number of data characters (5) cannot be 1 more than a multiple of 4
+- `批量剪辑视频` size=13016
+  - raw ascii: b'i\x06\x00\x00\x00i\x01\x00\x00\x00ei\x01\x00\x00\x00\xc02\x00\x00aD0BxBU0fDg4jQUVRlFt2I3FIBgaeTdAe93haJpb2H4fe7NCiG0c2+0HQz/6'
+  - base64 -> 9746 B, hex[:32]=8a27a2d9a0f4071054d1f0e0e23414551945b7623714806069e4dd01ef7785a2
+  - base64 -> ascii: b"\x8a'\xa2\xd9\xa0\xf4\x07\x10T\xd1\xf0\xe0\xe24\x14U\x19E\xb7b7\x14\x80`i\xe4\xdd\x01\xefw\x85\xa2ioa\xf8}\xee\xcd\n!\xb4so\xb4\x1d\x0c\xff\xea\x01\xb9\xe5>\xdapP&\x1f\xc4\x82+f\xe1\x8d"
+- `11月24日` size=26
+  - raw ascii: b'i\x06\x00\x00\x00i\x00\x00\x00\x00ei\x00\x00\x00\x00\x02\x00\x00\x00{}\x99\xc0e\xc3'
+  - base64 失败: Invalid base64-encoded string: number of data characters (5) cannot be 1 more than a multiple of 4
+- `snaptest` size=13016
+  - raw ascii: b'i\x06\x00\x00\x00i\x01\x00\x00\x00ei\x01\x00\x00\x00\xc02\x00\x00aD0BxBU0fDg4jQUVRlFt2I3FIBgaeTdAe93haJpb2H4fe7NCiG0c2+0HQz/6'
+  - base64 -> 9746 B, hex[:32]=8a27a2d9a0f4071054d1f0e0e23414551945b7623714806069e4dd01ef7785a2
+  - base64 -> ascii: b"\x8a'\xa2\xd9\xa0\xf4\x07\x10T\xd1\xf0\xe0\xe24\x14U\x19E\xb7b7\x14\x80`i\xe4\xdd\x01\xefw\x85\xa2ioa\xf8}\xee\xcd\n!\xb4so\xb4\x1d\x0c\xff\xea\x01\xb9\xe5>\xdapP&\x1f\xc4\x82+f\xe1\x8d"
+
+# draft_settings 探针
+- `批量剪辑视频` size=152 raw=b'[General]\r\ndraft_create_time=1795446149\r\ndraft_last_edit_time=1795447422\r\nreal_edit_keys=1\r\nreal_edit_seconds=1195\r\nclou'
+- `11月24日` size=151 raw=b'[General]\r\ncloud_last_modify_platform=windows\r\ndraft_create_time=1795496730\r\ndraft_last_edit_time=1795496979\r\nreal_edit_'
+
+# 11月24日（空草稿）文件族
+- `agent_adoption_ledger.db` 106496 B head=b'SQLite format 3\x00\x10\x00\x01\x01\x00@  \x00\x00\x00\x04\x00\x00\x00\x1a\x00\x00\x00\x00\x00\x00\x00\x00'
+- `attachment_editing.json` 2814 B head=b'{"editing_draft":{"ai_remove_filter_word'
+- `attachment_pc_common.json` 575 B head=b'{"ai_packaging_infos":[],"ai_packaging_r'
+- `draft.extra` 26 B head=b'i\x06\x00\x00\x00i\x00\x00\x00\x00ei\x00\x00\x00\x00\x02\x00\x00\x00{}\x99\xc0e\xc3'
+- `draft_agency_config.json` 154 B head=b'{"is_auto_agency_enabled":false,"is_auto'
+- `draft_biz_config.json` 0 B head=b''
+- `draft_content.json` 3776 B head=b'e5BdCWf644h8Rxh/jY4JHcA3RcRBhKjJbe6GIxfM'
+- `draft_content.json.bak` 3776 B head=b'876JMP4jd824ndDqL7NsiE81tbmltAAJP89beFV2'
+- `draft_cover.jpg` 166437 B head=b'\xff\xd8\xff\xe0\x00\x10JFIF\x00\x01\x01\x01\x00`\x00`\x00\x00\xff\xdb\x00C\x00\x08\x06\x06\x07\x06\x05\x08\x07\x07\x07\t\t\x08\n\x0c'
+- `draft_meta_info.json` 2512 B head=b'{"cloud_draft_cover":false,"cloud_draft_'
+- `draft_settings` 151 B head=b'[General]\r\ncloud_last_modify_platform=wi'
+- `draft_virtual_store.json` 355 B head=b'{"draft_materials":[],"draft_virtual_sto'
+- `key_value.json` 1968 B head=b'{"4f5a04756d7046fa77fe602d5295fe68":{"co'
+- `performance_opt_info.json` 71 B head=b'{"manual_cancle_precombine_segs":null,"n'
+- `template-2.tmp` 3776 B head=b'e5BdCWf644h8Rxh/jY4JHcA3RcRBhKjJbe6GIxfM'
+- `timeline_layout.json` 206 B head=b'{"activeTimeline":"2C6E3539-B9F2-4025-84'
+
+# template-2.tmp 与 draft_content.json 关系
+- `11月24日`: template-2.tmp=3776 B, draft_content.json=3776 B, 逐字节相同=True
+- `批量剪辑视频`: template-2.tmp=233928 B, draft_content.json=233928 B, 逐字节相同=True
+- `snaptest`: template-2.tmp=233928 B, draft_content.json=233928 B, 逐字节相同=True
+
+# .backup 目录族（snaptest）时间线级备份周期
+- `20261123230346_5eb44c132c5e01b6024565d41d5e3ba1.load.bak` 295636 B
+- `20261123230347_7c37c7164205156c734d64c2c5afb019.save.bak` 160520 B
+- `20261123231524_67e68a3c73a6aba7b1a44ce82dddb3f7.save.bak` 213584 B
+- `20261123232343_021e8cc7025c2486d6db177ddddcd4ef.close.bak` 233928 B
+- `timeline_backup_manifest.json` 788 B
+
+# 11月23日 空/小草的 draft_virtual_store.json
+- `11月23日`:
+```json
+{"draft_materials":[],"draft_virtual_store":[{"type":0,"value":[{"creation_time":0,"display_name":"","filter_type":0,"id":"","import_time":0,"import_time_us":0,"material_color_tag":"","sort_sub_type":0,"sort_type":0,"subdraft_filter_type":0}]},{"type":1,"value":[{"child_id":"7d196431-e482-4a29-b7d7-e5ac5ed282c3","parent_id":""}]},{"type":2,"value":[]}]}
+```
+- `11月24日`:
+```json
+{"draft_materials":[],"draft_virtual_store":[{"type":0,"value":[{"creation_time":0,"display_name":"","filter_type":0,"id":"","import_time":0,"import_time_us":0,"material_color_tag":"","sort_sub_type":0,"sort_type":0,"subdraft_filter_type":0}]},{"type":1,"value":[{"child_id":"c426b7cf-4a12-483d-88c1-168d4bd08430","parent_id":""}]},{"type":2,"value":[]}]}
+```
+- `2.陪玩乱玩梗直接飞升`:
+```json
+{"draft_materials":[],"draft_virtual_store":[{"type":0,"value":[{"creation_time":0,"display_name":"","filter_type":0,"id":"","import_time":0,"import_time_us":0,"material_color_tag":"","sort_sub_type":0,"sort_type":0,"subdraft_filter_type":0}]},{"type":1,"value":[{"child_id":"6eaf1bb6441c430db75456b88a2f0fbb","parent_id":""},{"child_id":"e43f9ce7c6f94e06b0b5a87e99f44285","parent_id":""},{"child_id":"e43f9ce7c6f94e06b0b5a87e99f44285","parent_id":""}]},{"type":2,"value":[]}]}
+```
+
+# 11月24日 key_value.json
+```json
+{"4f5a04756d7046fa77fe602d5295fe68":{"commerce_template_cate":"","commerce_template_pay_status":"","commerce_template_pay_type":"","douyin_music_is_avaliable":false,"enter_from":"","filter_category":"","filter_detail":"","is_brand":0,"is_favorite":false,"is_from_artist_shop":0,"is_limited":false,"is_similar_music":false,"is_vip":"0","keywordSource":"","materialCategory":"media","materialId":"4f5a04756d7046fa77fe602d5295fe68","materialName":"1.飘柔直接宣告倒闭？.mp4","materialSubcategory":"local","materialSubcategoryId":"","materialThirdcategory":"导入","materialThirdcategoryId":"","material_copyright":"","material_is_purchased":"","music_source":"","original_song_id":"","original_song_name":"","pgc_id":"","pgc_name":"","previewed":0,"previewed_before_added":0,"rank":"0","rec_id":"","requestId":"","role":"","searchId":"","searchKeyword":"","special_effect_loading_type":"","team_id":"","template_author_id":"","template_drafts_price":0,"template_duration":0,"template_fragment_cnt":0,"template_need_purcahse":true,"template_pay_type":"","template_type":"","template_use_cnt":0,"textTemplateVersion":""},"7265D4D3-DC75-4765-B6C8-9C3E4E6FC183":{"filter_category":"","filter_detail":"","is_brand":0,"is_from_artist_shop":0,"is_vip":"0","keywordSource":"","materialCategory":"media","materialId":"4f5a04756d7046fa77fe602d5295fe68","materialName":"1.飘柔直接宣告倒闭？.mp4","materialSubcategory":"local","materialSubcategoryId":"","materialThirdcategory":"导入","materialThirdcategoryId":"","material_copyright":"","material_is_purchased":"","rank":"0","rec_id":"","requestId":"","role":"","searchId":"","searchKeyword":"","segmentId":"7265D4D3-DC75-4765-B6C8-9C3E4E6FC183","team_id":"","textTemplateVersion":""},"kLocalAgentSessionInfoKey":{"conversation_id_list":["867981887809786+2B85FC38-6100-4519-914A-D92763E83629"]},"kPendingLocalAgentSessionInfoKey":{"conversation_id_list":["867981887809786+2B85FC38-6100-4519-914A-D92763E83629"]}}
+```
+
+# 11月24日 attachment_editing.json 关键差异（与 snaptest 比较）
+- 键集合相同: True ; 仅 11月24日 有: [] ; 仅 snaptest 有: []
+- 非默认值字段（11月24日）: {'version': '1.0.0'}
+- 非默认值字段（snaptest）: {'paste_segment_list': ['1B89EBDA-D467-41c6-9D27-4C6CFE663A78', '70385414-8916-40cf-AFED-D613177715E8', 'ACE7908A-52AD-453d-B1BF-46679DF8ABD3'], 'version': '1.0.0'}

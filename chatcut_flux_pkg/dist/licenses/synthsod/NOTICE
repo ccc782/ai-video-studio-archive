@@ -1,0 +1,14 @@
+Instrument Separation uses the pretrained SynthSOD X-UMX strings checkpoint
+from the REPERTORIUM project. Flux converts its learned masks to ONNX and
+applies them to the HTDemucs other stem for violin, viola, cello and double bass.
+
+Pretrained models
+https://github.com/repertorium/SynthSOD-Baseline/releases/tag/pretrained-models
+
+Reference software and its AGPL-3.0 license (included in LICENSE)
+https://github.com/repertorium/SynthSOD-Baseline
+
+J. Garcia-Martinez, D. Diaz-Guerra, A. Politis, T. Virtanen,
+J. J. Carabias-Orti and P. Vera-Candeas, "SynthSOD: Developing an
+Heterogeneous Dataset for Orchestra Music Source Separation," IEEE Open
+Journal of Signal Processing, 2025. https://doi.org/10.1109/OJSP.2025.3528361

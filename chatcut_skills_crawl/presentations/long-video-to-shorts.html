@@ -1,0 +1,732 @@
+<!doctype html>
+<html data-chatcut-presentation-pending lang="en" class="light"><head><base href="https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ui/"><script data-landing-upload-motion>(() => {
+  const parent = window.parent;
+  const native = Element.prototype.animate;
+  let take = 0;
+  let files = null;
+  const ease = "cubic-bezier(.22,1,.36,1)";
+  const px = (v) => parseFloat(v) || 0;
+  const rect = (k) => k && k.left != null ? { x: px(k.left), y: px(k.top), w: px(k.width), h: px(k.height) } : null;
+  const play = (el, kf, o) => native.call(el, kf, o);
+  const box = (el) => {
+    const tiles = el.closest(".rec-tiles");
+    const empty = tiles && tiles.querySelector(".rec-mode-empty");
+    return empty ? { el: empty, w: empty.offsetWidth, h: empty.offsetHeight } : null;
+  };
+  const classify = (el, kf, o) => {
+    const a = kf[0] || {}, b = kf[kf.length - 1] || {}, d = (o && o.duration) || 0;
+    if (el.parentElement && el.parentElement.classList.contains("rec-mode-empty")) return "emptyChild";
+    if (el.matches(".rec-name,.rec-dur,.rec-x")) return "tileMeta";
+    if (el.classList.contains("rec-mode-empty")) return String(a.transform || "").includes("scale") ? "emptyIn" : "emptyOut";
+    if (el.classList.contains("rec-tile") && a.left != null && d === 480) return "tileFromEmpty";
+    if (el.classList.contains("rec-el") && b.opacity === 0) return b.left != null ? "tileToEmpty" : "tileOut";
+    if (el.classList.contains("rec-el") && a.left != null) return "move";
+    if (el.classList.contains("rec-add") && String(a.transform || "").includes("translateX")) return "addIn";
+    if (el.classList.contains("rec-tile") && String(a.transform || "").includes("translateY")) return "tileIn";
+    if (!el.closest(".rec-tiles") && String(a.transform || "").startsWith("translateY")) return "below";
+    return null;
+  };
+  // Shared by every take: a moved tile glides by transform; its new size applies at once.
+  const move = (el, kf, dur) => {
+    const from = rect(kf[0]), to = rect(kf[kf.length - 1]);
+    return play(el, [{ transform: "translate(" + (from.x - to.x) + "px," + (from.y - to.y) + "px)" }, { transform: "none" }], { duration: dur, easing: ease });
+  };
+  const fade = (el, from, to, o) => play(el, [{ opacity: from }, { opacity: to }], Object.assign({ easing: "ease-out", fill: from > to ? "forwards" : "backwards" }, o));
+  const takes = {
+    // 1 Crossfade: the box fades, the tile sharpens in place. Nothing scales.
+    1: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 100 }),
+      emptyOut: (el) => fade(el, 1, 0, { duration: 180 }),
+      tileFromEmpty: (el) => play(el, [{ opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0)" }], { delay: 60, duration: 340, easing: ease, fill: "backwards" }),
+      tileMeta: (el) => fade(el, 0, 1, { delay: 200, duration: 200 }),
+      addIn: (el) => fade(el, 0, 1, { delay: 160, duration: 260 }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0)" }], { delay: o.delay || 0, duration: 300, easing: ease, fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 320),
+      tileOut: (el) => fade(el, 1, 0, { duration: 160 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 160 }),
+      emptyIn: (el) => fade(el, 0, 1, { delay: 80, duration: 220 }),
+      below: (el, kf) => play(el, kf, { duration: 340, easing: ease }),
+    },
+    // 2 Collapse: the dashed box closes onto the tile's slot (clip-path) and
+    // the tile is there underneath. Edges stay crisp, the picture never stretches.
+    2: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 90 }),
+      emptyOut: (el) => play(el, [{ opacity: 1, offset: 0 }, { opacity: 1, offset: 0.7 }, { opacity: 0 }], { duration: 440, easing: "linear", fill: "forwards" }),
+      // The box takes a light fill as it closes, so the shape reads on white.
+      tileFromEmpty: (el, kf) => {
+        const to = rect(kf[kf.length - 1]), b = box(el);
+        const shut = "inset(" + to.y + "px " + Math.max(0, b ? b.w - to.x - to.w : 0) + "px " + Math.max(0, b ? b.h - to.y - to.h : 0) + "px " + to.x + "px round 10px)";
+        if (b) play(b.el, [{ clipPath: "inset(0 0 0 0 round 10px)", backgroundColor: "rgb(43 31 17 / 0)" }, { clipPath: "inset(0 0 0 0 round 10px)", backgroundColor: "rgb(43 31 17 / .06)", offset: 0.18 }, { clipPath: shut, backgroundColor: "rgb(43 31 17 / .12)" }], { duration: 380, easing: ease, fill: "forwards" });
+        return play(el, [{ opacity: 0 }, { opacity: 1 }], { delay: 240, duration: 200, easing: "ease-out", fill: "backwards" });
+      },
+      tileMeta: (el) => fade(el, 0, 1, { delay: 320, duration: 180 }),
+      addIn: (el) => play(el, [{ opacity: 0, transform: "translateX(-6px)" }, { opacity: 1, transform: "none" }], { delay: 300, duration: 260, easing: ease, fill: "backwards" }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0 }, { opacity: 1 }], { delay: o.delay || 0, duration: 220, easing: "ease-out", fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 340),
+      tileOut: (el) => fade(el, 1, 0, { duration: 150 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 150 }),
+      emptyIn: (el) => play(el, [{ opacity: 0, clipPath: "inset(30% 30% 30% 30% round 10px)" }, { opacity: 1, clipPath: "inset(0 0 0 0 round 10px)" }], { delay: 60, duration: 320, easing: ease, fill: "backwards" }),
+      below: (el, kf) => play(el, kf, { duration: 360, easing: ease }),
+    },
+    // 3 Land and slide: the clip appears in the middle of the box, as if just
+    // dropped, then glides into its slot. Translate only.
+    3: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 100 }),
+      emptyOut: (el) => fade(el, 1, 0, { duration: 240 }),
+      tileFromEmpty: (el, kf) => {
+        const to = rect(kf[kf.length - 1]), b = box(el) || { w: to.w, h: to.h };
+        const at = "translate(" + ((b.w - to.w) / 2 - to.x) + "px," + ((b.h - to.h) / 2 - to.y) + "px)";
+        return play(el, [{ opacity: 0, transform: at, offset: 0 }, { opacity: 1, transform: at, offset: 0.28 }, { opacity: 1, transform: "none" }], { duration: 560, easing: ease });
+      },
+      tileMeta: (el) => fade(el, 0, 1, { delay: 420, duration: 200 }),
+      addIn: (el) => play(el, [{ opacity: 0, transform: "translateX(-8px)" }, { opacity: 1, transform: "none" }], { delay: 380, duration: 260, easing: ease, fill: "backwards" }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0, transform: "translateX(-8px)" }, { opacity: 1, transform: "none" }], { delay: o.delay || 0, duration: 300, easing: ease, fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 360),
+      tileOut: (el) => fade(el, 1, 0, { duration: 160 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 160 }),
+      emptyIn: (el) => fade(el, 0, 1, { delay: 80, duration: 240 }),
+      below: (el, kf) => play(el, kf, { duration: 420, easing: ease }),
+    },
+    // 4 Rise: the box lifts away, the row rises into place, a beat apart. The quickest.
+    4: {
+      emptyChild: (el) => play(el, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-6px)" }], { duration: 140, easing: "ease-in", fill: "forwards" }),
+      emptyOut: (el) => play(el, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-8px)" }], { duration: 180, easing: "ease-in", fill: "forwards" }),
+      tileFromEmpty: (el) => play(el, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { delay: 90, duration: 300, easing: ease, fill: "backwards" }),
+      tileMeta: (el) => fade(el, 0, 1, { delay: 220, duration: 180 }),
+      addIn: (el) => play(el, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { delay: 150, duration: 300, easing: ease, fill: "backwards" }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { delay: o.delay || 0, duration: 300, easing: ease, fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 280),
+      tileOut: (el) => play(el, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-6px)" }], { duration: 160, easing: "ease-in", fill: "forwards" }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 160 }),
+      emptyIn: (el) => play(el, [{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "none" }], { delay: 80, duration: 260, easing: ease, fill: "backwards" }),
+      below: (el, kf) => play(el, kf, { duration: 300, easing: ease }),
+    },
+    // 5 Upload: the tile is in its slot at once, its frame comes into focus
+    // while a thin bar runs along the bottom, then the name and length appear.
+    5: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 100 }),
+      emptyOut: (el) => fade(el, 1, 0, { duration: 160 }),
+      tileFromEmpty: (el) => {
+        const media = el.querySelector(".rec-media");
+        if (media) play(media, [{ filter: "blur(10px) saturate(.6)", opacity: 0.55 }, { filter: "blur(0) saturate(1)", opacity: 1 }], { duration: 760, easing: ease, fill: "backwards" });
+        const bar = document.createElement("i");
+        bar.style.cssText = "position:absolute;left:0;right:0;bottom:0;z-index:4;height:2px;background:#fff;transform-origin:left;pointer-events:none";
+        el.appendChild(bar);
+        play(bar, [{ transform: "scaleX(0)", opacity: 1, offset: 0 }, { transform: "scaleX(1)", opacity: 1, offset: 0.82 }, { transform: "scaleX(1)", opacity: 0 }], { duration: 820, easing: "cubic-bezier(.4,0,.2,1)", fill: "forwards" }).onfinish = () => bar.remove();
+        return fade(el, 0, 1, { duration: 160 });
+      },
+      tileMeta: (el) => fade(el, 0, 1, { delay: 700, duration: 220 }),
+      addIn: (el) => fade(el, 0, 1, { delay: 520, duration: 260 }),
+      tileIn: (el, kf, o) => fade(el, 0, 1, { delay: o.delay || 0, duration: 220 }),
+      move: (el, kf) => move(el, kf, 320),
+      tileOut: (el) => fade(el, 1, 0, { duration: 150 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 150 }),
+      emptyIn: (el) => fade(el, 0, 1, { delay: 60, duration: 220 }),
+      below: (el, kf) => play(el, kf, { duration: 320, easing: ease }),
+    },
+  };
+  Element.prototype.animate = function (kf, o) {
+    if (!take || !Array.isArray(kf) || !(this.closest && (this.closest(".rec-field") || this.matches(".rec-field ~ *")))) return native.call(this, kf, o);
+    const kind = classify(this, kf, o || {});
+    const run = kind && takes[take] && takes[take][kind];
+    return (run && run(this, kf, o || {})) || native.call(this, kf, o);
+  };
+  const set = (n) => {
+    take = n >= 1 && n <= 5 ? n : 0;
+    if (take) document.documentElement.dataset.uploadMotion = String(take);
+    else delete document.documentElement.dataset.uploadMotion;
+  };
+  // Remember what the visitor picked, for the replay.
+  document.addEventListener("change", (e) => { const t = e.target; if (t instanceof HTMLInputElement && t.type === "file" && t.files && t.files.length) files = Array.from(t.files); }, true);
+  document.addEventListener("drop", (e) => { if (e.isTrusted && e.dataTransfer && e.dataTransfer.files.length) files = Array.from(e.dataTransfer.files); }, true);
+  const replay = () => {
+    const tiles = document.querySelector(".rec-tiles");
+    if (!tiles || !files) return;
+    tiles.querySelectorAll(".rec-x").forEach((x) => x.click());
+    setTimeout(() => {
+      const dt = new DataTransfer();
+      files.forEach((f) => dt.items.add(f));
+      tiles.dispatchEvent(new DragEvent("drop", { bubbles: true, cancelable: true, dataTransfer: dt }));
+    }, 700);
+  };
+  window.addEventListener("message", (e) => {
+    if (e.source !== parent || !e.data || e.data.type !== "landing:upload-motion") return;
+    if ("take" in e.data) set(Number(e.data.take));
+    if (e.data.replay) replay();
+  });
+  parent.postMessage({ type: "landing:upload-motion-ready" }, "*");
+})();</script><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/5c69deab8a70b04921052ca80d2136e1/ 'sha256-BLQwZoNigN/dOPVmffL+hcz+A9sgjeLlqIoalL+5es8='; style-src https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/5c69deab8a70b04921052ca80d2136e1/ 'unsafe-inline'; img-src https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ https: data: blob:; font-src https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/5c69deab8a70b04921052ca80d2136e1/ data:; connect-src 'none'; media-src https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ https: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/5c69deab8a70b04921052ca80d2136e1/style.css"><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/5c69deab8a70b04921052ca80d2136e1/components.css"><script defer src="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/5c69deab8a70b04921052ca80d2136e1/components.js"></script><script data-chatcut-bridge>(() => {
+  "use strict";
+  if (window.chatcut) return;
+  let port;
+  let sequence = 0;
+  let closed = false;
+  let documentReady = document.readyState !== "loading";
+  let appearanceReady = false;
+  let connectedLanguage;
+  let presentation = null;
+  let hasHostPresentation = false;
+  const hasSharedHeader = () =>
+    document.querySelector('meta[name="chatcut-skill-shared-header"]')
+      ?.content === "true";
+  const initialVisibility = document.documentElement.style.visibility;
+  if (hasSharedHeader()) document.documentElement.style.visibility = "hidden";
+  const announceRendered = () => {
+    if (
+      documentReady &&
+      appearanceReady &&
+      (!presentation ||
+        !hasSharedHeader() ||
+        document
+          .querySelector("[data-skill-presentation-ready]")
+          ?.getAttribute("data-skill-presentation-ready") ===
+          JSON.stringify(presentation))
+    ) {
+      if (hasSharedHeader()) {
+        document.documentElement.style.visibility = initialVisibility;
+        document.documentElement.removeAttribute(
+          "data-chatcut-presentation-pending",
+        );
+      }
+      parent.postMessage(
+        {
+          needsLocalization: true,
+          protocolVersion: "1",
+          type: "chatcut:rendered",
+        },
+        "*",
+      );
+    }
+  };
+  if (!documentReady)
+    document.addEventListener(
+      "DOMContentLoaded",
+      () => {
+        documentReady = true;
+        applyPublishedPresentation(document.documentElement.lang);
+        announceRendered();
+      },
+      { once: true },
+    );
+  window.addEventListener("chatcut:presentation-rendered", announceRendered);
+
+  function applyPresentation(value, fromHost = false) {
+    if (
+      !value ||
+      typeof value.title !== "string" ||
+      typeof value.description !== "string" ||
+      typeof value.badgeLabel !== "string" ||
+      typeof value.billing?.requiresPro !== "boolean" ||
+      typeof value.billing?.badgeLabel !== "string" ||
+      typeof value.billing?.upgradeLabel !== "string"
+    )
+      return;
+    if (fromHost) hasHostPresentation = true;
+    if (JSON.stringify(presentation) === JSON.stringify(value)) return;
+    if (hasSharedHeader()) document.documentElement.style.visibility = "hidden";
+    presentation = value;
+    window.dispatchEvent(new Event("chatcut:presentation"));
+  }
+
+  function applyPublishedPresentation(language) {
+    if (hasHostPresentation) return;
+    const content = document.querySelector(
+      'meta[name="chatcut-skill-presentation"]',
+    )?.content;
+    if (!content) return;
+    try {
+      const entries = JSON.parse(content);
+      const locale = String(language || "en")
+        .toLowerCase()
+        .split("-")[0];
+      applyPresentation(entries[locale] ?? entries.en);
+    } catch {
+      // Legacy pages without valid presentation metadata retain their own header.
+    }
+  }
+  const pending = new Map();
+  const pickers = new Set();
+  const scrolling = new Map();
+  function showScrollbar(event) {
+    const target =
+      event.target === document ? document.documentElement : event.target;
+    if (!target?.setAttribute) return;
+    clearTimeout(scrolling.get(target));
+    target.setAttribute("data-skill-scrolling", "");
+    scrolling.set(
+      target,
+      setTimeout(() => {
+        target.removeAttribute("data-skill-scrolling");
+        scrolling.delete(target);
+      }, 900),
+    );
+  }
+  window.addEventListener("scroll", showScrollbar, {
+    capture: true,
+    passive: true,
+  });
+  let resolveReady;
+  let rejectReady;
+  const ready = new Promise((resolve, reject) => {
+    resolveReady = resolve;
+    rejectReady = reject;
+  });
+  // A page can render a useful form even when its host never connects.
+  ready.catch(() => {});
+  const announce = () =>
+    parent.postMessage({ protocolVersion: "1", type: "chatcut:ready" }, "*");
+  let handshake = setInterval(announce, 200);
+  function expire() {
+    closed = true;
+    clearInterval(handshake);
+    window.removeEventListener("message", connect);
+    rejectReady(new Error("ChatCut host did not connect"));
+  }
+  let timer = setTimeout(expire, 15000);
+  function bounded(value) {
+    const serialized = JSON.stringify(value);
+    if (!serialized || new TextEncoder().encode(serialized).byteLength > 65536)
+      throw new Error("Message exceeds size limit");
+  }
+  let appliedVariables = new Set();
+  function applyAppearance(theme, cssVariables) {
+    const root = document.documentElement;
+    root.classList.toggle("dark", theme === "dark");
+    const next = new Set();
+    if (
+      cssVariables &&
+      typeof cssVariables === "object" &&
+      !Array.isArray(cssVariables)
+    ) {
+      for (const [name, value] of Object.entries(cssVariables).slice(0, 32)) {
+        if (
+          /^--[a-z][a-z0-9-]*$/.test(name) &&
+          typeof value === "string" &&
+          value.length > 0 &&
+          value.length < 512 &&
+          !/[;{}]/.test(value) &&
+          !/url\s*\(/i.test(value)
+        ) {
+          root.style.setProperty(name, value);
+          next.add(name);
+        }
+      }
+    }
+    for (const name of appliedVariables)
+      if (!next.has(name)) root.style.removeProperty(name);
+    appliedVariables = next;
+  }
+  async function request(method, params) {
+    bounded(params);
+    await ready;
+    if (closed || pending.size >= 16)
+      throw new Error("ChatCut bridge is unavailable");
+    const id = String(++sequence);
+    return new Promise((resolve, reject) => {
+      const timeout = setTimeout(
+        () => {
+          pending.delete(id);
+          reject(new Error("ChatCut request timed out"));
+        },
+        method === "selectMedia" || method === "selectCatalogMedia"
+          ? 300000
+          : 120000,
+      );
+      pending.set(id, { reject, resolve, timeout });
+      port.postMessage({ id, method, params });
+    });
+  }
+  const validatedMedia = new Set();
+  const inspectedMedia = new Map();
+  const validations = new Set();
+  function inputValidation() {
+    const value = document.querySelector(
+      'meta[name="chatcut-skill-input-validation"]',
+    )?.content;
+    if (!value) return null;
+    const policy = JSON.parse(value);
+    return [
+      "editor",
+      "seedance",
+      "seedance-workflow",
+      "video-translation",
+    ].includes(policy.profile)
+      ? policy
+      : null;
+  }
+  function rememberMedia(media) {
+    for (const item of media || [])
+      if (typeof item?.id === "string") validatedMedia.add(item.id);
+    return media;
+  }
+  function inputError(kind) {
+    const language = document.documentElement.lang || "en";
+    if (kind === "duration")
+      return /^zh/i.test(language)
+        ? "参考视频或音频加起来超过了 30 秒，请缩短素材后再试。"
+        : /^es/i.test(language)
+          ? "Las referencias de vídeo o audio superan los 30 segundos en total. Acórtalas e inténtalo de nuevo."
+          : "The video or audio references add up to more than 30 seconds. Shorten them and try again.";
+    if (kind === "count")
+      return /^zh/i.test(language)
+        ? "最多使用 4 张图片，请移除多余的图片后再试。"
+        : /^es/i.test(language)
+          ? "Usa hasta 4 imágenes. Quita las que sobren e inténtalo de nuevo."
+          : "Use up to 4 images. Remove the extra images and try again.";
+    return /^zh/i.test(language)
+      ? "请重新添加素材，我们需要检查一下是否可以使用。"
+      : /^es/i.test(language)
+        ? "Vuelve a añadir los archivos para que podamos comprobarlos."
+        : "Please add the files again so we can check they’re ready to use.";
+  }
+  function validCreditEstimate(value) {
+    return typeof value === "number" && Number.isFinite(value) && value >= 0;
+  }
+  async function checkCredits(options) {
+    if (!validCreditEstimate(options?.estimatedCredits))
+      throw Object.assign(new Error("Invalid credit estimate"), {
+        code: "INVALID_ESTIMATE",
+      });
+    const context = await ready;
+    if (!context.hostCapabilities?.includes("checkCredits"))
+      throw Object.assign(new Error("Credit checks are unavailable"), {
+        code: "UNSUPPORTED_CAPABILITY",
+      });
+    return request("checkCredits", {
+      ...options,
+      estimatedCredits: Math.ceil(options.estimatedCredits),
+    });
+  }
+  async function submit(values, options) {
+    const context = await ready;
+    const policy = inputValidation();
+    if (policy && policy.profile !== "editor") {
+      const images = Array.isArray(values?.productImages)
+        ? values.productImages
+        : [];
+      const recordings = Array.isArray(values?.recordings)
+        ? values.recordings
+        : [];
+      if (
+        policy.profile === "seedance-workflow" &&
+        new Set(images.map((item) => item.id)).size > 4
+      )
+        return Promise.reject(new Error(inputError("count")));
+      if (["seedance", "seedance-workflow"].includes(policy.profile)) {
+        for (const kind of ["video", "audio"]) {
+          const seconds = [
+            ...new Set(recordings.map((item) => item.id)),
+          ].reduce((total, id) => {
+            const metadata = inspectedMedia.get(id);
+            return (
+              total +
+              (metadata?.kind === kind ? metadata.durationSeconds || 0 : 0)
+            );
+          }, 0);
+          if (seconds > 30)
+            return Promise.reject(new Error(inputError("duration")));
+        }
+      }
+      if (
+        [...images, ...recordings].some(
+          (item) =>
+            !validatedMedia.has(item.id) &&
+            !(
+              context.hostCapabilities?.includes("resourceReferences") &&
+              /^(resource|catalog-ref|upload-ref):/.test(item.id)
+            ),
+        )
+      )
+        return Promise.reject(new Error(inputError("recheck")));
+    }
+    const estimateAttribute = document
+      .querySelector("[data-skill-estimated-credits]")
+      ?.getAttribute("data-skill-estimated-credits");
+    const estimatedCredits =
+      options?.estimatedCredits ??
+      (estimateAttribute == null ? undefined : Number(estimateAttribute));
+    if (estimatedCredits !== undefined) {
+      if (
+        !validCreditEstimate(estimatedCredits) ||
+        (options?.estimatedCredits === undefined && estimateAttribute === "")
+      )
+        throw Object.assign(new Error("Invalid credit estimate"), {
+          code: "INVALID_ESTIMATE",
+        });
+      if (context.hostCapabilities?.includes("checkCredits")) {
+        const result = await checkCredits({
+          estimatedCredits,
+          showPricing: true,
+        });
+        if (result?.sufficient === false)
+          throw Object.assign(
+            new Error(result.message || "Not enough credits"),
+            { code: "UPGRADE_REQUIRED" },
+          );
+        if (result?.sufficient !== true)
+          throw new Error("Invalid credit check response");
+      }
+    }
+    return request("submit", values);
+  }
+  function selectMedia(options) {
+    const { maxFiles, validateFiles, ...selection } = options || {};
+    const limit = maxFiles ?? 20;
+    const validateCount = (files) => {
+      if (!Number.isInteger(limit) || limit < 1 || limit > 20)
+        throw new Error("The file limit must be between 1 and 20.");
+      if (files.length > limit)
+        throw Object.assign(new Error(`You can select up to ${limit} files.`), {
+          code: "MEDIA_SELECTION_LIMIT",
+        });
+    };
+    const selectValidated = async (files) => {
+      validateCount(files);
+      const policy = inputValidation();
+      let inspections;
+      if (policy) {
+        const validate =
+          window.ChatCutSkillUI?.components?.validateSkillMediaFiles;
+        if (!validate) throw new Error(inputError("recheck"));
+        const controller = new AbortController();
+        validations.add(controller);
+        try {
+          inspections = await validate(files, {
+            ...policy,
+            accept: selection.accept,
+            language: document.documentElement.lang,
+            signal: controller.signal,
+          });
+        } finally {
+          validations.delete(controller);
+        }
+      }
+      if (validateFiles) await validateFiles(files);
+      const thumbnailer =
+        window.ChatCutSkillUI?.components?.createSkillVideoThumbnails;
+      const selected = rememberMedia(
+        await request("selectMedia", { ...selection, files }),
+      );
+      if (inspections)
+        selected.forEach((media, index) =>
+          inspectedMedia.set(media.id, inspections[index]),
+        );
+      if (!thumbnailer || selected.every((media) => media.thumbnailUrl))
+        return selected;
+      const thumbnails = await thumbnailer(files).catch(() => []);
+      return selected.map((media, index) =>
+        !media.thumbnailUrl && thumbnails[index]
+          ? { ...media, thumbnailUrl: thumbnails[index] }
+          : media,
+      );
+    };
+    if (selection.files !== undefined) {
+      return selectValidated(selection.files);
+    }
+    // Opening here preserves the iframe click's transient user activation.
+    return new Promise((resolve, reject) => {
+      if (closed) {
+        reject(new Error("Skill page closed"));
+        return;
+      }
+      const input = document.createElement("input");
+      input.type = "file";
+      input.accept =
+        typeof selection.accept === "string" ? selection.accept : "";
+      input.multiple = selection.multiple === true;
+      input.hidden = true;
+      const cleanup = () => {
+        input.remove();
+        pickers.delete(cancel);
+      };
+      const cancel = () => {
+        cleanup();
+        reject(new Error("Skill page closed"));
+      };
+      pickers.add(cancel);
+      input.addEventListener(
+        "cancel",
+        () => {
+          cleanup();
+          resolve([]);
+        },
+        { once: true },
+      );
+      input.addEventListener(
+        "change",
+        () => {
+          const files = Array.from(input.files || []);
+          cleanup();
+          if (!files.length) {
+            resolve([]);
+            return;
+          }
+          selectValidated(files).then(resolve, reject);
+        },
+        { once: true },
+      );
+      document.body.append(input);
+      input.click();
+    });
+  }
+  function connect(event) {
+    if (
+      closed ||
+      event.source !== parent ||
+      event.data?.protocolVersion !== "1"
+    )
+      return;
+    if (event.data.type === "chatcut:appearance") {
+      applyAppearance(event.data.theme, event.data.cssVariables);
+      applyPresentation(event.data.presentation, true);
+      return;
+    }
+    if (port) return;
+    if (event.data.type === "chatcut:preload") {
+      clearTimeout(timer);
+      clearInterval(handshake);
+      applyAppearance(event.data.theme, event.data.cssVariables);
+      document.documentElement.lang = event.data.language || "en";
+      applyPresentation(event.data.presentation, true);
+      applyPublishedPresentation(event.data.language);
+      appearanceReady = true;
+      parent.postMessage(
+        { protocolVersion: "1", type: "chatcut:preloaded" },
+        "*",
+      );
+      announceRendered();
+      return;
+    }
+    if (event.data.type === "chatcut:activate") {
+      clearTimeout(timer);
+      clearInterval(handshake);
+      timer = setTimeout(expire, 15000);
+      handshake = setInterval(announce, 200);
+      announce();
+      return;
+    }
+    if (event.data.type !== "chatcut:connect" || event.ports.length !== 1)
+      return;
+    const context = event.data.context;
+    try {
+      bounded(context);
+    } catch {
+      return;
+    }
+    port = event.ports[0];
+    clearTimeout(timer);
+    clearInterval(handshake);
+    port.onmessage = ({ data }) => {
+      if (!data || typeof data.id !== "string") return;
+      try {
+        bounded(data);
+      } catch {
+        return;
+      }
+      const task = pending.get(data.id);
+      if (!task) return;
+      pending.delete(data.id);
+      clearTimeout(task.timeout);
+      if (data.error)
+        task.reject(
+          Object.assign(
+            new Error(String(data.error.message || "ChatCut request failed")),
+            { code: data.error.code },
+          ),
+        );
+      else task.resolve(data.result);
+    };
+    port.start();
+    applyAppearance(context.theme, context.cssVariables);
+    connectedLanguage = context.language || "en";
+    document.documentElement.lang = connectedLanguage;
+    applyPresentation(context.presentation, true);
+    applyPublishedPresentation(context.language);
+    appearanceReady = true;
+    announceRendered();
+    performance.mark("chatcut:bridge-ready");
+    resolveReady(context);
+  }
+  window.chatcut = Object.freeze({
+    checkCredits,
+    getMediaCatalog: (options) => request("getMediaCatalog", options),
+    getNarratorVoices: () => request("getNarratorVoices", {}),
+    loadPreview: (options) => request("loadPreview", options),
+    openPricing: () => request("openPricing", {}),
+    // Called after the skill's localized React tree commits. The host keeps
+    // the English pre-render hidden until it receives this acknowledgement.
+    pageLocalized: (language) => {
+      if (closed || !port || language !== connectedLanguage) return;
+      parent.postMessage(
+        { language, protocolVersion: "1", type: "chatcut:localized" },
+        "*",
+      );
+    },
+    get presentation() {
+      return presentation;
+    },
+    ready,
+    saveDraft: (values) => request("saveDraft", values),
+    selectCatalogMedia: async (options) =>
+      rememberMedia(await request("selectCatalogMedia", options)),
+    selectMedia,
+    submit,
+  });
+  window.addEventListener("message", connect);
+  window.addEventListener(
+    "pagehide",
+    () => {
+      closed = true;
+      for (const controller of validations) controller.abort();
+      validations.clear();
+      clearTimeout(timer);
+      clearInterval(handshake);
+      window.removeEventListener("scroll", showScrollbar, true);
+      window.removeEventListener("message", connect);
+      window.removeEventListener(
+        "chatcut:presentation-rendered",
+        announceRendered,
+      );
+      for (const [target, timeout] of scrolling) {
+        clearTimeout(timeout);
+        target.removeAttribute("data-skill-scrolling");
+      }
+      scrolling.clear();
+      port?.close();
+      for (const cancel of pickers) cancel();
+      for (const task of pending.values()) {
+        clearTimeout(task.timeout);
+        task.reject(new Error("Skill page closed"));
+      }
+      pending.clear();
+    },
+    { once: true },
+  );
+  announce();
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="chatcut-skill-presentation" content="{&quot;en&quot;:{&quot;badgeLabel&quot;:&quot;Skill&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;Upgrade to ChatCut Pro&quot;},&quot;description&quot;:&quot;Paste a video link or upload a file. ChatCut plans the edits and polishes each clip, turning your long video into multiple short videos ready to publish on their own.&quot;,&quot;title&quot;:&quot;Long video to shorts&quot;},&quot;zh&quot;:{&quot;badgeLabel&quot;:&quot;技能&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;升级到 ChatCut Pro&quot;},&quot;description&quot;:&quot;粘贴视频链接或上传文件，ChatCut 会规划剪辑、分条包装，把长视频成多条可独立发布的短视频。&quot;,&quot;title&quot;:&quot;长视频转短视频&quot;},&quot;es&quot;:{&quot;badgeLabel&quot;:&quot;Habilidad&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;Mejorar a ChatCut Pro&quot;},&quot;description&quot;:&quot;Pega un enlace de vídeo o sube un archivo. ChatCut planifica los cortes y da forma a cada clip para convertir tu vídeo largo en varios vídeos cortos listos para publicar por separado.&quot;,&quot;title&quot;:&quot;Long video to shorts&quot;}}"><meta name="chatcut-skill-input-validation" content="{&quot;profile&quot;:&quot;editor&quot;}"><title>Long video to shorts</title><script src="https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ui/page.js" defer></script><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/06e2a6e2-c6b1-55b0-86d3-998157944fe4/a0ba8d0d-a1c6-4b78-b838-0084c9f4003c/fe23e01f96a107d1b9f1f04fc487b796/ui/page.css"><meta name="chatcut-skill-shared-header" content="true"><style>html[data-chatcut-presentation-pending]{visibility:hidden}</style><style data-landing-restyle>
+html, body { background: transparent !important; }
+.cc-skill-layout { display: flex !important; flex-direction: column !important; gap: 0 !important; height: 100dvh !important; min-height: 0 !important; padding: 0 !important; }
+.cc-skill-layout-heading, .cc-skill-layout-preview { display: none !important; }
+.cc-skill-layout-panel { display: flex !important; flex: 1 1 auto !important; min-height: 0 !important; height: 100% !important; overflow: hidden !important; padding: 18px 0 0 !important; border-radius: 20px !important; }
+.cc-skill-layout-fields { flex: 1 1 auto !important; min-height: 0 !important; overflow-y: auto !important; gap: 13px !important; padding: 0 22px 8px !important; }
+.cc-skill-layout-footer { padding: 8px 22px 18px !important; }
+.skill-file-grid[data-single] .skill-file-tile, .skill-file-grid[data-single] .skill-file-add { aspect-ratio: auto !important; height: 124px !important; }
+.rec-tiles:has(> .rec-mode-empty:only-of-type) { height: 128px !important; min-height: 0 !important; padding: 0 !important; aspect-ratio: auto !important; }
+.ref-source { grid-auto-rows: auto !important; grid-template-rows: none !important; align-content: start !important; }
+.ref-head, .shorts-source-head { height: 30px !important; min-height: 0 !important; max-height: 30px !important; }
+.skill-field-textarea { min-height: 52px !important; }
+.rec-tiles > .rec-mode-empty:only-of-type { inset: 0 !important; width: 100% !important; height: 100% !important; }
+/* A Desktop-only Skill's form (the host's desktopDownload mode, 2026-11-19): the
+   web app greys its fields out because they can't run there; on a landing page
+   every option works, so it shows in full colour. */
+.cc-skill-layout-panel:has(.cc-skill-desktop-download) { background: var(--surface-raised) !important; }
+.cc-skill-layout-panel:has(.cc-skill-desktop-download) > .cc-skill-layout-fields { filter: none !important; opacity: 1 !important; }
+/* Auto Screen Recorder: its backgrounds, the colourful choice, right under the
+   aspect ratio in the first screen; "More settings" (window shape, padding,
+   corners) at the end of the tab. */
+.sde-panel { gap: 12px !important; }
+.sde-panel > .sde-more { order: 1; margin-top: 0 !important; }
+
+html[data-upload-motion] .rec-tiles > .rec-mode-empty { left: 0 !important; top: 0 !important; width: 100% !important; height: 128px !important; }
+</style></head><body data-page="skill"><div id="skill-root"><link rel="preload" as="image" href="https://d1097rpvemqjlg.cloudfront.net/media/admin/0adeee30-53c1-48a9-9646-258abeed7d03-skill-d58578e841e865cb359879874d8f73357ecd4237a802ceae33f823b8b1042e19-3c1702ef0.webp"/><form aria-label="Long video to shorts" class="shorts-form" autoComplete="off"><div class="cc-skill-layout"><header class="cc-skill-layout-heading"><div class="cc-skill-layout-title-row"><h1>Long video to shorts</h1></div><p></p></header><div class="cc-skill-layout-preview"><figure class="cc-skill-layout-example" data-skill-preview-mode="off" style="--cc-skill-example-ratio:1.7777777777777777;--cc-skill-transport-height:44px"><div aria-busy="true" class="cc-video-frame"><div class="cc-video-media" style="aspect-ratio:1920 / 1080"></div><div aria-label="Loading…" class="cc-skill-preview-skeleton" role="status"><img alt="" class="cc-skill-preview-poster" decoding="async" src="https://d1097rpvemqjlg.cloudfront.net/media/admin/0adeee30-53c1-48a9-9646-258abeed7d03-skill-d58578e841e865cb359879874d8f73357ecd4237a802ceae33f823b8b1042e19-3c1702ef0.webp"/></div></div><div aria-hidden="true" class="cc-video-transport"></div></figure></div><div class="cc-skill-layout-panel"><div class="cc-skill-layout-fields"><div class="shorts-source"><div class="shorts-source-head"><label class="skill-field-label" for="sourceUrl">Long video<span aria-hidden="true" class="skill-field-required">*</span></label><div aria-label="Video source" class="shorts-mode" data-mode="link" role="tablist"><span aria-hidden="true" class="shorts-mode-pill"></span><button aria-selected="true" role="tab" type="button"><svg aria-hidden="true" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewBox="0 0 20 20" width="13"><path d="M8.5 11.5a3.2 3.2 0 0 0 4.5 0l2.6-2.6a3.2 3.2 0 0 0-4.5-4.5l-.9.9"></path><path d="M11.5 8.5a3.2 3.2 0 0 0-4.5 0l-2.6 2.6a3.2 3.2 0 0 0 4.5 4.5l.9-.9"></path></svg>Link</button><button aria-selected="false" role="tab" type="button"><svg aria-hidden="true" fill="none" height="13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 16 16" width="13"><path d="M8 10.5V3M5 6l3-3 3 3"></path><path d="M3 10.5v1.5a1.5 1.5 0 0 0 1.5 1.5h7A1.5 1.5 0 0 0 13 12v-1.5"></path></svg>File</button></div></div><div class="shorts-card" data-state="idle"><span class="shorts-card-media"><span aria-label="Video link" class="shorts-platform-icon" data-platform="link" role="img" style="--platform-color:var(--text-tertiary)"><span aria-hidden="true" class="shorts-platform-glyph" data-active="true"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7" transform="translate(0 -1) scale(.95)"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#ff0033"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#00a1d6"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#1ab7ea"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M23.9765 6.4168c-.105 2.338-1.739 5.5429-4.894 9.6088-3.2679 4.247-6.0258 6.3699-8.2898 6.3699-1.409 0-2.578-1.294-3.553-3.881l-1.9179-7.1138c-.719-2.584-1.488-3.878-2.312-3.878-.179 0-.806.378-1.8809 1.132l-1.129-1.457a315.06 315.06 0 003.501-3.1279c1.579-1.368 2.765-2.085 3.5539-2.159 1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.5069.5389 2.45 1.1309 3.674 1.7759 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.8679 3.434-5.7568 6.7619-5.6368 2.4729.06 3.6279 1.664 3.4929 4.7969z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:var(--text-primary)"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M21.823 7.327a11.928 11.928 0 0 0-2.606-3.814 12.126 12.126 0 0 0-3.866-2.57A12.246 12.246 0 0 0 10.617 0H1.831a.602.602 0 0 0-.609.603v3.764c0 .162.064.312.179.426l4.164 4.123a.612.612 0 0 0 .439.177h4.56c.806 0 1.56.313 2.125.88.557.559.856 1.296.843 2.075-.029 1.571-1.343 2.849-2.931 2.849h-6.74a.613.613 0 0 0-.432.176.619.619 0 0 0-.178.427v3.764c0 .162.063.312.178.427l4.139 4.099a.647.647 0 0 0 .476.21h2.572a12.276 12.276 0 0 0 4.733-.945 12.145 12.145 0 0 0 3.866-2.571 11.959 11.959 0 0 0 2.607-3.813c.633-1.479.956-3.051.956-4.67 0-1.619-.321-3.19-.956-4.669l.001-.005ZM2.441 4.118V1.982l2.945 2.755.001 2.297-2.946-2.916Zm4.975 17.813-2.945-2.917v-2.137l2.945 2.755v2.299Zm-2.004-5.832h5.19c2.248 0 4.107-1.807 4.147-4.03a4.027 4.027 0 0 0-1.192-2.937 4.203 4.203 0 0 0-2.996-1.239H6.606V5.216h3.996c1.831 0 3.553.706 4.849 1.986a6.724 6.724 0 0 1-.152 9.736 6.875 6.875 0 0 1-4.697 1.84H8.275L5.412 16.1v-.001Zm15.289.1a10.753 10.753 0 0 1-2.345 3.431 10.91 10.91 0 0 1-3.48 2.314 11.018 11.018 0 0 1-4.26.847H8.633v-2.814h1.916c2.145 0 4.161-.802 5.675-2.254a7.88 7.88 0 0 0 2.451-5.728c0-2.177-.87-4.21-2.451-5.728-1.514-1.454-3.528-2.254-5.675-2.254h-4.16L3.383 1.202h7.234c1.479 0 2.911.285 4.259.847a10.957 10.957 0 0 1 3.48 2.313 10.769 10.769 0 0 1 2.345 3.432c.571 1.33.86 2.743.86 4.202 0 1.46-.289 2.873-.86 4.203Z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#9146ff"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:var(--text-primary)"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:var(--text-primary)"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" fill="#25f4ee" transform="translate(-.65 -.35)"></path><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" fill="#fe2c55" transform="translate(.65 .35)"></path><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:var(--text-primary)"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" fill="#25f4ee" transform="translate(-.65 -.35)"></path><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" fill="#fe2c55" transform="translate(.65 .35)"></path><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#e4405f"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#1877f2"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"></path></svg></span><span aria-hidden="true" class="shorts-platform-glyph" data-active="false" style="color:#ff2442"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"></path></svg></span></span></span><span class="shorts-card-text"><span aria-hidden="true" class="shorts-placeholder">Paste a YouTube, Instagram or other video link</span><input aria-invalid="false" aria-label="Video link" autoComplete="off" class="shorts-card-input" id="sourceUrl" maxLength="2000" type="url" value=""/></span></div><input autoComplete="off" accept="video/*" hidden="" type="file"/></div><div class="shorts-options"><div class="shorts-count"><div class="shorts-pair"><div class="skill-field"><label class="skill-field-label" for="clipCount" id="clipCount-label">Number of clips</label><button type="button" role="combobox" aria-expanded="false" aria-autocomplete="none" dir="ltr" data-state="closed" class="border-input data-[placeholder]:text-muted-foreground [&amp;_svg:not([class*=&#x27;text-&#x27;])]:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 dark:hover:bg-input/50 flex w-fit items-center justify-between gap-2 rounded-md border bg-transparent px-3 py-2 text-xs whitespace-nowrap shadow-xs transition-[color,box-shadow] outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50 data-[size=default]:h-9 data-[size=sm]:h-8 *:data-[slot=select-value]:line-clamp-1 *:data-[slot=select-value]:flex *:data-[slot=select-value]:items-center *:data-[slot=select-value]:gap-2 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4 skill-field-select" data-size="default" data-slot="select-trigger" aria-labelledby="clipCount-label" id="clipCount"><span data-slot="select-value" style="pointer-events:none"></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 opacity-50" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><select aria-hidden="true" tabindex="-1" style="position:absolute;border:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;word-wrap:normal"></select></div><div class="skill-field"><label class="skill-field-label" for="clipDuration" id="clipDuration-label">Length of each clip</label><button type="button" role="combobox" aria-expanded="false" aria-autocomplete="none" dir="ltr" data-state="closed" class="border-input data-[placeholder]:text-muted-foreground [&amp;_svg:not([class*=&#x27;text-&#x27;])]:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 dark:hover:bg-input/50 flex w-fit items-center justify-between gap-2 rounded-md border bg-transparent px-3 py-2 text-xs whitespace-nowrap shadow-xs transition-[color,box-shadow] outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50 data-[size=default]:h-9 data-[size=sm]:h-8 *:data-[slot=select-value]:line-clamp-1 *:data-[slot=select-value]:flex *:data-[slot=select-value]:items-center *:data-[slot=select-value]:gap-2 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4 skill-field-select" data-size="default" data-slot="select-trigger" aria-labelledby="clipDuration-label" id="clipDuration"><span data-slot="select-value" style="pointer-events:none"></span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down size-4 opacity-50" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button><select aria-hidden="true" tabindex="-1" style="position:absolute;border:0;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;word-wrap:normal"></select></div></div></div><fieldset class="skill-field"><legend class="skill-field-label" id="aspectRatio-label">Format</legend><div class="skill-choice-list" id="aspectRatio"><label class="skill-choice"><input type="radio" name="aspectRatio" checked="" value="9:16"/><span>Vertical 9:16</span></label><label class="skill-choice"><input type="radio" name="aspectRatio" value="16:9"/><span>Landscape 16:9</span></label></div></fieldset><fieldset class="skill-field"><legend class="skill-field-label" id="packaging-label">Packaging</legend><div class="skill-choice-list" id="packaging"><label class="skill-choice skill-choice-multiple"><input type="checkbox" checked="" value="captions"/><span>Captions</span></label><label class="skill-choice skill-choice-multiple"><input type="checkbox" checked="" value="title"/><span>Title text</span></label><label class="skill-choice skill-choice-multiple"><input type="checkbox" value="music"/><span>Background music</span></label><label class="skill-choice skill-choice-multiple"><input type="checkbox" value="motion"/><span>Motion graphics</span></label></div></fieldset></div></div><footer class="cc-skill-layout-footer"><button class="focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive inline-flex shrink-0 items-center justify-center gap-2 rounded-sm text-sm font-medium whitespace-nowrap transition-all duration-150 outline-none focus-visible:ring-[3px] active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4 h-9 px-4 py-2 has-[&gt;svg]:px-3 bg-primary text-primary-foreground hover:bg-primary/90 shadow-xs cc-skill-button main-action full-action" data-slot="button" disabled="" type="submit" data-variant="default"><span>Start editing</span></button></footer></div></div></form></div></body></html>

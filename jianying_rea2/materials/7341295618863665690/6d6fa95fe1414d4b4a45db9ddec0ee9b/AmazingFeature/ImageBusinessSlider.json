@@ -1,0 +1,53 @@
+{
+	"ImageBusinessSlider" : 
+	{
+		"LV" : 
+		{
+			"color" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			},
+			"horizontal_chromatic" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 10.0
+			},
+			"horizontal_shift" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			},
+			"intensity" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			},
+			"number" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 60.000003814697266
+			},
+			"rotate" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			},
+			"speed" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			},
+			"vertical_chromatic" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 10.0
+			},
+			"vertical_shift" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			}
+		}
+	}
+}

@@ -1,0 +1,123 @@
+{
+  "assets": {
+    "photo": {
+      "id": "photo",
+      "name": "Original",
+      "projectId": "project",
+      "type": "image"
+    },
+    "camera": {
+      "id": "camera",
+      "projectId": "project",
+      "type": "video",
+      "name": "Interview",
+      "contentSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "duration": 4000000
+    }
+  },
+  "frameRate": 30,
+  "projectId": "project",
+  "state": {
+    "timelineId": "timeline"
+  },
+  "timelines": {
+    "timeline": {
+      "audioTracks": [
+        {
+          "id": "voice-track",
+          "type": "audio",
+          "name": "Voice",
+          "items": ["sound"],
+          "locked": false,
+          "muted": false,
+          "hidden": false
+        }
+      ],
+      "id": "timeline",
+      "items": {
+        "picture": {
+          "durationFrames": 120,
+          "id": "picture",
+          "startFrame": 0,
+          "assetId": "camera",
+          "sourceIn": 0,
+          "type": "video"
+        },
+        "sound": {
+          "id": "sound",
+          "assetId": "camera",
+          "type": "audio",
+          "sourceIn": 0,
+          "startFrame": 0,
+          "durationFrames": 120,
+          "audioPitchMode": "preservePitch",
+          "fadeInDurationFrames": 0,
+          "fadeOutDurationFrames": 0,
+          "volume": {
+            "enabled": true,
+            "level": 0
+          }
+        }
+      },
+      "name": "Main",
+      "videoTracks": [
+        {
+          "hidden": false,
+          "id": "track",
+          "items": ["picture"],
+          "locked": false,
+          "muted": false,
+          "name": "Video",
+          "type": "video"
+        }
+      ],
+      "relations": [
+        {
+          "id": "voice-picture",
+          "kind": "media-link",
+          "itemIds": ["picture", "sound"]
+        }
+      ]
+    }
+  },
+  "transcriptionAssets": [
+    {
+      "assetId": "camera",
+      "utterances": [
+        {
+          "id": "sentence",
+          "speakerId": null,
+          "start": 0,
+          "end": 4000000,
+          "text": "one two three four",
+          "tokens": [
+            {
+              "id": "word-0",
+              "text": "one",
+              "start": 0,
+              "end": 1000000
+            },
+            {
+              "id": "word-1",
+              "text": "two",
+              "start": 1000000,
+              "end": 2000000
+            },
+            {
+              "id": "word-2",
+              "text": "three",
+              "start": 2000000,
+              "end": 3000000
+            },
+            {
+              "id": "word-3",
+              "text": "four",
+              "start": 3000000,
+              "end": 4000000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

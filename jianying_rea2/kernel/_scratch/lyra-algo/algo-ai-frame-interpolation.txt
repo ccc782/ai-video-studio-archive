@@ -1,0 +1,32 @@
+﻿Run AI frame interpolation for a target video segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --wait              Wait for the submitted algorithm task to reach a terminal state;
+                              omit to return a task id immediately
+          --timeout <duration> 
+                              Execution timeout; explicit unit required, e.g. 5min or 300s
+          --fps TEXT:{30,50,60} REQUIRED 
+                              Target frame rate for AI frame interpolation: 30 / 50 / 60
+          --model TEXT:{client,cloud} 
+                              AI frame interpolation model: client (default) / cloud
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Run client-side AI frame interpolation to 50 fps
+  $ lyra-cli draft algo ai-frame-interpolation --seg-id <UUID> --fps 50 --model client --wait
+  # Submit cloud AI frame interpolation and wait for the product
+  $ lyra-cli draft algo ai-frame-interpolation --seg-id <UUID> --fps 60 --model cloud --timeout 10min

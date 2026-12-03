@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  jianying XMLDraft 最小可用样例（v1 协议）
+  场景：1920x1080 / 30fps，1 段主轨视频 + 1 段背景音乐 + 1 条文字 + 1 条字幕
+  用法：作为完整目标 XML（canonical draft）提交，或拆成 fragment 供
+        draft.select("main").replaceChildrenXml(...) / draft.select("multi").appendXml(...) 使用
+  注意：ref 值 video1 / music1 / font1 是本 workspace 的 blueprint_ref 占位名，
+        真实使用时必须逐字替换为本轮 AnalyzeAsset / MaterialRecall 返回的 blueprint_ref。
+-->
+<draft version="1" width="1920" height="1080" ratio="16:9" fps="30" background_color="#000000">
+  <main>
+    <!-- 主轨片段不写 start；duration=时间线时长，material_start=素材内入点，单位均为裸毫秒 -->
+    <video id="v1" ref="video1" volume="100">
+      <time duration="5000" material_start="0"/>
+    </video>
+  </main>
+  <multi>
+    <!-- 副轨片段必须写 start；配乐压到 40（= 原始幅度 40%，JSON volume=0.4） -->
+    <audio id="a1" ref="music1" volume="40">
+      <time start="0" duration="5000" material_start="0"/>
+      <fade in="500" out="800"/>
+    </audio>
+
+    <!-- 文字：文案只能写在 content/sub.text；位置/尺寸约束写在 transform -->
+    <text id="t1" font_ref="font1" letter_spacing="0" line_spacing="10" text_alignment="center">
+      <time start="500" duration="3000"/>
+      <content><sub text="开场标题" size="16" color="#FFFFFF"/></content>
+      <transform justify-self="center" align-self="start" padding-top="8%" max_width="80%" overflow="scale-down"/>
+    </text>
+
+    <!-- 字幕：整段字体写在 host 的 font_ref；关键字强调用 keyword 子标签 -->
+    <subtitle id="s1" font_ref="font1" letter_spacing="0" line_spacing="10" text_alignment="center">
+      <time start="0" duration="2000"/>
+      <content><sub text="第一句字幕" size="10" color="#FFFFFF"/></content>
+      <transform justify-self="center" align-self="end" padding-bottom="12%"/>
+    </subtitle>
+  </multi>
+</draft>

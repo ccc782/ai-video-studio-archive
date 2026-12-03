@@ -1,0 +1,713 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "adudir.footage-analysis/1",
+ "description": "阿杜导演在用户本机分析素材得到的清单：只有数字和文字，没有画面、声音和原文件名。每个字段的用途写在它的 description 里，每个字段都有上限；整份不超过 16 MB。视频→模板的模板多收 layout（人脸在哪、画面各部分多亮），用来让标题躲开人脸、看得清。",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "clips"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "maxLength": 40,
+   "enum": [
+    "adudir.footage-analysis/1"
+   ],
+   "description": "格式名"
+  },
+  "gps": {
+   "type": "null",
+   "description": "这个模板不在画面上印地点，所以不收坐标"
+  },
+  "clips": {
+   "type": "array",
+   "maxItems": 1000,
+   "description": "每段素材一项",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "name",
+     "duration",
+     "width",
+     "height",
+     "n",
+     "rate",
+     "series"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "maxLength": 16,
+      "pattern": "^c[0-9]{3,4}$",
+      "description": "素材编号，按相机给文件编号的顺序排；素材文件留在用户本机，用编号指代"
+     },
+     "name": {
+      "type": "string",
+      "maxLength": 12,
+      "pattern": "^c[0-9]{3,4}\\.[a-z0-9]{1,5}$",
+      "description": "编号加原扩展名（不发原文件名）：同一时刻拍的素材按它排先后，也用作工程里拷贝素材的文件名"
+     },
+     "duration": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 36000,
+      "description": "时长（秒）：排镜头、算节拍能放几段"
+     },
+     "video_duration": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 36000,
+      "description": "画面本身的时长（秒，声音可能更长）：入点出点不越过画面结尾"
+     },
+     "width": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384,
+      "description": "画面宽（像素）：判断横屏竖屏、是否 4K 要转小"
+     },
+     "height": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16384,
+      "description": "画面高（像素）：同上"
+     },
+     "fps": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1000,
+      "description": "帧率：慢动作能放慢多少"
+     },
+     "vfr": {
+      "type": "boolean",
+      "description": "是否可变帧率（手机素材）：本机把入点对到帧中间"
+     },
+     "audio": {
+      "type": "boolean",
+      "description": "是否有声音：没声音的不进对白和环境声"
+     },
+     "hdr": {
+      "type": "boolean",
+      "description": "是否 HDR：本机转成正常色彩"
+     },
+     "when": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "maxLength": 25,
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}$",
+      "description": "相机记录的本地拍摄时间（到秒，不带时区）：按时间排一天/一趟的先后、分章节、画面上的时钟和日期"
+     },
+     "alt": {
+      "type": [
+       "integer",
+       "null"
+      ],
+      "minimum": -1000,
+      "maximum": 10000,
+      "description": "海拔（整米，只有高度没有坐标）：章节牌上印「ALT … M」"
+     },
+     "scene": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000,
+      "description": "同一画面组的编号（一段素材的剪短拷贝、同一机位的两条）：不连着放、不重复出现"
+     },
+     "frames": {
+      "description": "每一帧开始的时刻：用素材自己的时间基（tb，每秒多少格），首帧时刻 start，之后是一串「[间隔, 连续几次]」。手机拍的帧率会漂，生成器据此把入点放在真正显示的那一帧的中间。没有就按名义帧率算。",
+      "oneOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "tb",
+         "start",
+         "runs"
+        ],
+        "properties": {
+         "tb": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000000
+         },
+         "start": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000000000
+         },
+         "runs": {
+          "type": "array",
+          "maxItems": 20000,
+          "items": {
+           "type": "array",
+           "minItems": 2,
+           "maxItems": 2,
+           "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000000
+           }
+          },
+          "description": "每一项是 [相邻两帧的间隔（时间基的格数）, 连续几次]"
+         }
+        }
+       }
+      ]
+     },
+     "rate": {
+      "type": "number",
+      "minimum": 0.25,
+      "maximum": 8,
+      "description": "series 每秒的采样数"
+     },
+     "n": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 20000,
+      "description": "series 每项的采样个数"
+     },
+     "series": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "逐时刻的画面描述（只是数字，看不出画面）",
+      "properties": {
+       "sky": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "画面里天空的占比：挑开场远景、空镜、收尾（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "faces": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "画面里的人脸数：挑有人的镜头、避开路人特写（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "face_area": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "最大人脸占画面的比例：挑主角时刻（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "bright": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "亮度：避开过暗或过曝的片段（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "colour": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "色彩饱和度：挑鲜艳的画面（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "texture": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "细节纹理多少：挑清晰的画面、避开糊片（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "cam": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "镜头整体移动的速度：挑固定机位的长镜头、避开晃动（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "local": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "画面内局部运动：挑有动作的节拍镜头（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "flow": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "画面整体运动量：节奏快慢的镜头分配（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "forward": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "向前推进的运动：挑行进镜头（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "dx": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "镜头水平移动方向：甩镜转场的方向与镜头衔接（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "roof": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "画面上方是否是木质屋顶等遮挡：区分室内窗景和真正的户外远景（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       },
+       "away": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "与本段素材通常画面的差异：找出一段素材里不一样的时刻（每秒 rate 个采样，千分之一为单位的整数）",
+        "items": {
+         "type": "integer",
+         "minimum": -100000,
+         "maximum": 1000000
+        }
+       }
+      }
+     },
+     "look": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "每秒两次的 16 个数：96 格颜色网格投影到这批素材自己的主轴上，只用来区分两个时刻像不像（避免连着放相似画面）；主轴不发送，还原不出画面",
+      "properties": {
+       "rate": {
+        "type": "number",
+        "minimum": 0.25,
+        "maximum": 8,
+        "description": "每秒几组"
+       },
+       "v": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "每组 16 个整数（千分之一）",
+        "items": {
+         "type": "array",
+         "minItems": 16,
+         "maxItems": 16,
+         "items": {
+          "type": "integer",
+          "minimum": -100000,
+          "maximum": 100000
+         }
+        }
+       }
+      }
+     },
+     "faces640": {
+      "type": "array",
+      "maxItems": 20000,
+      "description": "每秒两次、640 像素宽画面上的人脸检测：[时刻秒, 人脸数, 最大人脸面积占比, 清晰度]。只有数字，没有人脸图像或特征：挑主角时刻和定格画面",
+      "items": {
+       "type": "array",
+       "minItems": 4,
+       "maxItems": 4,
+       "items": {
+        "type": "number",
+        "minimum": -1,
+        "maximum": 100000
+       }
+      }
+     },
+     "flags": {
+      "description": "不宜上画面的时段（秒）：kind=blur 是画面在动、又持续糊到看不清的一段（夜景不算）。生成器挑镜头时避开，素材实在不够才用。",
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "kind",
+        "from",
+        "to"
+       ],
+       "properties": {
+        "kind": {
+         "enum": [
+          "blur"
+         ]
+        },
+        "from": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100000
+        },
+        "to": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 100000
+        }
+       }
+      }
+     },
+     "sound": {
+      "description": "素材自己声音的响度：每秒 rate 次，每次是那一小段的 dBFS 整数（-90 是没声音）。生成器据此挑有声音、有动静的时刻，让画面「进去」：原声开起来、配乐压低。素材没有音轨时为 null。",
+      "oneOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "rate",
+         "db"
+        ],
+        "properties": {
+         "rate": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 10
+         },
+         "db": {
+          "type": "array",
+          "maxItems": 100000,
+          "items": {
+           "type": "integer",
+           "minimum": -90,
+           "maximum": 0
+          }
+         }
+        }
+       }
+      ]
+     },
+     "dup": {
+      "description": "这段素材重复的另一段（同一个镜头在一分钟内又拍了一次、或者连拍）：of 是留下的那段的编号，d 是两段画面的差（越小越像）。生成器挑镜头时先不用标了 dup 的素材，素材实在不够才用。没有重复时为 null。",
+      "oneOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "of",
+         "d"
+        ],
+        "properties": {
+         "of": {
+          "type": "string",
+          "pattern": "^c[0-9]{3,4}$",
+          "maxLength": 8
+         },
+         "d": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+         }
+        }
+       }
+      ]
+     },
+     "speech": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "听到的话：有人声的片段交给 MotionGit 识别（没关联账户时用本机 whisper）。挑对白段落、配字幕",
+      "properties": {
+       "language": {
+        "type": [
+         "string",
+         "null"
+        ],
+        "maxLength": 8,
+        "description": "语言代码"
+       },
+       "segments": {
+        "type": "array",
+        "maxItems": 400,
+        "description": "说的话，一句一项",
+        "items": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "start",
+          "end",
+          "text"
+         ],
+         "properties": {
+          "start": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 36000,
+           "description": "开始（秒）"
+          },
+          "end": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 36000,
+           "description": "结束（秒）"
+          },
+          "text": {
+           "type": "string",
+           "maxLength": 500,
+           "description": "识别出的文字：作为字幕"
+          },
+          "no_speech": {
+           "type": "number",
+           "minimum": 0,
+           "maximum": 1,
+           "description": "不是人声的可能性：过滤风声、发动机声被误听成的话"
+          },
+          "logprob": {
+           "type": "number",
+           "minimum": -100,
+           "maximum": 1,
+           "description": "识别把握：过滤听不清的句子"
+          },
+          "lang": {
+           "type": "string",
+           "maxLength": 8,
+           "description": "这一句的语言（按文字判断：zh、en、ru……）"
+          },
+          "words": {
+           "type": "array",
+           "maxItems": 2000,
+           "description": "逐词时间：[开始秒, 结束秒, 字词]，粗剪和逐字字幕用",
+           "items": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "items": {
+             "anyOf": [
+              {
+               "type": "number",
+               "minimum": 0,
+               "maximum": 36000
+              },
+              {
+               "type": "string",
+               "maxLength": 100
+              }
+             ]
+            }
+           }
+          }
+         }
+        }
+       },
+       "source": {
+        "type": "string",
+        "enum": [
+         "motiongit",
+         "local"
+        ],
+        "description": "谁听的：motiongit（MotionGit 识别）或 local（本机 whisper）"
+       }
+      }
+     },
+     "voice": {
+      "description": "本机快速人声筛查（Silero VAD）：peak 是整段里人声概率的最高值；spans 是有人声的时段（秒，宽松画出，可能漏掉很轻的字）；hear 是送去识别的部分：空表示没人说话、没送，否则是整段或补边后的人声段。没有声音的素材为 null。speech 只来自 hear 里的部分。",
+      "oneOf": [
+       {
+        "type": "null"
+       },
+       {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "peak",
+         "spans",
+         "hear"
+        ],
+        "properties": {
+         "peak": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+         },
+         "spans": {
+          "type": "array",
+          "maxItems": 2000,
+          "items": {
+           "type": "array",
+           "minItems": 2,
+           "maxItems": 2,
+           "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 86400
+           }
+          }
+         },
+         "hear": {
+          "type": "array",
+          "maxItems": 2000,
+          "items": {
+           "type": "array",
+           "minItems": 2,
+           "maxItems": 2,
+           "items": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 86400
+           }
+          }
+         }
+        }
+       }
+      ]
+     },
+     "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "rate",
+       "faces",
+       "bright",
+       "detail"
+      ],
+      "description": "每秒两次：人脸框的位置（最多 6 个，画面的千分比，只有位置，没有人脸图像或特征）和 4×3 网格各格的亮度、细节（12 个数各一组，看不出画面）。标题躲开人脸、挑标题看得清的镜头用。",
+      "properties": {
+       "rate": {
+        "type": "number",
+        "minimum": 0.25,
+        "maximum": 8,
+        "description": "每秒几组"
+       },
+       "faces": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "每组：这一刻每个人脸的框 [左, 上, 右, 下]（千分比）",
+        "items": {
+         "type": "array",
+         "maxItems": 6,
+         "items": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+           "type": "integer",
+           "minimum": 0,
+           "maximum": 1000
+          }
+         }
+        }
+       },
+       "bright": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "每组：4×3 网格（从左上按行）每格的亮度，0–1000 对应 L 0–100",
+        "items": {
+         "type": "array",
+         "minItems": 12,
+         "maxItems": 12,
+         "items": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000
+         }
+        }
+       },
+       "detail": {
+        "type": "array",
+        "maxItems": 20000,
+        "description": "每组：同一网格每格的细节多少（160 像素画面的拉普拉斯均值 ×10）",
+        "items": {
+         "type": "array",
+         "minItems": 12,
+         "maxItems": 12,
+         "items": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100000
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "voices": {
+   "type": "array",
+   "maxItems": 16,
+   "description": "用户自己录的故事旁白（每句一个文件）：只有编号和时长，录音文件和说的内容都留在用户本机，用编号指代；工程里由本机的素材任务拷进去",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "id",
+     "name",
+     "duration"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "maxLength": 4,
+      "pattern": "^v[0-9]{2,3}$",
+      "description": "录音编号：params.story 里的 voice 用它指这一句"
+     },
+     "name": {
+      "type": "string",
+      "maxLength": 10,
+      "pattern": "^v[0-9]{2,3}\\.[a-z0-9]{1,5}$",
+      "description": "编号加原扩展名（不发原文件名）：工程里拷贝录音的文件名"
+     },
+     "duration": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 60,
+      "description": "录音文件时长（秒）"
+     },
+     "start": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 60,
+      "description": "开口的时刻（秒，本机按静音测）：去掉开头的空白，旁白按说话的长度排"
+     },
+     "end": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 60,
+      "description": "说完的时刻（秒）：同上"
+     }
+    }
+   }
+  }
+ }
+}

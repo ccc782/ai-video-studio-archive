@@ -1,0 +1,12 @@
+{
+	"ae_tool" : "AmazingEditor",
+	"content" : {},
+	"em_tool" : "PXARStudio",
+	"requirement" : 
+	{
+		"faceDetect" : false,
+		"skinseg" : false
+	},
+	"tag" : "AMG_80167624327573626863401762221046787216",
+	"version" : "1.0"
+}

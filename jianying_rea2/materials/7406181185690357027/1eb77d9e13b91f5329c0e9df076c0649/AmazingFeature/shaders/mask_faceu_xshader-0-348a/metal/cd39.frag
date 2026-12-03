@@ -1,0 +1,529 @@
+#pragma clang diagnostic ignored "-Wmissing-prototypes"
+
+#include <metal_stdlib>
+#include <simd/simd.h>
+
+using namespace metal;
+
+struct buffer_t
+{
+    float intensity;
+    float opacity;
+};
+
+struct main0_out
+{
+    float4 gl_FragColor [[color(0)]];
+};
+
+struct main0_in
+{
+    float2 texCoord [[user(texCoord)]];
+    float2 sucaiTexCoord [[user(sucaiTexCoord)]];
+    #ifdef USE_SEG
+    float2 segCoord [[user(segCoord)]];
+    #endif
+};
+
+static inline __attribute__((always_inline))
+float3 BlendMultiply(thread const float3& base, thread const float3& blend)
+{
+    return base * blend;
+}
+
+static inline __attribute__((always_inline))
+float3 BlendMultiply(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendMultiply(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float BlendOverlay(thread const float& base, thread const float& blend)
+{
+    float _188;
+    if (base < 0.5)
+    {
+        _188 = (2.0 * base) * blend;
+    }
+    else
+    {
+        _188 = 1.0 - ((2.0 * (1.0 - base)) * (1.0 - blend));
+    }
+    return _188;
+}
+
+static inline __attribute__((always_inline))
+float3 BlendOverlay(thread const float3& base, thread const float3& blend)
+{
+    float param = base.x;
+    float param_1 = blend.x;
+    float param_2 = base.y;
+    float param_3 = blend.y;
+    float param_4 = base.z;
+    float param_5 = blend.z;
+    return float3(BlendOverlay(param, param_1), BlendOverlay(param_2, param_3), BlendOverlay(param_4, param_5));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendOverlay(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendOverlay(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendAdd(thread const float3& base, thread const float3& blend)
+{
+    return fast::min(base + blend, float3(1.0));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendAdd(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendAdd(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendScreen(thread const float3& base, thread const float3& blend)
+{
+    return float3(1.0) - ((float3(1.0) - base) * (float3(1.0) - blend));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendScreen(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendScreen(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float BlendSoftLight(thread const float& base, thread const float& blend)
+{
+    float _294;
+    if (blend < 0.5)
+    {
+        _294 = ((2.0 * base) * blend) + ((base * base) * (1.0 - (2.0 * blend)));
+    }
+    else
+    {
+        _294 = (sqrt(base) * ((2.0 * blend) - 1.0)) + ((2.0 * base) * (1.0 - blend));
+    }
+    return _294;
+}
+
+static inline __attribute__((always_inline))
+float3 BlendSoftLight(thread const float3& base, thread const float3& blend)
+{
+    float param = base.x;
+    float param_1 = blend.x;
+    float param_2 = base.y;
+    float param_3 = blend.y;
+    float param_4 = base.z;
+    float param_5 = blend.z;
+    return float3(BlendSoftLight(param, param_1), BlendSoftLight(param_2, param_3), BlendSoftLight(param_4, param_5));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendSoftLight(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendSoftLight(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendAverage(thread const float3& base, thread const float3& blend)
+{
+    return (base + blend) / float3(2.0);
+}
+
+static inline __attribute__((always_inline))
+float3 BlendAverage(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendAverage(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float BlendColorBurn(thread const float& base, thread const float& blend)
+{
+    float _387;
+    if (blend == 0.0)
+    {
+        _387 = blend;
+    }
+    else
+    {
+        _387 = fast::max(1.0 - ((1.0 - base) / blend), 0.0);
+    }
+    return _387;
+}
+
+static inline __attribute__((always_inline))
+float3 BlendColorBurn(thread const float3& base, thread const float3& blend)
+{
+    float param = base.x;
+    float param_1 = blend.x;
+    float param_2 = base.y;
+    float param_3 = blend.y;
+    float param_4 = base.z;
+    float param_5 = blend.z;
+    return float3(BlendColorBurn(param, param_1), BlendColorBurn(param_2, param_3), BlendColorBurn(param_4, param_5));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendColorBurn(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendColorBurn(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float BlendColorDodge(thread const float& base, thread const float& blend)
+{
+    float _441;
+    if (blend == 1.0)
+    {
+        _441 = blend;
+    }
+    else
+    {
+        _441 = fast::min(base / (1.0 - blend), 1.0);
+    }
+    return _441;
+}
+
+static inline __attribute__((always_inline))
+float3 BlendColorDodge(thread const float3& base, thread const float3& blend)
+{
+    float param = base.x;
+    float param_1 = blend.x;
+    float param_2 = base.y;
+    float param_3 = blend.y;
+    float param_4 = base.z;
+    float param_5 = blend.z;
+    return float3(BlendColorDodge(param, param_1), BlendColorDodge(param_2, param_3), BlendColorDodge(param_4, param_5));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendColorDodge(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendColorDodge(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float BlendDarken(thread const float& base, thread const float& blend)
+{
+    return fast::min(blend, base);
+}
+
+static inline __attribute__((always_inline))
+float3 BlendDarken(thread const float3& base, thread const float3& blend)
+{
+    float param = base.x;
+    float param_1 = blend.x;
+    float param_2 = base.y;
+    float param_3 = blend.y;
+    float param_4 = base.z;
+    float param_5 = blend.z;
+    return float3(BlendDarken(param, param_1), BlendDarken(param_2, param_3), BlendDarken(param_4, param_5));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendDarken(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendDarken(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendDifference(thread const float3& base, thread const float3& blend)
+{
+    return abs(base - blend);
+}
+
+static inline __attribute__((always_inline))
+float3 BlendDifference(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendDifference(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendExclusion(thread const float3& base, thread const float3& blend)
+{
+    return (base + blend) - ((base * 2.0) * blend);
+}
+
+static inline __attribute__((always_inline))
+float3 BlendExclusion(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendExclusion(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float BlendLighten(thread const float& base, thread const float& blend)
+{
+    return fast::max(blend, base);
+}
+
+static inline __attribute__((always_inline))
+float3 BlendLighten(thread const float3& base, thread const float3& blend)
+{
+    float param = base.x;
+    float param_1 = blend.x;
+    float param_2 = base.y;
+    float param_3 = blend.y;
+    float param_4 = base.z;
+    float param_5 = blend.z;
+    return float3(BlendLighten(param, param_1), BlendLighten(param_2, param_3), BlendLighten(param_4, param_5));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendLighten(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendLighten(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendLinearDodge(thread const float3& base, thread const float3& blend)
+{
+    return fast::min(base + blend, float3(1.0));
+}
+
+static inline __attribute__((always_inline))
+float3 BlendLinearDodge(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 param = base;
+    float3 param_1 = blend;
+    return (BlendLinearDodge(param, param_1) * opacity) + (base * (1.0 - opacity));
+}
+
+static inline __attribute__((always_inline))
+float3 ApplyBlendMode(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 ret = blend;
+    float3 param = base;
+    float3 param_1 = blend;
+    float param_2 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_MUTIPLAY
+    ret = BlendMultiply(param, param_1, param_2);
+    #endif
+    float3 param_3 = base;
+    float3 param_4 = blend;
+    float param_5 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_OVERLAY
+    ret = BlendOverlay(param_3, param_4, param_5);
+    #endif
+    float3 param_6 = base;
+    float3 param_7 = blend;
+    float param_8 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_ADD
+    ret = BlendAdd(param_6, param_7, param_8);
+    #endif
+    float3 param_9 = base;
+    float3 param_10 = blend;
+    float param_11 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_SCREEN
+    ret = BlendScreen(param_9, param_10, param_11);
+    #endif
+    float3 param_12 = base;
+    float3 param_13 = blend;
+    float param_14 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_SOFTLIGHT
+    ret = BlendSoftLight(param_12, param_13, param_14);
+    #endif
+    float3 param_15 = base;
+    float3 param_16 = blend;
+    float param_17 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_AVERAGE
+    ret = BlendAverage(param_15, param_16, param_17);
+    #endif
+    float3 param_18 = base;
+    float3 param_19 = blend;
+    float param_20 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_COLORBURN
+    ret = BlendColorBurn(param_18, param_19, param_20);
+    #endif
+    float3 param_21 = base;
+    float3 param_22 = blend;
+    float param_23 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_COLORDODGE
+    ret = BlendColorDodge(param_21, param_22, param_23);
+    #endif
+    float3 param_24 = base;
+    float3 param_25 = blend;
+    float param_26 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_DARKEN
+    ret = BlendDarken(param_24, param_25, param_26);
+    #endif
+    float3 param_27 = base;
+    float3 param_28 = blend;
+    float param_29 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_DIFFERENCE
+    ret = BlendDifference(param_27, param_28, param_29);
+    #endif
+    float3 param_30 = base;
+    float3 param_31 = blend;
+    float param_32 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_EXCLUSION
+    ret = BlendExclusion(param_30, param_31, param_32);
+    #endif
+    float3 param_33 = base;
+    float3 param_34 = blend;
+    float param_35 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_LIGHTEN
+    ret = BlendLighten(param_33, param_34, param_35);
+    #endif
+    float3 param_36 = base;
+    float3 param_37 = blend;
+    float param_38 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_LINEARDODGE
+    ret = BlendLinearDodge(param_36, param_37, param_38);
+    #endif
+    return ret;
+}
+
+static inline __attribute__((always_inline))
+float3 ApplyReflectBlendMode(thread const float3& base, thread const float3& blend, thread const float& opacity)
+{
+    float3 ret = blend;
+    float3 param = base;
+    float3 param_1 = blend;
+    float param_2 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_MUTIPLAY_FORREFLECT
+    ret = BlendMultiply(param, param_1, param_2);
+    #endif
+    float3 param_3 = base;
+    float3 param_4 = blend;
+    float param_5 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_OVERLAY_FORREFLECT
+    ret = BlendOverlay(param_3, param_4, param_5);
+    #endif
+    float3 param_6 = base;
+    float3 param_7 = blend;
+    float param_8 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_ADD_FORREFLECT
+    ret = BlendAdd(param_6, param_7, param_8);
+    #endif
+    float3 param_9 = base;
+    float3 param_10 = blend;
+    float param_11 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_SCREEN_FORREFLECT
+    ret = BlendScreen(param_9, param_10, param_11);
+    #endif
+    float3 param_12 = base;
+    float3 param_13 = blend;
+    float param_14 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_SOFTLIGHT_FORREFLECT
+    ret = BlendSoftLight(param_12, param_13, param_14);
+    #endif
+    float3 param_15 = base;
+    float3 param_16 = blend;
+    float param_17 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_AVERAGE_FORREFLECT
+    ret = BlendAverage(param_15, param_16, param_17);
+    #endif
+    float3 param_18 = base;
+    float3 param_19 = blend;
+    float param_20 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_COLORBURN_FORREFLECT
+    ret = BlendColorBurn(param_18, param_19, param_20);
+    #endif
+    float3 param_21 = base;
+    float3 param_22 = blend;
+    float param_23 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_COLORDODGE_FORREFLECT
+    ret = BlendColorDodge(param_21, param_22, param_23);
+    #endif
+    float3 param_24 = base;
+    float3 param_25 = blend;
+    float param_26 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_DARKEN_FORREFLECT
+    ret = BlendDarken(param_24, param_25, param_26);
+    #endif
+    float3 param_27 = base;
+    float3 param_28 = blend;
+    float param_29 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_DIFFERENCE_FORREFLECT
+    ret = BlendDifference(param_27, param_28, param_29);
+    #endif
+    float3 param_30 = base;
+    float3 param_31 = blend;
+    float param_32 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_EXCLUSION_FORREFLECT
+    ret = BlendExclusion(param_30, param_31, param_32);
+    #endif
+    float3 param_33 = base;
+    float3 param_34 = blend;
+    float param_35 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_LIGHTEN_FORREFLECT
+    ret = BlendLighten(param_33, param_34, param_35);
+    #endif
+    float3 param_36 = base;
+    float3 param_37 = blend;
+    float param_38 = opacity;
+    #ifdef AMAZING_USE_BLENDMODE_LINEARDODGE_FORREFLECT
+    ret = BlendLinearDodge(param_36, param_37, param_38);
+    #endif
+    return ret;
+}
+
+fragment main0_out main0(main0_in in [[stage_in]], constant buffer_t& buffer, texture2d<float> u_FBOTexture [[texture(0)]], texture2d<float> sucaiImageTexture [[texture(1)]], texture2d<float> reflectImageTexture [[texture(2)]], texture2d<float> segMaskTexture [[texture(3)]], sampler u_FBOTextureSmplr [[sampler(0)]], sampler sucaiImageTextureSmplr [[sampler(1)]], sampler reflectImageTextureSmplr [[sampler(2)]], sampler segMaskTextureSmplr [[sampler(3)]])
+{
+    main0_out out = {};
+    float4 src = u_FBOTexture.sample(u_FBOTextureSmplr, in.texCoord);
+    float nonZeroSrcAlpha = (step(0.0, -src.w) * 9.9999999747524270787835121154785e-07) + src.w;
+    float3 srcColor = fast::clamp(src.xyz / float3(nonZeroSrcAlpha), float3(0.0), float3(1.0));
+    float3 blendColor = srcColor;
+    #ifdef AMAZING_USE_SUCAI
+    float4 sucai = sucaiImageTexture.sample(sucaiImageTextureSmplr, in.sucaiTexCoord) * fast::clamp(buffer.intensity * buffer.opacity, 0.0, 1.0);
+    float nonZeroSucaiAlpha = (step(0.0, -sucai.w) * 9.9999999747524270787835121154785e-07) + sucai.w;
+    float3 param = blendColor;
+    float3 param_1 = fast::clamp(sucai.xyz / float3(nonZeroSucaiAlpha), float3(0.0), float3(1.0));
+    float param_2 = 1.0;
+    float3 _904 = ApplyBlendMode(param, param_1, param_2);
+    sucai.x = _904.x;
+    sucai.y = _904.y;
+    sucai.z = _904.z;
+    blendColor = mix(blendColor, sucai.xyz, float3(sucai.w));
+    #endif
+    #ifdef AMAZING_USE_REFLECT
+    float4 _reflect = reflectImageTexture.sample(reflectImageTextureSmplr, in.sucaiTexCoord) * fast::clamp(buffer.intensity * buffer.opacity, 0.0, 1.0);
+    float nonZeroReflectAlpha = (step(0.0, -_reflect.w) * 9.9999999747524270787835121154785e-07) + _reflect.w;
+    float3 param_3 = blendColor;
+    float3 param_4 = fast::clamp(_reflect.xyz / float3(nonZeroReflectAlpha), float3(0.0), float3(1.0));
+    float param_5 = 1.0;
+    float3 _949 = ApplyReflectBlendMode(param_3, param_4, param_5);
+    _reflect.x = _949.x;
+    _reflect.y = _949.y;
+    _reflect.z = _949.z;
+    blendColor = mix(blendColor, _reflect.xyz, float3(_reflect.w));
+    #endif
+    #ifdef USE_SEG
+    float seg_opacity = segMaskTexture.sample(segMaskTextureSmplr, in.segCoord).x;
+    if (any(fast::clamp(in.segCoord, float2(0.0), float2(1.0)) != in.segCoord))
+    {
+        seg_opacity = 1.0;
+    }
+    blendColor = mix(srcColor, blendColor, float3(seg_opacity));
+    #endif
+    out.gl_FragColor = float4(blendColor, 1.0) * src.w;
+    return out;
+}

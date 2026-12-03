@@ -1,0 +1,26 @@
+{
+    "version": "13.3.0",
+    "ae_tool": "AmazingEditor",
+    "effect": {
+        "Link": [
+            {
+                "path": "AmazingFeature/",
+                "zorder": 8001,
+                "type": "AmazingFeature",
+                "sub_type": "audio"
+            },
+            {
+                "path": "AmazingFeatureRadialBlur/",
+                "zorder": 8002,
+                "type": "AmazingFeature"
+            },
+            {
+                "path": "AmazingFeatureBlur/",
+                "zorder": 8003,
+                "type": "AmazingFeature"
+            }
+        ]
+    },
+    "bALG_BACH_CONFIG": false,
+    "name": "2023_07_21_17_07_34_07b6b00f27a611ee9e4642383c80bd25"
+}

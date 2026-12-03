@@ -1,0 +1,615 @@
+{
+ "01-MCP/server.js": {
+  "lines": 1546,
+  "symbols": {
+   "class IpcClient": [
+    22
+   ],
+   "server.setRequestHandler": [
+    1227,
+    1249,
+    1259,
+    1370
+   ],
+   "CallToolRequestSchema": [
+    3,
+    1370
+   ],
+   "ListToolsRequestSchema": [
+    3,
+    1227
+   ],
+   "StdioServerTransport": [
+    6,
+    1398
+   ],
+   "callIpcTool": [
+    913,
+    1450
+   ],
+   "requiredEnvironment": [
+    688,
+    1318,
+    1475
+   ],
+   "runToolRequest": [
+    1276,
+    1393
+   ],
+   "MCP_INVOCATION_CAPABILITY_ENV": [
+    1,
+    780,
+    809
+   ],
+   "CHATCUT_MCP_SOCKET": [
+    494,
+    688
+   ],
+   "formatMissingContextError": [
+    741,
+    746,
+    1493
+   ]
+  }
+ },
+ "02-ACP/acp-agent.js": {
+  "lines": 67,
+  "symbols": {
+   "isCodexAcpAgent": [
+    1
+   ],
+   "ACP_MODEL_IMAGE_INPUT": [
+    4
+   ],
+   "acpSkillDelivery": [
+    5
+   ],
+   "absoluteWorkspaceSkillDirectory": [
+    26
+   ],
+   "acpSkillSurface": [
+    31
+   ],
+   "ACP_PROTOCOL_LINE_LIMIT_ERROR_CLASS": [
+    34
+   ],
+   "ACP_HOME_SCOPE": [
+    35
+   ],
+   "ACP_AGENT_IDS": [
+    36
+   ],
+   "acpAgentDisplayName": [
+    47
+   ]
+  }
+ },
+ "02-ACP/mcp-policy.js": {
+  "lines": 277,
+  "symbols": {
+   "loadAcpMcpPolicy": [
+    63,
+    273
+   ],
+   "DESKTOP_MCP_SERVER_NAME": [
+    51,
+    53,
+    78,
+    126,
+    270
+   ],
+   "selectDesktopMcpServerName": [
+    76,
+    275
+   ],
+   "claudeDisallowedMcpTools": [
+    97,
+    271
+   ],
+   "isExternalChatCutMcp": [
+    108,
+    125
+   ],
+   "collectBlockedServerNames": [
+    68,
+    103,
+    112
+   ]
+  }
+ },
+ "02-ACP/pi-agent.js": {
+  "lines": 485,
+  "symbols": {
+   "extension": [
+    14
+   ],
+   "RESPONSE_TIMEOUT_MS": [
+    15
+   ],
+   "MAX_FRAME_CHARS": [
+    16
+   ],
+   "MAX_STDERR_BYTES": [
+    17
+   ],
+   "deferred": [
+    18
+   ],
+   "startPiRpc": [
+    27
+   ],
+   "MODEL_OPTION": [
+    150
+   ],
+   "READY_COMMAND": [
+    151
+   ],
+   "pi": [
+    152
+   ],
+   "cache": [
+    153
+   ],
+   "session": [
+    156
+   ],
+   "turn": [
+    157
+   ],
+   "starting": [
+    158
+   ],
+   "connection": [
+    159
+   ],
+   "open": [
+    247
+   ],
+   "currentSession": [
+    364
+   ],
+   "isModel": [
+    368
+   ],
+   "modelKey": [
+    371
+   ],
+   "models": [
+    374
+   ],
+   "modelConfig": [
+    378
+   ],
+   "piPrompt": [
+    414
+   ],
+   "onPiEvent": [
+    433
+   ]
+  }
+ },
+ "03-preload/index.mjs": {
+  "lines": 13832,
+  "symbols": {
+   "IPC_CHANNEL": [
+    449,
+    554,
+    10030,
+    12325,
+    12339,
+    12343,
+    12355,
+    12363,
+    12369,
+    12377,
+    12385,
+    12398,
+    12450,
+    12869,
+    12870,
+    12873,
+    12876,
+    12882,
+    12885,
+    12891,
+    12893,
+    12899,
+    12900,
+    12904,
+    12906,
+    12912,
+    12913,
+    12917,
+    12919,
+    12925,
+    12927,
+    12943,
+    12946,
+    12948,
+    13000,
+    13004,
+    13006,
+    13012,
+    13014,
+    13018,
+    13020,
+    13028,
+    13030,
+    13190,
+    13192,
+    13200,
+    13202,
+    13225,
+    13226,
+    13227,
+    13282,
+    13283,
+    13284,
+    13285,
+    13286,
+    13287,
+    13290,
+    13291,
+    13354,
+    13355,
+    13356,
+    13357,
+    13358,
+    13361,
+    13362,
+    13364,
+    13365,
+    13590,
+    13593,
+    13595,
+    13601,
+    13605,
+    13637,
+    13638,
+    13641,
+    13643,
+    13649,
+    13651,
+    13662,
+    13665,
+    13666,
+    13667,
+    13668,
+    13671,
+    13672,
+    13676,
+    13678,
+    13684,
+    13685,
+    13687,
+    13688,
+    13693,
+    13694,
+    13698,
+    13699,
+    13703,
+    13704,
+    13706,
+    13712,
+    13713,
+    13715
+   ],
+   "contextBridge.exposeInMainWorld": [
+    13827
+   ],
+   "exposeToRenderer": [
+    13821,
+    13822,
+    13823,
+    13824,
+    13825
+   ],
+   "injectedConfig": [
+    11943,
+    11955,
+    13740,
+    13822
+   ],
+   "runtimeEndpoints": [
+    13746,
+    13823
+   ],
+   "startupMetadata": [
+    13767,
+    13786,
+    13824
+   ]
+  }
+ },
+ "04-工具/file-ref-args.js": {
+  "lines": 41085,
+  "symbols": {
+   "DESKTOP_LOCAL_TOOL_DEFINITIONS": [
+    39152,
+    39408,
+    39455,
+    39466
+   ],
+   "inspectAssetTool": [
+    20905,
+    21435,
+    40513
+   ],
+   "desktopExportTool": [
+    21454,
+    39379,
+    39380,
+    39381,
+    39382,
+    39383,
+    40469
+   ],
+   "createDesktopExportContract": [
+    20,
+    21454
+   ],
+   "withDesktopToolScope": [
+    20,
+    37681
+   ],
+   "PINNED_SCOPE_ESCAPE_TOOLS": [
+    39111,
+    39459,
+    39499,
+    40643
+   ],
+   "assertGenerationEnabled": [
+    39609,
+    40660
+   ],
+   "desktopGenerationConfirmationMode": [
+    40249,
+    40600
+   ],
+   "isToolSurfaceAllowed": [
+    541,
+    39460,
+    39469,
+    39477,
+    39517,
+    40566
+   ],
+   "buildDesktopToolCatalog": [
+    39440,
+    39566,
+    40641
+   ]
+  }
+ },
+ "04-工具/desktop-tool-prerequisites.js": {
+  "lines": 26481,
+  "symbols": {
+   "withDesktopToolScopes": [
+    24895,
+    26203
+   ],
+   "forwardToolCall": [
+    18752,
+    26323
+   ],
+   "fetchToolManifest": [
+    18674,
+    26109,
+    26116,
+    26324
+   ],
+   "parseMcpInvocationContext": [
+    15660,
+    26332
+   ],
+   "sameMcpInvocationContext": [
+    15696,
+    26333
+   ],
+   "requiresDesktopProjectId": [
+    24852,
+    24869,
+    26341
+   ],
+   "assertDesktopToolAvailable": [
+    18618,
+    18753,
+    26343
+   ],
+   "createSignInAttempt": [
+    14479,
+    26474
+   ],
+   "SignInRequiredError": [
+    8635,
+    8639,
+    26346
+   ],
+   "modelVisibleToolResult": [
+    15608,
+    26194
+   ],
+   "getBackendJson": [
+    8698,
+    26206
+   ],
+   "postBackendJson": [
+    8704,
+    26247
+   ],
+   "beginUpdateBlockingWork": [
+    9065,
+    26193
+   ]
+  }
+ },
+ "05-主进程/application.js": {
+  "lines": 84263,
+  "symbols": {
+   "createDispatcher": [
+    77099,
+    83965
+   ],
+   "desktopAcpMcpDescriptor": [
+    37467,
+    83280
+   ],
+   "getMcpServerLaunch": [
+    37332,
+    37392,
+    37468
+   ],
+   "ensureMcpLauncher": [
+    37390,
+    38658,
+    38724,
+    38906,
+    38957,
+    39127,
+    39186,
+    39223,
+    39401,
+    39472,
+    39887,
+    39902,
+    39989,
+    40117,
+    40238,
+    72632,
+    83954
+   ],
+   "ensureMcpInvocationCapability": [
+    37391,
+    37444
+   ],
+   "startMcpIpcServer": [
+    72160,
+    84015
+   ],
+   "handleConnection": [
+    72167,
+    72181
+   ],
+   "processLine": [
+    72216,
+    72267
+   ],
+   "verifyMcpInvocationCapability": [
+    9,
+    72310
+   ],
+   "getMcpSocketPath": [
+    37306,
+    37348,
+    72161
+   ],
+   "MCP_INVOCATION_CAPABILITY_PATTERN": [
+    37317,
+    37451
+   ],
+   "detectAcpAgentPresence": [
+    2,
+    59331
+   ],
+   "writeCachedTools": [
+    72147,
+    84042
+   ],
+   "sanitizeCachedTools": [
+    72135,
+    72154,
+    84041
+   ]
+  }
+ },
+ "06-运行时/project-runtime.js": {
+  "lines": 188890,
+  "symbols": {
+   "CLI_BY_AGENT_ID": [
+    59478,
+    59506,
+    59512,
+    59518,
+    59519,
+    59520,
+    59521,
+    59642,
+    59770
+   ],
+   "detectAcpAgentPresence": [
+    59489,
+    188776
+   ],
+   "applyAcpSessionUpdate": [
+    58389,
+    65763
+   ],
+   "readFeatureEntitlements": [
+    26587,
+    26590,
+    27948,
+    27957
+   ],
+   "hasFeatureAccess": [
+    25540,
+    26588,
+    27952,
+    27962
+   ],
+   "prepareTranscriptionAudio2": [
+    105353,
+    105652
+   ],
+   "createTranscriptionAudioPreparer": [
+    105341,
+    105666
+   ],
+   "TRANSCRIPTION_ADMISSION_BATCH_SIZE": [
+    105042,
+    105215,
+    188717
+   ],
+   "require4KExportAccess": [
+    27956,
+    84856,
+    84858
+   ],
+   "requireProResExportAccess": [
+    26586,
+    27955,
+    85062,
+    85066
+   ]
+  }
+ },
+ "06-运行时/skill.js": {
+  "lines": 10239,
+  "symbols": {
+   "createAgentSkillDeps": [
+    3702,
+    5509
+   ],
+   "runWithGenerationPaywallOutput": [
+    3712,
+    3716,
+    3724,
+    3728,
+    3732,
+    3744,
+    3749,
+    3756
+   ],
+   "assertGenerationAccess2": [
+    3773,
+    3837,
+    4407
+   ],
+   "createGenerationSkillDeps": [
+    3703,
+    3805,
+    5328,
+    5510
+   ]
+  }
+ }
+}

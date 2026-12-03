@@ -1,0 +1,38 @@
+﻿Run vocal/instrument sound separation.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Target segment id (required; raw id, no seg_id= prefix)
+          --mode TEXT         Track to keep: vocal / instrument
+          --keep TEXT         Track to keep, e.g. vocal / background
+          --sounds TEXT       Comma-separated instrument sounds
+          --apply TEXT        Apply mode: remove / keep
+          --output-dir TEXT   Directory for separated audio products
+          --format TEXT       Separated audio format
+          --production-path TEXT 
+                              Existing separated audio product path
+          --timeout <duration> 
+                              Sound-separation timeout; explicit unit required (us, ms, s, min)
+          --poll-interval <duration> 
+                              Sound-separation poll interval; explicit unit required (us, ms,
+                              s, min)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Keep only the vocal track
+  $ lyra-cli draft algo sound-separation --mode vocal --seg-id <UUID>
+  # Keep only the instrument track
+  $ lyra-cli draft algo sound-separation --mode instrument --seg-id <UUID>
+  # Select instrument stems and how to apply them
+  $ lyra-cli draft algo sound-separation --mode instrument --sounds drum,guitar --apply remove --seg-id <UUID>

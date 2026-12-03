@@ -1,0 +1,20 @@
+{
+    "baseRevision": 2,
+    "lyraCommands": [
+        {
+            "args": [
+                "--params",
+                "scope=summary"
+            ],
+            "subcommand": "extract"
+        }
+    ],
+    "lyraDraftRef": "local://custom_agent_local-run",
+    "operations": [
+    ],
+    "runId": "local-run",
+    "schemaVersion": 1,
+    "summary": "planned draft patch; apply requires PC confirmation and a real lyra-cli runtime",
+    "targetProjectId": "",
+    "type": "draft_patch"
+}

@@ -1,0 +1,9 @@
+FFmpeg libkvazaar HEVC encoder wrapper
+Copyright (c) 2015 Tampere University of Technology
+Licensed under LGPL-2.1-or-later.
+
+Modified by ChatCut on 2026-11-17 for the native 10-bit Kvazaar API, 16-bit
+plane strides, threading and logging configuration, strict option validation,
+and padded source pictures with replicated edges for even dimensions.
+Source is distributed in the Blink repository under
+packages/flux/src-package/chromium/third_party/ffmpeg/libavcodec/libkvazaar.c.

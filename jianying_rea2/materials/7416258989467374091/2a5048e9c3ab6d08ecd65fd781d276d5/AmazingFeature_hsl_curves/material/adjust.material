@@ -1,0 +1,38 @@
+%YAML 1.1
+--- !Material &1
+name: !<str> noFilter_material
+guid: {a: 5714212794842124538, b: 13661398539769337238}
+xshader: {localId: 1, path: xshader/adjust.xshader}
+properties:
+  __class: PropertySheet
+  name: !<str> noFilter_propertySheet
+  guid: {a: 8595975632821499909, b: 2050192816318218407}
+  floatmap:
+    __class: Map
+  vec4map:
+    __class: Map
+  vec3map:
+    __class: Map
+  vec2map:
+    __class: Map
+  mat4map:
+    __class: Map
+  texmap:
+    __class: Map
+    u_curveHue2hue: {localId: 1, path: rt/curve_hue_vs_hue.rt}
+    u_curveHue2lum: {localId: 1, path: rt/curve_hue_vs_lum.rt}
+    u_curveHue2sat: {localId: 1, path: rt/curve_hue_vs_sat.rt}
+    u_curveLum2sat: {localId: 1, path: rt/curve_lum_vs_sat.rt}
+    u_curveSat2lum: {localId: 1, path: rt/curve_sat_vs_lum.rt}
+    u_curveSat2sat: {localId: 1, path: rt/curve_sat_vs_sat.rt}
+    u_inputTexture: {localId: 1, path: share://input.texture}
+  intmap:
+    __class: Map
+renderQueue: 1
+enabledMacros:
+  __class: Map
+  AE_AreaLightNum: !<str> 0
+  AE_DirLightNum: !<str> 0
+  AE_PointLightNum: !<str> 0
+  AE_SpotLightNum: !<str> 0
+mshaderPath: !<str> ""

@@ -1,0 +1,27 @@
+﻿
+### A 第一条失败、第二条正常  rc=2
+{"code":"LYRA_CLI_FAILED","command":"draft apply-patch","message":"lyra-cli draft edit failed with exit code 2","ok":false,"result":{"applied":false,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://cli_probe_a","--update","text=1;content=坏命令","--target","seg_id=NOT-A-REAL-ID"],"exitCode":2,"stderr":"","stdout":"{\"err_category\":\"usage\",\"err_code\":-100110,\"err_msg\":\"gen_patch: invalid action: segment not found: NOT-A-REAL-ID\",\"recovery\":\"fix_input\",\"result\":null,\"severity\":\"failed\"}","subcommand":"edit"}],"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+-> 实际执行的子命令数 = 1, applied=False
+   - draft edit --ref local://cli_probe_a --update text=1;content=坏命令 --target seg_id=NOT-A-REAL-ID exit=2
+
+### B 两条都正常  rc=0
+{"code":"OK","command":"draft apply-patch","message":"","ok":true,"result":{"applied":true,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://cli_probe_a","--update","text=1;content=第二次ABC","--target","seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D"],"exitCode":0,"stderr":"","stdout":"{\"err_code\":0,\"err_msg\":\"success\",\"result\":{\"affected_segments\":[{\"operator\":\"update\",\"segment_id\":\"B4638F99-3F2B-40C5-A09C-420B225B901D\",\"segment_type\":\"segment_text\",\"target_time_range\":{\"duration\":3000000,\"start\":0},\"track_index\":2}]}}","subcommand":"edit"},{"arguments":["draft","edit","--ref","local://cli_probe_a","--update","text=1;content=第二次ABC","--target","seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D"],"exitCode":0,"stderr":"","stdout":"{\"err_code\":0,\"err_msg\":\"success\",\"result\":{\"affected_segments\":[{\"operator\":\"update\",\"segment_id\":\"B4638F99-3F2B-40C5-A09C-420B225B901D\",\"segment_type\":\"segment_text\",\"target_time_range\":{\"duration\":3000000,\"start\":0},\"track_index\":2}]}}","subcommand":"edit"}],"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+-> 实际执行的子命令数 = 2, applied=True
+   - draft edit --ref local://cli_probe_a --update text=1;content=第二次ABC --target seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D exit=0
+   - draft edit --ref local://cli_probe_a --update text=1;content=第二次ABC --target seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D exit=0
+
+### C extract（只读）  rc=2
+{"code":"LYRA_CLI_FAILED","command":"draft apply-patch","message":"lyra-cli draft extract failed with exit code 2","ok":false,"result":{"applied":false,"baseRevision":0,"commands":[{"arguments":["draft","extract","--ref","local://cli_probe_a","--params","scope=summary"],"exitCode":2,"stderr":"","stdout":"{\"err_category\":\"usage\",\"err_code\":-100003,\"err_msg\":\"cli parse error: C:\\\\Users\\\\xinwang\\\\AppData\\\\Local\\\\JianyingPro\\\\Apps\\\\11.6.0.14552\\\\lyra-cli.exe: The following arguments were not expected: --params scope=summary\",\"recovery\":\"fix_input\",\"result\":null,\"severity\":\"failed\"}","subcommand":"extract"}],"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+-> 实际执行的子命令数 = 1, applied=False
+   - draft extract --ref local://cli_probe_a --params scope=summary exit=2
+
+### D 非法 flag  rc=2
+{"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"draft_patch.lyraCommands flag is not allowed: --no-such-flag","ok":false,"result":{},"runId":"local-run"}
+-> 实际执行的子命令数 = 0, applied=None
+
+### E 单条正常（复核最终文案）  rc=0
+{"code":"OK","command":"draft apply-patch","message":"","ok":true,"result":{"applied":true,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://cli_probe_a","--update","text=1;content=第二次ABC","--target","seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D"],"exitCode":0,"stderr":"","stdout":"{\"err_code\":0,\"err_msg\":\"success\",\"result\":{\"affected_segments\":[{\"operator\":\"update\",\"segment_id\":\"B4638F99-3F2B-40C5-A09C-420B225B901D\",\"segment_type\":\"segment_text\",\"target_time_range\":{\"duration\":3000000,\"start\":0},\"track_index\":2}]}}","subcommand":"edit"}],"lyraCli":"C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\host-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://cli_probe_a","patchType":"draft_patch","projectId":"cli_probe_a","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+-> 实际执行的子命令数 = 1, applied=True
+   - draft edit --ref local://cli_probe_a --update text=1;content=第二次ABC --target seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D exit=0
+
+最终文本 content = {"styles":[{"fill":{"content":{"render_type":"solid","solid":{"color":[1,1,1]}}},"font":{"id":"","path":""},"range":[0,6],"size":15}],"text":"第二次ABC"}

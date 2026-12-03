@@ -1,0 +1,27 @@
+﻿Undo or redo the most recent draft edits.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  undo                        Undo the most recent edit(s)
+  redo                        Redo the most recently undone edit(s)
+
+EXAMPLES
+  $ lyra-cli draft history undo
+  $ lyra-cli draft history redo --steps 2 --ref local://my_project
+  $ lyra-cli draft history undo --steps 1 --minidraft '{...}'
+
+LEARN MORE
+  Use `lyra-cli draft history <undo|redo> --help` for a specific action.

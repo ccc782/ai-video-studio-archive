@@ -1,0 +1,39 @@
+
+--- key_value.json  6638 B  head=b'{"7399494077831466280":{'
+{"7399494077831466280":{"douyin_music_is_avaliable":false,"filter_category":"","filter_detail":"","is_favorite":true,"is_from_artist_shop":0,"is_limited":false,"is_similar_music":false,"is_vip":"0","keywordSource":"normal_search","materialCategory":"effect","materialId":"7399494077831466280","materialName":"荧幕噪点","materialSubcategory":"special_effect","materialSubcategoryId":"","materialThirdcategory":"heycan_search_effect","materialThirdcategoryId":"heycan_search_special_effect","material_copyright":"","material_is_purchased":"1","music_source":"","original_song_id":"","original_song_name":"","pgc_id":"","pgc_name":"","previewed":0,"previewed_before_added":0,"rank":"1","rec_id":"20261123231500E9367ADAD387F380B6F3","requestId":"20261123231500E9367ADAD387F380B6F3","searchId":"20261123231724E9367ADAD387F3816AD9","searchKeyword":"暗角噪点","special_effect_loading_type":"non_loading","textTempla
+
+--- draft_agency_config.json  154 B  head=b'{"is_auto_agency_enabled'
+{"is_auto_agency_enabled":false,"is_auto_agency_popup":false,"is_single_agency_mode":false,"marterials":null,"use_converter":false,"video_resolution":720}
+
+--- draft_biz_config.json  115 B  head=b'{\n    "track_settings": '
+{
+    "track_settings": {
+        "b3b4a82f55b746dea4de0ae45d6ee7e7": {
+            "height": 76
+        }
+    }
+}
+
+
+--- performance_opt_info.json  71 B  head=b'{"manual_cancle_precombi'
+{"manual_cancle_precombine_segs":null,"need_auto_precombine_segs":null}
+
+--- draft_settings  152 B  head=b'[General]\r\ndraft_create_'
+[General]
+draft_create_time=1795446149
+draft_last_edit_time=1795447422
+real_edit_keys=1
+real_edit_seconds=1195
+cloud_last_modify_platform=windows
+
+
+--- draft.extra  13016 B  head=b'i\x06\x00\x00\x00i\x01\x00\x00\x00ei\x01\x00\x00\x00\xc02\x00\x00aD0B'
+(binary)
+
+--- draft_meta_info.json  6793 B  head=b'{"cloud_draft_cover":fal'
+{"cloud_draft_cover":false,"cloud_draft_sync":false,"cloud_package_completed_time":"","draft_cloud_capcut_purchase_info":"","draft_cloud_last_action_download":false,"draft_cloud_package_type":"","draft_cloud_purchase_info":"","draft_cloud_template_id":"","draft_cloud_tutorial_info":"","draft_cloud_videocut_purchase_info":"","draft_cover":"draft_cover.jpg","draft_deeplink_url":"","draft_enterprise_info":{"draft_enterprise_extra":"","draft_enterprise_id":"","draft_enterprise_name":"","enterprise_material":[]},"draft_fold_path":"C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/批量剪辑视频","draft_has_unfinished_aigc_video_effect":false,"draft_id":"CC809518-7052-435e-9404-ABA5DC96B4D7","draft_is_ae_produce":false,"draft_is_ai_packaging_used":false,"draft_is_ai_shorts":false,"draft_is_ai_translate":false,"draft_is_article_video_draft":false,"draft_is_cloud_temp_draf
+
+--- timeline_layout.json  206 B  head=b'{"activeTimeline":"B4903'
+{"activeTimeline":"B4903C74-0070-49C2-B360-AD8CD52B165E","dockItems":[{"dockIndex":0,"ratio":1,"timelineIds":["B4903C74-0070-49C2-B360-AD8CD52B165E"],"timelineNames":["时间线01"]}],"layoutOrientation":1}
+
+--- draft_virtual_store.json: (missing)

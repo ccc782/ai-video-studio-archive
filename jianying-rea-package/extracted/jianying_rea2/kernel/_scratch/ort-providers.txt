@@ -1,0 +1,18 @@
+
+=== onnxruntime.dll 12616728 B ===
+  CUDAExecutionProvider: 1
+  TensorrtExecutionProvider: 1
+  DmlExecutionProvider: 1
+  OpenVINOExecutionProvider: 1
+  QNNExecutionProvider: 1
+  CoreMLExecutionProvider: 1
+  CPUExecutionProvider: 6
+
+=== onnxruntime_providers_shared.dll 23576 B ===
+
+=== onnxruntime_providers_cuda.dll 729248792 B ===
+  CUDAExecutionProvider: 28
+
+=== openvino.dll (head 3MB) ===
+
+=== QnnHtp.dll (head 3MB) ===

@@ -1,0 +1,32 @@
+# AI Video Studio 工程参考 · 全量归档
+
+这是 `C:\AI Video Studio工程参考` 的完整公开归档，包含剪映 / ChatCut / ADu / Edigent 的逆向资料、源码树、证据包、工具链、教程与文献索引。
+
+## 目录结构
+
+| 目录 | 内容 |
+|---|---|
+| `jianying_rea` / `jianying_rea2` / `jianying-rea-package` | 剪映逆向：REA 工具源码、crypto 样本、draft 解析、11.8 抓取归档 |
+| `ChatCut逆向包` / `ChatCut逆向包-分卷` | ChatCut 全量逆向：源码、二进制层、Agent 接入、证据包（分卷压缩） |
+| `chatcut_full` / `chatcut_ui` / `chatcut_rea` / `chatcut_agent_src` | ChatCut 解包产物、UI 资源、REA 证据、Agent 源码 |
+| `ADu-preserved` / `adu-director` / `adudir-tutorials` | ADu 桌面端 asar 解包、motion-studio 源码、24 集教程 |
+| `edigent_re` | Edigent 逆向原理与产物 |
+| `_rea` / `_rea_out` / `_rea_tools` / `_node24` | REA 工具主仓、运行产物、Node 24 工具链 |
+| `_iso` / `_upstream` | 隔离运行环境快照、上游仓库副本（含各自 .git） |
+| `_bin` / `_tools` / `tools` / `tools26` / `package` | 二进制工具、脚本、打包产物 |
+| `_github` | 已发布到 GitHub 的两个仓库工作副本（ai-video-studio-research / avs-reverse-engineering） |
+| `docs` | 文献与工程资料索引（前两轮汇总）、本归档说明 |
+
+## 大文件
+
+33 个 >100MB 的文件（24 集教程 mp4、asar 原件、逆向证据大 JSON）未入库，清单见 [RELEASE-ASSETS.md](RELEASE-ASSETS.md)，统一挂在 Release 附件。
+
+## 相关仓库
+
+- [ccc782/ai-video-studio-research](https://github.com/ccc782/ai-video-studio-research) — 技术底座研究、架构选型、路线图
+- [ccc782/avs-reverse-engineering](https://github.com/ccc782/avs-reverse-engineering) — 剪映 11.7/11.8、达芬奇 21.2、AE 27.0 代码级逆向
+- [ccc782/RefCut](https://github.com/ccc782/RefCut) — 本地优先的 AI 视频剪辑软件
+
+## 说明
+
+归档内容为研究与工程记录，包含第三方软件的逆向产物。仅用于互操作研究与技术学习，不包含再分发授权；引用第三方代码时请遵守其原始许可证。

@@ -1,0 +1,137 @@
+## 引擎体里重复 id 的材料（同 id 多条）是否逐条相同？
+- `videos`: 25 条 / 1 个不同 id / 1 种不同内容 ; 重复 id: [('ee7cf57f', 25)]
+  - 该 id 的 25 条内容是否全等: True ; 不同内容种类=1
+- `canvases`: 25 条 / 25 个不同 id / 25 种不同内容 ; 重复 id: []
+- `material_colors`: 25 条 / 25 个不同 id / 25 种不同内容 ; 重复 id: []
+- `placeholder_infos`: 35 条 / 35 个不同 id / 35 种不同内容 ; 重复 id: []
+- `sound_channel_mappings`: 35 条 / 35 个不同 id / 35 种不同内容 ; 重复 id: []
+- `vocal_separations`: 35 条 / 35 个不同 id / 35 种不同内容 ; 重复 id: []
+- `speeds`: 35 条 / 35 个不同 id / 35 种不同内容 ; 重复 id: []
+- `audios`: 10 条 / 2 个不同 id / 2 种不同内容 ; 重复 id: [('0c92544d', 4), ('4139b6d1', 6)]
+  - 该 id 的 4 条内容是否全等: True ; 不同内容种类=1
+- `texts`: 43 条 / 43 个不同 id / 43 种不同内容 ; 重复 id: []
+
+## extra_material_refs 顺序语义（引擎体 video seg[0] 6 个 ref 分别落在哪个表）
+- [0] `2090400c9efe44e5b9dcb469a97601b9` -> ['speeds']
+- [1] `DDEE3316-A2F3-4f58-B1C4-EDC079F3A487` -> ['placeholder_infos']
+- [2] `5E2ED21D-48E3-45f6-B70B-27C8AE6DFA4B` -> ['canvases']
+- [3] `A3573D08-A7ED-4c6f-856E-7593A3B384AF` -> ['sound_channel_mappings']
+- [4] `43196235-84C3-465b-840C-A01B8E7E5C3A` -> ['material_colors']
+- [5] `15EE53CE-A0BD-4000-86B9-FFAB38B05FEE` -> ['vocal_separations']
+
+## 全库 extra_material_refs 位置 -> 表 的对应（引擎体）
+- track=`audio` refs 长度 4 : 10 段
+- track=`text` refs 长度 1 : 43 段
+- track=`video` refs 长度 6 : 25 段
+- track=`audio` refs[0] -> {'speeds': 10}
+- track=`audio` refs[1] -> {'placeholder_infos': 10}
+- track=`audio` refs[2] -> {'sound_channel_mappings': 10}
+- track=`audio` refs[3] -> {'vocal_separations': 10}
+- track=`text` refs[0] -> {'material_animations': 43}
+- track=`video` refs[0] -> {'speeds': 25}
+- track=`video` refs[1] -> {'placeholder_infos': 25}
+- track=`video` refs[2] -> {'canvases': 25}
+- track=`video` refs[3] -> {'sound_channel_mappings': 25}
+- track=`video` refs[4] -> {'material_colors': 25}
+- track=`video` refs[5] -> {'vocal_separations': 25}
+
+## render_index / track_render_index 语义
+### 引擎体
+- track#0 type=video (flag=None attribute=None): 25 段
+    - render_index=None track_render_index=None track_attribute=None id=3eb23698 start=None
+    - render_index=None track_render_index=None track_attribute=None id=9bc8c0bb start=2633333
+    - render_index=None track_render_index=None track_attribute=None id=38086b16 start=7433333
+    - render_index=None track_render_index=None track_attribute=None id=894debfa start=10733333
+    - render_index=None track_render_index=None track_attribute=None id=3d8cb0f4 start=13400000
+    - render_index=None track_render_index=None track_attribute=None id=eba95c6a start=15733333
+    - render_index 分布: {None: 25}
+    - track_render_index 分布: {None: 25}
+- track#1 type=audio (flag=None attribute=None): 4 段
+    - render_index=None track_render_index=None track_attribute=None id=5d66ea0d start=None
+    - render_index=None track_render_index=None track_attribute=None id=9822f277 start=2633333
+    - render_index=None track_render_index=None track_attribute=None id=ab4e292d start=32466666
+    - render_index=None track_render_index=None track_attribute=None id=5aac9237 start=36699999
+    - render_index 分布: {None: 4}
+    - track_render_index 分布: {None: 4}
+- track#2 type=audio (flag=None attribute=None): 6 段
+    - render_index=None track_render_index=None track_attribute=None id=e25d9639 start=366667
+    - render_index=None track_render_index=None track_attribute=None id=dab629c0 start=2933333
+    - render_index=None track_render_index=None track_attribute=None id=f23705ec start=4200000
+    - render_index=None track_render_index=None track_attribute=None id=0a8bcdae start=32833333
+    - render_index=None track_render_index=None track_attribute=None id=9e077a6f start=36999999
+    - render_index=None track_render_index=None track_attribute=None id=20ce6eb0 start=38266666
+    - render_index 分布: {None: 6}
+    - track_render_index 分布: {None: 6}
+- track#3 type=text (flag=None attribute=None): 43 段
+    - render_index=14000 track_render_index=1 track_attribute=None id=8A85FD49 start=None
+    - render_index=14000 track_render_index=1 track_attribute=None id=2F778808 start=2633333
+    - render_index=14000 track_render_index=1 track_attribute=None id=EACA701A start=3700000
+    - render_index=14000 track_render_index=1 track_attribute=None id=9104A6F0 start=5400000
+    - render_index=14000 track_render_index=1 track_attribute=None id=C9CB6E70 start=6533333
+    - render_index=14000 track_render_index=1 track_attribute=None id=ACD5CCB2 start=7433333
+    - render_index 分布: {14000: 43}
+    - track_render_index 分布: {1: 43}
+
+### draft_info
+- track#0 type=video (flag=0 attribute=0): 25 段
+    - render_index=0 track_render_index=0 track_attribute=0 id=3eb23698 start=0
+    - render_index=0 track_render_index=0 track_attribute=0 id=9bc8c0bb start=2633333
+    - render_index=0 track_render_index=0 track_attribute=0 id=38086b16 start=7433333
+    - render_index=0 track_render_index=0 track_attribute=0 id=894debfa start=10733333
+    - render_index=0 track_render_index=0 track_attribute=0 id=3d8cb0f4 start=13400000
+    - render_index=0 track_render_index=0 track_attribute=0 id=eba95c6a start=15733333
+    - render_index 分布: {0: 25}
+    - track_render_index 分布: {0: 25}
+- track#1 type=audio (flag=0 attribute=0): 4 段
+    - render_index=1 track_render_index=0 track_attribute=0 id=5d66ea0d start=0
+    - render_index=1 track_render_index=0 track_attribute=0 id=9822f277 start=2633333
+    - render_index=1 track_render_index=0 track_attribute=0 id=ab4e292d start=32466666
+    - render_index=1 track_render_index=0 track_attribute=0 id=5aac9237 start=36699999
+    - render_index 分布: {1: 4}
+    - track_render_index 分布: {0: 4}
+- track#2 type=audio (flag=0 attribute=0): 6 段
+    - render_index=2 track_render_index=0 track_attribute=0 id=e25d9639 start=366667
+    - render_index=2 track_render_index=0 track_attribute=0 id=dab629c0 start=2933333
+    - render_index=2 track_render_index=0 track_attribute=0 id=f23705ec start=4200000
+    - render_index=2 track_render_index=0 track_attribute=0 id=0a8bcdae start=32833333
+    - render_index=2 track_render_index=0 track_attribute=0 id=9e077a6f start=36999999
+    - render_index=2 track_render_index=0 track_attribute=0 id=20ce6eb0 start=38266666
+    - render_index 分布: {2: 6}
+    - track_render_index 分布: {0: 6}
+- track#3 type=text (flag=0 attribute=0): 43 段
+    - render_index=14000 track_render_index=1 track_attribute=0 id=8A85FD49 start=0
+    - render_index=14000 track_render_index=1 track_attribute=0 id=2F778808 start=2633333
+    - render_index=14000 track_render_index=1 track_attribute=0 id=EACA701A start=3700000
+    - render_index=14000 track_render_index=1 track_attribute=0 id=9104A6F0 start=5400000
+    - render_index=14000 track_render_index=1 track_attribute=0 id=C9CB6E70 start=6533333
+    - render_index=14000 track_render_index=1 track_attribute=0 id=ACD5CCB2 start=7433333
+    - render_index 分布: {14000: 43}
+    - track_render_index 分布: {1: 43}
+
+## 段顺序 vs target.start 顺序（引擎体主轨是否按 start 排序存储）
+- 主轨 25 段：显式 start 全缺省? False
+- 按 duration 累加推出的 start 序列前 10: [0, 2633333, 7433333, 10733333, 13400000, 15733333, 21900000, 22900000, 25866667, 26300000]
+- 累加总长 = 64033332 ; draft.duration(引擎体) = 64033334
+
+## audios/texts 主表条数 vs 段数
+- `audios`: 条数 10, 不同 id 2
+- `texts`: 条数 43, 不同 id 43
+- `videos`: 条数 25, 不同 id 1
+- `speeds`: 条数 35, 不同 id 35
+
+## 引擎体 speeds 表取值
+- {"type": "speed"} × 35
+
+## 引擎体 sound_channel_mappings 首条 + vocal_separations 首条 + canvases 首条 + material_colors 首条
+- `sound_channel_mappings`[0]: {"id": "A3573D08-A7ED-4c6f-856E-7593A3B384AF", "type": ""}
+- `vocal_separations`[0]: {"id": "15EE53CE-A0BD-4000-86B9-FFAB38B05FEE", "type": "vocal_separation"}
+- `canvases`[0]: {"id": "5E2ED21D-48E3-45f6-B70B-27C8AE6DFA4B", "type": "canvas_color"}
+- `material_colors`[0]: {"id": "43196235-84C3-465b-840C-A01B8E7E5C3A"}
+- `placeholder_infos`[0]: {"id": "DDEE3316-A2F3-4f58-B1C4-EDC079F3A487", "type": "placeholder_info", "meta_type": "none"}
+
+## draft_info 里这些表为何为空 (对照)
+- draft_info.materials.`canvases` = []
+- draft_info.materials.`material_colors` = []
+- draft_info.materials.`sound_channel_mappings` = []
+- draft_info.materials.`vocal_separations` = []
+- draft_info.materials.`placeholder_infos` = null

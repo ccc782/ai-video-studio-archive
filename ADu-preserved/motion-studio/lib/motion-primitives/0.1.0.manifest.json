@@ -1,0 +1,15 @@
+{
+  "profile": "motiongit.motion-primitives-release/1",
+  "name": "@motiongit/motion-primitives",
+  "version": "0.1.0",
+  "license": "MIT",
+  "file": "motion-primitives-0.1.0.mjs",
+  "bytes": 14037,
+  "sha256": "3ae23960a02abbe68ad4090ccb4ed451fcdbfa6c83dd08d24f58955410bb5994",
+  "goldenSha256": "bfa8858e63e36960008d09ec84aeb4a2bd8fe23a5422727d3b4b8224ee1b90d3",
+  "sourceCommit": "559219eef632d4860274c0638e7f58f0ccc23e80",
+  "hosting": {
+    "projectCopy": "vendor/motion-primitives@0.1.0.mjs",
+    "adudir": "__film/lib/motion-primitives/0.1.0.mjs"
+  }
+}

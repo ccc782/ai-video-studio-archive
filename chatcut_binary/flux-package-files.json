@@ -1,0 +1,2366 @@
+{
+ "node_modules/@chatcut/flux/dist/abort.js": {
+  "size": 955,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/animation/easing.js": {
+  "size": 3049,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/animation/keyframes.js": {
+  "size": 11914,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/animation/property-animation.js": {
+  "size": 3475,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/catalog.js": {
+  "size": 77919,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/face-deformation-keys.js": {
+  "size": 1182,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/face-warp.js": {
+  "size": 2817,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/geometry-definition.js": {
+  "size": 174,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/geometry.js": {
+  "size": 68541,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/item.js": {
+  "size": 1178,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/makeup-colors.js": {
+  "size": 1686,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/settings.js": {
+  "size": 8360,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/appearance/values.js": {
+  "size": 1256,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/content-identity/blob.js": {
+  "size": 996,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/content-identity/samples.js": {
+  "size": 861,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/cubic-curve.js": {
+  "size": 8110,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/media-file-types.js": {
+  "size": 5944,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/path.js": {
+  "size": 474,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/properties.js": {
+  "size": 3293,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/assets/raster.js": {
+  "size": 2679,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/automatic-color.js": {
+  "size": 9775,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/audio-services.js": {
+  "size": 490,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/capability-inputs.js": {
+  "size": 893,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/client-error.js": {
+  "size": 1323,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/playback.js": {
+  "size": 12234,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/processing-result-read.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/processing-services.js": {
+  "size": 1830,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/bindings/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/audio-effects.js": {
+  "size": 14960,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/audio-transitions.js": {
+  "size": 1031,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/index.js": {
+  "size": 831,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/media-processing.js": {
+  "size": 2916,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/pixel-effect-rules.js": {
+  "size": 2068,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/pixel-effects.js": {
+  "size": 53901,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/builtins/pixel-transitions.js": {
+  "size": 5724,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/camera-framing.js": {
+  "size": 1732,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/camera-tracking.js": {
+  "size": 9696,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-animation-compat.js": {
+  "size": 2467,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-card-model-edit.js": {
+  "size": 1064,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-card-text.js": {
+  "size": 2931,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-chinese.js": {
+  "size": 1912,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-color.js": {
+  "size": 504,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-emphasis.js": {
+  "size": 1238,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-layout.js": {
+  "size": 10101,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-motion.js": {
+  "size": 10042,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-presets.js": {
+  "size": 35492,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-protocol-semantics.js": {
+  "size": 10667,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-protocol-source.js": {
+  "size": 5916,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-protocol.js": {
+  "size": 4592,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-punctuation.js": {
+  "size": 6815,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-reveal.js": {
+  "size": 463,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-source-visibility.js": {
+  "size": 902,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-style.js": {
+  "size": 2989,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-templates.js": {
+  "size": 1792,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-text-content.js": {
+  "size": 709,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-text-segmentation.js": {
+  "size": 9620,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-text-styles.js": {
+  "size": 9252,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-track-model.js": {
+  "size": 5710,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-track-storage.js": {
+  "size": 3261,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/caption-track-style.js": {
+  "size": 722,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/captions-file.js": {
+  "size": 20413,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/index.js": {
+  "size": 1477,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/layout-caption-model.js": {
+  "size": 21334,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/line-breaking/language-detector.js": {
+  "size": 12835,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/line-breaking/netflix-rules.js": {
+  "size": 4532,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/captions/line-breaking/unified-engine.js": {
+  "size": 87307,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/capture/session.js": {
+  "size": 2823,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/color-grade.js": {
+  "size": 5406,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/colors.js": {
+  "size": 1708,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/animation-schema.js": {
+  "size": 4198,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/animation.js": {
+  "size": 420,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/arrangement.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/assets-schema.js": {
+  "size": 23661,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/assets.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/automatic-color.js": {
+  "size": 1373,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/camera-tracking.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/captions-schema.js": {
+  "size": 13264,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/captions.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/code-input.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/color-grade-schema.js": {
+  "size": 6632,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/color-grade.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/curve-schema.js": {
+  "size": 1474,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/curves.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/effects.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/export.js": {
+  "size": 160,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/host-crash.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/index.js": {
+  "size": 992,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/items-schema.js": {
+  "size": 11858,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/items.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/mask-control-schema.js": {
+  "size": 1447,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/media.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/models-schema.js": {
+  "size": 4607,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/models.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/motion-graphic-analysis.js": {
+  "size": 5277,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/motion-graphics-schema.js": {
+  "size": 2574,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/motion-graphics.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/playback.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/presentation.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/primitives-schema.js": {
+  "size": 2157,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/primitives.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-capabilities.js": {
+  "size": 8886,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-capability-schema.js": {
+  "size": 3164,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-command.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-configuration-schema.js": {
+  "size": 4781,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-configuration.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-media.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-read.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-request.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-results-schema.js": {
+  "size": 407,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing-results.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/processing.js": {
+  "size": 170,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/render-operations.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/smart-object-preview.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/stabilization-schema.js": {
+  "size": 606,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/stabilization.js": {
+  "size": 146,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/system-assets.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/tasks.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/timeline-schema.js": {
+  "size": 4935,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/translation-schema.js": {
+  "size": 975,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/values-schema.js": {
+  "size": 149,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/contracts/values.js": {
+  "size": 852,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/clip-timing.js": {
+  "size": 7280,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/memory-to-render-converter.js": {
+  "size": 60062,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/memory-to-render-operations.js": {
+  "size": 34057,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/project-reader.js": {
+  "size": 80694,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/render-project-update.js": {
+  "size": 1768,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/stored-assets.js": {
+  "size": 7951,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/converters/timeline-conversion.js": {
+  "size": 4847,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/error-message.js": {
+  "size": 190,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/export/linux-video-formats.js": {
+  "size": 337,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/export/session.js": {
+  "size": 4477,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/geometry/face-deformation-v1.bin": {
+  "size": 5669352,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/geometry/face-fitting-v1.bin": {
+  "size": 1178808,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/geometry/manifest.json": {
+  "size": 58982,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/geometry/nose-deformation-v1.bin": {
+  "size": 189572,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/item-controls.js": {
+  "size": 5056,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/amd-libm/COPYING": {
+  "size": 1589,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/amd-libm/NOTICE.txt": {
+  "size": 635,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/chromium/LICENSE": {
+  "size": 1536,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/coremltools/LICENSE.txt": {
+  "size": 1492,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/cudnn_frontend/LICENSE.txt": {
+  "size": 11438,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/cutlass/LICENSE.txt": {
+  "size": 1861,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/demucs/LICENSE": {
+  "size": 1088,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/demucs/NOTICE": {
+  "size": 422,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/depth-anything-v2-small/LICENSE": {
+  "size": 11357,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/depth-anything-v2-small/NOTICE": {
+  "size": 387,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/directml/LICENSE-CODE.txt": {
+  "size": 1093,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/directml/LICENSE.txt": {
+  "size": 10439,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/directml/ThirdPartyNotices.txt": {
+  "size": 4577,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/dis-flow/LICENSE": {
+  "size": 13516,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/electron/LICENSE": {
+  "size": 1096,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/ffmpeg-kvazaar/COPYING.LGPLv2.1": {
+  "size": 26517,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/ffmpeg-kvazaar/NOTICE": {
+  "size": 481,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/ffmpeg/COPYING.LGPLv2.1": {
+  "size": 26517,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/ffmpeg/CREDITS": {
+  "size": 277,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/frei0r/COPYING.GPL-2.0": {
+  "size": 18002,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/frei0r/COPYING.GPL-3.0": {
+  "size": 35147,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/frei0r/COPYING.LGPL-2.1": {
+  "size": 26521,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/frei0r/COPYING.LGPL-3.0": {
+  "size": 7651,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/frei0r/NOTICE.txt": {
+  "size": 3277,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/kvazaar/CREDITS": {
+  "size": 493,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/kvazaar/LICENSE": {
+  "size": 1549,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/kvazaar/NOTICE": {
+  "size": 2135,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/llvm/LICENSE.TXT": {
+  "size": 15140,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/mantle/LICENSE": {
+  "size": 2445,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/mediapipe/LICENSE": {
+  "size": 12331,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/mediapipe/NOTICE": {
+  "size": 1652310,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/microsoft-webauthn/LICENSE": {
+  "size": 1162,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/mlt-oldfilm/COPYING.LGPL-2.1": {
+  "size": 26521,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/mlt-oldfilm/README.md": {
+  "size": 4660,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/nanotrack/LICENSE.nanotrack": {
+  "size": 11357,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/nanotrack/LICENSE.opencv": {
+  "size": 11358,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/nanotrack/NOTICE": {
+  "size": 597,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/neon_2_sse/LICENSE": {
+  "size": 1662,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/neon_2_sse/NOTICE": {
+  "size": 77,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/node/LICENSE": {
+  "size": 157609,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnx/LICENSE": {
+  "size": 11358,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnx/LICENSES/Apache-2.0.txt": {
+  "size": 10280,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnx/LICENSES/BSD-2-Clause.txt": {
+  "size": 1266,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnx/NOTICE": {
+  "size": 2133,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/LICENSE": {
+  "size": 1073,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/LICENSE.dxc.hlsl.txt": {
+  "size": 12716,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/LICENSE.dxc.llvm.txt": {
+  "size": 1979,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/LICENSE.dxc.microsoft.txt": {
+  "size": 13163,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/LICENSE.dxc.mit.txt": {
+  "size": 1093,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/ThirdPartyNotices.txt": {
+  "size": 325054,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/WebGPU-ThirdPartyNotices.txt": {
+  "size": 344457,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/NOTICE.flux.txt": {
+  "size": 627,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/date/LICENSE.txt": {
+  "size": 1637,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/eigen3/COPYING.APACHE": {
+  "size": 11363,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/eigen3/COPYING.BSD": {
+  "size": 1517,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/eigen3/COPYING.MINPACK": {
+  "size": 2193,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/eigen3/COPYING.MPL2": {
+  "size": 16726,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/eigen3/COPYING.README": {
+  "size": 265,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/eigen3/LICENSE": {
+  "size": 16725,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/gsl/LICENSE": {
+  "size": 1139,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/gsl/ThirdPartyNotices.txt": {
+  "size": 2022,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/kleidiai/LICENSES/Apache-2.0.txt": {
+  "size": 10280,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/kleidiai/LICENSES/BSD-3-Clause.txt": {
+  "size": 1459,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/microsoft_wil/LICENSE": {
+  "size": 1162,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/microsoft_wil/ThirdPartyNotices.txt": {
+  "size": 4164,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/mp11/LICENSE_1_0.txt": {
+  "size": 1338,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/nlohmann_json/LICENSE.MIT": {
+  "size": 1075,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/nlohmann_json/LICENSES/Apache-2.0.txt": {
+  "size": 10280,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/nlohmann_json/LICENSES/BSD-3-Clause.txt": {
+  "size": 1459,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/nlohmann_json/LICENSES/GPL-3.0-only.txt": {
+  "size": 34670,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/nlohmann_json/LICENSES/MIT.txt": {
+  "size": 1078,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/pytorch_cpuinfo/LICENSE": {
+  "size": 1424,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/pytorch_cpuinfo/deps/clog/LICENSE": {
+  "size": 1384,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/onnxruntime/dependencies/safeint/LICENSE": {
+  "size": 1066,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/opencolorio/OpenColorIO-Config-ACES-LICENSE.txt": {
+  "size": 1485,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/opencolorio/OpenColorIO-LICENSE.txt": {
+  "size": 1485,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/opencv/LICENSE": {
+  "size": 2161,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/opencv/NOTICE.md": {
+  "size": 272,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openh264/LICENSE": {
+  "size": 1295,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openh264/LICENSE.chromium": {
+  "size": 1536,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openvino/LICENSE": {
+  "size": 11357,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openvino/ep-third-party-programs.txt": {
+  "size": 13789,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openvino/onednn_third-party-programs.txt": {
+  "size": 28475,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openvino/onetbb_third-party-programs.txt": {
+  "size": 46979,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/openvino/runtime-third-party-programs.txt": {
+  "size": 120451,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/reactiveobjc/LICENSE": {
+  "size": 1093,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/squirrel-mac/LICENSE": {
+  "size": 1073,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/LICENSE.txt": {
+  "size": 11358,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/SPIRV-Headers-LICENSE": {
+  "size": 23502,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/SPIRV-Tools-LICENSE": {
+  "size": 11358,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/astc-encoder-LICENSE.txt": {
+  "size": 10139,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/llvm-COPYRIGHT.regex": {
+  "size": 2718,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/llvm-Support-LICENSE.TXT": {
+  "size": 284,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/llvm-subzero-LICENSE.TXT": {
+  "size": 3192,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/marl-LICENSE": {
+  "size": 11358,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/swiftshader/subzero-LICENSE.TXT": {
+  "size": 1873,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/synthsod/LICENSE": {
+  "size": 34523,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/synthsod/NOTICE": {
+  "size": 725,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/vulkan-loader/LICENSE.txt": {
+  "size": 11661,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/vulkan-utility-libraries/Apache-2.0.txt": {
+  "size": 11358,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/licenses/vulkan-utility-libraries/LICENSE.md": {
+  "size": 304,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/lower-bound.js": {
+  "size": 970,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/mask-control.js": {
+  "size": 7686,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/mask-references.js": {
+  "size": 2479,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/mask.js": {
+  "size": 11710,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/media/info.js": {
+  "size": 751,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/media/renderer.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/media/video-source-audio.js": {
+  "size": 758,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/appearance-cpu-model-definitions.js": {
+  "size": 1106,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/beat-tracking-model-definitions.js": {
+  "size": 649,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/beauty-analysis-model-definitions.js": {
+  "size": 1699,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/body-analysis-model-definitions.js": {
+  "size": 1059,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/depth-detection-model-definitions.js": {
+  "size": 243,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/depth-guide-colors.js": {
+  "size": 1575,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/depth-guide-model-definitions.js": {
+  "size": 405,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/eye-contact-model-definitions.js": {
+  "size": 826,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/face-analysis-model-definitions.js": {
+  "size": 1816,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/face-observation-model-definitions.js": {
+  "size": 985,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/face-tracking-model-definitions.js": {
+  "size": 977,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/frame-interpolation-model-definitions.js": {
+  "size": 1711,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/hair-segmentation-model-definitions.js": {
+  "size": 262,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/hand-analysis-model-definitions.js": {
+  "size": 492,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/install.js": {
+  "size": 645,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/model-definitions.js": {
+  "size": 409,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/model-dependencies.js": {
+  "size": 3653,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/music-separation-model-definitions.js": {
+  "size": 754,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/noise-reduction-model-definitions.js": {
+  "size": 226,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/object-tracking-model-definitions.js": {
+  "size": 945,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/person-segmentation-model-definitions.js": {
+  "size": 279,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/portable-model-definitions.js": {
+  "size": 4970,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/portrait-matte-model-definitions.js": {
+  "size": 228,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/pose-analysis-model-definitions.js": {
+  "size": 1498,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/skin-segmentation-model-definitions.js": {
+  "size": 537,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/smart-object-matte-model-definitions.js": {
+  "size": 1355,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/speech-enhance-model-definitions.js": {
+  "size": 221,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/models/windows-appearance-model-definitions.js": {
+  "size": 1852,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/motion-graphic-analysis-runtime.js": {
+  "size": 4696,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/motion-graphic-analysis.js": {
+  "size": 12755,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/motion-graphic-globals.js": {
+  "size": 3987,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/pixel-effect-rules.js": {
+  "size": 1149,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/artifacts.js": {
+  "size": 1498,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/assets/content-identity/file.js": {
+  "size": 2508,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/assets/source-file.js": {
+  "size": 1613,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/assets/source-watcher.js": {
+  "size": 3293,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/bindings/renderer-client.js": {
+  "size": 10011,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/bindings/renderer-types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/bindings/renderer.js": {
+  "size": 313,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/bindings/trace.js": {
+  "size": 383,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/cache-management.js": {
+  "size": 11701,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/cli/headless-renderer.js": {
+  "size": 10086,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/cli/launcher.js": {
+  "size": 3709,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/cli/main.js": {
+  "size": 17624,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/cli/output.js": {
+  "size": 2439,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/converters/memory-to-stored-converter.js": {
+  "size": 61640,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/converters/stored-to-memory-converter.js": {
+  "size": 1546,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/index.js": {
+  "size": 2543,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/models/local-model-sources.js": {
+  "size": 3083,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/models/model-file.js": {
+  "size": 13099,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/models/model-files.js": {
+  "size": 2222,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/playback/renderer.js": {
+  "size": 654,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/presentation.js": {
+  "size": 4666,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/file-content.js": {
+  "size": 1512,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/file-session.js": {
+  "size": 12982,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/file-transaction.js": {
+  "size": 21234,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/file-watcher.js": {
+  "size": 7792,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/files.js": {
+  "size": 8566,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/migrations/stored-project-migrator.js": {
+  "size": 319,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/project/migrations/workspace.js": {
+  "size": 3286,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/resources/renderer.js": {
+  "size": 350,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/runtime/configuration.js": {
+  "size": 296,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/runtime/renderer.js": {
+  "size": 2218,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/storage.js": {
+  "size": 2661,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/surface.js": {
+  "size": 1291,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/audio-effect/index.js": {
+  "size": 95,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/audio-effect/validation.js": {
+  "size": 2486,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/audio-transition/index.js": {
+  "size": 99,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/audio-transition/validation.js": {
+  "size": 1390,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/index.js": {
+  "size": 232,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/motion-graphic/index.js": {
+  "size": 97,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/motion-graphic/validation.js": {
+  "size": 3469,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/pixel-effect/validation.js": {
+  "size": 4239,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/pixel-transition/index.js": {
+  "size": 99,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/electron/validator/pixel-transition/validation.js": {
+  "size": 3844,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/mobile/bindings/mobile-client.js": {
+  "size": 7060,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/mobile/bindings/mobile-player.js": {
+  "size": 5164,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/mobile/runtime/mobile.js": {
+  "size": 1236,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/platforms/mobile/runtime/surface.js": {
+  "size": 67,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/playback/asset-options.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/playback/player.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/processing-capabilities.js": {
+  "size": 13011,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/processing/client.js": {
+  "size": 7617,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/processing/configuration.js": {
+  "size": 2876,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/file-conflict-error.js": {
+  "size": 310,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/file-error.js": {
+  "size": 1633,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/index.js": {
+  "size": 40,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations.js": {
+  "size": 1318,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/memory-storage.js": {
+  "size": 1621,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/migrate-project.js": {
+  "size": 1529,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/overlay.js": {
+  "size": 10324,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/registry.js": {
+  "size": 5609,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/runner.js": {
+  "size": 2068,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v1-to-v2.js": {
+  "size": 5120,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v10-to-v11.js": {
+  "size": 121,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v11-to-v12.js": {
+  "size": 5203,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v12-to-v13.js": {
+  "size": 978,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v13-to-v14.js": {
+  "size": 331,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v14-to-v15.js": {
+  "size": 21044,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v15-to-v16.js": {
+  "size": 5306,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v16-to-v17.js": {
+  "size": 8240,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v17-to-v18.js": {
+  "size": 2378,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v18-to-v19.js": {
+  "size": 14793,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v19-to-v20.js": {
+  "size": 2105,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v2-to-v3.js": {
+  "size": 671,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v20-to-v21.js": {
+  "size": 1318,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v21-to-v22.js": {
+  "size": 4126,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v22-to-v23.js": {
+  "size": 1877,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v23-to-v24.js": {
+  "size": 4359,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v24-to-v25.js": {
+  "size": 1523,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v25-to-v26.js": {
+  "size": 1275,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v26-to-v27.js": {
+  "size": 1458,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v27-to-v28.js": {
+  "size": 1280,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v28-to-v29.js": {
+  "size": 1380,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v29-to-v30.js": {
+  "size": 2698,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v3-to-v4.js": {
+  "size": 3166,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v30-to-v31.js": {
+  "size": 1991,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v31-to-v32.js": {
+  "size": 8844,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v32-to-v33.js": {
+  "size": 5878,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v33-to-v34.js": {
+  "size": 1500,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v34-to-v35.js": {
+  "size": 5431,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v35-to-v36.js": {
+  "size": 6344,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v36-to-v37.js": {
+  "size": 1331,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v37-to-v38.js": {
+  "size": 1750,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v38-to-v39.js": {
+  "size": 4455,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v39-to-v40.js": {
+  "size": 1771,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v4-to-v5.js": {
+  "size": 3560,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v40-to-v41.js": {
+  "size": 7185,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v41-to-v42.js": {
+  "size": 206,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v42-to-v43.js": {
+  "size": 17740,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v43-to-v44.js": {
+  "size": 264,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v44-to-v45.js": {
+  "size": 2770,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v45-to-v46.js": {
+  "size": 19159,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v46-to-v47.js": {
+  "size": 2228,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v47-to-v48.js": {
+  "size": 202,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v48-to-v49.js": {
+  "size": 1343,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v5-to-v6.js": {
+  "size": 1348,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v6-to-v7.js": {
+  "size": 2043,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v7-to-v8.js": {
+  "size": 4418,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v8-to-v9.js": {
+  "size": 9496,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/stored-project/v9-to-v10.js": {
+  "size": 4429,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/migrations/validate-current-project.js": {
+  "size": 8669,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/model-integrity.js": {
+  "size": 76680,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/playback.js": {
+  "size": 5652,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/project.js": {
+  "size": 2856,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/relative-path.js": {
+  "size": 477,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/render.js": {
+  "size": 443,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/resource-filename.js": {
+  "size": 344,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/resource-reference.js": {
+  "size": 820,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/project/stored-project-metadata.js": {
+  "size": 6977,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/resources/services.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/resources/tasks.js": {
+  "size": 4252,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/runtime/access.js": {
+  "size": 206,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/runtime/context.js": {
+  "size": 316,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/runtime/services.js": {
+  "size": 5555,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/schemas.js": {
+  "size": 1246,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/speed-curve.js": {
+  "size": 10415,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/state/index.js": {
+  "size": 226,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/state/model-state.js": {
+  "size": 4159,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/state/sequence-equality.js": {
+  "size": 199,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/state/timeline-change.js": {
+  "size": 15069,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/state/timeline-model-reducer.js": {
+  "size": 18515,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/task.js": {
+  "size": 1477,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/thumbnail/cache.js": {
+  "size": 24034,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/thumbnail/read.js": {
+  "size": 1577,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/thumbnail/renderer.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/thumbnail/timestamps.js": {
+  "size": 560,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/time.js": {
+  "size": 4221,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline-clip-links.js": {
+  "size": 5179,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline-connections.js": {
+  "size": 2587,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline-groups.js": {
+  "size": 6815,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline-relation-records.js": {
+  "size": 3140,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline-relations.js": {
+  "size": 680,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/interval-query.js": {
+  "size": 2557,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/item-query.js": {
+  "size": 3129,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/item-type-guards.js": {
+  "size": 698,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/layout-query.js": {
+  "size": 2531,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/pixel-effect-range.js": {
+  "size": 1150,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/pixel-effect-target.js": {
+  "size": 123,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/timeline-range.js": {
+  "size": 436,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/timeline-tracks.js": {
+  "size": 1399,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/track-audio-state.js": {
+  "size": 379,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/timeline/visible-items.js": {
+  "size": 2772,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/audio-effect/static.js": {
+  "size": 843,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/audio-effect/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/audio-transition/static.js": {
+  "size": 857,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/audio-transition/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/auto-fix.js": {
+  "size": 2836,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/jsx-walk-base.js": {
+  "size": 2173,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/static.js": {
+  "size": 3730,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/supported-globals.js": {
+  "size": 912,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/validate-api-usage.js": {
+  "size": 32595,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/validate-identifiers.js": {
+  "size": 8181,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/validate-security.js": {
+  "size": 3090,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/motion-graphic/validate-structure.js": {
+  "size": 2701,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/pixel-effect/index.js": {
+  "size": 29,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/pixel-effect/static.js": {
+  "size": 2390,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/pixel-effect/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/pixel-transition/static.js": {
+  "size": 2355,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/pixel-transition/types.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/property-validation.js": {
+  "size": 2423,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/validator/script-static.js": {
+  "size": 3834,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/video-source-audio.js": {
+  "size": 754,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/waveform/cache.js": {
+  "size": 8349,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/waveform/peaks.js": {
+  "size": 2677,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/dist/waveform/renderer.js": {
+  "size": 11,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/package.json": {
+  "size": 2709,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/CHANGELOG.md": {
+  "size": 23249,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/LICENSE": {
+  "size": 1099,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/bin/acorn": {
+  "size": 60,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/dist/acorn.d.mts": {
+  "size": 21989,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/dist/acorn.js": {
+  "size": 241575,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/dist/acorn.mjs": {
+  "size": 229792,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/dist/bin.js": {
+  "size": 3329,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/acorn/package.json": {
+  "size": 997,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/LICENSE": {
+  "size": 1106,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/bin/sucrase": {
+  "size": 55,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/bin/sucrase-node": {
+  "size": 623,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/CJSImportProcessor.js": {
+  "size": 16369,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/HelperManager.js": {
+  "size": 5703,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/NameManager.js": {
+  "size": 927,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/Options-gen-types.js": {
+  "size": 1750,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/Options.js": {
+  "size": 675,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/TokenProcessor.js": {
+  "size": 10504,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/cli.js": {
+  "size": 10367,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/computeSourceMap.js": {
+  "size": 2622,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/CJSImportProcessor.js": {
+  "size": 15286,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/HelperManager.js": {
+  "size": 5597,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/NameManager.js": {
+  "size": 642,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/Options-gen-types.js": {
+  "size": 1182,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/Options.js": {
+  "size": 351,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/TokenProcessor.js": {
+  "size": 10173,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/cli.js": {
+  "size": 9414,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/computeSourceMap.js": {
+  "size": 2415,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/identifyShadowedGlobals.js": {
+  "size": 2921,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/index.js": {
+  "size": 4336,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/index.js": {
+  "size": 624,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/plugins/flow.js": {
+  "size": 26886,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/plugins/jsx/index.js": {
+  "size": 10508,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/plugins/jsx/xhtml.js": {
+  "size": 5806,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/plugins/types.js": {
+  "size": 1389,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/plugins/typescript.js": {
+  "size": 46712,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/tokenizer/index.js": {
+  "size": 29255,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/tokenizer/keywords.js": {
+  "size": 4276,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/tokenizer/readWord.js": {
+  "size": 1940,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/tokenizer/readWordTree.js": {
+  "size": 43212,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/tokenizer/state.js": {
+  "size": 3845,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/tokenizer/types.js": {
+  "size": 17970,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/traverser/base.js": {
+  "size": 1238,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/traverser/expression.js": {
+  "size": 28958,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/traverser/index.js": {
+  "size": 478,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/traverser/lval.js": {
+  "size": 4332,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/traverser/statement.js": {
+  "size": 34162,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/traverser/util.js": {
+  "size": 3061,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/util/charcodes.js": {
+  "size": 10321,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/util/identifier.js": {
+  "size": 1226,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/parser/util/whitespace.js": {
+  "size": 848,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/register.js": {
+  "size": 2134,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/CJSImportTransformer.js": {
+  "size": 31470,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/ESMImportTransformer.js": {
+  "size": 14564,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/FlowTransformer.js": {
+  "size": 6072,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/JSXTransformer.js": {
+  "size": 25632,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/JestHoistTransformer.js": {
+  "size": 5155,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/NumericSeparatorTransformer.js": {
+  "size": 492,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/OptionalCatchBindingTransformer.js": {
+  "size": 511,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/OptionalChainingNullishTransformer.js": {
+  "size": 6016,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/ReactDisplayNameTransformer.js": {
+  "size": 5370,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/ReactHotLoaderTransformer.js": {
+  "size": 1891,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/RootTransformer.js": {
+  "size": 15631,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/Transformer.js": {
+  "size": 223,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/transformers/TypeScriptTransformer.js": {
+  "size": 9996,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/elideImportEquals.js": {
+  "size": 627,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/formatTokens.js": {
+  "size": 2138,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getClassInfo.js": {
+  "size": 10849,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getDeclarationInfo.js": {
+  "size": 1381,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getIdentifierNames.js": {
+  "size": 369,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getImportExportSpecifierInfo.js": {
+  "size": 2005,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getJSXPragmaInfo.js": {
+  "size": 494,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getNonTypeIdentifiers.js": {
+  "size": 1636,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/getTSImportedNames.js": {
+  "size": 2159,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/isAsyncOperation.js": {
+  "size": 1274,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/isExportFrom.js": {
+  "size": 628,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/isIdentifier.js": {
+  "size": 1822,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/removeMaybeImportAttributes.js": {
+  "size": 599,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/esm/util/shouldElideDefaultExport.js": {
+  "size": 1154,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/identifyShadowedGlobals.js": {
+  "size": 3113,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/index.js": {
+  "size": 5407,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/index.js": {
+  "size": 772,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/plugins/flow.js": {
+  "size": 38590,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/plugins/jsx/index.js": {
+  "size": 12399,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/plugins/jsx/xhtml.js": {
+  "size": 5883,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/plugins/types.js": {
+  "size": 1704,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/plugins/typescript.js": {
+  "size": 61461,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/tokenizer/index.js": {
+  "size": 34329,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/tokenizer/keywords.js": {
+  "size": 4370,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/tokenizer/readWord.js": {
+  "size": 2299,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/tokenizer/readWordTree.js": {
+  "size": 44223,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/tokenizer/state.js": {
+  "size": 3987,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/tokenizer/types.js": {
+  "size": 18093,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/traverser/base.js": {
+  "size": 1686,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/traverser/expression.js": {
+  "size": 35612,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/traverser/index.js": {
+  "size": 655,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/traverser/lval.js": {
+  "size": 5353,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/traverser/statement.js": {
+  "size": 43387,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/traverser/util.js": {
+  "size": 3837,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/util/charcodes.js": {
+  "size": 10428,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/util/identifier.js": {
+  "size": 1475,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/parser/util/whitespace.js": {
+  "size": 1079,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/register.js": {
+  "size": 2840,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/CJSImportTransformer.js": {
+  "size": 34686,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/ESMImportTransformer.js": {
+  "size": 16551,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/FlowTransformer.js": {
+  "size": 6521,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/JSXTransformer.js": {
+  "size": 26715,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/JestHoistTransformer.js": {
+  "size": 5540,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/NumericSeparatorTransformer.js": {
+  "size": 772,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/OptionalCatchBindingTransformer.js": {
+  "size": 809,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/OptionalChainingNullishTransformer.js": {
+  "size": 6499,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/ReactDisplayNameTransformer.js": {
+  "size": 5893,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/ReactHotLoaderTransformer.js": {
+  "size": 2172,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/RootTransformer.js": {
+  "size": 17320,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/Transformer.js": {
+  "size": 312,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/transformers/TypeScriptTransformer.js": {
+  "size": 10786,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/elideImportEquals.js": {
+  "size": 743,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/formatTokens.js": {
+  "size": 2422,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getClassInfo.js": {
+  "size": 11449,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getDeclarationInfo.js": {
+  "size": 1549,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getIdentifierNames.js": {
+  "size": 472,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getImportExportSpecifierInfo.js": {
+  "size": 2131,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getJSXPragmaInfo.js": {
+  "size": 589,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getNonTypeIdentifiers.js": {
+  "size": 2074,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/getTSImportedNames.js": {
+  "size": 2659,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/isAsyncOperation.js": {
+  "size": 1372,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/isExportFrom.js": {
+  "size": 742,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/isIdentifier.js": {
+  "size": 1910,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/removeMaybeImportAttributes.js": {
+  "size": 784,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/dist/util/shouldElideDefaultExport.js": {
+  "size": 1277,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/package.json": {
+  "size": 1550,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/index.js": {
+  "size": 43,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/js.js": {
+  "size": 42,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/jsx.js": {
+  "size": 43,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/ts-legacy-module-interop.js": {
+  "size": 61,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/ts.js": {
+  "size": 42,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/tsx-legacy-module-interop.js": {
+  "size": 62,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/register/tsx.js": {
+  "size": 43,
+  "unpacked": false
+ },
+ "node_modules/@chatcut/flux/node_modules/sucrase/ts-node-plugin/index.js": {
+  "size": 2954,
+  "unpacked": false
+ }
+}

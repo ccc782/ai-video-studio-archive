@@ -1,0 +1,86 @@
+{
+  "model": "gpt-live-1",
+  "language": "zh",
+  "text": "你好，我是你的剪辑助手，我们一起把想法变成画面。",
+  "generatedAt": "2026-09-20",
+  "samples": [
+    {
+      "voice": "marin",
+      "resolvedVoice": "marin",
+      "file": "marin-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "ripple",
+      "resolvedVoice": "ripple",
+      "file": "ripple-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "vesper",
+      "resolvedVoice": "vesper",
+      "file": "vesper-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "willow",
+      "resolvedVoice": "willow",
+      "file": "willow-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "stone",
+      "resolvedVoice": "stone",
+      "file": "stone-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "gleam",
+      "resolvedVoice": "gleam",
+      "file": "gleam-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "meridian",
+      "resolvedVoice": "meridian",
+      "file": "meridian-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "bossa",
+      "resolvedVoice": "bossa",
+      "file": "bossa-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "tempo",
+      "resolvedVoice": "tempo",
+      "file": "tempo-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "beacon",
+      "resolvedVoice": "beacon",
+      "file": "beacon-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "delta",
+      "resolvedVoice": "delta",
+      "file": "delta-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "cinder",
+      "resolvedVoice": "cinder",
+      "file": "cinder-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    },
+    {
+      "voice": "quartz",
+      "resolvedVoice": "quartz",
+      "file": "quartz-zh.mp3",
+      "transcript": "你好,我是你的剪辑助手,我们一起把想法变成画面。"
+    }
+  ]
+}

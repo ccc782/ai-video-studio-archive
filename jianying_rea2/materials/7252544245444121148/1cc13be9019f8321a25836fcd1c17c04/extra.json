@@ -1,0 +1,7 @@
+{
+    "transition": {
+        "defaultDura": 0.8,
+        "isOverlap": true
+    },
+    "External_Producer": true
+}

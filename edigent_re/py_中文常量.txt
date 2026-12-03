@@ -1,0 +1,129 @@
+
+========== asr_worker.pyc ==========
+<module>: Edigent 本地语音识别：常驻后台，模型只加载一次。不联网、不花 token。\n一行进（录音文件路径）、一行 JSON 出（{"text": ...}）。\n- 有 Whisper 大模型 + 显卡：用 Whisper（剪辑词、标点更准）\n- 没有：用 SenseVoice（安装包自带，CPU 就能跑）\n位置都由 server.js 通过环境变量传进来，不写死。
+<module>: 以下是普通话的剪辑指令，使用简体中文。花字、音效、入点、出点、图层、往上挪、放大、锁定。
+
+========== cutout.pyc ==========
+<module>: Edigent 定帧抠人：把原片某一秒画面里的人抠成一张带透明的 PNG（裁到人的大小），放进素材库，之后哪一秒都能用。\nAI 想“把 30.5 秒那个人截下来、39 秒再拿出来做效果”时用。\n输入：stdin 一行 JSON {video, t(原片第几秒), out(png 路径), u2net, x?, y?(只要画面上这一点附近那个人：0–1 的比例坐标)}\n输出：最后一行 {"result": {w, h, box:[x0,y0,x1,y1](在原画面上的比例)}}
+  main: 没有抠人模型（u2net）
+  main: 这一秒的画面读不出来
+  main: 这一帧里没找到人
+  main: PNG 存不了
+
+========== export.pyc ==========
+<module>: Edigent 导出：原片（按时间线拼好）→ 镜头推拉/震屏 → 人后面的特效（抠人压住）→ 花字等图层 → 编码；音效按时间混进原声。\n图层画面由界面同一套画法（render.js）在无界面浏览器里画成透明 PNG，这里只负责叠加和编码，保证和预览一模一样。\n输入：stdin 一行 JSON {"job": job.json 路径}；输出：一行行 {"progress","msg"}，最后 {"result": {"file": ...}}
+  speed_chain: 变速后的声音：默认音调不变（atempo）；片段开了「声音变调」就像磁带一样，快了变尖、慢了变沉（改采样率）。
+  Composer: 把读出来的原片画面（RW×RH）放到 W×H 的画布上
+  Source: 按时间线顺序读原片帧：同一个片段里连续读，换片段（剪过的地方）就重开一个读取进程。
+  Overlay: 关键帧 PNG：从这一帧开始有效，直到下一张；None 表示这段没有图层。
+  blend_mode: 把一路图层（ov = (x0, y0, rgb, alpha)）用混合模式叠到画面上。算法和浏览器画布的一样：结果 = 底 ×(1−α) + 混合(底, 图) × α
+  vol_filter: 音量：base 是整体倍数；env 是音量线 [[秒, dB],…]（shift：这段声音从音量线的第几秒开始；span：这段多长，只取这段里的点，\n    不然人声逐句拉平后几百个点会拼出几百层嵌套的表达式）。
+  fade_filter: 淡入淡出（片段在时间线上 s0–s1；这一截从时间线 x 开始，t 是这一截里的秒数）。
+  main: 合成画面 
+  main:  帧 · 还要约 
+  main:  分 
+  main:  秒
+  main: 编码出错：
+
+========== fx.pyc ==========
+<module>: Edigent 导出时原片主轨的画面效果：调色（LUT）、锐化 / 清晰 / 暗角 / 颗粒、色度抠图、蒙版、不透明度、圆角、阴影、描边、转场。\n算法和预览用的 public/glfx.js（显卡）+ render.js 的 drawPic 是同一套，所以导出来和预览看到的一样。\n调色：界面那份算法（public/fxcolor.js）已经烘成 .cube 文件，这里读帧时交给 ffmpeg lut3d；要抠图的片段得先用原色抠，再在这里套 LUT。\n转场：exporter.js 用 public/trans.js 把每一帧「哪几段、各自怎么摆」算好放在 job['transF'] 里，这里只管照着画。
+  _rrect: 圆角矩形一圈的点（原片像素坐标），描边用
+  Lut: .cube → 用 cv2.remap 做的三线性插值（只有要抠图的片段才走这条慢一点的路）
+
+========== matte.pyc ==========
+<module>: Edigent 抠像预览：把一段时间里的人从画面里抠出来，存成带透明的小视频（webm），预览时叠在它所在的轨道上，挡住下面的轨道。\n（导出时不用这个文件，导出会用原片重新抠，更清楚。）\n输入：stdin 一行 JSON {video, pieces:[[在片段里的第几秒, 原片第几秒, 多长],…], dur, out, u2net, w, h}；输出：一行行 {"progress","msg"}，最后 {"result": {...}}
+  main: 没有抠人模型（u2net）
+  main: 抠人 
+  main:  帧
+  main: 抠像视频编码出错：
+
+========== prepare.pyc ==========
+<module>: Edigent 导入原片后的准备：读原片信息 → 做 480/720/1080 预览视频 → 时间线缩略图 → 原声波形 → 逐字台词。\n输入（stdin 一行 JSON）：{src, out, models, encoder}；输出：一行行 {"progress","msg"}，最后 {"result": {...}}。
+  run_ffmpeg: ffmpeg 出错
+  redo_transcript: 重新识别台词
+  asset_info: 识别素材台词
+  main: 读取原片信息
+  main: 读不出原片时长，文件可能坏了
+  main: 生成预览视频
+  main: 生成时间线缩略图
+  main: 生成原声波形
+  main: 识别台词（逐字）
+  main: 准备好了
+  transcribe: 识别台词 
+  transcribe: 识别台词
+
+========== refpages.pyc ==========
+<module>: 把美术包装参考（PDF / 图片）转成一页页的 JPG，给 AI 看、给界面预览。\n输入：{file, out}；输出：{"result": {"pages": n}}
+  video_ref: 视频复刻（2026-11-24）：参考视频 → 一页页「带时间的画面拼图」（每页 2×3 = 6 帧，左上角写秒数）+ 逐句台词 + 声音突然冲高的时刻（多半是音效）。\n    AI 用 read_reference 一页页看画面、读台词和音效时刻，把这条视频的包装风格总结出来，之后照着这个风格给用户的片子做。
+  video_ref: 读不到这条视频的时长
+  video_ref: 抽画面
+  video_ref: 这条视频抽不出画面
+  video_ref: 听台词
+  video_ref: （台词没识别出来：
+  main: 转换第 
+  main:  页
+  main: 图片打不开
+
+========== replay_sfx.pyc ==========
+
+========== separate.pyc ==========
+<module>: Edigent 声音分离（在本机算，不联网）：把一段声音拆成「人声」和「背景声（伴奏、环境）」，留下要的那一半，存成 wav。\n用的是 sherpa-onnx 自带的声音分离 + 开源的 Spleeter 双轨模型（Deezer，MIT 授权）。没有独立显卡也能跑，用处理器算，就是慢一些。\n输入：stdin 一行 JSON {src: 声音或视频文件, out: 存到哪（.wav）, keep: 'vocals' | 'bg', vocals: 模型文件, accompaniment: 模型文件}\n输出：一行行 {"progress","msg"}，最后 {"result": {...}}
+  main: 还没有装声音分离的模型
+  main: 这台电脑的运行环境里没有声音分离组件（sherpa-onnx）
+  main: 读声音…
+  main: 这段素材没有声音
+  main: 声音分离的模型文件不对
+  main: 分离声音 
+  main: 存文件…
+  main: 存分离后的声音出错
+
+========== timemap.pyc ==========
+<module>: Edigent 时间换算（Python 版，和 public/timemap.js 同一套算法）+ 按时间线读原片画面（变速、倒放、定格都能读）。\n片段字段见 timemap.js：start, end, src, speed?, curve?, reverse?, freeze?, x?, y?, scale?, rotate?
+  src_at: 时间线 t → (片段, 原片秒)；没有画面返回 (None, None)
+  FrameReader: 按需给出原片某一秒的画面（W×H，bgr 或 gray）。往前顺着读（快进就多读几帧扔掉，慢放就重复上一帧）；\n    倒放的片段先把那一段顺着读进一个临时文件，再倒着取。
+    use: 换一套读帧时的滤镜（比如 ',lut3d=...'）；和现在的一样就什么都不做
+  place: 原片画面在画布上：(cx, cy, w, h, rot弧度)
+
+========== track.pyc ==========
+<module>: 逐帧跟踪：给一个时间点和人身上的一个点（比如脸），算出这一段每一帧这个点在哪，贴人的花字就能跟着动。\n做法：模板匹配，从给定那一帧往前、往后各跟一遍，模板慢慢更新，最后平滑防抖。\n输入：{video, segs:[{start,end,src}], start, end, at, anchor:[x,y], box?}（时间都是时间线秒，坐标是画面比例）\n输出：{"result": {"anchor":[x,y], "at": t, "pts": [[t,x,y],…], "lost": 比例}}
+  main: 这个时间点没有画面
+
+========== usage_report.pyc ==========
+<module>: Edigent 每条视频的 AI 消耗统计（铭仔要的那张表）。\n读：devdata/usage.jsonl（每轮 AI 用了多少 token，带工程编号）、devdata/exports.jsonl（每次导出的成片时长）、\n    stats/baseline.json（起点时间、开工时的周用量、中途的读数）。\n出：stats/成本统计.md（一张表：每条视频一行，最后一行合计）。\n\n周额度怎么分：周用量条是整个账号共用的，只能测出这段时间一共涨了多少（结束读数 − 开工读数，跨过重置要分段加）。\n再扣掉不是剪视频的消耗（本机其他 Claude Code 对话，比如和 Claude 聊需求），剩下的按每条视频折合的 API 价格占比分到每条。\n用法：python usage_report.py [--end 结束时的周用量%]\n
+  other_usage: 这段时间本机其他 Claude Code 对话（不是 Edigent 剪视频）的消耗：用来从周用量的涨幅里扣掉。
+  main: 哪一批：放 baseline.json 的文件夹，表也写在这里（比如 stats\第二批）
+  main: 结束时的周用量 %%
+  main: 读周用量的时间，比如 "2026-11-14 23:30"（北京时间）；不给就是现在
+    line: 待读数
+  main: # Edigent 成本统计（每条视频）
+  main: 统计起点：
+  main: 前一个账号
+  main:  起换成
+  main: 现在的账号
+  main: ，换号时周用量 
+  main: ，开工时周用量 
+  main: 价格按官方 API 牌价（
+  main: ），1 美元 = 
+  main:  人民币；会员一周按 ¥
+  main:  算。
+  main: | 序号 | 视频 | 成片时长 | AI 对话次数 | 输入 token / 成本 ¥ | 写缓存 token / 成本 ¥ | 读缓存 token / 成本 ¥ | 输出 token (含思考) / 成本 ¥ | 合计 token / API 总成本 ¥ | 占周额度 | 会员分摊成本 ¥ |
+  main: 泼水快问快答_
+  main:  秒
+  main: 还没导出
+  main: 合计
+  main:  条
+  main:  分 
+  main: 说明：
+  main: - 成片时长 = 这个工程最后一次导出的成片（mp4 / mov）。输出括号里是其中 AI 思考的部分。
+  main: - 写缓存里 1 小时缓存按 $8、5 分钟缓存按 $5 每百万 token 算。合计行的金额按总 token 直接算，和各行相加可能差一两分（四舍五入）。
+  main: - 不算进视频的消耗（本机其他 Claude Code 对话，比如和 Claude 聊需求、修 bug）：
+  main:  token，折合 
+  main: - 周额度：这段时间一共涨了 
+  main: （等读数）
+  main: ，扣掉上面不算的部分后按每条的价格占比分。官方没公布周额度的具体算法，每条的百分比是估算，总数是实测。
+  main: - 换号前那段（
+  main: ）：AI 花了 
+  main: （token 都在上面各行里），那个账号的周用量条读不到，占周额度按第一批同款会员的比例估（每 1 美元约 
+  main: %），加进了各行。
+  main: 成本统计.md
+  main: \n写到

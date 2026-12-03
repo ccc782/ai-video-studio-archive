@@ -1,0 +1,44 @@
+﻿Apply high-level deformation intent using existing edit/algo capabilities.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  apply                       Apply stretch, corner-pin (video/sticker), or surface-track
+                              deformation.
+
+EXAMPLES
+  $ lyra-cli draft project create --ref local://example
+  $ lyra-cli draft project focus --ref local://example
+  $ lyra-cli draft config --ref local://example --ratio 16:9
+  $ lyra-cli draft video add --ref local://example --resource local:///xx/yy/test.mp4
+  $ lyra-cli draft extract summary --ref local://example
+
+  $ lyra-cli draft --ref local://example --action video alpha --seg-id v1 --alpha 80% --action text style --seg-id t1 --color '#FFFFFF'
+
+ACTION CHAINING
+  Same object, shared target:
+    lyra-cli draft video --seg-id v1 --action alpha --alpha 80% --action scale --scale 1.2
+  Same object, per-block targets:
+    lyra-cli draft video --action alpha --seg-id v1 --alpha 80% --action scale --seg-id v2 --scale 1.2
+  Cross object, targetless adds:
+    lyra-cli draft --action video add --resource local:///tmp/a.mp4 --action sticker add --resource vimo://123 --action text add --content Title
+  Cross object, per-block targets:
+    lyra-cli draft --action video alpha --seg-id v1 --alpha 80% --action text style --seg-id t1 --color '#FFFFFF'
+  Public selectors:
+    --seg-id, --seg-type, --target-track, --seg-index, --time-window
+  Targetless adds omit selectors. Shared and per-block targets cannot be mixed. Shortcut paths use spaces, not dots.
+
+LEARN MORE
+  Use `lyra-cli draft <subcommand> --help` for more information.

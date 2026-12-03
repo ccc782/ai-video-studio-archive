@@ -1,0 +1,10 @@
+{
+    "code": "INVALID_ARGUMENT",
+    "command": "draft apply-patch",
+    "message": "apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH",
+    "ok": false,
+    "output": "C:\\AI Video Studio工程参考\\jianying_rea\\work_cli\\apply-out.json",
+    "result": {
+    },
+    "runId": "local-run"
+}

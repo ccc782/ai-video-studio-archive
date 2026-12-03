@@ -1,0 +1,22 @@
+[
+  {"tag": "p3 op invalid", "cmd": "plan-patch", "payload": {"operations": [{"op": "nope"}]}},
+  {"tag": "p4 op update_clip bare", "cmd": "plan-patch", "payload": {"operations": [{"op": "update_clip"}]}},
+  {"tag": "p5 op update_clip bad field", "cmd": "plan-patch", "payload": {"operations": [{"op": "update_clip", "clipId": "c1", "zzz": 1}]}},
+  {"tag": "p6 op update_clip text", "cmd": "plan-patch", "payload": {"operations": [{"op": "update_clip", "clipId": "c1", "text": "hello", "enabled": true}]}},
+  {"tag": "p7 op move_clip", "cmd": "plan-patch", "payload": {"operations": [{"op": "move_clip", "clipId": "c1", "startUs": 1000000, "trackId": "t1"}]}},
+  {"tag": "p8 op by index", "cmd": "plan-patch", "payload": {"operations": [{"op": "update_clip", "index": 0, "trackIndex": 1, "text": "x"}]}},
+  {"tag": "p9 baseRevision bad", "cmd": "plan-patch", "payload": {"baseRevision": -1}},
+  {"tag": "p10 baseRevision str", "cmd": "plan-patch", "payload": {"baseRevision": "3"}},
+  {"tag": "p11 targetProjectId", "cmd": "plan-patch", "payload": {"targetProjectId": "proj-abc"}},
+  {"tag": "p12 lyraDraftRef", "cmd": "plan-patch", "payload": {"lyraDraftRef": "local://custom_agent_x"}},
+  {"tag": "p13 lyraCommands edit", "cmd": "plan-patch", "payload": {"lyraCommands": [{"subcommand": "edit", "args": ["--add", "x"]}]}},
+  {"tag": "p14 lyraCommands bad subcmd", "cmd": "plan-patch", "payload": {"lyraCommands": [{"subcommand": "delete", "args": []}]}},
+  {"tag": "p15 lyraCommands bad flag", "cmd": "plan-patch", "payload": {"lyraCommands": [{"subcommand": "edit", "args": ["--evil", "1"]}]}},
+  {"tag": "p16 runId env", "cmd": "plan-patch", "payload": {}, "env": {"JY_AGENT_RUN_ID": "run-777"}},
+  {"tag": "p17 draftRef env", "cmd": "plan-patch", "payload": {}, "env": {"JY_AGENT_LYRA_DRAFT_REF": "local://custom_agent_fromenv"}},
+  {"tag": "q11 query with env draftRef", "cmd": "query-content", "payload": {}, "env": {"JY_AGENT_LYRA_DRAFT_REF": "local://custom_agent_fromenv"}},
+  {"tag": "v2 validate plan output", "cmd": "validate-patch", "payload": {"type": "draft_patch", "schemaVersion": 1, "baseRevision": 0, "targetProjectId": "", "runId": "local-run", "lyraDraftRef": "local://custom_agent_local-run", "lyraCommands": [{"subcommand": "extract", "args": ["--params", "scope=summary"]}], "operations": [], "summary": "planned draft patch; apply requires PC confirmation and a real lyra-cli runtime"}},
+  {"tag": "v3 validate bad ops", "cmd": "validate-patch", "payload": {"type": "draft_patch", "schemaVersion": 1, "baseRevision": 0, "targetProjectId": "p1", "runId": "local-run", "operations": [{"op": "nope"}], "lyraCommands": []}},
+  {"tag": "a3 apply confirm env no lyra", "cmd": "apply-patch", "payload": {"type": "draft_patch", "schemaVersion": 1, "baseRevision": 0, "targetProjectId": "p1", "runId": "local-run", "lyraDraftRef": "local://custom_agent_x", "lyraCommands": [{"subcommand": "edit", "args": ["--query", "x"]}], "operations": []}, "extra": ["--project-id", "p1"], "env": {"JY_AGENT_ALLOW_APPLY_PATCH": "1"}},
+  {"tag": "a4 apply no confirm", "cmd": "apply-patch", "payload": {"type": "draft_patch", "schemaVersion": 1, "baseRevision": 0, "targetProjectId": "p1", "runId": "local-run", "lyraDraftRef": "local://custom_agent_x", "lyraCommands": [{"subcommand": "edit", "args": ["--query", "x"]}], "operations": []}, "extra": ["--project-id", "p1"]}
+]

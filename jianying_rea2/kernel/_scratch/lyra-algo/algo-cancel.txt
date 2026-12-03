@@ -1,0 +1,25 @@
+﻿Cancel a submitted asynchronous draft algorithm task.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --task-id TEXT REQUIRED 
+                              Task id returned by an asynchronous draft algorithm
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  $ lyra-cli draft algo subtitle-recognize --language zh
+  $ lyra-cli draft algo ai-matting --seg-id <UUID> --feather 10 --expansion 5
+  $ lyra-cli draft algo tts --text "Hello world" --seg-id <UUID>
+
+LEARN MORE
+  Use `lyra-cli draft algo <algorithm> --help` for help with a specific algorithm.

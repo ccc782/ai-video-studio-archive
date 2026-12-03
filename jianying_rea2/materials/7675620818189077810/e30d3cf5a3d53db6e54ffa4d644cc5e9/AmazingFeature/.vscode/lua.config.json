@@ -1,0 +1,10 @@
+{
+    "packages":[
+        {
+            "from": "git",
+            "git.url": "git@code.byted.org:xufeifan/AmazingMark-DOC.git",
+            "git.branch": "release/0.0.2"
+        }
+    ]
+}
+        

@@ -1,0 +1,54 @@
+﻿Denoise the audio stream or video picture of one segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target audio or video segment id (raw id, no seg_id= prefix)
+          --enable TEXT       Enable or disable denoising: true / false (default true)
+          --stream TEXT:{audio,video} 
+                              Stream to denoise: audio or video (default audio)
+          --denoise-mode TEXT Realtime denoise mode
+          --rate TEXT         Denoise rate, normally in the range 0..1
+          --path TEXT         Denoise model or product path
+          --sami-name TEXT    Denoise SAMI algorithm name
+          --sami-version TEXT Denoise SAMI algorithm version
+          --sami-type TEXT    Denoise SAMI algorithm type
+          --from-hd-sounds TEXT 
+                              Use the HD-sounds path: true / false
+          --level TEXT:{weak,strong} 
+                              Video denoise strength: weak or strong (default weak)
+          --timeout <duration> 
+                              Video denoise terminal wait timeout; explicit us/ms/s/min unit
+                              required (default 10min)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Denoise an audio segment or a video segment's audio (default)
+  $ lyra-cli draft algo denoise --seg-id <AUDIO_OR_VIDEO_UUID>
+  # Tune audio denoise mode/rate
+  $ lyra-cli draft algo denoise --stream audio \
+      --denoise-mode 1 --rate 0.8 \
+      --seg-id <AUDIO_OR_VIDEO_UUID>
+  # Generate a strong video-picture denoise product
+  $ lyra-cli draft algo denoise --stream video --level strong \
+      --timeout 10min --seg-id <VIDEO_UUID>
+  $ lyra-cli draft algo denoise --stream video --enable false \
+      --seg-id <VIDEO_UUID>
+
+NOTES
+  - Omitting --stream preserves the existing audio-denoise behavior.
+  - Audio stream accepts an audio segment or a video segment with audio.
+  - Video stream accepts one ordinary video segment and writes an algorithm product.
+  - Audio options (--denoise-mode, --rate, --path, --sami-*, --from-hd-sounds) cannot be combined with --stream video.
+  - Video options (--level, --timeout) require --stream video.

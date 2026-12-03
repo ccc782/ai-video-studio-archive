@@ -1,0 +1,106 @@
+{
+	"version":	"1.0",
+	"mode":	2,
+	"name":	"b80309caa84711edb60c18c04d671217",
+	"model_names":	{
+		"alg_model":	["tt_face", "tt_face_extra", "tt_facefitting1256", "tt_skin_seg"]
+	},
+	"nodes":	[{
+			"name":	"blit_0",
+			"type":	"blit",
+			"config":	{
+				"size":	{
+					"width":	240,
+					"height":	467
+				},
+				"keyMaps":	{
+					"intParam":	{
+					},
+					"floatParam":	{
+					},
+					"stringParam":	{
+					},
+					"pathParam":	{
+					}
+				}
+			}
+		}, {
+			"name":	"face_0",
+			"type":	"face",
+			"config":	{
+				"keyMaps":	{
+					"intParam":	{
+						"face_detect_mode":	131072,
+						"face_max_num":	5,
+						"face_detect_ability":	256,
+						"face_fast_mode":	0
+					},
+					"floatParam":	{
+					},
+					"stringParam":	{
+					},
+					"pathParam":	{
+					}
+				}
+			}
+		}, {
+			"name":	"face_fitting_0",
+			"type":	"face_fitting",
+			"config":	{
+				"keyMaps":	{
+					"intParam":	{
+						"ff_modeltype":	2
+					},
+					"floatParam":	{
+						"ff_mouth_bs_limit":	2,
+						"ff_use_semantic_lmk":	1
+					},
+					"stringParam":	{
+					},
+					"pathParam":	{
+					}
+				}
+			}
+		}, {
+			"name":	"skin_seg_0",
+			"type":	"skin_seg",
+			"config":	{
+				"keyMaps":	{
+					"intParam":	{
+					},
+					"floatParam":	{
+					},
+					"stringParam":	{
+					},
+					"pathParam":	{
+					}
+				}
+			}
+		}],
+	"links":	[{
+			"fromNode":	"blit_0",
+			"fromIndex":	0,
+			"toNode":	"face_0",
+			"toIndex":	0
+		}, {
+			"fromNode":	"blit_0",
+			"fromIndex":	0,
+			"toNode":	"face_fitting_0",
+			"toIndex":	0
+		}, {
+			"fromNode":	"blit_0",
+			"fromIndex":	0,
+			"toNode":	"skin_seg_0",
+			"toIndex":	0
+		}, {
+			"fromNode":	"face_0",
+			"fromIndex":	0,
+			"toNode":	"face_fitting_0",
+			"toIndex":	1
+		}, {
+			"fromNode":	"face_0",
+			"fromIndex":	0,
+			"toNode":	"skin_seg_0",
+			"toIndex":	1
+		}]
+}

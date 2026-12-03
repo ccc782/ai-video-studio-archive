@@ -1,0 +1,242 @@
+{
+  "schema": "adudir.opencode-lock/1",
+  "opencode": {
+    "version": "1.19.5",
+    "publishedAt": "2026-10-28T06:17:49Z",
+    "release": "https://github.com/anomalyco/opencode/releases/tag/v1.19.5",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.5/opencode-darwin-arm64.zip",
+        "packaged": true,
+        "archive": {
+          "sha256": "c1c9e62521192192ef4c3ed1355ada2144055bddb61682217e997b03c55203c1",
+          "bytes": 64278924
+        },
+        "binary": {
+          "path": "opencode",
+          "sha256": "feaafead8cd563af0c2dcb386b0757e4355e327ebb6bd1aaad5440fe2f83596c",
+          "bytes": 180672544
+        }
+      },
+      "windows-x64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.5/opencode-windows-x64.zip",
+        "packaged": true,
+        "archive": {
+          "sha256": "09a6e693157f0887e504f2cf4357a8cbddc5ead5d0dffb9a269dcc47c48640f5",
+          "bytes": 81738227
+        },
+        "binary": {
+          "path": "opencode.exe",
+          "sha256": "d7b473388cb62555970e400ce54cdfb6d6573608beea6f8fdf382cd1a698a3fa",
+          "bytes": 211564424
+        }
+      },
+      "darwin-x64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.5/opencode-darwin-x64.zip",
+        "packaged": false,
+        "archive": {
+          "sha256": "b0212efa6db347187225a17fa3a31c6b261bf4c9f1589a290b0ca902d720d250",
+          "bytes": 69100888
+        },
+        "binary": {
+          "path": "opencode",
+          "sha256": "4b15c8aab1844936e9e1d1327213355d94c820de8c7084fad88d3812a067d3d0",
+          "bytes": 193954400
+        }
+      },
+      "windows-arm64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.5/opencode-windows-arm64.zip",
+        "packaged": false,
+        "archive": {
+          "sha256": "5d49139bd917511ff35a3c06065c9f47918346668f05ea020e778286f302fbb7",
+          "bytes": 75773358
+        },
+        "binary": {
+          "path": "opencode.exe",
+          "sha256": "83ced6c9fe84f287768a04bf0abc522489373ebc2f0bfb1de48bb692fb5833ea",
+          "bytes": 193099656
+        }
+      },
+      "linux-x64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.5/opencode-linux-x64.tar.gz",
+        "packaged": false,
+        "archive": {
+          "sha256": "588310a336fa3b9df36b3f0225b26f679d453efaad0cf3d66c3651ef3ec1647a",
+          "bytes": 79651896
+        },
+        "binary": {
+          "path": "opencode",
+          "sha256": "7df4e4136301f16589b0f30bf91a61380fca5f8ef22dd36570f5ebe1d4ec802c",
+          "bytes": 214386864
+        }
+      },
+      "linux-arm64": {
+        "url": "https://github.com/anomalyco/opencode/releases/download/v1.19.5/opencode-linux-arm64.tar.gz",
+        "packaged": false,
+        "archive": {
+          "sha256": "fae5be262d693b7c5e562856cc473e59e741772936db0c0600ac0d5ed5bd088b",
+          "bytes": 78513091
+        },
+        "binary": {
+          "path": "opencode",
+          "sha256": "dab85b46f4ea4813da5367997f99a60aab64a2118d58ebf552980e792747436c",
+          "bytes": 211209208
+        }
+      }
+    }
+  },
+  "ripgrep": {
+    "version": "15.1.0",
+    "release": "https://github.com/BurntSushi/ripgrep/releases/tag/15.1.0",
+    "publishedAt": "2025-10-22T13:00:26Z",
+    "platforms": {
+      "darwin-arm64": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-aarch64-apple-darwin.tar.gz",
+        "packaged": true,
+        "archive": {
+          "sha256": "378e973289176ca0c6054054ee7f631a065874a352bf43f0fa60ef079b6ba715",
+          "bytes": 1777930
+        },
+        "binary": {
+          "path": "rg",
+          "sha256": "4fdf1d8365af224bc70e3c1490d8461d859c37cc70e739a11e987af0215f3e94",
+          "bytes": 4048816
+        }
+      },
+      "windows-x64": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-x86_64-pc-windows-msvc.zip",
+        "packaged": true,
+        "archive": {
+          "sha256": "124510b94b6baa3380d051fdf4650eaa80a302c876d611e9dba0b2e18d87493a",
+          "bytes": 1810687
+        },
+        "binary": {
+          "path": "rg.exe",
+          "sha256": "decdd4992f3f1b9a5ef9898f1b40ab16886d579d6516b4efd3d5eaa19364e408",
+          "bytes": 4266496
+        }
+      },
+      "darwin-x64": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-x86_64-apple-darwin.tar.gz",
+        "packaged": false,
+        "archive": {
+          "sha256": "64811cb24e77cac3057d6c40b63ac9becf9082eedd54ca411b475b755d334882",
+          "bytes": 1894127
+        },
+        "binary": {
+          "path": "rg",
+          "sha256": "3bafa7e6ee51ba3ac4ed065883484a309be09b26ea6dad561ae4049bfe049c50",
+          "bytes": 4442900
+        }
+      },
+      "windows-arm64": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-aarch64-pc-windows-msvc.zip",
+        "packaged": false,
+        "archive": {
+          "sha256": "00d931fb5237c9696ca49308818edb76d8eb6fc132761cb2a1bd616b2df02f8e",
+          "bytes": 1675460
+        },
+        "binary": {
+          "path": "rg.exe",
+          "sha256": "f7799d737b520e00b10dfa72def23904fe66fb03315636a7b78549845ee9609c",
+          "bytes": 3930112
+        }
+      },
+      "linux-x64": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-x86_64-unknown-linux-musl.tar.gz",
+        "packaged": false,
+        "archive": {
+          "sha256": "1c9297be4a084eea7ecaedf93eb03d058d6faae29bbc57ecdaf5063921491599",
+          "bytes": 2263077
+        },
+        "binary": {
+          "path": "rg",
+          "sha256": "ebeaf56f8a25e102e9419933423738b3a2a613a444fd749d695e15eba53f71f2",
+          "bytes": 5445512
+        }
+      },
+      "linux-arm64": {
+        "url": "https://github.com/BurntSushi/ripgrep/releases/download/15.1.0/ripgrep-15.1.0-aarch64-unknown-linux-gnu.tar.gz",
+        "packaged": false,
+        "archive": {
+          "sha256": "2b661c6ef508e902f388e9098d9c4c5aca72c87b55922d94abdba830b4dc885e",
+          "bytes": 1869959
+        },
+        "binary": {
+          "path": "rg",
+          "sha256": "968cabe8efed72fd8fd482cb76b6084fcb695fc5293af7fb62296b02f487fb69",
+          "bytes": 4543848
+        }
+      }
+    }
+  },
+  "sdk": {
+    "name": "@opencode-ai/sdk",
+    "version": "1.19.5",
+    "tarball": "https://registry.npmjs.org/@opencode-ai/sdk/-/sdk-1.19.5.tgz",
+    "integrity": "sha512-+bqu8gHiwmq96T9q5G34uLNHWCInIMsrE3hytCNHj1cVaxjY0AGJyNCT1rkeeZwgPU7A5TMTNwN+0XxCO2vqDg=="
+  },
+  "plugin": {
+    "name": "@opencode-ai/plugin",
+    "version": "1.19.5",
+    "tarball": "https://registry.npmjs.org/@opencode-ai/plugin/-/plugin-1.19.5.tgz",
+    "integrity": "sha512-79PY+pxcJajHReWv2OP2SYTdlx1f7zOmq2hIaReOJnovsxNaSvxVyQHx+6Yq22T5UcS4z3Qgws4KB4lQOaIbdQ==",
+    "tree": {
+      "sha256": "073224aaa82c42ca7b588ca59bf62941991e19384a2e15195d778a0acb8c9268",
+      "files": 3655,
+      "of": [
+        "node_modules",
+        "package.json",
+        "package-lock.json"
+      ]
+    },
+    "trees": {
+      "windows-x64": {
+        "sha256": "1f02f9fcd285748e95cd7d58f670b22e7e34b585bb2e949eb9b67952e00fa62e",
+        "files": 3670,
+        "version": "1.19.5"
+      }
+    }
+  },
+  "conformance": [
+    {
+      "version": "1.19.5",
+      "at": "2026-11-09T13:54:02.701Z",
+      "platform": "darwin-arm64",
+      "node": "v23.11.0",
+      "passed": [
+        "serve",
+        "stream",
+        "mcp",
+        "permission",
+        "subtask",
+        "compaction",
+        "abort",
+        "passthrough",
+        "restart"
+      ],
+      "failed": [],
+      "adapter": "passed"
+    },
+    {
+      "version": "1.19.5",
+      "at": "2026-11-10T01:58:09.996Z",
+      "platform": "darwin-arm64",
+      "node": "v23.11.0",
+      "passed": [
+        "serve",
+        "stream",
+        "mcp",
+        "permission",
+        "subtask",
+        "compaction",
+        "abort",
+        "passthrough",
+        "restart",
+        "search"
+      ],
+      "failed": [],
+      "adapter": "passed"
+    }
+  ]
+}

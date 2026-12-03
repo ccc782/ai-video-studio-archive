@@ -1,0 +1,44 @@
+﻿Replace a video segment's media while preserving its timeline placement and
+segment properties.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target segment id
+          --resource TEXT REQUIRED 
+                              Replacement resource: local:///<abs_path>, vimo://<id>, or an
+                              explicit trusted remote URL
+          --source-start <duration> 
+                              Start offset within the replacement media. Explicit unit
+                              required: us, ms, s, or min; bare numbers and m are invalid.
+          --source-duration <duration> 
+                              Replacement media's full source duration; does not change the
+                              target segment duration. Explicit unit required: us, ms, s, or
+                              min; bare numbers and m are invalid.
+          --width TEXT        Replacement media width in px; pass with --height. Canonical
+                              unit: px; the px suffix is preferred and bare px values remain
+                              accepted. Range after normalization: [1,2147483647]. Whole-number
+                              value required.
+          --height TEXT       Replacement media height in px; pass with --width. Canonical
+                              unit: px; the px suffix is preferred and bare px values remain
+                              accepted. Range after normalization: [1,2147483647]. Whole-number
+                              value required.
+          --is-photo TEXT     Treat the replacement resource as a still image (true/false)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Replace a clip while preserving its timeline duration and properties
+  $ lyra-cli draft video replace --seg-id <UUID> --resource local:///x/y.mp4
+  # Replace from a source offset with explicit fallback metadata
+  $ lyra-cli draft video replace --seg-id <UUID> --resource local:///x/y.mp4 --source-start 1s --source-duration 10s --width 1920px --height 1080px

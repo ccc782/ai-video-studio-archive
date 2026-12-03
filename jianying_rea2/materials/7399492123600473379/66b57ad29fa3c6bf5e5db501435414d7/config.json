@@ -1,0 +1,22 @@
+{
+	"ae_tool" : "AmazingEditor",
+	"bALG_BACH_CONFIG" : true,
+	"effect" : 
+	{
+		"Link" : 
+		[
+			{
+				"path" : "AmazingFeature_blur/",
+				"type" : "AmazingFeature",
+				"zorder" : 8010
+			},
+			{
+				"path" : "AmazingFeature/",
+				"type" : "AmazingFeature",
+				"zorder" : 8011
+			}
+		]
+	},
+	"name" : "21215e9c640111ed925c18c04d671217",
+	"version" : "10.1.0"
+}

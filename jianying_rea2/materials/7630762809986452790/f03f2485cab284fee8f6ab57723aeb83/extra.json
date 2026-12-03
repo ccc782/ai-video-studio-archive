@@ -1,0 +1,44 @@
+{
+    "transition": {
+        "defaultDura": 2.0,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "\u6548\u679c\u8fdb\u5ea6",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "maxBlur",
+                "effect_key_cn": "\u6700\u5927\u6a21\u7cca",
+                "type": "float",
+                "default": 35,
+                "min": 1,
+                "max": 100
+            },
+            {
+                "effect_key": "dollyStrength",
+                "effect_key_cn": "\u79fb\u52a8\u8f66\u5f3a\u5ea6",
+                "type": "float",
+                "default": 0.3,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "centerOffset",
+                "effect_key_cn": "\u4e2d\u5fc3\u504f\u79fb",
+                "type": "vec2",
+                "default": [
+                    0,
+                    0.2
+                ]
+            }
+        ]
+    }
+}

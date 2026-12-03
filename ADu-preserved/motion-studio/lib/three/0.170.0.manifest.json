@@ -1,0 +1,62 @@
+{
+  "profile": "adudir.vendored-lib/1",
+  "name": "three",
+  "version": "0.170.0",
+  "license": "MIT",
+  "file": "three-0.170.0.mjs",
+  "bytes": 1619851,
+  "sha256": "24697d0642690e81ed507cf1fdfc4942474c0ec5d3fd35fa01b705e4f8b21e15",
+  "hosting": {
+    "projectCopy": "vendor/three@0.170.0.mjs",
+    "adudir": "__film/lib/three/0.170.0.mjs"
+  },
+  "source": {
+    "npm": "three@0.170.0",
+    "integrity": "sha512-FQK+LEpYc0fBD+J8g6oSEyyNzjp+Q7Ks1C568WWaoMRLW+TkNNWmenWeGgJjV105Gd+p/2ql1ZcjYvNiPZBhuQ==",
+    "core": "build/three.module.js",
+    "addons": [
+      "examples/jsm/geometries/RoundedBoxGeometry.js",
+      "examples/jsm/geometries/TextGeometry.js",
+      "examples/jsm/geometries/ConvexGeometry.js",
+      "examples/jsm/loaders/GLTFLoader.js",
+      "examples/jsm/loaders/RGBELoader.js",
+      "examples/jsm/loaders/FontLoader.js",
+      "examples/jsm/loaders/SVGLoader.js",
+      "examples/jsm/postprocessing/EffectComposer.js",
+      "examples/jsm/postprocessing/Pass.js",
+      "examples/jsm/postprocessing/RenderPass.js",
+      "examples/jsm/postprocessing/ShaderPass.js",
+      "examples/jsm/postprocessing/OutputPass.js",
+      "examples/jsm/postprocessing/MaskPass.js",
+      "examples/jsm/postprocessing/UnrealBloomPass.js",
+      "examples/jsm/postprocessing/BokehPass.js",
+      "examples/jsm/postprocessing/SMAAPass.js",
+      "examples/jsm/shaders/CopyShader.js",
+      "examples/jsm/shaders/OutputShader.js",
+      "examples/jsm/shaders/FXAAShader.js",
+      "examples/jsm/shaders/RGBShiftShader.js",
+      "examples/jsm/shaders/VignetteShader.js",
+      "examples/jsm/shaders/GammaCorrectionShader.js",
+      "examples/jsm/shaders/LuminosityHighPassShader.js",
+      "examples/jsm/shaders/BokehShader.js",
+      "examples/jsm/environments/RoomEnvironment.js",
+      "examples/jsm/utils/BufferGeometryUtils.js",
+      "examples/jsm/lines/LineSegmentsGeometry.js",
+      "examples/jsm/lines/LineGeometry.js",
+      "examples/jsm/lines/LineMaterial.js",
+      "examples/jsm/lines/LineSegments2.js",
+      "examples/jsm/lines/Line2.js",
+      "examples/jsm/math/SimplexNoise.js",
+      "examples/jsm/math/ImprovedNoise.js",
+      "examples/jsm/objects/Sky.js"
+    ]
+  },
+  "build": {
+    "by": "packages/motion-studio/scripts/build-three-lib.mjs",
+    "esbuild": "0.28.2",
+    "format": "esm",
+    "target": "es2020",
+    "minified": false
+  },
+  "leftOut": "GlitchPass (Math.random), FilmPass and AfterimagePass (they draw from frames drawn before): a film draws the same picture for the same t"
+}

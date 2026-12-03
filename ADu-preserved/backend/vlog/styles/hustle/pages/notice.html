@@ -1,0 +1,20 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- 强人 · 快节奏：合规小字，从头到尾常驻（顶部 #top、底部 #bottom）。页面没有自身时长，片子用 #t=0,总长 决定它停留多久；默认不放（style.json notice.on）。 -->
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  body { --u: min(1vw, 1vh); font-family: "PingFang SC", "Source Han Sans SC", "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif; color: rgba(255, 255, 255, 0.92); }
+  .line { position: absolute; left: 0; right: 0; text-align: center; font-size: calc(var(--u) * 2.6); font-weight: 500; letter-spacing: 0.04em;
+          text-shadow: 0 0 calc(var(--u) * 0.6) rgba(0, 0, 0, 0.75), 0 calc(var(--u) * 0.15) calc(var(--u) * 0.3) rgba(0, 0, 0, 0.6); }
+  #top { top: 4.2vh; }
+  #bottom { bottom: 3.6vh; }
+  #top:empty, #bottom:empty { display: none; }
+</style>
+</head>
+<body>
+<div class="line" id="top">封闭路段固定机位拍摄 请勿模仿</div>
+<div class="line" id="bottom">出镜人员 均已征得同意</div>
+</body>
+</html>

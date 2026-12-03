@@ -1,0 +1,38 @@
+﻿Enhance human voice on one audio or video segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --enable TEXT       Enable or disable voice enhancement: true / false (default true)
+          --ambient-sound-level TEXT 
+                              Ambient sound level, 0..100 (default 75)
+          --production-path TEXT 
+                              Existing vocal-enhancement product path
+          --from-hd-sounds TEXT 
+                              Use the HD-sounds path: true / false
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Enable human-voice enhancement
+  $ lyra-cli draft algo voice-enhance --seg-id <AUDIO_OR_VIDEO_UUID>
+  # Tune ambient sound level or reuse an existing product
+  $ lyra-cli draft algo voice-enhance --ambient-sound-level 60 \
+      --seg-id <AUDIO_OR_VIDEO_UUID>
+  $ lyra-cli draft algo voice-enhance --production-path /tmp/vocal.wav \
+      --seg-id <AUDIO_OR_VIDEO_UUID>
+
+NOTES
+  - This uses VocalBeautify; it is not sound separation.
+  - The target must contain an audio stream.

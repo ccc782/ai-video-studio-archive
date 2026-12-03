@@ -1,0 +1,42 @@
+{
+ "atoms": [
+  "agentConnectionsAtom",
+  "agentConnectionsPanelOpenAtom",
+  "agentExecutionTargetAtom",
+  "agentSkillPopoverOpenAtom",
+  "anAtom",
+  "baseAtom",
+  "dashboardOpenAtom",
+  "designStylePopoverOpenAtom",
+  "draggedWidthAtom",
+  "genKitDialogTabAtom",
+  "genKitItemTargetAtom",
+  "genKitPreferMineAtom",
+  "homeCoversPanelAtom",
+  "homeOverlayPageAtom",
+  "openAtom",
+  "openSettingsAtom",
+  "projectPackageExportAtom",
+  "settingsFocusReturnAtom",
+  "settingsStateAtom",
+  "skillEditTargetAtom",
+  "targetAtom",
+  "videoComposerSettingsAtom"
+ ],
+ "bridgeCalls": {
+  "mediaPermissions": 4,
+  "screenCapture": 5,
+  "project": 6,
+  "connectors": 21,
+  "cameraTracking": 8,
+  "mediaProcessing": 13,
+  "file": 1,
+  "agent": 2,
+  "schedule": 3,
+  "acpAgents": 5,
+  "window": 1,
+  "clipTracking": 5,
+  "assets": 1,
+  "acquisition": 7
+ }
+}

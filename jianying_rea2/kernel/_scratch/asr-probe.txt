@@ -1,0 +1,6 @@
+大小 1388872 B
+head64: edb4faf7f8f1e3f7f1f3b4acb4ecfebbd5d8b4bab4fbf7e2f3e4fff7fac9fff2b4acb4afa3aea3a6a5a0a4a1a7a4aef4f5f0a1a2a6f4a4a3aea6a7a0f4f7f4f7
+[utf-8] 失败 'utf-8' codec can't decode byte 0xed in position 0: invalid 
+[utf-16-le] 失败 'utf-16-le' codec can't decode bytes in position 16-17: ille
+[utf-16-be] 失败 'utf-16-be' codec can't decode bytes in position 94-95: ille
+[gbk] 失败 'gbk' codec can't decode byte 0xfa in position 2: illegal mu

@@ -1,0 +1,38 @@
+﻿Add a video (or photo) segment to the draft.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --resource TEXT     Resource: local:///<abs_path> or vimo://<id>; smart_colors
+                              accepts vimo:// only
+          --track TEXT        Target track index. Unitless whole-number index.
+          --start <duration>  Timeline start, e.g. 0s. Explicit unit required: us, ms, s, or
+                              min; bare numbers and m are invalid.
+          --duration <duration> 
+                              Duration, e.g. 3s. Explicit unit required: us, ms, s, or min;
+                              bare numbers and m are invalid.
+          --width TEXT        Media width in px. Canonical unit: px; the px suffix is preferred
+                              and bare px values remain accepted. Range after normalization:
+                              [1,2147483647]. Whole-number value required.
+          --height TEXT       Media height in px. Canonical unit: px; the px suffix is
+                              preferred and bare px values remain accepted. Range after
+                              normalization: [1,2147483647]. Whole-number value required.
+          --is-photo TEXT     Treat resource as a still image (true/false)
+          --render-index TEXT Render layer index. Unitless whole-number index.
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Add a video clip from a local file
+  $ lyra-cli draft video add --resource local:///x/y.mp4
+  # Add a still image as a 3s photo segment
+  $ lyra-cli draft video add --resource local:///x/y.jpg --is-photo true --duration 3s

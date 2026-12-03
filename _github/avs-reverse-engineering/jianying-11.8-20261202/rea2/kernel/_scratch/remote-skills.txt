@@ -1,0 +1,76 @@
+
+########## remote-skills/current/skills  存在=True
+  - _lib                                                    3 files    0.02 MB  2026-11-24 13:05
+      
+  - aigc-film-assets                                        4 files    0.02 MB  2026-11-24 13:05
+      --- | name: aigc-film-assets | description: 操作或创作AI成片资产组时使用本Skill，包括生成、编辑和整理角色、场景、道具单元/卡及其媒体，或基于一句话创意、剧本/故事、资产设定、参考素材提取、创作并组装可供下游分镜视频引用的AI成片资产组。完整文字成片任务由成片 Skill 处理；不得仅凭“资产”“素材”“角色”等关键词机械命中 | --- | # AI成片资产 | ## 意图分流 | 结
+  - aigc-text-to-singlefilm-v2                              1 files    0.02 MB  2026-11-24 13:05
+      --- | name: aigc-text-to-singlefilm-v2 | description: 高成本的 AIGC 官方预制单集成片链路，覆盖剧本、分镜、资产、分镜视频到最终拼接，支持短视频、短剧、漫剧。用户明确选择该制作方式或授权决定制作方式、要求剧本分镜或分镜产物组，或续接、编辑既有链路产物时使用。是否采用本链路未明确时，必须先用 questions 确认制作方式和本轮终点；仅要求视频产物或提及作品类型不构成命中。编辑仅
+  - audio-rhythm                                            1 files    0.00 MB  2026-11-24 13:05
+      --- | name: audio_rhythm | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。用于在 Script 阶段把用户明确的节奏偏好转成镜头选择和 `global.audio` 提醒。 | --- | # 音频节奏 | 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。用于在 Script 
+  - audio-voice-first                                       1 files    0.00 MB  2026-11-24 13:05
+      --- | name: audio_voice_first | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。用于在 Script 阶段把用户明确的人声优先需求转成 `kind="speech"`、`audio` 和 `global.audio` 提醒。 | --- | # 音频人声优先 | 这是 additive creative knowledge，不
+  - brand-guidelines                                        1 files    0.00 MB  2026-11-24 13:05
+      --- | name: brand_guidelines | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。作用是保留已确认的品牌语气、必守规则、规避项和 unsupported-claim 边界。 | --- | # 品牌规范 | 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。作用是保留已确认的品牌
+  - canvas-cli                                             13 files    0.48 MB  2026-11-24 13:05
+      --- | name: canvas-cli | description: Canvas 画布节点或卡片的关系查询与原子操作、AI成片资产整理组及其成员的确定性管理，或已有 AIGC媒体节点的直接重抽与改参重提交时使用。支持查询连线、引用、当前选择和素材历史，以及基于已确定内容或素材创建、替换、移动、重命名、分组和整理节点；不负责成片资产的创作设计、生成规划或完整组合交付。本 Skill 可操作剪辑草稿等画布节点本身，但不处理其内部的素
+  - editing-review                                          1 files    0.01 MB  2026-11-24 13:05
+      --- | name: editing-review | description: 在用户要求审片、剪辑质量检查或返修验收时，基于当前版本的素材、草稿和成片证据，核对指定维度并给出有证据的结论、缺口和返修建议；不自动追加剪辑后审片阶段。 | --- | # 剪辑结果审查 | 把用户的验收要求与当前版本的证据逐项对照。审查可以只覆盖用户指定的字幕、节奏、画幅等维度；不要把一次局部检查扩成完整成片验收。用户仅要求审片方案或检查清单时，输出检
+  - grid-image-generation                                   1 files    0.00 MB  2026-11-24 13:05
+      --- | skillId: grid-image-generation | name: 宫格图生成 | description: | | 根据剧情或参考图生成宫格图，支持剧情推演和多机位呈现。 | 触发条件（符合任一项即使用）： | 1. 用户提到“剧情推演”“剧情宫格”“分镜宫格”，希望将剧情、事件发展或连续动作表现为一组画面。 | 2. 用户提到“宫格”“宫格图”“四宫格”“九宫格”等，要求根据文字、剧情或参考图生成宫格画面。 |
+  - hub-cli                                                 1 files    0.01 MB  2026-11-24 13:05
+      --- | skillId: hub-cli | name: Hub CLI | description: 使用 Hub CLI 查询当前画布及任务可见的资产库素材、取得真实 AssetID，或将文本和当前任务文件导入资产库时使用。当前支持 asset list/get/import；画布节点和连线操作使用 canvas-cli，剪辑草稿内部编辑使用剪辑工具。 | --- | # Hub CLI | 在前台 Shell（Bash / P
+  - jianying.hub.studio_edit_reference_recall_v2            7 files    0.05 MB  2026-11-24 13:05
+      --- | skillId: jianying.hub.studio_edit_reference_recall_v2 | name: 通用包装风格 | description: 新增、调整或保留包装时读取；宽泛任务允许主动选择未排除组件，局部任务不扩项。 | --- | # 通用包装风格 | ## 职责 | 在 `MaterialRecall` 前盘点职责；素材事实来自 `AnalyzeAsset`，资源结果来自 MaterialRe
+  - jianying.hub.studio_lyra_xml_timeline_builder_v2       11 files    0.13 MB  2026-11-24 13:05
+      --- | skillId: "jianying.hub.studio_lyra_xml_timeline_builder_v2" | name: "XML 草稿编排" | description: "根据用户目标、普通工具结果和显式产物引用编写 Selection Expression（局部修改表达式），由 DraftEditing（草稿编辑工具）校验并应用；XML 字段以生成的基础协议文档为准。" | --- | # XML 草稿编
+  - lark-doc                                               18 files    0.13 MB  2026-11-24 13:05
+      --- | name: lark-doc | version: 2.1.0-customagent | description: 飞书文档与表格：读取、解析和总结 Docx、Sheets 电子表格、Base 多维表格及 Wiki 下的这些内容，支持创建和编辑 Docx 正文、处理文档图片附件。当用户给出飞书文档或表格 URL/token，或要求分析表格数据时使用；表格仅支持读取，幻灯片暂不支持。用户要求创作飞书文档时，必须由主 Agen
+  - lark-shared                                             1 files    0.00 MB  2026-11-24 13:05
+      --- | name: lark-shared | version: 1.0.0 | description: "Use when first setting up lark-cli, running auth login, switching user/bot identity (--as), handling permission denied or scope errors, handling Lark document read
+  - platform-adaptation                                     1 files    0.00 MB  2026-11-24 13:05
+      --- | name: platform_adaptation | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。只有用户明确提供发布平台、渠道或终端上下文时，才补充格式、节奏和受众适配提醒。 | --- | # 平台适配 | 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。只有用户明确提供发布平台、渠
+  - script-logic                                            1 files    0.01 MB  2026-11-24 13:05
+      --- | name: script-logic | description: 基于主 Agent 的任务、已有素材事实或显式 Script 修订真实素材粗剪；按需用 AnalyzeAsset 补事实、SegmentRecall 召回新增片段，输出固定源边界的 ScriptOutput shots，不负责草稿装配或导出。 | --- | # Script 镜头编排 | Script 负责粗剪主轨的内容选择、排序和视听文案，每个 shot
+  - skill-creator                                          39 files    0.38 MB  2026-11-24 13:05
+      --- | name: skill-creator | description: 支持参考图片、视频和音频的反解分析与复刻规划，以及 Hub Skill 的查询、创建、修改和调试。适用于拆解参考、用自己的素材复刻，或沉淀可复用创作方法。 | metadata: | category: workflow | allowed-tools: Skill ReadSkillContext PrepareSkillWorkspace Analyz
+  - studio.edit.speaker_cut                               125 files   13.76 MB  2026-11-24 13:05
+      --- | skillId: studio.edit.speaker_cut | name: 智能剪口播 | description: 原声口播剪辑：Clean Cut 去水词、停顿、重复、卡词和失败重录并保持原顺序；主题 Cut 按主题选段、整理口播稿、提炼重点或调整结构，先清理再按原声编排。支持单条／多条原始视频；已有纯主轨草稿只支持 Clean Cut。成功落稿后默认必须追加红白双语字幕后处理；未指定发布平台时固定询问抖音 9:1
+
+########## remote-skills/next/skills  存在=True
+  - _lib                                                    3 files    0.02 MB  2026-11-24 15:43
+      
+  - aigc-film-assets                                        4 files    0.02 MB  2026-11-24 15:43
+      --- | name: aigc-film-assets | description: 操作或创作AI成片资产组时使用本Skill，包括生成、编辑和整理角色、场景、道具单元/卡及其媒体，或基于一句话创意、剧本/故事、资产设定、参考素材提取、创作并组装可供下游分镜视频引用的AI成片资产组。完整文字成片任务由成片 Skill 处理；不得仅凭“资产”“素材”“角色”等关键词机械命中 | --- | # AI成片资产 | ## 意图分流 | 结
+  - aigc-text-to-singlefilm-v2                              1 files    0.02 MB  2026-11-24 15:43
+      --- | name: aigc-text-to-singlefilm-v2 | description: 高成本的 AIGC 官方预制单集成片链路，覆盖剧本、分镜、资产、分镜视频到最终拼接，支持短视频、短剧、漫剧。用户明确选择该制作方式或授权决定制作方式、要求剧本分镜或分镜产物组，或续接、编辑既有链路产物时使用。是否采用本链路未明确时，必须先用 questions 确认制作方式和本轮终点；仅要求视频产物或提及作品类型不构成命中。编辑仅
+  - audio-rhythm                                            1 files    0.00 MB  2026-11-24 15:43
+      --- | name: audio_rhythm | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。用于在 Script 阶段把用户明确的节奏偏好转成镜头选择和 `global.audio` 提醒。 | --- | # 音频节奏 | 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。用于在 Script 
+  - audio-voice-first                                       1 files    0.00 MB  2026-11-24 15:43
+      --- | name: audio_voice_first | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。用于在 Script 阶段把用户明确的人声优先需求转成 `kind="speech"`、`audio` 和 `global.audio` 提醒。 | --- | # 音频人声优先 | 这是 additive creative knowledge，不
+  - brand-guidelines                                        1 files    0.00 MB  2026-11-24 15:43
+      --- | name: brand_guidelines | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。作用是保留已确认的品牌语气、必守规则、规避项和 unsupported-claim 边界。 | --- | # 品牌规范 | 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。作用是保留已确认的品牌
+  - canvas-cli                                             13 files    0.48 MB  2026-11-24 15:43
+      --- | name: canvas-cli | description: Canvas 画布节点或卡片的关系查询与原子操作、AI成片资产整理组及其成员的确定性管理，或已有 AIGC媒体节点的直接重抽与改参重提交时使用。支持查询连线、引用、当前选择和素材历史，以及基于已确定内容或素材创建、替换、移动、重命名、分组和整理节点；不负责成片资产的创作设计、生成规划或完整组合交付。本 Skill 可操作剪辑草稿等画布节点本身，但不处理其内部的素
+  - editing-review                                          1 files    0.01 MB  2026-11-24 15:43
+      --- | name: editing-review | description: 在用户要求审片、剪辑质量检查或返修验收时，基于当前版本的素材、草稿和成片证据，核对指定维度并给出有证据的结论、缺口和返修建议；不自动追加剪辑后审片阶段。 | --- | # 剪辑结果审查 | 把用户的验收要求与当前版本的证据逐项对照。审查可以只覆盖用户指定的字幕、节奏、画幅等维度；不要把一次局部检查扩成完整成片验收。用户仅要求审片方案或检查清单时，输出检
+  - grid-image-generation                                   1 files    0.00 MB  2026-11-24 15:43
+      --- | skillId: grid-image-generation | name: 宫格图生成 | description: | | 根据剧情或参考图生成宫格图，支持剧情推演和多机位呈现。 | 触发条件（符合任一项即使用）： | 1. 用户提到“剧情推演”“剧情宫格”“分镜宫格”，希望将剧情、事件发展或连续动作表现为一组画面。 | 2. 用户提到“宫格”“宫格图”“四宫格”“九宫格”等，要求根据文字、剧情或参考图生成宫格画面。 |
+  - hub-cli                                                 1 files    0.01 MB  2026-11-24 15:43
+      --- | skillId: hub-cli | name: Hub CLI | description: 使用 Hub CLI 查询当前画布及任务可见的资产库素材、取得真实 AssetID，或将文本和当前任务文件导入资产库时使用。当前支持 asset list/get/import；画布节点和连线操作使用 canvas-cli，剪辑草稿内部编辑使用剪辑工具。 | --- | # Hub CLI | 在前台 Shell（Bash / P
+  - jianying.hub.studio_edit_reference_recall_v2            7 files    0.05 MB  2026-11-24 15:43
+      --- | skillId: jianying.hub.studio_edit_reference_recall_v2 | name: 通用包装风格 | description: 新增、调整或保留包装时读取；宽泛任务允许主动选择未排除组件，局部任务不扩项。 | --- | # 通用包装风格 | ## 职责 | 在 `MaterialRecall` 前盘点职责；素材事实来自 `AnalyzeAsset`，资源结果来自 MaterialRe
+  - jianying.hub.studio_lyra_xml_timeline_builder_v2       11 files    0.13 MB  2026-11-24 15:43
+      --- | skillId: "jianying.hub.studio_lyra_xml_timeline_builder_v2" | name: "XML 草稿编排" | description: "根据用户目标、普通工具结果和显式产物引用编写 Selection Expression（局部修改表达式），由 DraftEditing（草稿编辑工具）校验并应用；XML 字段以生成的基础协议文档为准。" | --- | # XML 草稿编
+  - lark-doc                                               18 files    0.13 MB  2026-11-24 15:43
+      --- | name: lark-doc | version: 2.1.0-customagent | description: 飞书文档与表格：读取、解析和总结 Docx、Sheets 电子表格、Base 多维表格及 Wiki 下的这些内容，支持创建和编辑 Docx 正文、处理文档图片附件。当用户给出飞书文档或表格 URL/token，或要求分析表格数据时使用；表格仅支持读取，幻灯片暂不支持。用户要求创作飞书文档时，必须由主 Agen
+  - lark-shared                                             1 files    0.00 MB  2026-11-24 15:43
+      --- | name: lark-shared | version: 1.0.0 | description: "Use when first setting up lark-cli, running auth login, switching user/bot identity (--as), handling permission denied or scope errors, handling Lark document read
+  - platform-adaptation                                     1 files    0.00 MB  2026-11-24 15:43
+      --- | name: platform_adaptation | description: 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。只有用户明确提供发布平台、渠道或终端上下文时，才补充格式、节奏和受众适配提醒。 | --- | # 平台适配 | 这是 additive creative knowledge，不是 Agent 或 Tool 执行器。只有用户明确提供发布平台、渠
+  - script-logic                                            1 files    0.01 MB  2026-11-24 15:43
+      --- | name: script-logic | description: 基于主 Agent 的任务、已有素材事实或显式 Script 修订真实素材粗剪；按需用 AnalyzeAsset 补事实、SegmentRecall 召回新增片段，输出固定源边界的 ScriptOutput shots，不负责草稿装配或导出。 | --- | # Script 镜头编排 | Script 负责粗剪主轨的内容选择、排序和视听文案，每个 shot
+  - skill-creator                                          39 files    0.38 MB  2026-11-24 15:43
+      --- | name: skill-creator | description: 支持参考图片、视频和音频的反解分析与复刻规划，以及 Hub Skill 的查询、创建、修改和调试。适用于拆解参考、用自己的素材复刻，或沉淀可复用创作方法。 | metadata: | category: workflow | allowed-tools: Skill ReadSkillContext PrepareSkillWorkspace Analyz
+  - studio.edit.speaker_cut                               125 files   13.76 MB  2026-11-24 15:43
+      --- | skillId: studio.edit.speaker_cut | name: 智能剪口播 | description: 原声口播剪辑：Clean Cut 去水词、停顿、重复、卡词和失败重录并保持原顺序；主题 Cut 按主题选段、整理口播稿、提炼重点或调整结构，先清理再按原声编排。支持单条／多条原始视频；已有纯主轨草稿只支持 Clean Cut。成功落稿后默认必须追加红白双语字幕后处理；未指定发布平台时固定询问抖音 9:1

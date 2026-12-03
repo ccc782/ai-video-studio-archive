@@ -1,0 +1,2846 @@
+{
+  "version": 3,
+  "generated_at": "(stamp on commit)",
+  "_source_notes": "Freesound CC0 preview-hq-mp3(公开 CDN 免 token 可下);见 scripts/fetch_freesound_seeds.py",
+  "entries": [
+    {
+      "id": "fs-237375",
+      "title": "Car Crash",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "撞击",
+        "Car",
+        "Cinematic",
+        "Crash",
+        "Effect",
+        "Engine",
+        "Motorway",
+        "Recording",
+        "Road"
+      ],
+      "duration_sec": 4.37,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/237/237375_1502374-hq.mp3"
+    },
+    {
+      "id": "fs-222517",
+      "title": "Dramatic Hit",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "撞击",
+        "abstract",
+        "accent",
+        "ambient",
+        "bang",
+        "bass",
+        "cinematic",
+        "climax",
+        "cymbal"
+      ],
+      "duration_sec": 7.04,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/222/222517_71257-hq.mp3"
+    },
+    {
+      "id": "fs-592388",
+      "title": "Car Crash (with Glass)",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "撞击",
+        "car",
+        "chaos",
+        "crash",
+        "fragments",
+        "glass",
+        "hit",
+        "metal"
+      ],
+      "duration_sec": 2.56,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/592/592388_11537497-hq.mp3"
+    },
+    {
+      "id": "fs-348244",
+      "title": "PUNCH-BOXING-01",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "撞击",
+        "bang",
+        "bass",
+        "bass-drum",
+        "big",
+        "boom",
+        "boosh",
+        "cinematic",
+        "drop"
+      ],
+      "duration_sec": 4.01,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/348/348244_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-271945",
+      "title": "Stingers and Stabs 001",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "撞击",
+        "ADPP",
+        "drama",
+        "effect",
+        "fiction",
+        "fx",
+        "hard",
+        "heavy",
+        "hit"
+      ],
+      "duration_sec": 4.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/271/271945_4709749-hq.mp3"
+    },
+    {
+      "id": "fs-504626",
+      "title": "BODY FALL - V HVY - DIRT",
+      "category": "impact",
+      "tags": [
+        "impact",
+        "撞击",
+        "body",
+        "dirt",
+        "drop",
+        "fall",
+        "grave",
+        "ground",
+        "hit"
+      ],
+      "duration_sec": 1.63,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/504/504626_4437257-hq.mp3"
+    },
+    {
+      "id": "fs-59540",
+      "title": "sub bass 4 secondsssss",
+      "category": "impact",
+      "tags": [
+        "boom",
+        "重低音",
+        "bass",
+        "bomb",
+        "drop",
+        "hit",
+        "sub"
+      ],
+      "duration_sec": 2.44,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/59/59540_704648-hq.mp3"
+    },
+    {
+      "id": "fs-348241",
+      "title": "PUNCH-BOXING-04",
+      "category": "impact",
+      "tags": [
+        "boom",
+        "重低音",
+        "bang",
+        "bass",
+        "bass-drum",
+        "big",
+        "boosh",
+        "cinematic",
+        "drop"
+      ],
+      "duration_sec": 4.01,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/348/348241_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-348242",
+      "title": "PUNCH-BOXING-03",
+      "category": "impact",
+      "tags": [
+        "boom",
+        "重低音",
+        "bang",
+        "bass",
+        "bass-drum",
+        "big",
+        "boosh",
+        "drop",
+        "dud"
+      ],
+      "duration_sec": 1.28,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/348/348242_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-189779",
+      "title": "Big Boom",
+      "category": "impact",
+      "tags": [
+        "boom",
+        "重低音",
+        "FX",
+        "SFX",
+        "ZynAddSubFX",
+        "bang",
+        "bass",
+        "bass-drop",
+        "blast",
+        "blow-up"
+      ],
+      "duration_sec": 13.04,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/189/189779_1038806-hq.mp3"
+    },
+    {
+      "id": "fs-59541",
+      "title": "sub bass 5 secondsssss",
+      "category": "impact",
+      "tags": [
+        "boom",
+        "重低音",
+        "bass",
+        "bomb",
+        "drop",
+        "hit",
+        "sub"
+      ],
+      "duration_sec": 1.91,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/59/59541_704648-hq.mp3"
+    },
+    {
+      "id": "fs-494931",
+      "title": "Thud3",
+      "category": "impact",
+      "tags": [
+        "punch",
+        "击打",
+        "fall",
+        "fight",
+        "thud"
+      ],
+      "duration_sec": 2.05,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/494/494931_10508026-hq.mp3"
+    },
+    {
+      "id": "fs-275160",
+      "title": "Thud",
+      "category": "impact",
+      "tags": [
+        "punch",
+        "击打",
+        "flup",
+        "smash",
+        "thud",
+        "zoom-h2"
+      ],
+      "duration_sec": 0.63,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/275/275160_4745081-hq.mp3"
+    },
+    {
+      "id": "fs-244983",
+      "title": "ANI Big Pipe Hit",
+      "category": "impact",
+      "tags": [
+        "punch",
+        "击打",
+        "can",
+        "collision",
+        "crash",
+        "door",
+        "drop",
+        "hit",
+        "impact",
+        "metal"
+      ],
+      "duration_sec": 1.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · impact",
+      "remote_url": "https://cdn.freesound.org/previews/244/244983_3008343-hq.mp3"
+    },
+    {
+      "id": "fs-60013",
+      "title": "Whoosh",
+      "category": "whoosh",
+      "tags": [
+        "whoosh",
+        "嗖",
+        "Bamboo",
+        "Swing",
+        "Swinging",
+        "Swish",
+        "Whoosh",
+        "Whooshing",
+        "Woosh",
+        "air"
+      ],
+      "duration_sec": 0.43,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/60/60013_71257-hq.mp3"
+    },
+    {
+      "id": "fs-60009",
+      "title": "swosh-22",
+      "category": "whoosh",
+      "tags": [
+        "whoosh",
+        "嗖",
+        "air",
+        "attack",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "h2",
+        "luft"
+      ],
+      "duration_sec": 0.32,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/60/60009_71257-hq.mp3"
+    },
+    {
+      "id": "fs-264777",
+      "title": "Swoosh",
+      "category": "whoosh",
+      "tags": [
+        "whoosh",
+        "嗖",
+        "Swoosh",
+        "flyby",
+        "transition",
+        "whizz"
+      ],
+      "duration_sec": 5.31,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/264/264777_2620659-hq.mp3"
+    },
+    {
+      "id": "fs-60030",
+      "title": "Swosh / Whoosh / Air Cut",
+      "category": "whoosh",
+      "tags": [
+        "whoosh",
+        "嗖",
+        "air",
+        "attack",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "foley",
+        "h2"
+      ],
+      "duration_sec": 0.44,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/60/60030_71257-hq.mp3"
+    },
+    {
+      "id": "fs-683096",
+      "title": "Woosh",
+      "category": "whoosh",
+      "tags": [
+        "whoosh",
+        "嗖",
+        "Airy",
+        "Blowing",
+        "Bluster",
+        "Fast",
+        "Flurry",
+        "Flying",
+        "Gust",
+        "Jet"
+      ],
+      "duration_sec": 1.72,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/683/683096_6253486-hq.mp3"
+    },
+    {
+      "id": "fs-186374",
+      "title": "Bonfire Being Lit",
+      "category": "whoosh",
+      "tags": [
+        "whoosh",
+        "嗖",
+        "ambience",
+        "bonfire",
+        "country",
+        "crackle",
+        "crickets",
+        "field-recording",
+        "fire",
+        "flame"
+      ],
+      "duration_sec": 7.52,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/186/186374_2421128-hq.mp3"
+    },
+    {
+      "id": "fs-59992",
+      "title": "Swosh Sword Swing",
+      "category": "whoosh",
+      "tags": [
+        "swoosh",
+        "挥动",
+        "air",
+        "attack",
+        "axe",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "h2"
+      ],
+      "duration_sec": 0.42,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/59/59992_71257-hq.mp3"
+    },
+    {
+      "id": "fs-60007",
+      "title": "Swipe Whoosh",
+      "category": "whoosh",
+      "tags": [
+        "swoosh",
+        "挥动",
+        "air",
+        "attack",
+        "bamboo",
+        "cut",
+        "domain",
+        "flup",
+        "h2",
+        "luft"
+      ],
+      "duration_sec": 0.45,
+      "license": "CC0",
+      "note": "Freesound CC0 · whoosh",
+      "remote_url": "https://cdn.freesound.org/previews/60/60007_71257-hq.mp3"
+    },
+    {
+      "id": "fs-320181",
+      "title": "hint",
+      "category": "ui",
+      "tags": [
+        "click",
+        "点击",
+        "OK",
+        "alert",
+        "beep",
+        "blip",
+        "button",
+        "computer",
+        "confirmation"
+      ],
+      "duration_sec": 0.27,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/320/320181_274531-hq.mp3"
+    },
+    {
+      "id": "fs-220191",
+      "title": "Space Swoosh - brighter",
+      "category": "ui",
+      "tags": [
+        "click",
+        "点击",
+        "bleep",
+        "blip",
+        "button",
+        "event",
+        "fi",
+        "flourish",
+        "game"
+      ],
+      "duration_sec": 1.01,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/220/220191_4100837-hq.mp3"
+    },
+    {
+      "id": "fs-215415",
+      "title": "Ping!",
+      "category": "ui",
+      "tags": [
+        "click",
+        "点击",
+        "GUI",
+        "LMMS",
+        "UI",
+        "application",
+        "beep",
+        "bleep",
+        "blip",
+        "bootup"
+      ],
+      "duration_sec": 6.04,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/215/215415_1038806-hq.mp3"
+    },
+    {
+      "id": "fs-447910",
+      "title": "Plop!",
+      "category": "ui",
+      "tags": [
+        "click",
+        "点击",
+        "balloon",
+        "beer",
+        "bob",
+        "bop",
+        "bottle",
+        "bubble",
+        "burst",
+        "cartoon"
+      ],
+      "duration_sec": 0.24,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/447/447910_9159316-hq.mp3"
+    },
+    {
+      "id": "fs-220184",
+      "title": "Win Spacey",
+      "category": "ui",
+      "tags": [
+        "click",
+        "点击",
+        "bleep",
+        "blip",
+        "button",
+        "event",
+        "fi",
+        "flourish",
+        "game"
+      ],
+      "duration_sec": 0.99,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/220/220184_4100837-hq.mp3"
+    },
+    {
+      "id": "fs-493163",
+      "title": "Buzzer sounds (Wrong answer / Error)",
+      "category": "ui",
+      "tags": [
+        "click",
+        "点击",
+        "8bit",
+        "beep",
+        "buzz",
+        "buzzer",
+        "computer",
+        "denied",
+        "error",
+        "fail"
+      ],
+      "duration_sec": 2.77,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/493/493163_9159316-hq.mp3"
+    },
+    {
+      "id": "fs-411462",
+      "title": "Bubble Pop",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "气泡",
+        "air",
+        "bubble",
+        "burst",
+        "pressure"
+      ],
+      "duration_sec": 0.62,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/411/411462_6090639-hq.mp3"
+    },
+    {
+      "id": "fs-268579",
+      "title": "Tap_Water",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "气泡",
+        "bathroom",
+        "bubbles",
+        "close",
+        "drain",
+        "flowing",
+        "hands",
+        "metal",
+        "metallic"
+      ],
+      "duration_sec": 15.38,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/268/268579_5086704-hq.mp3"
+    },
+    {
+      "id": "fs-364718",
+      "title": "finger-snap-stereo-01",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "气泡",
+        "bone",
+        "brittle",
+        "click",
+        "crack",
+        "crunch",
+        "finger",
+        "fingers",
+        "fingersnap"
+      ],
+      "duration_sec": 1.38,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/364/364718_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-235427",
+      "title": "Semi-Auto Rifle Simulation",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "气泡",
+        "12-guage",
+        "Battle",
+        "Echoe",
+        "Gun-shot",
+        "Gunshot",
+        "M60",
+        "Realistic",
+        "Shots"
+      ],
+      "duration_sec": 14.22,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/235/235427_2425857-hq.mp3"
+    },
+    {
+      "id": "fs-248254",
+      "title": "Pecked eyeball",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "气泡",
+        "Into-the-Woods",
+        "eye",
+        "pecked",
+        "snap"
+      ],
+      "duration_sec": 1.17,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/248/248254_3874107-hq.mp3"
+    },
+    {
+      "id": "fs-364719",
+      "title": "finger-snap-mono-03",
+      "category": "ui",
+      "tags": [
+        "pop",
+        "气泡",
+        "bone",
+        "brittle",
+        "click",
+        "crack",
+        "crunch",
+        "finger",
+        "fingers",
+        "fingersnap"
+      ],
+      "duration_sec": 2.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/364/364719_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-149966",
+      "title": "Muffled Distant Explosion",
+      "category": "ui",
+      "tags": [
+        "notification",
+        "提示",
+        "bang",
+        "battle",
+        "blast",
+        "blow-up",
+        "bomb",
+        "boom",
+        "demolition",
+        "destroy"
+      ],
+      "duration_sec": 5.14,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/149/149966_2514850-hq.mp3"
+    },
+    {
+      "id": "fs-349503",
+      "title": "Triangle_Open_02",
+      "category": "ui",
+      "tags": [
+        "notification",
+        "提示",
+        "Idiophone",
+        "Triangle",
+        "acoustic",
+        "bell",
+        "clang",
+        "cue",
+        "ding",
+        "hit"
+      ],
+      "duration_sec": 4.03,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/349/349503_5450487-hq.mp3"
+    },
+    {
+      "id": "fs-169085",
+      "title": "Disco Clap",
+      "category": "ui",
+      "tags": [
+        "notification",
+        "提示",
+        "clap",
+        "clapping",
+        "disco",
+        "hands",
+        "layered",
+        "multiple",
+        "stereo"
+      ],
+      "duration_sec": 0.43,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/169/169085_2514850-hq.mp3"
+    },
+    {
+      "id": "fs-349504",
+      "title": "Triangle_Open_04",
+      "category": "ui",
+      "tags": [
+        "notification",
+        "提示",
+        "Idiophone",
+        "Triangle",
+        "acoustic",
+        "app",
+        "clang",
+        "cue",
+        "ding",
+        "hit"
+      ],
+      "duration_sec": 6.54,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/349/349504_5450487-hq.mp3"
+    },
+    {
+      "id": "fs-349501",
+      "title": "Triangle_Open_01",
+      "category": "ui",
+      "tags": [
+        "notification",
+        "提示",
+        "Idiophone",
+        "Triangle",
+        "acoustic",
+        "clang",
+        "cue",
+        "ding",
+        "hit",
+        "idea"
+      ],
+      "duration_sec": 6.92,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/349/349501_5450487-hq.mp3"
+    },
+    {
+      "id": "fs-349502",
+      "title": "Triangle_Open_03",
+      "category": "ui",
+      "tags": [
+        "notification",
+        "提示",
+        "Idiophone",
+        "Triangle",
+        "acoustic",
+        "clang",
+        "cue",
+        "ding",
+        "hit",
+        "idea"
+      ],
+      "duration_sec": 5.21,
+      "license": "CC0",
+      "note": "Freesound CC0 · ui",
+      "remote_url": "https://cdn.freesound.org/previews/349/349502_5450487-hq.mp3"
+    },
+    {
+      "id": "fs-366111",
+      "title": "Indoor Footsteps",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "脚步",
+        "Footsteps",
+        "Indoor",
+        "feet",
+        "floor",
+        "foot",
+        "footstep",
+        "ground"
+      ],
+      "duration_sec": 3.82,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/366/366111_6366356-hq.mp3"
+    },
+    {
+      "id": "fs-19292",
+      "title": "footstep on wood foley",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "脚步",
+        "foley",
+        "footstep",
+        "heels",
+        "walking",
+        "wood"
+      ],
+      "duration_sec": 17.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/19/19292_84709-hq.mp3"
+    },
+    {
+      "id": "fs-198962",
+      "title": "footsteps on wood",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "脚步",
+        "foot",
+        "wood"
+      ],
+      "duration_sec": 17.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/198/198962_3138963-hq.mp3"
+    },
+    {
+      "id": "fs-51163",
+      "title": "Running Up The Stairs",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "脚步",
+        "cracking",
+        "feet",
+        "foot",
+        "old",
+        "run",
+        "running",
+        "running-up"
+      ],
+      "duration_sec": 2.73,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/51/51163_179538-hq.mp3"
+    },
+    {
+      "id": "fs-240732",
+      "title": "marching-concrete-loop",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "脚步",
+        "army",
+        "boot",
+        "concrete",
+        "foley",
+        "march",
+        "marching",
+        "soldier"
+      ],
+      "duration_sec": 8.77,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/240/240732_470543-hq.mp3"
+    },
+    {
+      "id": "fs-267933",
+      "title": "steps in high heels",
+      "category": "foley",
+      "tags": [
+        "footsteps",
+        "脚步",
+        "caminar",
+        "heels",
+        "high",
+        "hills",
+        "mujer",
+        "step",
+        "steps"
+      ],
+      "duration_sec": 11.23,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/267/267933_2198771-hq.mp3"
+    },
+    {
+      "id": "fs-344360",
+      "title": "Door Open Close",
+      "category": "foley",
+      "tags": [
+        "door",
+        "门",
+        "Door",
+        "close",
+        "closing",
+        "open",
+        "opening",
+        "shut",
+        "slam"
+      ],
+      "duration_sec": 7.02,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/344/344360_6128004-hq.mp3"
+    },
+    {
+      "id": "fs-15419",
+      "title": "dorm door opening",
+      "category": "foley",
+      "tags": [
+        "door",
+        "门",
+        "dorm",
+        "interior",
+        "open",
+        "opening"
+      ],
+      "duration_sec": 1.79,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/15/15419_45698-hq.mp3"
+    },
+    {
+      "id": "fs-50697",
+      "title": "Car Door Handle",
+      "category": "foley",
+      "tags": [
+        "door",
+        "门",
+        "bassy",
+        "car",
+        "cardoor",
+        "close",
+        "firm",
+        "grip",
+        "hand"
+      ],
+      "duration_sec": 0.72,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/50/50697_179538-hq.mp3"
+    },
+    {
+      "id": "fs-395653",
+      "title": "Slam door",
+      "category": "foley",
+      "tags": [
+        "door",
+        "门",
+        "close",
+        "closing",
+        "closing-door",
+        "doors",
+        "open",
+        "opening",
+        "opening-door"
+      ],
+      "duration_sec": 4.87,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/395/395653_7386498-hq.mp3"
+    },
+    {
+      "id": "fs-440645",
+      "title": "Opening Door 1",
+      "category": "foley",
+      "tags": [
+        "door",
+        "门",
+        "Door",
+        "close",
+        "closing",
+        "foley",
+        "fx",
+        "grab",
+        "help"
+      ],
+      "duration_sec": 1.08,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/440/440645_2742396-hq.mp3"
+    },
+    {
+      "id": "fs-15315",
+      "title": "Metal_push door open",
+      "category": "foley",
+      "tags": [
+        "door",
+        "门",
+        "metal",
+        "opening"
+      ],
+      "duration_sec": 7.66,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/15/15315_45698-hq.mp3"
+    },
+    {
+      "id": "fs-136778",
+      "title": "Page Turn",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "翻页",
+        "flip",
+        "page",
+        "turn"
+      ],
+      "duration_sec": 1.98,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/136/136778_2207512-hq.mp3"
+    },
+    {
+      "id": "fs-320148",
+      "title": "Paper Sketchbook Page Flips 1",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "翻页",
+        "book",
+        "cartridge-paper",
+        "flap",
+        "flick",
+        "flip",
+        "page",
+        "pages"
+      ],
+      "duration_sec": 9.02,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/320/320148_140737-hq.mp3"
+    },
+    {
+      "id": "fs-397548",
+      "title": "Page Turn 01",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "翻页",
+        "Anime",
+        "Book",
+        "Flip",
+        "Folder",
+        "Game",
+        "Journal",
+        "Magazine",
+        "Newspaper"
+      ],
+      "duration_sec": 0.5,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/397/397548_6142149-hq.mp3"
+    },
+    {
+      "id": "fs-320149",
+      "title": "Paper Sketchbook Page Flips 2",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "翻页",
+        "book",
+        "books",
+        "cartridge-paper",
+        "flap",
+        "flick",
+        "flip",
+        "leaf",
+        "page"
+      ],
+      "duration_sec": 8.11,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/320/320149_140737-hq.mp3"
+    },
+    {
+      "id": "fs-59879",
+      "title": "turn_paper_sheet",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "翻页",
+        "page",
+        "rustle",
+        "sheet",
+        "turn-over"
+      ],
+      "duration_sec": 2.12,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/59/59879_333536-hq.mp3"
+    },
+    {
+      "id": "fs-346835",
+      "title": "PageTurn",
+      "category": "foley",
+      "tags": [
+        "paper",
+        "翻页",
+        "book",
+        "flip",
+        "flipping",
+        "page",
+        "pages",
+        "turn"
+      ],
+      "duration_sec": 0.52,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/346/346835_2816123-hq.mp3"
+    },
+    {
+      "id": "fs-331656",
+      "title": "Keyboard Typing",
+      "category": "foley",
+      "tags": [
+        "keyboard",
+        "键盘",
+        "Keyboard",
+        "Mechanical",
+        "clicking",
+        "typing"
+      ],
+      "duration_sec": 15.53,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/331/331656_5825863-hq.mp3"
+    },
+    {
+      "id": "fs-347544",
+      "title": "Mouse click sounds",
+      "category": "foley",
+      "tags": [
+        "keyboard",
+        "键盘",
+        "Click",
+        "Mouse",
+        "Office",
+        "click",
+        "clicking",
+        "computer",
+        "game",
+        "interface"
+      ],
+      "duration_sec": 2.31,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/347/347544_5662401-hq.mp3"
+    },
+    {
+      "id": "fs-323432",
+      "title": "typing",
+      "category": "foley",
+      "tags": [
+        "keyboard",
+        "键盘",
+        "computer",
+        "keys",
+        "smashing",
+        "typing"
+      ],
+      "duration_sec": 8.68,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/323/323432_4347097-hq.mp3"
+    },
+    {
+      "id": "fs-79388",
+      "title": "keyboard_typing",
+      "category": "foley",
+      "tags": [
+        "keyboard",
+        "键盘",
+        "stereo",
+        "typing"
+      ],
+      "duration_sec": 9.6,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/79/79388_367313-hq.mp3"
+    },
+    {
+      "id": "fs-244266",
+      "title": "unfa's Menu Sounds",
+      "category": "foley",
+      "tags": [
+        "keyboard",
+        "键盘",
+        "GUI",
+        "backspace",
+        "bright",
+        "button",
+        "cinematic",
+        "click",
+        "computer",
+        "electronic"
+      ],
+      "duration_sec": 15.27,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/244/244266_1038806-hq.mp3"
+    },
+    {
+      "id": "fs-580786",
+      "title": "Single clicks Keyboard Sound",
+      "category": "foley",
+      "tags": [
+        "keyboard",
+        "键盘",
+        "Keyboard",
+        "click",
+        "clicking",
+        "clicks",
+        "type",
+        "typing"
+      ],
+      "duration_sec": 14.12,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/580/580786_8883972-hq.mp3"
+    },
+    {
+      "id": "fs-442773",
+      "title": "Big Water Splash",
+      "category": "foley",
+      "tags": [
+        "water",
+        "水滴",
+        "big",
+        "drop",
+        "large",
+        "sea",
+        "splash",
+        "splashing"
+      ],
+      "duration_sec": 2.17,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/442/442773_71257-hq.mp3"
+    },
+    {
+      "id": "fs-396484",
+      "title": "Big rain drops (1)",
+      "category": "foley",
+      "tags": [
+        "water",
+        "水滴",
+        "Rain",
+        "drip",
+        "dripping",
+        "drops",
+        "rain",
+        "raindrops",
+        "raining"
+      ],
+      "duration_sec": 10.15,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/396/396484_313780-hq.mp3"
+    },
+    {
+      "id": "fs-351623",
+      "title": "Water Drops",
+      "category": "foley",
+      "tags": [
+        "water",
+        "水滴",
+        "drop",
+        "drops"
+      ],
+      "duration_sec": 6.36,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/351/351623_6473351-hq.mp3"
+    },
+    {
+      "id": "fs-174718",
+      "title": "Single Water Drop",
+      "category": "foley",
+      "tags": [
+        "water",
+        "水滴",
+        "drop",
+        "water-drop"
+      ],
+      "duration_sec": 0.47,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/174/174718_1850811-hq.mp3"
+    },
+    {
+      "id": "fs-50623",
+      "title": "water_splash_10shots",
+      "category": "foley",
+      "tags": [
+        "water",
+        "水滴",
+        "drop",
+        "splash"
+      ],
+      "duration_sec": 15.71,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/50/50623_333536-hq.mp3"
+    },
+    {
+      "id": "fs-543649",
+      "title": "Water Droplets",
+      "category": "foley",
+      "tags": [
+        "water",
+        "水滴",
+        "Water-droplets",
+        "drip",
+        "dripping",
+        "dripping-water",
+        "drips",
+        "drop",
+        "droplet",
+        "droplets"
+      ],
+      "duration_sec": 11.89,
+      "license": "CC0",
+      "note": "Freesound CC0 · foley",
+      "remote_url": "https://cdn.freesound.org/previews/543/543649_10485775-hq.mp3"
+    },
+    {
+      "id": "fs-244053",
+      "title": "Thunder",
+      "category": "ambient_short",
+      "tags": [
+        "rain",
+        "雨",
+        "AMB",
+        "Ambience",
+        "Lightning",
+        "Rain",
+        "Storm",
+        "Thunder",
+        "Weather",
+        "ambience"
+      ],
+      "duration_sec": 15.85,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/244/244053_2971247-hq.mp3"
+    },
+    {
+      "id": "fs-21189",
+      "title": "Louisiana Rain 1",
+      "category": "ambient_short",
+      "tags": [
+        "rain",
+        "雨",
+        "ambience",
+        "loop",
+        "water",
+        "white-noise"
+      ],
+      "duration_sec": 9.96,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/21/21189_108939-hq.mp3"
+    },
+    {
+      "id": "fs-455929",
+      "title": "Fresh and light snowfall",
+      "category": "ambient_short",
+      "tags": [
+        "rain",
+        "雨",
+        "ambience",
+        "ambient",
+        "babbling",
+        "fall",
+        "field-recording",
+        "fresh",
+        "light",
+        "nature"
+      ],
+      "duration_sec": 15.08,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/455/455929_6253486-hq.mp3"
+    },
+    {
+      "id": "fs-238012",
+      "title": "Rain with drip sound",
+      "category": "ambient_short",
+      "tags": [
+        "rain",
+        "雨",
+        "ambience",
+        "bucket",
+        "dr-40",
+        "drip",
+        "dripping",
+        "drop",
+        "drops",
+        "elements"
+      ],
+      "duration_sec": 14.56,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/238/238012_3948615-hq.mp3"
+    },
+    {
+      "id": "fs-98489",
+      "title": "walking in the rain",
+      "category": "ambient_short",
+      "tags": [
+        "rain",
+        "雨",
+        "ambiance",
+        "ambience",
+        "ambient",
+        "composite-sound",
+        "elements",
+        "nature",
+        "sound-effects"
+      ],
+      "duration_sec": 12.56,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/98/98489_1431924-hq.mp3"
+    },
+    {
+      "id": "fs-712017",
+      "title": "Thunder",
+      "category": "ambient_short",
+      "tags": [
+        "rain",
+        "雨",
+        "ambience",
+        "boom",
+        "deep",
+        "effect",
+        "explosion",
+        "game",
+        "hard",
+        "lightning"
+      ],
+      "duration_sec": 7.69,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/712/712017_8698658-hq.mp3"
+    },
+    {
+      "id": "fs-400992",
+      "title": "Winter Winds",
+      "category": "ambient_short",
+      "tags": [
+        "wind",
+        "风",
+        "ambience",
+        "breeze",
+        "gust",
+        "whistle",
+        "winter"
+      ],
+      "duration_sec": 10.72,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/400/400992_7393256-hq.mp3"
+    },
+    {
+      "id": "fs-269591",
+      "title": "Muffled Eerie Wind",
+      "category": "ambient_short",
+      "tags": [
+        "wind",
+        "风",
+        "Amb",
+        "Ambiance",
+        "Ambience",
+        "Ambient",
+        "Atmosphere",
+        "Creepy",
+        "Drone",
+        "Eerie"
+      ],
+      "duration_sec": 13.79,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/269/269591_4965320-hq.mp3"
+    },
+    {
+      "id": "fs-244592",
+      "title": "Concrete Walking",
+      "category": "ambient_short",
+      "tags": [
+        "wind",
+        "风",
+        "ambiance",
+        "ambience",
+        "ambient",
+        "atmosphere",
+        "cement",
+        "concrete",
+        "crickets",
+        "feet"
+      ],
+      "duration_sec": 15.82,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/244/244592_1740002-hq.mp3"
+    },
+    {
+      "id": "fs-255232",
+      "title": "Soft Ambience",
+      "category": "ambient_short",
+      "tags": [
+        "wind",
+        "风",
+        "Ambience",
+        "Ambient",
+        "Atmosphere",
+        "Birds",
+        "Bruere-Allichamps",
+        "Buzzing",
+        "Cicada",
+        "Countryside"
+      ],
+      "duration_sec": 16.67,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/255/255232_4508519-hq.mp3"
+    },
+    {
+      "id": "fs-405135",
+      "title": "Autumn forest - leaves falling close to pond III (loopable)",
+      "category": "ambient_short",
+      "tags": [
+        "wind",
+        "风",
+        "ambiance",
+        "ambience",
+        "ambient",
+        "atmo",
+        "autumn",
+        "fall",
+        "field-recording",
+        "forest"
+      ],
+      "duration_sec": 14.87,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/405/405135_3958938-hq.mp3"
+    },
+    {
+      "id": "fs-528944",
+      "title": "Gentle wind",
+      "category": "ambient_short",
+      "tags": [
+        "wind",
+        "风",
+        "breeze",
+        "gentle"
+      ],
+      "duration_sec": 9.53,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/528/528944_3302313-hq.mp3"
+    },
+    {
+      "id": "fs-395562",
+      "title": "Jogging in a forest",
+      "category": "ambient_short",
+      "tags": [
+        "forest",
+        "森林",
+        "dead-grass",
+        "feet",
+        "foot",
+        "footstep",
+        "footsteps",
+        "grass",
+        "jogging"
+      ],
+      "duration_sec": 14.96,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/395/395562_7386498-hq.mp3"
+    },
+    {
+      "id": "fs-241032",
+      "title": "Bird flying away",
+      "category": "ambient_short",
+      "tags": [
+        "forest",
+        "森林",
+        "bird",
+        "birds",
+        "flap",
+        "horror",
+        "nature",
+        "wings",
+        "woods"
+      ],
+      "duration_sec": 2.97,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/241/241032_3900275-hq.mp3"
+    },
+    {
+      "id": "fs-149418",
+      "title": "ApplesDroppingThudinaForest",
+      "category": "ambient_short",
+      "tags": [
+        "forest",
+        "森林",
+        "Apple",
+        "drop",
+        "fall",
+        "field-recording",
+        "fruit",
+        "natural",
+        "nature",
+        "produce"
+      ],
+      "duration_sec": 3.54,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/149/149418_1050391-hq.mp3"
+    },
+    {
+      "id": "fs-418181",
+      "title": "crow call Field recording with zoom h2n",
+      "category": "ambient_short",
+      "tags": [
+        "forest",
+        "森林",
+        "ambiance",
+        "ambience",
+        "ambient",
+        "atmosphere",
+        "bird",
+        "birds",
+        "birdsong",
+        "call"
+      ],
+      "duration_sec": 12.24,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/418/418181_2061858-hq.mp3"
+    },
+    {
+      "id": "fs-520774",
+      "title": "Birds Tree Forest Mastered Natural",
+      "category": "ambient_short",
+      "tags": [
+        "forest",
+        "森林",
+        "Bird",
+        "Birds",
+        "Day",
+        "Forest",
+        "Mastered",
+        "Natural",
+        "Nature",
+        "Singing"
+      ],
+      "duration_sec": 13.03,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/520/520774_2282212-hq.mp3"
+    },
+    {
+      "id": "fs-342129",
+      "title": "Crows In Tree",
+      "category": "ambient_short",
+      "tags": [
+        "forest",
+        "森林",
+        "bird",
+        "bird-song",
+        "birds",
+        "birdsong",
+        "crow",
+        "crows",
+        "field-recording"
+      ],
+      "duration_sec": 10.26,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/342/342129_4804147-hq.mp3"
+    },
+    {
+      "id": "fs-319360",
+      "title": "1.MUMBAI TRAFFIC",
+      "category": "ambient_short",
+      "tags": [
+        "city",
+        "街道",
+        "Traffic",
+        "ambience",
+        "cars",
+        "field-recording",
+        "india",
+        "mumbai",
+        "noise"
+      ],
+      "duration_sec": 15.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/319/319360_2905895-hq.mp3"
+    },
+    {
+      "id": "fs-388276",
+      "title": "La cucaracha car Horn",
+      "category": "ambient_short",
+      "tags": [
+        "city",
+        "街道",
+        "ambience",
+        "car",
+        "cars",
+        "cucaracha",
+        "field-recording",
+        "horn",
+        "la"
+      ],
+      "duration_sec": 2.96,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/388/388276_926978-hq.mp3"
+    },
+    {
+      "id": "fs-274349",
+      "title": "Crowd Noise 1",
+      "category": "ambient_short",
+      "tags": [
+        "city",
+        "街道",
+        "Ambience",
+        "City",
+        "Glasgow",
+        "H6n",
+        "Zoom",
+        "crowd",
+        "field-recording"
+      ],
+      "duration_sec": 14.75,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/274/274349_3863663-hq.mp3"
+    },
+    {
+      "id": "fs-473693",
+      "title": "City Ambience At Night 1",
+      "category": "ambient_short",
+      "tags": [
+        "city",
+        "街道",
+        "ambiance",
+        "ambience",
+        "ambient",
+        "atmosphere",
+        "cars",
+        "field-recording",
+        "night"
+      ],
+      "duration_sec": 8.17,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/473/473693_9961300-hq.mp3"
+    },
+    {
+      "id": "fs-232686",
+      "title": "Street_traffic",
+      "category": "ambient_short",
+      "tags": [
+        "city",
+        "街道",
+        "UPF-CS14",
+        "ambience",
+        "ambient",
+        "barcelona",
+        "calm",
+        "campus-upf",
+        "car",
+        "cars"
+      ],
+      "duration_sec": 10.34,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/232/232686_3916867-hq.mp3"
+    },
+    {
+      "id": "fs-263570",
+      "title": "London Street",
+      "category": "ambient_short",
+      "tags": [
+        "city",
+        "街道",
+        "London",
+        "ambience",
+        "buses",
+        "field-recording",
+        "noise",
+        "people",
+        "street"
+      ],
+      "duration_sec": 17.44,
+      "license": "CC0",
+      "note": "Freesound CC0 · ambient_short",
+      "remote_url": "https://cdn.freesound.org/previews/263/263570_4536481-hq.mp3"
+    },
+    {
+      "id": "fs-333404",
+      "title": "Cheer 2",
+      "category": "vocal",
+      "tags": [
+        "applause",
+        "掌声",
+        "applaud",
+        "applauding",
+        "audience",
+        "cheer",
+        "cheering",
+        "clap",
+        "clapping"
+      ],
+      "duration_sec": 4.13,
+      "license": "CC0",
+      "note": "Freesound CC0 · vocal",
+      "remote_url": "https://cdn.freesound.org/previews/333/333404_5884138-hq.mp3"
+    },
+    {
+      "id": "fs-277021",
+      "title": "Applause 2",
+      "category": "vocal",
+      "tags": [
+        "applause",
+        "掌声",
+        "Applause",
+        "applaud",
+        "applauding",
+        "audience",
+        "cheer",
+        "clap",
+        "clapping"
+      ],
+      "duration_sec": 6.32,
+      "license": "CC0",
+      "note": "Freesound CC0 · vocal",
+      "remote_url": "https://cdn.freesound.org/previews/277/277021_1402315-hq.mp3"
+    },
+    {
+      "id": "fs-277020",
+      "title": "Applause 3",
+      "category": "vocal",
+      "tags": [
+        "applause",
+        "掌声",
+        "Applause",
+        "applaud",
+        "applauding",
+        "audience",
+        "cheer",
+        "clap",
+        "clapping"
+      ],
+      "duration_sec": 6.6,
+      "license": "CC0",
+      "note": "Freesound CC0 · vocal",
+      "remote_url": "https://cdn.freesound.org/previews/277/277020_1402315-hq.mp3"
+    },
+    {
+      "id": "fs-277022",
+      "title": "Applause 1",
+      "category": "vocal",
+      "tags": [
+        "applause",
+        "掌声",
+        "Applause",
+        "applaud",
+        "applauding",
+        "audience",
+        "cheer",
+        "clap",
+        "clapping"
+      ],
+      "duration_sec": 6.56,
+      "license": "CC0",
+      "note": "Freesound CC0 · vocal",
+      "remote_url": "https://cdn.freesound.org/previews/277/277022_1402315-hq.mp3"
+    },
+    {
+      "id": "fs-277019",
+      "title": "Applause 4",
+      "category": "vocal",
+      "tags": [
+        "applause",
+        "掌声",
+        "Applause",
+        "applaud",
+        "applauding",
+        "audience",
+        "cheer",
+        "clap",
+        "clapping"
+      ],
+      "duration_sec": 6.84,
+      "license": "CC0",
+      "note": "Freesound CC0 · vocal",
+      "remote_url": "https://cdn.freesound.org/previews/277/277019_1402315-hq.mp3"
+    },
+    {
+      "id": "fs-32260",
+      "title": "smallcrowd",
+      "category": "vocal",
+      "tags": [
+        "applause",
+        "掌声",
+        "cheering",
+        "clap",
+        "clapping",
+        "crowd",
+        "field-recording",
+        "small",
+        "whoo"
+      ],
+      "duration_sec": 6.67,
+      "license": "CC0",
+      "note": "Freesound CC0 · vocal",
+      "remote_url": "https://cdn.freesound.org/previews/32/32260_43834-hq.mp3"
+    },
+    {
+      "id": "fs-349315",
+      "title": "WHITE_NOISE-10s",
+      "category": "tech",
+      "tags": [
+        "glitch",
+        "故障",
+        "ab",
+        "digital",
+        "electronic",
+        "fx",
+        "generated",
+        "harsh",
+        "hi-fi"
+      ],
+      "duration_sec": 10.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/349/349315_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-534695",
+      "title": "TV glitch",
+      "category": "tech",
+      "tags": [
+        "glitch",
+        "故障",
+        "Tv",
+        "camera",
+        "digital",
+        "electric",
+        "error",
+        "fnaf",
+        "metal"
+      ],
+      "duration_sec": 7.37,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/534/534695_10716653-hq.mp3"
+    },
+    {
+      "id": "fs-647530",
+      "title": "Riser_mid_02",
+      "category": "tech",
+      "tags": [
+        "glitch",
+        "故障",
+        "abstract",
+        "digital",
+        "effect",
+        "electric",
+        "electronic",
+        "freaky",
+        "future",
+        "fx"
+      ],
+      "duration_sec": 10.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/647/647530_1422197-hq.mp3"
+    },
+    {
+      "id": "fs-237607",
+      "title": "Glitch 01",
+      "category": "tech",
+      "tags": [
+        "glitch",
+        "故障",
+        "Massive",
+        "glitched",
+        "glitchy",
+        "harsh",
+        "sample",
+        "technologic-noise"
+      ],
+      "duration_sec": 0.4,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/237/237607_3717478-hq.mp3"
+    },
+    {
+      "id": "fs-347698",
+      "title": "Electric static interference sound",
+      "category": "tech",
+      "tags": [
+        "glitch",
+        "故障",
+        "blip",
+        "digital",
+        "electric",
+        "electronic",
+        "error",
+        "freaky",
+        "frequency"
+      ],
+      "duration_sec": 2.72,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/347/347698_5048136-hq.mp3"
+    },
+    {
+      "id": "fs-395804",
+      "title": "hard static loop",
+      "category": "tech",
+      "tags": [
+        "glitch",
+        "故障",
+        "ambient",
+        "digital",
+        "effect",
+        "electric",
+        "electronic",
+        "lo-fi",
+        "loop"
+      ],
+      "duration_sec": 5.47,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/395/395804_5048136-hq.mp3"
+    },
+    {
+      "id": "fs-237422",
+      "title": "Hover 1",
+      "category": "tech",
+      "tags": [
+        "beep",
+        "蜂鸣",
+        "futuristic",
+        "game",
+        "gui",
+        "hover",
+        "interface",
+        "menu",
+        "select"
+      ],
+      "duration_sec": 0.23,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/237/237422_4284968-hq.mp3"
+    },
+    {
+      "id": "fs-511418",
+      "title": "Data Reveal Sound",
+      "category": "tech",
+      "tags": [
+        "beep",
+        "蜂鸣",
+        "HUD",
+        "army",
+        "beeps",
+        "bleep",
+        "clicks",
+        "computer",
+        "connection"
+      ],
+      "duration_sec": 2.31,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/511/511418_7935195-hq.mp3"
+    },
+    {
+      "id": "fs-683099",
+      "title": "computer mouse click",
+      "category": "tech",
+      "tags": [
+        "beep",
+        "蜂鸣",
+        "Button",
+        "Click",
+        "Clicking",
+        "Clicks",
+        "Computer",
+        "Digital",
+        "Electronic",
+        "GUI"
+      ],
+      "duration_sec": 1.76,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/683/683099_6253486-hq.mp3"
+    },
+    {
+      "id": "fs-531510",
+      "title": "Correct Blips",
+      "category": "tech",
+      "tags": [
+        "beep",
+        "蜂鸣",
+        "achievement",
+        "application",
+        "bleep",
+        "blip",
+        "bootup",
+        "click",
+        "clicks"
+      ],
+      "duration_sec": 4.18,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/531/531510_7614679-hq.mp3"
+    },
+    {
+      "id": "fs-207321",
+      "title": "Machine Shutdown",
+      "category": "tech",
+      "tags": [
+        "robot",
+        "科技",
+        "action",
+        "down",
+        "effect",
+        "electricity",
+        "end",
+        "field-recording",
+        "machine",
+        "mechanical"
+      ],
+      "duration_sec": 5.97,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/207/207321_2986310-hq.mp3"
+    },
+    {
+      "id": "fs-448375",
+      "title": "Robot moves his arm",
+      "category": "tech",
+      "tags": [
+        "robot",
+        "科技",
+        "articulation",
+        "artificial",
+        "computer",
+        "electromechanics",
+        "expression",
+        "fantasy",
+        "fx",
+        "machine"
+      ],
+      "duration_sec": 0.8,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/448/448375_8971859-hq.mp3"
+    },
+    {
+      "id": "fs-238367",
+      "title": "CP_Power_Down01",
+      "category": "tech",
+      "tags": [
+        "robot",
+        "科技",
+        "Down",
+        "Fall",
+        "MOTOR",
+        "Mechanical",
+        "Power",
+        "sci-fi"
+      ],
+      "duration_sec": 5.9,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/238/238367_2874391-hq.mp3"
+    },
+    {
+      "id": "fs-197490",
+      "title": "CD Player mechanics",
+      "category": "tech",
+      "tags": [
+        "robot",
+        "科技",
+        "automat",
+        "automatic",
+        "automatical",
+        "cdplayer",
+        "cyber",
+        "cyborg",
+        "machine",
+        "mechanic"
+      ],
+      "duration_sec": 9.18,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/197/197490_781219-hq.mp3"
+    },
+    {
+      "id": "fs-397254",
+      "title": "Loading",
+      "category": "tech",
+      "tags": [
+        "robot",
+        "科技",
+        "Robot",
+        "abstract",
+        "ac",
+        "computer",
+        "dc",
+        "digital",
+        "future",
+        "fx"
+      ],
+      "duration_sec": 12.86,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/397/397254_7383104-hq.mp3"
+    },
+    {
+      "id": "fs-194312",
+      "title": " Laser gun Cannon shot",
+      "category": "tech",
+      "tags": [
+        "robot",
+        "科技",
+        "Sci-fi",
+        "Shot",
+        "Sound",
+        "cannon",
+        "effect",
+        "films",
+        "free",
+        "gun"
+      ],
+      "duration_sec": 4.04,
+      "license": "CC0",
+      "note": "Freesound CC0 · tech",
+      "remote_url": "https://cdn.freesound.org/previews/194/194312_3402385-hq.mp3"
+    },
+    {
+      "id": "fs-511485",
+      "title": "cartoon_wink_magic_sparkle",
+      "category": "magic",
+      "tags": [
+        "magic",
+        "魔法",
+        "cartoon",
+        "game",
+        "sparkle",
+        "wink"
+      ],
+      "duration_sec": 1.27,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/511/511485_6890478-hq.mp3"
+    },
+    {
+      "id": "fs-351408",
+      "title": "GLEAM-GLOW-SFX-CHIME",
+      "category": "magic",
+      "tags": [
+        "magic",
+        "魔法",
+        "bells",
+        "chime",
+        "chimes",
+        "fairies",
+        "fairy",
+        "sparkle",
+        "spell"
+      ],
+      "duration_sec": 5.38,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/351/351408_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-360834",
+      "title": "Fantasy SFX 005",
+      "category": "magic",
+      "tags": [
+        "magic",
+        "魔法",
+        "airy",
+        "chimes",
+        "downwards",
+        "fairy",
+        "sparkle",
+        "spell"
+      ],
+      "duration_sec": 6.42,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/360/360834_1431924-hq.mp3"
+    },
+    {
+      "id": "fs-271355",
+      "title": "PB Bar Chimes (long)",
+      "category": "magic",
+      "tags": [
+        "magic",
+        "魔法",
+        "bell",
+        "bells",
+        "chime",
+        "chimes",
+        "downwards",
+        "fairy",
+        "jingle"
+      ],
+      "duration_sec": 15.74,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/271/271355_2367139-hq.mp3"
+    },
+    {
+      "id": "fs-562292",
+      "title": "Heal - Rpg",
+      "category": "magic",
+      "tags": [
+        "magic",
+        "魔法",
+        "cc0",
+        "chant",
+        "cure",
+        "effect",
+        "free",
+        "free-to-use",
+        "game",
+        "game-sfx"
+      ],
+      "duration_sec": 1.23,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/562/562292_11785387-hq.mp3"
+    },
+    {
+      "id": "fs-521873",
+      "title": "Glimmer",
+      "category": "magic",
+      "tags": [
+        "magic",
+        "魔法",
+        "airy",
+        "chimes",
+        "ethereal",
+        "fairy",
+        "glimmer",
+        "magical",
+        "sparkle"
+      ],
+      "duration_sec": 4.8,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/521/521873_7363906-hq.mp3"
+    },
+    {
+      "id": "fs-562196",
+      "title": "snd_fragment_retrieve",
+      "category": "magic",
+      "tags": [
+        "chime",
+        "叮咚",
+        "bell",
+        "crystal",
+        "ding",
+        "glass",
+        "ping",
+        "shimmer",
+        "shine"
+      ],
+      "duration_sec": 1.7,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/562/562196_12618935-hq.mp3"
+    },
+    {
+      "id": "fs-639429",
+      "title": "Crystal Twinkle",
+      "category": "magic",
+      "tags": [
+        "twinkle",
+        "闪烁",
+        "bell",
+        "bells",
+        "chime",
+        "chimes",
+        "fairy",
+        "glisten",
+        "glitter",
+        "sparkle"
+      ],
+      "duration_sec": 3.98,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/639/639429_5685306-hq.mp3"
+    },
+    {
+      "id": "fs-400809",
+      "title": "Stereo Harmony Bells",
+      "category": "magic",
+      "tags": [
+        "twinkle",
+        "闪烁",
+        "bell",
+        "bells",
+        "bowl",
+        "cinematic",
+        "design",
+        "edit",
+        "edited",
+        "glimmer"
+      ],
+      "duration_sec": 8.38,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/400/400809_4067257-hq.mp3"
+    },
+    {
+      "id": "fs-521776",
+      "title": "Teleport Error",
+      "category": "magic",
+      "tags": [
+        "twinkle",
+        "闪烁",
+        "1s",
+        "bell",
+        "cc0",
+        "crescendo",
+        "decrescendo",
+        "fail",
+        "falling",
+        "high-to-low"
+      ],
+      "duration_sec": 1.34,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/521/521776_3202600-hq.mp3"
+    },
+    {
+      "id": "fs-693764",
+      "title": "Glockenspiel Twinkle Little Star",
+      "category": "magic",
+      "tags": [
+        "twinkle",
+        "闪烁",
+        "bell",
+        "bells",
+        "chime",
+        "glockenspiel"
+      ],
+      "duration_sec": 11.11,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/693/693764_5557765-hq.mp3"
+    },
+    {
+      "id": "fs-770899",
+      "title": "Twinkling chime",
+      "category": "magic",
+      "tags": [
+        "twinkle",
+        "闪烁",
+        "Bell",
+        "Chime",
+        "Synthesized",
+        "Toy",
+        "Twinkling"
+      ],
+      "duration_sec": 4.1,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/770/770899_14346530-hq.mp3"
+    },
+    {
+      "id": "fs-468176",
+      "title": "24Campanita.wav",
+      "category": "magic",
+      "tags": [
+        "twinkle",
+        "闪烁",
+        "bell",
+        "littlebell"
+      ],
+      "duration_sec": 11.6,
+      "license": "CC0",
+      "note": "Freesound CC0 · magic",
+      "remote_url": "https://cdn.freesound.org/previews/468/468176_7721775-hq.mp3"
+    },
+    {
+      "id": "fs-261205",
+      "title": "Bass Drop Pitch Sweep FX",
+      "category": "transition",
+      "tags": [
+        "transition",
+        "转场",
+        "320",
+        "Bass",
+        "Bass-Drop",
+        "Computer",
+        "Dark",
+        "Deep",
+        "Drop",
+        "EDM"
+      ],
+      "duration_sec": 14.08,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/261/261205_2297168-hq.mp3"
+    },
+    {
+      "id": "fs-417560",
+      "title": "Soft Echo Sweep",
+      "category": "transition",
+      "tags": [
+        "transition",
+        "转场",
+        "FX",
+        "effect",
+        "fx",
+        "sound-effect"
+      ],
+      "duration_sec": 9.52,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/417/417560_6856600-hq.mp3"
+    },
+    {
+      "id": "fs-261415",
+      "title": "Percusive Noise Riser",
+      "category": "transition",
+      "tags": [
+        "transition",
+        "转场",
+        "Build",
+        "Delay",
+        "EDM",
+        "Effect",
+        "Electro",
+        "FSX",
+        "FX",
+        "Filter"
+      ],
+      "duration_sec": 5.8,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/261/261415_2297168-hq.mp3"
+    },
+    {
+      "id": "fs-535554",
+      "title": "IMPACT DOWNER",
+      "category": "transition",
+      "tags": [
+        "transition",
+        "转场",
+        "cinematic",
+        "climax",
+        "down",
+        "downer",
+        "epic",
+        "impact",
+        "sweep",
+        "trailer"
+      ],
+      "duration_sec": 7.45,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/535/535554_9015615-hq.mp3"
+    },
+    {
+      "id": "fs-715353",
+      "title": "Riser Hit sfx 062",
+      "category": "transition",
+      "tags": [
+        "transition",
+        "转场",
+        "bass",
+        "boom",
+        "cinematic",
+        "deep",
+        "effect",
+        "epic",
+        "explosion",
+        "game"
+      ],
+      "duration_sec": 10.92,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/715/715353_8698658-hq.mp3"
+    },
+    {
+      "id": "fs-334522",
+      "title": "rise-crash",
+      "category": "transition",
+      "tags": [
+        "riser",
+        "上升",
+        "appear",
+        "build",
+        "crescendo",
+        "cymbal",
+        "effect",
+        "fx",
+        "increase",
+        "noise"
+      ],
+      "duration_sec": 8.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/334/334522_2127539-hq.mp3"
+    },
+    {
+      "id": "fs-334525",
+      "title": "rise5",
+      "category": "transition",
+      "tags": [
+        "riser",
+        "上升",
+        "appear",
+        "build",
+        "crescendo",
+        "cymbal",
+        "effect",
+        "fx",
+        "increase",
+        "noise"
+      ],
+      "duration_sec": 8.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/334/334525_2127539-hq.mp3"
+    },
+    {
+      "id": "fs-334521",
+      "title": "rise4",
+      "category": "transition",
+      "tags": [
+        "riser",
+        "上升",
+        "appear",
+        "build",
+        "crescendo",
+        "cymbal",
+        "effect",
+        "fx",
+        "increase",
+        "noise"
+      ],
+      "duration_sec": 8.0,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/334/334521_2127539-hq.mp3"
+    },
+    {
+      "id": "fs-344886",
+      "title": "soneproject__rise-crashandreverse",
+      "category": "transition",
+      "tags": [
+        "riser",
+        "上升",
+        "334522",
+        "appear",
+        "build",
+        "crescendo",
+        "cymbal",
+        "effect",
+        "fx",
+        "increase"
+      ],
+      "duration_sec": 7.76,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/344/344886_2527354-hq.mp3"
+    },
+    {
+      "id": "fs-160900",
+      "title": "distant rise 3",
+      "category": "transition",
+      "tags": [
+        "riser",
+        "上升",
+        "ambient",
+        "dark",
+        "deep",
+        "distant",
+        "distorted",
+        "pad",
+        "rise",
+        "sample"
+      ],
+      "duration_sec": 9.6,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/160/160900_2862597-hq.mp3"
+    },
+    {
+      "id": "fs-609767",
+      "title": "Tension riser",
+      "category": "transition",
+      "tags": [
+        "riser",
+        "上升",
+        "fx",
+        "rise",
+        "soundeffect",
+        "synth",
+        "tension",
+        "texture"
+      ],
+      "duration_sec": 12.44,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/609/609767_13504080-hq.mp3"
+    },
+    {
+      "id": "fs-169867",
+      "title": "swoosh",
+      "category": "transition",
+      "tags": [
+        "swoosh",
+        "过场",
+        "cinematic",
+        "funky",
+        "morph",
+        "transition",
+        "whoosh",
+        "woosh"
+      ],
+      "duration_sec": 2.32,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/169/169867_2834921-hq.mp3"
+    },
+    {
+      "id": "fs-351256",
+      "title": "Deep Whoosh #1",
+      "category": "transition",
+      "tags": [
+        "swoosh",
+        "过场",
+        "air",
+        "sfx",
+        "sound-design",
+        "soundeffect",
+        "sweeping",
+        "swish",
+        "swosh"
+      ],
+      "duration_sec": 3.16,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3"
+    },
+    {
+      "id": "fs-683101",
+      "title": "quick woosh",
+      "category": "transition",
+      "tags": [
+        "swoosh",
+        "过场",
+        "Air",
+        "Blade",
+        "Dynamic",
+        "Fast",
+        "Fly",
+        "Flying",
+        "Jet",
+        "Motion"
+      ],
+      "duration_sec": 2.05,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/683/683101_6253486-hq.mp3"
+    },
+    {
+      "id": "fs-234555",
+      "title": "Swoosh Explosion",
+      "category": "transition",
+      "tags": [
+        "swoosh",
+        "过场",
+        "blast",
+        "explosion",
+        "fx",
+        "sfx",
+        "whoosh"
+      ],
+      "duration_sec": 4.61,
+      "license": "CC0",
+      "note": "Freesound CC0 · transition",
+      "remote_url": "https://cdn.freesound.org/previews/234/234555_4238641-hq.mp3"
+    }
+  ]
+}

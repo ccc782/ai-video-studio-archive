@@ -1,0 +1,11 @@
+{
+	"ae_tool" : "AmazingEditor",
+	"content" : {},
+	"filemap" : 
+	{
+		"prefab" : "prefabs/rectangleMaskProcess.prefab"
+	},
+	"needblend" : false,
+	"tag" : "AMG_1255724062397307773213471348359515187084",
+	"version" : "1.0"
+}

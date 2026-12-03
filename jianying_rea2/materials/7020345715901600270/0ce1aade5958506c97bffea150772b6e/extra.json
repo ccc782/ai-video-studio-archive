@@ -1,0 +1,22 @@
+{
+    "setting": {
+        "audio_effect_parameters_change": [
+            {
+                "parameterIndex": 0,
+                "portIndex":0,
+                "sliderName":"音调",
+                "minValue":0.0,
+                "defaultValue":0.834,
+                "maxValue":1.0
+            },
+            {
+                "parameterIndex": 1,
+                "portIndex":0,
+                "sliderName":"音色",
+                "minValue":0.0,
+                "defaultValue":0.334,
+                "maxValue":1.0
+            }
+        ]
+    }
+}

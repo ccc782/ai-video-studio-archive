@@ -1,0 +1,23 @@
+{
+	"ImageBusinessSlider" : 
+	{
+		"LV" : 
+		{
+			"blur" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 50.0
+			},
+			"horizontal_shift" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 50.0
+			},
+			"vertical_shift" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 50.0
+			}
+		}
+	}
+}

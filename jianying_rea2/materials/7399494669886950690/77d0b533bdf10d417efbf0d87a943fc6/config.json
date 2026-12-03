@@ -1,0 +1,14 @@
+{
+    "effect": {
+        "Link": [
+            {
+                "type": "AmazingFeature",
+                "zorder": 10000,
+                "path": "amazingfeature/",
+                "sub_type": "audio"
+            }
+        ]
+    },
+    "name": "GESticker_screen_shake_20191127_165253",
+    "version": "6.6.0"
+}

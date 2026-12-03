@@ -1,0 +1,41 @@
+﻿Inspect metadata for a known material resource ID.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h, --help                            Print this help message and exit
+      --resource-id TEXT REQUIRED       Material resource ID returned by `material search`, `material
+                                        topic`, or another trusted material result.
+      --type <music|sticker|effect|transition|text_template|audio|...> 
+                                        Optional material asset type key. Use `music` to force Music
+                                        query; other types enable Loki fallback with source=2 when Artist
+                                        query is empty.
+      --channel <online|test|local_test[@ppe-ppe_<env>]> 
+                                        Material request channel. Use `online`, `test`, or `local_test`;
+                                        append `@ppe-ppe_<env>` to route one request to PPE.
+  -v, --version                         Show version information and exit.
+      --jq TEXT                         Pretty-print JSON output; with an optional selector like
+                                        .result.items[0].id, output the selected JSON value instead of
+                                        the full schema envelope.
+
+WHEN TO USE
+  - You already have a resource_id and need title, cover, source, download URLs, or music metadata.
+  - You need to confirm a material before download or draft handoff.
+
+ROUTING
+  By default, query checks the visual/audio material library first, then music.
+  Use `--type <type>` to allow Loki fallback with the matching material effect_type.
+  Use `--type music` when the resource ID is known to be music.
+
+EXAMPLES
+  $ lyra-cli material query --resource-id "7586591573920664856"
+  $ lyra-cli material query --resource-id "7133105682881974821" --type effect
+  $ lyra-cli material query --resource-id "6702218125842057217" --type music
+
+OUTPUT
+  Returns normalized metadata in result.items[].

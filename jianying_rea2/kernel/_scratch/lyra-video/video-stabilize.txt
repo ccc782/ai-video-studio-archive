@@ -1,0 +1,36 @@
+﻿Apply or disable video stabilization.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target segment id
+          --level TEXT        Stabilization level: recommended (balanced stability/crop,
+                              default), minimum-crop (least crop), or most-stable (strongest
+                              stabilization)
+          --disable           Disable video stabilization on the segment
+          --timeout <duration> 
+                              Algorithm wait timeout; explicit unit required (us, ms, s, min).
+                              Explicit unit required: us, ms, s, or min; bare numbers and m are
+                              invalid.
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Apply the default recommended level (balanced stability and crop)
+  $ lyra-cli draft video stabilize --seg-id <UUID>
+  # Use the minimum-crop level: less crop, weaker stabilization
+  $ lyra-cli draft video stabilize --seg-id <UUID> --level minimum-crop
+  # Use the most-stable level: strongest stabilization, may crop more
+  $ lyra-cli draft video stabilize --seg-id <UUID> --level most-stable
+  # Turn video stabilization off
+  $ lyra-cli draft video stabilize --seg-id <UUID> --disable

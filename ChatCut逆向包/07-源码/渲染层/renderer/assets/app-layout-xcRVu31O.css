@@ -1,0 +1,2815 @@
+.connector-dialog {
+  width: min(720px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  height: min(560px, calc(100dvh - 48px));
+  max-height: calc(100dvh - 48px);
+  overflow: hidden;
+}
+
+.connector-dialog[data-platform-details] {
+  display: flex;
+  width: min(480px, calc(100vw - 32px));
+  height: auto;
+  flex-direction: column;
+}
+
+/* The row owns focus feedback; the global button gradient would split it. */
+[data-plugin-row]
+  [data-composer-plugin]:is(:focus-visible, [data-highlighted]) {
+  background-color: transparent;
+  background-image: none !important;
+}
+
+.connector-dialog input {
+  border: 1px solid var(--divider-strong);
+  background: var(--surface-default);
+}
+
+[data-slot="dialog-content"][data-plugin-media-picker] {
+  width: min(640px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  height: min(620px, 85dvh, calc(100dvh - 48px));
+  max-height: calc(100dvh - 48px);
+}
+
+[data-plugin-media-picker="google-drive"][data-state="closed"],
+[data-plugin-media-picker="youtube"][data-state="closed"] {
+  --tw-exit-scale: 1;
+}
+
+[data-plugin-media-picker] > [data-slot="dialog-header"] {
+  padding: 24px 56px 20px 24px;
+  text-align: left;
+}
+
+[data-plugin-media-picker] > [data-slot="dialog-close"] {
+  top: 26px;
+  right: 24px;
+}
+
+.plugin-media-choice-card {
+  border: 1px solid var(--divider);
+  background: var(--surface-overlay);
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease;
+}
+
+.plugin-media-choice-card:hover {
+  border-color: var(--divider-strong);
+  background: var(--surface-tint);
+}
+
+/* Match the native widget form's visual choice cards. */
+.plugin-media-choice-card[aria-pressed="true"],
+.plugin-media-choice-card[aria-pressed="true"]:hover {
+  border-color: var(--primary);
+  background: color-mix(in oklch, var(--primary) 8%, var(--surface-overlay));
+}
+
+[data-slot="dialog-content"][data-plugin-media-picker="tiktok"] {
+  width: min(640px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  height: min(620px, 85dvh, calc(100dvh - 48px));
+  max-height: calc(100dvh - 48px);
+}
+[data-plugin-media-picker="tiktok"] > [data-slot="dialog-header"] {
+  padding: 24px 56px 20px 24px;
+  text-align: left;
+}
+[data-plugin-media-picker="tiktok"] > [data-slot="dialog-close"] {
+  top: 26px;
+  right: 24px;
+}
+[data-plugin-media-picker="tiktok"] .plugin-media-choice-card {
+  border: 1px solid var(--divider);
+  background: var(--surface-overlay);
+}
+[data-plugin-media-picker="tiktok"] .plugin-media-choice-card:hover {
+  border-color: var(--divider-strong);
+  background: var(--surface-tint);
+}
+[data-plugin-media-picker="tiktok"]
+  .plugin-media-choice-card[aria-pressed="true"] {
+  border-color: var(--primary);
+  background: color-mix(in oklch, var(--primary) 8%, var(--surface-overlay));
+}
+
+/* A connector is a source, so its directory follows the Project Manager's
+   list. The source's own icons, media previews and connection status retain
+   their identities. */
+:root[data-chatcut-skin="davinci-resolve"] {
+  [data-connectors-page]
+    [data-slot="tabs"]
+    > div:has(> [data-slot="tabs-list"]) {
+    min-height: 40px;
+    margin: 0;
+    border-bottom: 1px solid var(--divider);
+  }
+
+  [data-connectors-page] [data-slot="tabs-list"] {
+    gap: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  [data-connectors-page] [data-slot="tabs-trigger"] {
+    height: 30px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text-tertiary);
+    box-shadow: none;
+  }
+
+  [data-connectors-page] [data-slot="tabs-trigger"][data-state="active"] {
+    border-bottom: 2px solid var(--resolve-tab-indicator);
+    color: var(--text-primary);
+  }
+
+  [data-connectors-page] [data-slot="tabs-content"] > section {
+    margin-block: 0 12px;
+  }
+
+  [data-connectors-page] [data-slot="tabs-content"] h2 {
+    margin: 0;
+    padding: 7px 8px;
+    border-bottom: 1px solid var(--divider);
+    background: var(--surface-base);
+    font: 600 12px/16px var(--font-sans);
+  }
+
+  [data-connectors-page] div:has(> [data-plugin-card]) {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  [data-plugin-card] {
+    min-height: 42px;
+    margin: 0;
+    padding: 2px 8px;
+    border-radius: 0;
+    background: var(--surface-default);
+  }
+
+  [data-plugin-card]:nth-child(odd) {
+    background: var(--resolve-row-alternate);
+  }
+
+  [data-plugin-card]:is(:hover, :focus-within),
+  [data-plugin-card]:has([data-state="open"]) {
+    background: var(--surface-raised);
+  }
+
+  [data-plugin-card] > button:first-child {
+    min-height: 38px;
+    gap: 8px;
+    padding-block: 2px;
+    border-radius: 0;
+  }
+
+  [data-plugin-card] > button:first-child > :first-child {
+    width: 24px;
+    height: 24px;
+    flex: none;
+  }
+
+  [data-plugin-card] p {
+    margin-top: 0;
+    line-height: 15px;
+  }
+
+  [data-plugin-breadcrumb] {
+    min-height: 40px;
+    height: auto;
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-titlebar);
+  }
+
+  [data-plugin-detail] {
+    gap: 16px;
+  }
+
+  [data-plugin-detail] > header {
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--divider);
+  }
+
+  [data-plugin-detail] > header h1 {
+    font: 600 14px/20px var(--font-sans);
+  }
+
+  [data-plugin-account] {
+    min-height: 36px;
+    padding: 4px 8px;
+    border: 0;
+    border-bottom: 1px solid var(--divider);
+    border-radius: 0;
+    background: var(--surface-default);
+  }
+
+  :is([data-connectors-page], [data-cloud-media-library])
+    label:has(> input:not([type="checkbox"])) {
+    min-height: 22px;
+    height: 24px;
+    border-color: var(--divider);
+    border-radius: var(--radius-control);
+    background: var(--input);
+  }
+
+  :is([data-connectors-page], [data-cloud-media-library])
+    label:has(> input:focus-visible) {
+    border-color: var(--primary);
+  }
+
+  :is(.connector-dialog, [data-plugin-media-picker]) {
+    border-color: var(--divider);
+    background: var(--surface-base);
+  }
+
+  [data-slot="dialog-content"][data-plugin-media-picker]
+    > [data-slot="dialog-header"] {
+    padding: 8px 40px 8px 12px;
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-titlebar);
+  }
+
+  [data-slot="dialog-content"][data-plugin-media-picker]
+    > [data-slot="dialog-close"] {
+    top: 8px;
+    right: 8px;
+  }
+
+  [data-plugin-media-picker]
+    :is(.plugin-media-choice-card, .pinterest-reference-choice),
+  [data-cloud-media-thumb],
+  [data-cloud-media-thumb] > :first-child {
+    overflow: hidden;
+    border-radius: var(--radius-control);
+  }
+
+  [data-plugin-media-picker]
+    :is(.plugin-media-choice-card, .pinterest-reference-choice),
+  [data-cloud-media-thumb] {
+    border: 1px solid var(--divider);
+    background: var(--surface-base);
+  }
+
+  [data-plugin-media-picker]
+    :is(.plugin-media-choice-card, .pinterest-reference-choice):is(
+      :hover,
+      :focus-visible
+    ),
+  [data-cloud-media-entry]:is(:hover, :focus-visible) [data-cloud-media-thumb] {
+    border-color: var(--text-tertiary);
+  }
+
+  [data-plugin-media-picker]
+    :is(
+      .plugin-media-choice-card,
+      .pinterest-reference-choice
+    )[aria-pressed="true"],
+  [data-cloud-media-entry][aria-pressed="true"] [data-cloud-media-thumb] {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
+    border-color: var(--primary);
+    background: var(--surface-base);
+  }
+}
+.skill-frame-slot {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+.skill-frame-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.skill-frame-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 0 24px;
+  overflow: auto;
+  padding: 0 24px 24px;
+  background: var(--background);
+  pointer-events: none;
+}
+.skill-frame-heading {
+  align-self: start;
+  min-width: 0;
+}
+.skill-frame-heading h1 {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: var(--ui-font-title);
+  font-weight: 600;
+  line-height: var(--ui-leading-title);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.skill-frame-heading p {
+  margin: 12px 0 0;
+  color: var(--text-secondary);
+  font-size: var(--ui-font-control);
+  line-height: var(--ui-leading-control);
+  overflow-wrap: anywhere;
+}
+.skill-frame-placeholder-preview {
+  display: flex;
+  min-width: 0;
+  min-height: 240px;
+  align-items: center;
+  justify-content: center;
+  grid-column: 1;
+  grid-row: 2;
+  padding-block: 12px 24px;
+}
+.skill-frame-skeleton-example {
+  width: min(100%, 640px);
+  height: min(100%, 560px);
+  min-height: 240px;
+  border-radius: 20px;
+}
+.skill-frame-placeholder-panel {
+  display: flex;
+  grid-column: 2;
+  grid-row: 1 / -1;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+  min-height: 450px;
+  padding: 18px;
+  border: 1px solid var(--divider-strong, var(--border));
+  border-radius: 20px;
+  background: var(--surface-raised, var(--card));
+}
+.skill-frame-skeleton-field {
+  display: grid;
+  gap: 10px;
+}
+.skill-frame-skeleton-label,
+.skill-frame-placeholder [data-skeleton] {
+  background: var(--surface-tint, var(--muted));
+}
+.skill-frame-skeleton-title {
+  width: min(58%, 270px);
+  height: 28px;
+  margin-top: 1px;
+  border-radius: 6px;
+}
+.skill-frame-skeleton-description {
+  width: min(80%, 520px);
+  height: 14px;
+  margin-top: 13px;
+  border-radius: 4px;
+}
+.skill-frame-skeleton-label {
+  width: 35%;
+  height: 10px;
+  border-radius: 4px;
+}
+.skill-frame-skeleton-media {
+  height: 130px;
+  border-radius: 10px;
+}
+.skill-frame-skeleton-text {
+  height: 100px;
+  border-radius: 10px;
+}
+.skill-frame-skeleton-control,
+.skill-frame-skeleton-submit {
+  height: 38px;
+  border-radius: 10px;
+}
+.skill-frame-skeleton-submit {
+  margin-top: auto;
+}
+[data-skill-frame-layer] {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+}
+@media (max-width: 700px) {
+  .skill-frame-placeholder {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 16px 12px;
+  }
+  .skill-frame-placeholder-preview {
+    flex-shrink: 0;
+    min-height: 200px;
+    padding: 0;
+  }
+  .skill-frame-skeleton-example {
+    height: 32dvh;
+    min-height: 200px;
+    border-radius: 14px;
+  }
+  .skill-frame-placeholder-panel {
+    flex-shrink: 0;
+    min-height: 420px;
+    padding: 16px;
+  }
+}
+
+:root[data-chatcut-skin="davinci-resolve"] {
+  .skill-frame-placeholder {
+    background: var(--surface-default);
+  }
+
+  .skill-frame-skeleton-example {
+    border: 1px solid var(--divider);
+    border-radius: var(--radius-control);
+    background: var(--surface-void);
+  }
+
+  .skill-frame-placeholder-panel {
+    padding: 12px;
+    border-radius: var(--radius-control);
+    border-color: var(--divider);
+    background: var(--surface-default);
+  }
+
+  .skill-frame-placeholder-panel [data-skeleton] {
+    border-radius: var(--radius-control);
+    background: var(--input);
+  }
+}
+/* Home surfaces follow the active skin. Progress and handoff effects retain
+   their own accents; the persistent composer stays neutral. */
+
+/* Components layer: Tailwind utilities on the same elements still win. */
+@layer components {
+  [data-home-shell] {
+    --home-composer-bg: var(--surface-raised);
+    --home-card-radius: var(--radius);
+    --home-ease: cubic-bezier(0.2, 0, 0, 1);
+    --home-bloom-a: oklch(0.62 0.17 295 / 0.34);
+    --home-bloom-b: oklch(0.62 0.13 245 / 0.26);
+    --home-bloom-c: oklch(0.64 0.16 15 / 0.24);
+  }
+
+  :root.light [data-home-shell] {
+    --home-composer-bg: var(--surface-overlay);
+    --home-bloom-a: oklch(0.8 0.13 300 / 0.6);
+    --home-bloom-b: oklch(0.84 0.1 232 / 0.55);
+    --home-bloom-c: oklch(0.83 0.12 12 / 0.5);
+  }
+
+  /* ── Progress dot: the editor chat's tool-call LED, a grey dot breathing
+     between full and faint, so work in progress reads the same everywhere. */
+
+  .home-progress-dot {
+    background: var(--text-tertiary);
+    animation: home-status-blink 1.2s ease-in-out infinite;
+  }
+
+  @keyframes home-status-blink {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.2;
+    }
+  }
+
+  /* Equal preview height, proportional widths: landscape and portrait mix
+     without stretching. Size follows the shelf rather than the window.
+
+     Home's one card rule, after Lovart's grid: within a width band cards
+     scale with the shelf and each band adds one card, so a row always shows
+     N and a half landscape cards 215–280 wide (about 250 on a 16-inch
+     MacBook and on a 27-inch display alike), 12 apart. A category's own row
+     height, set on the row, overrides this. */
+  .home-skill-shelf {
+    container-type: inline-size;
+  }
+
+  .home-skill-row,
+  .home-skill-shelf > [data-shelf-pager] {
+    --skill-preview-height: calc(
+      (100cqw - 1 * var(--ui-space-md)) / 1.5 * 9 / 16
+    );
+  }
+
+  @container (min-width: 436px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 2 * var(--ui-space-md)) / 2.5 * 9 / 16
+      );
+    }
+  }
+
+  @container (min-width: 732px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 3 * var(--ui-space-md)) / 3.5 * 9 / 16
+      );
+    }
+  }
+
+  @container (min-width: 1028px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 4 * var(--ui-space-md)) / 4.5 * 9 / 16
+      );
+    }
+  }
+
+  @container (min-width: 1324px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 5 * var(--ui-space-md)) / 5.5 * 9 / 16
+      );
+    }
+  }
+
+  @container (min-width: 1620px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 6 * var(--ui-space-md)) / 6.5 * 9 / 16
+      );
+    }
+  }
+
+  @container (min-width: 1916px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 7 * var(--ui-space-md)) / 7.5 * 9 / 16
+      );
+    }
+  }
+
+  @container (min-width: 2212px) {
+    .home-skill-row,
+    .home-skill-shelf > [data-shelf-pager] {
+      --skill-preview-height: calc(
+        (100cqw - 8 * var(--ui-space-md)) / 8.5 * 9 / 16
+      );
+    }
+  }
+
+  .home-skill-row > .home-card {
+    flex: 0 0 auto;
+    width: max(128px, calc(var(--skill-preview-height) * var(--skill-aspect)));
+  }
+
+  .home-skill-row .home-card-media {
+    height: var(--skill-preview-height);
+  }
+
+  /* ── Skill cards ───────────────────────────────────────────────────── */
+
+  /* Every media card: one radius and a hairline, so dark thumbnails keep
+     their edge on a dark page. */
+  .home-card-media {
+    border-radius: var(--home-card-radius);
+    outline: 1px solid var(--divider);
+    outline-offset: -1px;
+    transition:
+      transform 240ms var(--home-ease),
+      filter 240ms var(--home-ease);
+  }
+
+  .home-card:hover .home-card-media,
+  .home-card:focus-visible .home-card-media {
+    transform: translateY(-2px);
+  }
+
+  /* ── Generating light (skill run page) ─────────────────────────────── */
+
+  .home-generating {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .home-generating::before,
+  .home-generating::after,
+  .home-generating > .home-generating-glow {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    border-radius: 9999px;
+    filter: blur(44px);
+  }
+
+  .home-generating::before {
+    left: 30%;
+    top: 34%;
+    width: 70%;
+    height: 46%;
+    background: var(--home-bloom-a);
+    animation: home-generate-a 7s ease-in-out infinite alternate;
+  }
+
+  .home-generating::after {
+    left: -10%;
+    bottom: 2%;
+    width: 62%;
+    height: 40%;
+    background: var(--home-bloom-b);
+    animation: home-generate-b 9s ease-in-out infinite alternate;
+  }
+
+  .home-generating > .home-generating-glow {
+    right: -12%;
+    bottom: -6%;
+    width: 56%;
+    height: 34%;
+    background: var(--home-bloom-c);
+    animation: home-generate-a 11s ease-in-out infinite alternate-reverse;
+  }
+
+  @keyframes home-generate-a {
+    to {
+      transform: translate3d(-18%, 22%, 0) scale(1.15);
+    }
+  }
+
+  @keyframes home-generate-b {
+    to {
+      transform: translate3d(24%, -30%, 0) scale(0.9);
+    }
+  }
+
+  /* ── Result arrival ────────────────────────────────────────────────── */
+
+  .home-arrive {
+    animation: home-arrive 420ms var(--home-ease) both;
+  }
+
+  @keyframes home-arrive {
+    from {
+      opacity: 0;
+      transform: scale(0.985);
+      filter: blur(6px);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .home-card-media {
+      transition: opacity 120ms linear;
+    }
+
+    .home-card:hover .home-card-media {
+      transform: none;
+    }
+
+    .home-arrive {
+      animation: home-fade 160ms linear both;
+    }
+  }
+
+  @keyframes home-fade {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+/* Home, the sidebar and skill pages sit on near-white warm neutrals a step
+   apart in light Se7en and ChatGPT: the sidebar a shade warmer than the
+   page, told apart by a hairline rather than by tone; cards are white with a
+   hairline. The dark keeps each skin's own ladder. A palette of the refined
+   direction, so it leaves the original direction's grey window alone. */
+:root.light[data-visual="refined"]:is(
+    [data-chatcut-skin="ableton-sunlit"],
+    [data-chatcut-skin="codex-light"]
+  )
+  :is(
+    [data-app-frame="home"],
+    [data-app-sidebar-column],
+    [data-skill-static-host]
+  ) {
+  --surface-base: #fbfbf9;
+  --surface-default: #fcfcfb;
+  --surface-raised: #ffffff;
+  --home-composer-bg: #ffffff;
+  --divider: oklch(0 0 0 / 0.07);
+  --divider-strong: oklch(0 0 0 / 0.11);
+  --surface-tint: oklch(0 0 0 / 0.035);
+  --surface-tint-hover: oklch(0 0 0 / 0.06);
+}
+
+/* Override the application's unlayered global scrollbar styling. */
+.home-skill-row,
+[data-home-skills-scroll],
+[data-sidebar-projects],
+[data-dashboard-page] > main {
+  scrollbar-width: none;
+}
+
+.home-skill-row::-webkit-scrollbar,
+[data-home-skills-scroll]::-webkit-scrollbar,
+[data-sidebar-projects]::-webkit-scrollbar,
+[data-dashboard-page] > main::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.home-look {
+  transition:
+    transform 420ms var(--home-ease),
+    height 420ms var(--home-ease),
+    opacity 300ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-look {
+    transition: none;
+  }
+}
+
+.skill-preview-card-controls {
+  opacity: 0;
+  transition: opacity 120ms ease;
+}
+.home-card:hover .skill-preview-card-controls,
+.home-card:focus-within .skill-preview-card-controls {
+  opacity: 1;
+}
+@media (hover: none) {
+  .skill-preview-card-controls {
+    opacity: 1;
+  }
+}
+
+/* Showing or hiding the sidebar changes the layout in one frame. Easing its
+   width re-lays out the whole workspace (panels, timeline, conversation) on
+   every frame, so text rewraps and toolbars drop labels mid-motion; only the
+   sidebar's own contents fade in. */
+[data-app-frame] {
+  --title-bar-clearance: var(--app-chrome-width);
+}
+
+[data-app-frame][data-sidebar-expanded] {
+  --title-bar-clearance: max(
+    0px,
+    calc(var(--app-chrome-width) - var(--app-sidebar-width))
+  );
+}
+
+/* Keep toolbar controls clear of the fixed window controls. */
+[data-app-bar-slot] {
+  padding-left: var(--title-bar-clearance);
+}
+
+/* Home banners share the first row with the native controls and sidebar toggle. */
+[data-app-frame="home"] [data-billing-banner] {
+  min-height: 40px;
+  padding-left: calc(var(--title-bar-clearance) + 16px);
+}
+
+/* The project name centres on what the bar spans, not on what is left of it
+   beside the title bar's controls: with the sidebar hidden, on the window, as
+   a Mac window's title does; beside the sidebar, on the work area. */
+[data-app-bar-slot] [data-header-title] {
+  left: calc(-1 * var(--title-bar-clearance));
+}
+/* Chat uses the Edit page's bin toolbar, Inspector readouts and framed
+   actions. Media inside messages keeps its authored aspect and colours. */
+:root[data-chatcut-skin="davinci-resolve"] {
+  [data-chat-selector] {
+    border-bottom: 1px solid var(--divider);
+    background: var(--surface-base);
+  }
+
+  [data-chat-selector] > div:first-child {
+    min-height: calc(var(--resolve-panel-toolbar-height) - 1px);
+    padding-inline: 8px;
+  }
+
+  [data-chat-selector] button {
+    height: 22px;
+    min-height: 22px;
+    border: 1px solid var(--divider-strong);
+    border-radius: var(--radius-control);
+    background: var(--input);
+    font-size: 12px;
+  }
+
+  [data-chat-selector] button:is(:hover, [data-state="open"]) {
+    background: var(--surface-raised);
+    color: var(--text-primary);
+  }
+
+  [data-chat-scroll] {
+    background: var(--surface-default);
+  }
+
+  [data-chat-scroll]:focus-visible {
+    /* Keep keyboard focus inside the panel's own edges. */
+    outline: 1px solid var(--text-quaternary);
+    outline-offset: -1px;
+  }
+
+  [data-ui="chat"] [data-composer-frame] {
+    margin-bottom: 18px;
+  }
+
+  [data-user-message] {
+    --chat-user-bubble: var(--surface-base);
+    --chat-codex-bubble: var(--surface-raised);
+    --chat-codex-bubble-text: var(--text-primary);
+    border: 1px solid var(--divider);
+    border-radius: var(--radius-control);
+  }
+
+  [data-composer-surface][data-ui="prompt-composer"],
+  form[data-home-composer] {
+    border: 1px solid var(--divider-strong);
+    border-radius: var(--radius-control);
+    background: var(--input);
+    box-shadow: none;
+  }
+
+  [data-composer-surface][data-ui="prompt-composer"]:focus-within,
+  form[data-home-composer]:focus-within {
+    border-color: var(--primary);
+  }
+
+  [data-composer-status] {
+    min-height: 30px;
+    height: auto;
+    padding: 3px 6px;
+    border-top: 1px solid var(--divider);
+    background: var(--surface-base);
+  }
+
+  [data-ui="chat"] [data-composer-status] {
+    border-top: 0;
+    background: transparent;
+  }
+
+  :is([data-chat-mode-trigger], [data-composer-execution-trigger]) {
+    min-height: 22px;
+    height: 22px;
+    padding-inline: 6px;
+    border-radius: var(--radius-control);
+    color: var(--text-secondary);
+  }
+
+  [data-composer-action] {
+    border: 1px solid var(--divider-strong);
+    border-radius: var(--radius-control);
+    background: var(--surface-raised);
+    color: var(--text-primary);
+    box-shadow: none;
+  }
+
+  [data-composer-action]:enabled:is(:hover, :focus-visible) {
+    border-color: var(--text-tertiary);
+    background: var(--surface-raised);
+  }
+
+  [data-composer-surface]
+    [data-slot="button"][data-composer-action="stop"]:enabled {
+    color: var(--primary);
+  }
+
+  [data-composer-action]:disabled {
+    color: var(--text-quaternary);
+    background: var(--input);
+  }
+
+  [data-queued-strip],
+  [data-agent-wake-notice] {
+    border-color: var(--divider);
+    border-radius: var(--radius-control);
+    background: var(--surface-base);
+    color: var(--text-secondary);
+  }
+
+  [data-agent-wake-notice] {
+    border: 1px solid var(--divider);
+  }
+
+  [data-local-file-card],
+  [data-attached-file-card]:not(:has([data-local-file-card])),
+  [data-screenplay-card] {
+    border: 1px solid var(--divider);
+    border-radius: var(--radius-control);
+    background: var(--surface-base);
+  }
+
+  [data-file-thumbnail] {
+    border-radius: var(--radius-control);
+  }
+
+  [data-agent-thinking-placeholder] {
+    color: var(--text-tertiary);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+  }
+}
+/* ChatCut file sheets, shared by Desktop and Web: each format's sheet in the
+   colour people know it by from Google Drive and Microsoft 365 (documents
+   blue, PDF red, spreadsheets green, slides orange), with a white mark and a
+   lighter fold. Every fill sits at one luminance per mode, so the white mark
+   holds at least 3:1 on every sheet and the sheet 3:1 on the panels, menus,
+   rows, tiles and chat chips it sits on (Avid's grey highlights fall just
+   short; the Desktop contrast test names them). Families differ by hue and
+   by mark. Yellow can't carry a white mark at 3:1, so slides are orange.
+   Screenplays alone are a page rather than a coloured sheet: white paper
+   held by a hairline, inked lines and brass brads, the bound script people
+   know. Archives, keys and unknown files share a quiet neutral group, as
+   they do in Drive. :where() keeps all of this overridable by a skin. */
+:where(:root) {
+  --file-document: oklch(0.589 0.17 258);
+  --file-pdf: oklch(0.608 0.19 25);
+  --file-script: oklch(0.985 0.005 90);
+  --file-table: oklch(0.57 0.14 150);
+  --file-presentation: oklch(0.599 0.155 50);
+  --file-code: oklch(0.589 0.08 278);
+  --file-subtitles: oklch(0.593 0.085 43);
+  --file-image: oklch(0.573 0.095 190);
+  --file-video: oklch(0.607 0.17 350);
+  --file-audio: oklch(0.599 0.15 295);
+  --file-archive: oklch(0.586 0.035 70);
+  --file-project: oklch(0.579 0.095 230);
+  --file-font: oklch(0.598 0.105 2);
+  --file-lut: oklch(0.598 0.11 324);
+  --file-3d: oklch(0.581 0.09 112);
+  /* A terminal's charcoal where the surface allows it. */
+  --file-program: oklch(0.42 0.012 260);
+  --file-keys: oklch(0.583 0.03 240);
+  --file-other: oklch(0.584 0.012 250);
+  --file-mark: #fff;
+  --file-mark-accent: #fff;
+  --file-fold: color-mix(in oklch, currentColor 45%, white);
+  /* The screenplay page's fold, ink, brads and hairline. */
+  --file-script-edge: color-mix(in oklch, var(--text-primary) 75%, transparent);
+  --file-script-fold: #dedad0;
+  --file-script-ink: #2c2b28;
+  --file-script-brad: #a87a26;
+  /* Disk folders are drawn like My Assets bins, in the row's ink. */
+  --file-ink: var(--icon);
+  --file-paper-top: color-mix(in oklch, var(--surface-raised) 92%, white);
+  --file-paper-bottom: var(--surface-raised);
+  --file-paper-edge: color-mix(in oklch, var(--text-primary) 48%, transparent);
+}
+
+/* A step lighter on dark surfaces, still under a white mark at 3:1. */
+:where(:root.dark) {
+  --file-document: oklch(0.643 0.17 258);
+  --file-pdf: oklch(0.663 0.19 25);
+  --file-script: oklch(0.955 0.008 90);
+  --file-table: oklch(0.625 0.14 150);
+  --file-presentation: oklch(0.654 0.16 50);
+  --file-code: oklch(0.644 0.08 278);
+  --file-subtitles: oklch(0.648 0.085 43);
+  --file-image: oklch(0.628 0.1 190);
+  --file-video: oklch(0.662 0.17 350);
+  --file-audio: oklch(0.653 0.15 295);
+  --file-archive: oklch(0.641 0.035 70);
+  --file-project: oklch(0.634 0.095 230);
+  --file-font: oklch(0.653 0.105 2);
+  --file-lut: oklch(0.653 0.11 324);
+  --file-3d: oklch(0.636 0.09 112);
+  --file-program: oklch(0.63 0.012 260);
+  --file-keys: oklch(0.638 0.03 240);
+  --file-other: oklch(0.64 0.012 250);
+  --file-paper-edge: color-mix(in oklch, var(--text-primary) 44%, transparent);
+  --file-script-fold: #cbc6b9;
+}
+
+/* A screenplay draws on its page in ink with brass brads, and its hairline
+   holds the light page on light surfaces. */
+:where([data-file-sheet="script"]) {
+  --file-edge: var(--file-script-edge);
+  --file-fold: var(--file-script-fold);
+  --file-mark: var(--file-script-ink);
+  --file-mark-accent: var(--file-script-brad);
+}
+
+/* Beneath utilities, so a row's text-* class can recolour a folder. */
+@layer base {
+  :where([data-file-sheet]) {
+    color: var(--file-ink);
+  }
+}
+/*
+ * Track C — Project Library dashboard
+ *
+ * Skin-specific overrides that don't belong in component class strings.
+ * Layout / spacing / typography stay in Tailwind classes inline; this
+ * file carries the inset bevels, LCD wells, and gradient chrome that
+ * mirror the editor's existing skin treatments.
+ */
+
+/* An empty poster and the "+ new" bay are the same shallow well: a step
+   down from the panel, but not all the way down to the chrome behind
+   it, so they read as slots ON the panel rather than holes through it. */
+[data-dashboard-modal],
+[data-dashboard-page] {
+  --dashboard-bay: color-mix(
+    in oklab,
+    var(--surface-default) 60%,
+    var(--surface-base)
+  );
+}
+
+/* Every other skin has headroom above the content surface for chrome.
+   codex-light paints raised and default the same white, so the header
+   would dissolve into the canvas; it separates downward instead. */
+:root[data-chatcut-skin="codex-light"] [data-dashboard-app-header] {
+  background: var(--surface-base);
+}
+
+/* Empty-thumbnail character: a soft radial fall-off (lighter at the
+   center, fading to the surface tone at the edges) plus a single 1px
+   horizon hairline at the vertical midline. Reads as a quietly lit
+   empty stage waiting for media — no icon, no copy, just atmosphere
+   and a horizontal mark. */
+[data-dashboard-empty-thumb] {
+  position: relative;
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      oklch(1 0 0 / 0.025) 0%,
+      transparent 65%
+    ),
+    var(--dashboard-bay, var(--surface-base));
+}
+
+/* + New project tile: an empty bay in the same tone as an empty poster,
+   plus mark in center, tinted on hover with the warm primary. */
+[data-dashboard-new-tile] {
+  background: var(--dashboard-bay, var(--surface-base));
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+/* ════════════════════════════════════════════════════════════════
+   ANALOG SKIN — analog hardware character
+
+   The base avid-hardware-desk treatments above paint the big
+   chrome (header gradient, beveled buttons, LCD search well, LCD
+   runtime stamp). These rules push the same vocabulary down to
+   the smaller modal elements: project tiles get heavier insets and
+   a tiny status LED, the "+ New project" slot becomes an empty
+   bay, and corner registration marks anchor the panel like a real
+   chassis.
+   ════════════════════════════════════════════════════════════════ */
+
+/* Modal corner registration marks — tiny L-brackets at the four
+   modal corners, like a film camera viewfinder or chassis frame. */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-modal] {
+  position: relative;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-modal]::before,
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-modal]::after {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-color: oklch(1 0 0 / 0.15);
+  border-style: solid;
+  pointer-events: none;
+  z-index: 50;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-modal]::before {
+  top: 6px;
+  left: 6px;
+  border-width: 1px 0 0 1px;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-modal]::after {
+  bottom: 6px;
+  right: 6px;
+  border-width: 0 1px 1px 0;
+}
+
+/* Project tiles in analog: heavier inset chrome on the thumb so
+   each tile reads as a piece of media slotted into a console bay,
+   not as a flat card. */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-thumb] {
+  border: 1px solid #000;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.05),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.6),
+    0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] .group:hover [data-dashboard-thumb] {
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.1),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(0, 208, 208, 0.3),
+    0 0 8px rgba(0, 208, 208, 0.18);
+}
+
+[data-chatcut-skin="avid-hardware-desk"]
+  [data-dashboard-thumb][data-selected="true"] {
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.12),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.6),
+    0 0 0 1px #00d0d0,
+    0 0 12px rgba(0, 208, 208, 0.45);
+}
+
+/* Tiny unlit status LED on the top-right of each tile thumbnail. */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-thumb]::after {
+  content: "";
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #1a1a1a;
+  box-shadow:
+    inset 0 1px 1px rgba(0, 0, 0, 0.8),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+  pointer-events: none;
+}
+
+/* "+ New project" tile in analog: a low-profile mechanical key that
+   wants to be smashed. Sits nearly flush with the chassis with just a
+   hair of bevel and a tight contact-shadow at the base, so the press
+   has real travel. Hover wakes the cyan key-light; :active drops it
+   hard into the bay with a deep inset thunk. */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-new-tile] {
+  --new-tile-border: #050505;
+  --new-tile-border-style: solid;
+  --new-tile-border-width: 1px;
+  background-image: linear-gradient(180deg, #262626 0%, #1c1c1c 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.5),
+    0 1px 0 rgba(0, 0, 0, 0.7),
+    0 2px 3px rgba(0, 0, 0, 0.35);
+  transition:
+    transform 70ms ease-out,
+    box-shadow 100ms ease-out,
+    background-image 100ms ease-out,
+    color 100ms ease-out;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-new-tile]:hover {
+  background-image: linear-gradient(180deg, #2c2c2c 0%, #1e1e1e 100%);
+  --new-tile-border: rgba(0, 208, 208, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.5),
+    0 1px 0 rgba(0, 0, 0, 0.7),
+    0 2px 3px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(0, 208, 208, 0.3),
+    0 0 10px rgba(0, 208, 208, 0.2);
+  color: #00d0d0;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-new-tile]:active {
+  background-image: linear-gradient(180deg, #181818 0%, #1c1c1c 100%);
+  box-shadow:
+    inset 0 3px 6px rgba(0, 0, 0, 0.85),
+    inset 0 1px 2px rgba(0, 0, 0, 0.95),
+    0 0 0 1px rgba(0, 208, 208, 0.35),
+    0 0 6px rgba(0, 208, 208, 0.18);
+  transform: translateY(1px);
+}
+
+/* Empty thumbnail in analog: deeper inset CRT-like well with a
+   subtle green phosphor wash near center and an LCD-green horizon
+   line. Same horizon idiom as the default skin, painted in the
+   hardware-desk vocabulary. */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-empty-thumb] {
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(51, 255, 51, 0.04) 0%,
+      transparent 60%
+    ),
+    #050a05;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-empty-thumb]::after {
+  background: rgba(51, 255, 51, 0.18);
+  box-shadow: 0 0 4px rgba(51, 255, 51, 0.32);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-app-header] {
+  background-image: linear-gradient(
+    to bottom,
+    oklch(0.32 0 0),
+    oklch(0.28 0 0)
+  );
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 0.06),
+    inset 0 -1px 0 oklch(0 0 0 / 0.6);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-modal] {
+  border: 1px solid #000;
+  box-shadow:
+    inset 0 1px 0 oklch(1 0 0 / 0.06),
+    inset 0 -1px 0 oklch(0 0 0 / 0.6),
+    0 4px 18px oklch(0 0 0 / 0.6);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-search] {
+  background: #222222;
+  border: 1px solid #111111;
+  box-shadow:
+    inset 0 2px 4px rgba(0, 0, 0, 0.4),
+    inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-search]:focus-within {
+  background: #1a1a1a;
+  box-shadow:
+    inset 0 3px 6px rgba(0, 0, 0, 0.6),
+    inset 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* New project button — production "button.bg-primary" Avid style */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-new-project] {
+  background-color: #00d0d0;
+  color: #111111;
+  border: 1px solid #008080;
+  box-shadow:
+    inset 1px 1px 0 0 rgba(255, 255, 255, 0.4),
+    inset -1px -1px 0 0 rgba(0, 0, 0, 0.3),
+    0 0 8px rgba(0, 208, 208, 0.4),
+    0 2px 4px rgba(0, 0, 0, 0.6);
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-new-project]:hover {
+  background-color: #00e5e5;
+  box-shadow:
+    inset 1px 1px 0 0 rgba(255, 255, 255, 0.5),
+    inset -1px -1px 0 0 rgba(0, 0, 0, 0.3),
+    0 0 12px rgba(0, 208, 208, 0.6),
+    0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-new-project]:active {
+  background-color: #00aaaa;
+  transform: translateY(1px);
+}
+
+/* Tile hover/selected — Avid-style cyan glow instead of border tint */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-thumb] {
+  border: 1px solid #000;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.04),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.5);
+}
+
+[data-chatcut-skin="avid-hardware-desk"]
+  [data-dashboard-thumb][data-hover="true"] {
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.08),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.5),
+    0 0 6px rgba(0, 208, 208, 0.18);
+}
+
+[data-chatcut-skin="avid-hardware-desk"]
+  [data-dashboard-thumb][data-selected="true"] {
+  box-shadow:
+    0 0 0 1px #00d0d0,
+    0 0 10px rgba(0, 208, 208, 0.4);
+}
+
+/* Sort + view-toggle bevel for Analog skin */
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-view-toggle] {
+  background: #1a1a1a;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+[data-chatcut-skin="avid-hardware-desk"]
+  [data-dashboard-view-tab][data-active="true"] {
+  background: #2a2a2a;
+  color: #00d0d0;
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.06),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* List view alternating row tint, Analog skin */
+[data-chatcut-skin="avid-hardware-desk"]
+  [data-dashboard-list-row]:nth-child(odd) {
+  background: oklch(0.27 0 0);
+}
+
+[data-chatcut-skin="avid-hardware-desk"] [data-dashboard-list-row]:hover {
+  background: oklch(0.34 0 0);
+}
+
+/* The Project Manager palette and dimensions from Resolve Studio 21.2,
+   applied to ChatCut's existing library controls, cards and project rows. */
+:root[data-chatcut-skin="davinci-resolve"] {
+  :is([data-dashboard-page], [data-dashboard-modal]) {
+    --dashboard-bay: #2a2a2d;
+    --dashboard-grid-columns: repeat(auto-fill, min(100%, 193px));
+    --dashboard-list-columns: 36px minmax(90px, 1fr) clamp(90px, 15%, 130px)
+      clamp(68px, 11%, 96px) clamp(100px, 17%, 144px);
+    --new-tile-border: var(--resolve-field-border);
+    --new-tile-border-style: solid;
+    background: var(--surface-base);
+  }
+
+  [data-dashboard-modal] {
+    grid-template-rows: 40px minmax(0, 1fr);
+  }
+
+  [data-dashboard-app-header] {
+    padding-inline: 12px;
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-titlebar);
+  }
+
+  :is([data-dashboard-page], [data-dashboard-modal]) > main {
+    padding: 12px 16px;
+    background: var(--surface-base);
+  }
+
+  [data-dashboard-search] {
+    width: clamp(110px, 19vw, 240px);
+    height: 26px;
+    padding: 0 7px;
+    border: 1px solid var(--divider-strong);
+    border-radius: 2px;
+    background: var(--input);
+    color: var(--text-secondary);
+  }
+
+  [data-dashboard-search]:focus-within {
+    border-color: var(--resolve-slider-thumb);
+  }
+
+  [data-dashboard-view-toggle] {
+    gap: 1px;
+    padding: 0;
+    background: transparent;
+  }
+
+  [data-dashboard-view-tab] {
+    width: 28px;
+    height: 26px;
+    padding: 0;
+    border-radius: 2px;
+    color: var(--text-tertiary);
+  }
+
+  [data-dashboard-view-tab][data-active="true"] {
+    color: var(--text-primary);
+    background: var(--surface-raised);
+  }
+
+  [data-dashboard-grid] {
+    align-content: start;
+    align-items: start;
+    justify-content: start;
+    gap: 18px clamp(14px, 2.5vw, 36px);
+  }
+
+  [data-projects-day] {
+    margin: 0;
+    padding-block: 2px 4px;
+    border-bottom: 1px solid var(--divider);
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  [data-dashboard-project-tile],
+  [data-dashboard-grid] [data-dashboard-create-tile] {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  [data-dashboard-grid] :is([data-dashboard-thumb], [data-dashboard-new-tile]) {
+    width: 100%;
+    border-color: var(--resolve-field-border);
+    border-radius: 4px;
+    background: var(--dashboard-bay);
+    box-shadow: none;
+  }
+
+  [data-dashboard-thumb] img {
+    opacity: 1;
+  }
+
+  [data-dashboard-project-tile][data-selected="true"] [data-dashboard-thumb] {
+    outline: 2px solid var(--resolve-selection-outline);
+    outline-offset: -1px;
+  }
+
+  [data-dashboard-grid] [data-project-create-label],
+  [data-dashboard-caption] [data-project-name] {
+    width: 100%;
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+  }
+
+  [data-dashboard-project-tile][data-selected="true"] [data-project-name] {
+    color: var(--text-primary);
+    font-weight: 600;
+  }
+
+  [data-dashboard-caption] [data-project-meta] {
+    color: var(--text-tertiary);
+    font-size: 11px;
+    text-align: center;
+  }
+
+  [data-dashboard-list] {
+    min-width: 465px;
+  }
+
+  [data-dashboard-list-header] {
+    min-height: 20px;
+    align-items: stretch;
+    gap: 6px;
+    padding: 0 8px;
+    border-bottom: 1px solid var(--divider);
+    background: var(--surface-raised);
+    color: var(--text-secondary);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 19px;
+  }
+
+  [data-dashboard-list-header] > span:not(:last-child) {
+    border-right: 1px solid var(--divider-strong);
+  }
+
+  [data-dashboard-list]
+    > :is([data-dashboard-list-row], [data-dashboard-create-tile]) {
+    min-height: 27px;
+    align-items: center;
+    gap: 6px;
+    padding: 1px 8px;
+    border: 0;
+    border-radius: 0;
+    background: var(--surface-default);
+  }
+
+  [data-dashboard-list] > [data-dashboard-list-row]:nth-child(odd) {
+    background: var(--resolve-row-alternate);
+  }
+
+  [data-dashboard-list]
+    > :is([data-dashboard-list-row], [data-dashboard-create-tile]):hover {
+    background: var(--surface-raised);
+  }
+
+  [data-dashboard-list] > [data-dashboard-list-row][data-selected="true"] {
+    background: var(--resolve-titlebar);
+  }
+
+  [data-dashboard-list-row] > a {
+    min-width: 0;
+    gap: 6px;
+  }
+
+  [data-dashboard-list]
+    :is([data-dashboard-row-thumb], [data-dashboard-new-tile]) {
+    width: 32px;
+    height: 18px;
+    align-self: center;
+    border-color: var(--resolve-field-border);
+    border-radius: 2px;
+    background: var(--dashboard-bay);
+  }
+
+  [data-dashboard-list] :is([data-project-name], [data-project-create-label]) {
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  [data-dashboard-list-row][data-current] [data-project-name] {
+    color: var(--primary);
+    font-weight: 600;
+  }
+
+  [data-dashboard-list-row] [data-project-meta] {
+    color: var(--text-tertiary);
+    font-size: 11px;
+    line-height: 15px;
+  }
+}
+.cc-media-transport {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 12px;
+  height: 36px;
+  min-width: 0;
+  padding-inline: 4px;
+}
+.cc-media-transport[data-edge-aligned] {
+  padding-inline: 0;
+}
+.cc-media-button {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.cc-media-button:hover {
+  color: var(--text-primary);
+}
+.cc-media-button:focus-visible,
+.cc-media-scrub:focus-visible {
+  outline: 1px solid var(--primary);
+  outline-offset: 2px;
+}
+.cc-media-transport[data-edge-aligned] .cc-media-play {
+  justify-content: flex-start;
+}
+.cc-media-transport:not([data-edge-aligned]) .cc-media-play svg {
+  margin-left: 2px;
+}
+.cc-media-transport[data-edge-aligned] .cc-media-mute {
+  justify-content: flex-end;
+}
+.cc-media-time {
+  flex-shrink: 0;
+  color: var(--text-tertiary);
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  font-variant-numeric: tabular-nums;
+}
+.cc-media-scrub {
+  position: relative;
+  flex: 1;
+  min-width: 12px;
+  margin-block: -8px;
+  padding-block: 8px;
+  touch-action: none;
+  cursor: default;
+}
+.cc-media-scrub[data-can-seek="true"] {
+  cursor: pointer;
+}
+.cc-media-track {
+  position: relative;
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-media-control) 15%, transparent);
+}
+.cc-media-progress {
+  height: 100%;
+  border-radius: inherit;
+  background: color-mix(in srgb, var(--color-media-control) 70%, transparent);
+}
+.cc-media-thumb {
+  position: absolute;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border: 2px solid
+    color-mix(in srgb, var(--color-media-control) 25%, transparent);
+  border-radius: 50%;
+  background: var(--color-media-control);
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+.cc-media-scrub:hover .cc-media-progress {
+  background: var(--color-media-control);
+}
+.cc-media-scrub:hover .cc-media-thumb,
+.cc-media-scrub:focus-visible .cc-media-thumb,
+.cc-media-scrub[data-seeking] .cc-media-thumb {
+  opacity: 1;
+}
+.cc-video-frame {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--surface-void, #000);
+}
+.cc-video-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.cc-video-media:focus-visible {
+  outline: 2px solid var(--text-secondary);
+  outline-offset: -3px;
+}
+.cc-video-transport {
+  height: 44px;
+  padding-block: 4px;
+  visibility: hidden;
+}
+.cc-video-transport[data-visible="true"] {
+  visibility: visible;
+}
+.cc-video-transport .cc-media-transport {
+  gap: 8px;
+}
+.cc-video-transport .cc-media-button {
+  border-radius: 8px;
+}
+.cc-video-transport .cc-media-time {
+  line-height: 1;
+}
+.cc-video-transport .cc-media-button:focus-visible,
+.cc-video-transport .cc-media-scrub:focus-visible {
+  outline: 2px solid var(--text-secondary);
+  outline-offset: -2px;
+}
+.workflow-page {
+  --workflow-glow-blue: #64cfff;
+  --workflow-glow-violet: #b795fa;
+  --workflow-glow-pink: #ffb4d1;
+  --workflow-glow-opacity: 0.7;
+  --workflow-input-opacity: 0.5;
+  min-height: 100%;
+  overflow: auto;
+  background: var(--surface-default);
+  color: var(--text-primary);
+  position: relative;
+  padding: 24px;
+}
+
+.workflow-page[data-workflow-theme="dark"] {
+  --workflow-glow-blue: #087da4;
+  --workflow-glow-violet: #6c43ab;
+  --workflow-glow-pink: #af426f;
+  --workflow-glow-opacity: 0.46;
+  --workflow-input-opacity: 0.22;
+}
+
+.workflow-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 24px;
+  min-height: calc(100dvh - 48px);
+  margin: 0 auto;
+}
+
+/* The stage takes its height from the row it shares with the panel, so the
+   preview can fill it top to bottom. */
+.workflow-stage {
+  container-type: size;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+.workflow-stage > .workflow-preview {
+  width: min(100%, 100cqh * 16 / 9);
+}
+.workflow-preview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--divider);
+  border-radius: 16px;
+  background: var(--surface-default);
+}
+.workflow-result {
+  --workflow-controls-height: 0px;
+  --workflow-preview-max-height: calc(100cqh - var(--workflow-controls-height));
+  --workflow-preview-ratio: clamp(0.5, var(--workflow-output-ratio), 3);
+  width: min(
+    100%,
+    calc(var(--workflow-preview-max-height) * var(--workflow-preview-ratio))
+  );
+}
+.workflow-result[data-media-type="video"] {
+  --workflow-controls-height: 44px;
+}
+.workflow-result > .workflow-preview {
+  aspect-ratio: var(--workflow-preview-ratio);
+}
+.workflow-video-transport {
+  height: var(--workflow-controls-height);
+  padding-top: 8px;
+  visibility: hidden;
+}
+.workflow-video-transport[data-visible="true"] {
+  visibility: visible;
+}
+.workflow-output:focus-visible {
+  outline: 2px solid var(--text-secondary);
+  outline-offset: -3px;
+}
+.workflow-output {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 240ms ease;
+}
+.workflow-output[data-ready="true"] {
+  opacity: 1;
+}
+.workflow-preview[data-media-type="video"] {
+  background: var(--surface-void);
+}
+.workflow-preview-loading,
+.workflow-preview-error {
+  position: absolute;
+  inset: 0;
+}
+.workflow-preview-skeleton {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background: var(--surface-tint);
+}
+.workflow-preview-skeleton-controls {
+  position: absolute;
+  inset: auto 24px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.workflow-preview-skeleton-controls span {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--surface-tint-hover);
+}
+.workflow-preview-skeleton-controls span:first-child {
+  width: 24px;
+}
+.workflow-preview-skeleton-controls span:last-child {
+  flex: 1;
+}
+.workflow-preview-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--surface-default);
+  color: var(--text-secondary);
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+}
+.workflow-glow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+.workflow-glow > span {
+  position: absolute;
+  width: 80%;
+  height: 90%;
+  border-radius: 50%;
+  filter: blur(45px);
+  opacity: var(--workflow-glow-opacity);
+  animation: workflow-drift 9s ease-in-out infinite alternate;
+  will-change: transform;
+}
+.workflow-glow-blue {
+  background: radial-gradient(
+    ellipse,
+    var(--workflow-glow-blue) 0%,
+    var(--workflow-glow-blue) 25%,
+    transparent 70%
+  );
+  left: -22%;
+  bottom: -27%;
+}
+.workflow-glow-violet {
+  background: radial-gradient(
+    ellipse,
+    var(--workflow-glow-violet) 0%,
+    var(--workflow-glow-violet) 25%,
+    transparent 70%
+  );
+  left: 20%;
+  bottom: -12%;
+  animation-duration: 11s;
+  animation-delay: -5s;
+  animation-direction: alternate-reverse;
+}
+.workflow-glow-pink {
+  background: radial-gradient(
+    ellipse,
+    var(--workflow-glow-pink) 0%,
+    var(--workflow-glow-pink) 25%,
+    transparent 70%
+  );
+  right: -23%;
+  bottom: -34%;
+  animation-duration: 8s;
+  animation-delay: -3s;
+}
+.workflow-glow-input {
+  position: absolute;
+  width: 110%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  left: -5%;
+  bottom: -25%;
+  filter: blur(60px) saturate(1.65);
+  opacity: var(--workflow-input-opacity);
+  mask-image: radial-gradient(ellipse at 50% 85%, #000 30%, transparent 75%);
+  animation: workflow-image-drift 13s ease-in-out infinite alternate;
+}
+.workflow-preview[data-state="failed"] .workflow-glow {
+  opacity: 0.45;
+}
+.workflow-progress {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  color: var(--text-primary);
+  pointer-events: none;
+}
+.workflow-progress-content {
+  width: min(300px, 100%);
+}
+/* The timer is part of the centered title, so the title and the step list
+   share one center line. */
+.workflow-progress-title {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 8px;
+  font-size: var(--ui-font-subtitle);
+  font-weight: 500;
+  line-height: var(--ui-leading-subtitle);
+}
+.workflow-progress-title time {
+  color: var(--text-secondary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: var(--ui-font-label);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.workflow-steps {
+  width: fit-content;
+  max-width: 100%;
+  padding: 0;
+  margin: 24px auto 0;
+  list-style: none;
+  text-align: left;
+}
+.workflow-steps li {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 10px;
+  padding: 4px 0;
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  color: var(--text-secondary);
+}
+.workflow-step-marker {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 20px;
+  color: var(--text-secondary);
+}
+.workflow-steps li[data-state="complete"] {
+  opacity: 0.7;
+}
+.workflow-steps li[data-state="current"] {
+  color: var(--text-primary);
+}
+.workflow-steps li:not([data-state="complete"]) .workflow-step-marker::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+/* The step under way breathes like the chat's tool-call light, so a long
+   generation reads as working rather than stuck. */
+.workflow-steps li[data-state="current"] .workflow-step-marker::after {
+  animation: workflow-step-breathe 1.2s ease-in-out infinite;
+}
+.workflow-steps li[data-state="failed"] {
+  color: var(--destructive);
+}
+
+.workflow-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--divider);
+  border-radius: 16px;
+  background: var(--surface-raised);
+}
+.workflow-panel-content {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+  padding: 20px;
+}
+.workflow-panel-content > header {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+.workflow-title-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+}
+.workflow-title-row h1 {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-primary);
+  font-size: var(--ui-font-title);
+  line-height: var(--ui-leading-title);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workflow-subtitle {
+  overflow: hidden;
+  color: var(--text-secondary);
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.workflow-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.workflow-section h2 {
+  color: var(--text-tertiary);
+  font-size: var(--ui-font-label);
+  font-weight: 500;
+  line-height: var(--ui-leading-label);
+}
+.workflow-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.workflow-input {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px;
+  background: var(--surface-tint);
+  border-radius: 12px;
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  color: var(--text-secondary);
+}
+.workflow-input span {
+  overflow-wrap: anywhere;
+}
+.workflow-input img {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--divider);
+  border-radius: 6px;
+  object-fit: contain;
+  background: var(--surface-default);
+}
+.workflow-prompt {
+  border-radius: 12px;
+  background: var(--surface-tint);
+  padding: 12px;
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 210px;
+  overflow: auto;
+}
+.workflow-facts {
+  border-radius: 12px;
+  background: var(--surface-tint);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+}
+.workflow-facts > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+.workflow-facts dt {
+  flex-shrink: 0;
+  color: var(--text-secondary);
+}
+.workflow-facts dd {
+  min-width: 0;
+  color: var(--text-primary);
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+.workflow-error {
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  color: var(--destructive);
+  overflow-wrap: anywhere;
+}
+/* One flat primary, the rest quiet and alike. */
+.workflow-actions {
+  margin-top: auto;
+  padding: 12px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.workflow-actions .workflow-action-button {
+  cursor: pointer;
+  width: 100%;
+  height: 36px;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 12px;
+  border: 1px solid var(--divider-strong);
+  border-radius: 10px;
+  background-color: var(--surface-raised);
+  box-shadow: none;
+  color: var(--text-primary);
+  font-size: var(--ui-font-control);
+  line-height: var(--ui-leading-control);
+  font-weight: 500;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+  white-space: nowrap;
+  text-align: center;
+}
+.workflow-actions .workflow-action-button:hover {
+  background-color: var(--surface-tint);
+}
+.workflow-action-row {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.workflow-actions .workflow-error {
+  margin: 0 0 8px;
+}
+.workflow-actions .workflow-download {
+  height: 40px;
+  border-color: transparent;
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+.workflow-actions .workflow-download:hover {
+  background: color-mix(in oklab, var(--primary) 90%, black);
+}
+.workflow-actions .workflow-reveal {
+  height: 40px;
+}
+.workflow-download-ellipsis span {
+  animation: workflow-download-dot 1.2s ease-in-out infinite;
+}
+.workflow-download-ellipsis span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.workflow-download-ellipsis span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+@keyframes workflow-download-dot {
+  0%,
+  100% {
+    opacity: 0.25;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+.workflow-action-button svg {
+  flex: none;
+}
+.workflow-cancel-note {
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  color: var(--text-secondary);
+}
+.workflow-reconnect {
+  font-size: var(--ui-font-label);
+  color: var(--text-secondary);
+  line-height: var(--ui-leading-label);
+}
+.workflow-reconnect button {
+  margin-left: -10px;
+}
+.workflow-error-page {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 32px;
+  text-align: center;
+}
+.workflow-error-page p {
+  color: var(--text-secondary);
+  max-width: 420px;
+  font-size: var(--ui-font-control);
+  line-height: var(--ui-leading-control);
+}
+
+@keyframes workflow-step-breathe {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes workflow-drift {
+  from {
+    transform: translate(-10%, 8%) scale(0.92) rotate(-8deg);
+  }
+  to {
+    transform: translate(22%, -18%) scale(1.25) rotate(12deg);
+  }
+}
+@keyframes workflow-image-drift {
+  from {
+    transform: translate(-6%, 6%) scale(1);
+  }
+  to {
+    transform: translate(8%, -6%) scale(1.18);
+  }
+}
+@media (max-width: 1000px) {
+  .workflow-page {
+    padding: 24px 20px;
+  }
+  .workflow-layout {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 20px;
+    min-height: calc(100dvh - 48px);
+  }
+  .workflow-panel-content {
+    padding: 24px 20px;
+  }
+  .workflow-actions {
+    padding: 20px;
+  }
+}
+@media (max-width: 760px) {
+  .workflow-page {
+    padding-top: 20px;
+  }
+  .workflow-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    min-height: 0;
+  }
+  .workflow-stage {
+    container-type: normal;
+  }
+  .workflow-panel {
+    min-height: 460px;
+  }
+  .workflow-preview {
+    border-radius: 13px;
+  }
+  .workflow-result {
+    --workflow-preview-max-height: min(
+      640px,
+      calc(65dvh - var(--workflow-controls-height))
+    );
+  }
+  .workflow-steps {
+    margin-top: 12px;
+  }
+  .workflow-glow > span {
+    filter: blur(26px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .workflow-glow > span,
+  .workflow-glow-input {
+    animation: none;
+    will-change: auto;
+  }
+  .workflow-output {
+    transition: none;
+  }
+}
+
+/* Pair the viewer matte with an Inspector-style information column. */
+:root[data-chatcut-skin="davinci-resolve"] {
+  .workflow-page {
+    padding: 0;
+    background: var(--surface-void);
+  }
+
+  .workflow-layout {
+    gap: 1px;
+    min-height: 100%;
+    background: var(--divider);
+  }
+
+  .workflow-stage,
+  .workflow-preview {
+    border-radius: 0;
+    background: var(--surface-void);
+  }
+
+  .workflow-glow {
+    display: none;
+  }
+
+  .workflow-panel {
+    border: 0;
+    border-radius: 0;
+    background: var(--surface-default);
+  }
+
+  .workflow-panel-content {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .workflow-panel-content > header,
+  .workflow-section {
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--divider);
+  }
+
+  .workflow-title-row h1 {
+    font: 600 14px/20px var(--font-sans);
+  }
+
+  .workflow-actions {
+    padding: 8px 12px;
+    border-top: 1px solid var(--divider);
+    background: var(--surface-base);
+  }
+
+  .workflow-actions .workflow-action-button {
+    min-height: 25px;
+    height: auto;
+    padding-block: 3px;
+    border: 1px solid var(--divider-strong);
+    border-radius: 13px;
+    background: var(--surface-base);
+    color: var(--text-secondary);
+  }
+
+  .workflow-actions .workflow-download {
+    border-color: var(--primary);
+    color: var(--text-primary);
+  }
+}
+/*
+ * The original visual direction (the Skills Entry Dashboard's look), applied
+ * when Experiments sets :root[data-visual="original"]. Scope every rule to
+ * that attribute so the refined direction is untouched.
+ */
+
+/* ── Window frame ──────────────────────────────────────────────────────
+   A grey window: the title row and the sidebar sit on the window itself,
+   and every page is an inset rounded panel. */
+
+:root[data-visual="original"] [data-app-frame] > div:has(> [data-app-panel]) {
+  background-color: transparent;
+}
+
+:root[data-visual="original"] [data-app-panel] {
+  margin: 0 8px 8px 0;
+  border: 1px solid var(--divider);
+  border-radius: 10px;
+  background-color: var(--surface-default);
+}
+
+/* Home has no project bar, so the title row stays empty above the panel. */
+:root[data-visual="original"] [data-app-frame="home"] [data-app-panel] {
+  margin-top: 40px;
+}
+
+:root[data-visual="original"]
+  [data-app-frame]:has([data-app-sidebar="hidden"])
+  [data-app-panel] {
+  margin-left: 8px;
+}
+
+/* A project's bar reads as part of the title row. */
+:root[data-visual="original"] [data-app-bar-slot] {
+  border-bottom-color: transparent;
+  background-color: transparent;
+}
+
+/* ── Home ──────────────────────────────────────────────────────────── */
+
+:root[data-visual="original"] .home-bloom {
+  pointer-events: none;
+  position: absolute;
+  inset: -90px -140px -70px;
+  filter: blur(46px);
+  opacity: 0.9;
+}
+
+:root[data-visual="original"] .home-bloom::before,
+:root[data-visual="original"] .home-bloom::after,
+:root[data-visual="original"] .home-bloom > span {
+  content: "";
+  position: absolute;
+  border-radius: 9999px;
+}
+
+:root[data-visual="original"] .home-bloom::before {
+  left: 18%;
+  top: 22%;
+  width: 46%;
+  height: 58%;
+  background: var(--home-bloom-a);
+  animation: original-bloom-drift 18s var(--home-ease) infinite alternate;
+}
+
+:root[data-visual="original"] .home-bloom::after {
+  right: 12%;
+  top: 34%;
+  width: 34%;
+  height: 50%;
+  background: var(--home-bloom-c);
+  animation: original-bloom-drift 22s var(--home-ease) infinite
+    alternate-reverse;
+}
+
+:root[data-visual="original"] .home-bloom > span {
+  left: 34%;
+  bottom: 4%;
+  width: 36%;
+  height: 40%;
+  background: var(--home-bloom-b);
+  animation: original-bloom-drift 26s var(--home-ease) infinite alternate;
+}
+
+@keyframes original-bloom-drift {
+  from {
+    transform: translate3d(-4%, 2%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(5%, -3%, 0) scale(1.08);
+  }
+}
+
+/* The composer brightens its own bloom while someone is writing. */
+:root[data-visual="original"] [data-home-composer-active] .home-bloom {
+  opacity: 1;
+}
+
+/* Suggestions open over the starts and the gallery, which step back. */
+:root[data-visual="original"] [data-home-page] [data-home-prompts] {
+  transition: opacity 200ms;
+}
+
+:root[data-visual="original"]
+  [data-home-page]:has([data-home-suggestions])
+  [data-home-prompts] {
+  pointer-events: none;
+  opacity: 0;
+}
+
+:root[data-visual="original"]
+  [data-home-page]:has([data-home-suggestions])
+  [data-explore-gallery] {
+  opacity: 0.3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-visual="original"] .home-bloom::before,
+  :root[data-visual="original"] .home-bloom::after,
+  :root[data-visual="original"] .home-bloom > span {
+    animation: none;
+  }
+}
+
+/* ── Skill page ────────────────────────────────────────────────────── */
+
+/* The page's intro, as one header line: the name, then what it does. */
+:root[data-visual="original"] [data-original-skill-heading] [data-skill-intro] {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+
+:root[data-visual="original"]
+  [data-original-skill-heading]
+  [data-skill-intro]
+  > :first-child {
+  flex-shrink: 0;
+}
+
+:root[data-visual="original"]
+  [data-original-skill-heading]
+  [data-skill-intro]
+  h1 {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 20px;
+  white-space: nowrap;
+}
+
+/* The Skill mark came later; the original header names the skill alone. */
+:root[data-visual="original"]
+  [data-original-skill-heading]
+  [data-skill-intro]
+  h1
+  + span {
+  display: none;
+}
+
+:root[data-visual="original"]
+  [data-original-skill-heading]
+  [data-skill-intro]
+  p {
+  min-width: 0;
+  margin-top: 0;
+  overflow: hidden;
+  color: var(--text-tertiary);
+  font-size: 12.5px;
+  line-height: 18px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* The docked composer: media inputs in a left column, the note on top of
+   the settings beside them. Neighbouring media fields already share a row,
+   so a row holding a file input is a media row. */
+:root[data-visual="original"] [data-original-composer-body] {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-auto-flow: row dense;
+  align-content: start;
+}
+
+:root[data-visual="original"] [data-original-fields] {
+  display: contents;
+}
+
+:root[data-visual="original"] [data-original-composer-body] > *,
+:root[data-visual="original"] [data-original-fields] > * {
+  grid-column: 2;
+  margin-top: 10px;
+}
+
+:root[data-visual="original"]
+  [data-original-composer-body]
+  > [data-original-note] {
+  grid-row: 1;
+  margin-top: 0;
+}
+
+:root[data-visual="original"] [data-original-composer-body] > p {
+  margin-top: 4px;
+}
+
+/* Spans the note and the settings rows beside it. */
+:root[data-visual="original"]
+  [data-original-fields]
+  > :has(input[type="file"], [data-project-slot]) {
+  grid-column: 1;
+  grid-row: span 8;
+  align-self: start;
+  margin: 0 16px 0 0;
+}
+/* Resolve Studio 21.2 Project Manager, sampled from the native macOS window.
+   The flat toolbar, project canvas and footer share a surface. The darker
+   top bar and the black thumbnail frame are separate from the Edit panels. */
+:root[data-chatcut-skin="davinci-resolve"] {
+  --resolve-manager-toolbar-height: 40px;
+
+  :is(
+    [data-home-page],
+    [data-asset-library-page],
+    [data-connectors-page],
+    [data-dashboard-modal],
+    [data-dashboard-page]
+  ) {
+    --ui-page-inset: 16px;
+    background: var(--surface-base);
+  }
+
+  [data-app-sidebar-column] {
+    background: var(--surface-default);
+    border-inline-end: 1px solid var(--divider);
+  }
+
+  [data-sidebar-header] {
+    background: var(--resolve-titlebar);
+    border-bottom: 1px solid var(--divider);
+  }
+
+  [data-home-sidebar] {
+    padding: 4px 0;
+    background: var(--surface-default);
+  }
+
+  [data-home-sidebar] nav {
+    gap: 0;
+  }
+
+  [data-sidebar-row] {
+    min-height: 24px;
+    height: auto;
+    padding-inline: 10px;
+    border-radius: 0;
+    font-size: 12px;
+    font-weight: 400;
+  }
+
+  [data-sidebar-row][aria-current="true"] {
+    color: var(--text-primary);
+    background: var(--surface-selected);
+  }
+
+  [data-sidebar-row][aria-current="true"] > span:first-child {
+    color: inherit;
+  }
+
+  :is([data-dashboard-page], [data-asset-library-page], [data-connectors-page])
+    [data-page-header] {
+    padding-block: 0;
+    padding-inline-start: max(
+      16px,
+      calc(var(--title-bar-clearance, 0px) + 4px)
+    );
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-titlebar);
+  }
+
+  :is([data-dashboard-page], [data-asset-library-page], [data-connectors-page])
+    [data-page-header]
+    > div:first-child {
+    min-height: var(--resolve-manager-toolbar-height);
+  }
+
+  :is([data-dashboard-page], [data-asset-library-page], [data-connectors-page])
+    [data-page-title],
+  :is([data-home-zone-title], [data-shelf-title]) {
+    font: 600 13px/18px var(--font-sans);
+    letter-spacing: normal;
+  }
+
+  :is([data-connectors-page], [data-asset-library-page])
+    [data-page-header]
+    > p {
+    margin: 0;
+    padding-bottom: 6px;
+    color: var(--text-tertiary);
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  :is(
+      [data-home-category-tabs],
+      [data-asset-library-page],
+      [data-asset-library-dialog]
+    )
+    [role="tablist"] {
+    gap: 0;
+    margin-block: 0;
+    padding-block: 0;
+    border-color: var(--divider);
+  }
+
+  :is(
+      [data-home-category-tabs],
+      [data-asset-library-page],
+      [data-asset-library-dialog]
+    )
+    [role="tab"],
+  [data-home-category-tabs] nav button[id] {
+    height: 32px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    font-size: 12px;
+  }
+
+  :is(
+      [data-home-category-tabs],
+      [data-asset-library-page],
+      [data-asset-library-dialog]
+    )
+    [role="tab"][aria-selected="true"] {
+    border-bottom: 2px solid var(--resolve-tab-indicator);
+    color: var(--text-primary);
+  }
+
+  :is([data-asset-library-page], [data-asset-library-dialog])
+    [role="tab"]
+    > [aria-hidden="true"] {
+    display: none;
+  }
+
+  [data-category-indicator] {
+    height: 2px;
+    background: var(--resolve-tab-indicator);
+  }
+
+  [data-home-skills-scroll] {
+    --ui-page-top: 4px;
+    --ui-home-top: 48px;
+    --r-home-top: var(--ui-home-top);
+    --ui-page-inset: 20px;
+  }
+
+  [data-home-skills-content] {
+    row-gap: 32px;
+  }
+
+  [data-home-page] h1 {
+    font: 600 15px/22px var(--font-sans);
+    letter-spacing: normal;
+  }
+
+  [data-home-zone] > header {
+    align-items: center;
+    min-height: 32px;
+    margin-block-end: 12px;
+    border-bottom: 1px solid var(--divider);
+  }
+
+  .home-card-media,
+  .asset-library-thumb,
+  [data-dashboard-thumb] {
+    border: 1px solid var(--divider);
+    border-radius: 3px;
+    outline: none;
+    box-shadow: none;
+  }
+
+  .home-card:hover .home-card-media,
+  .home-card:focus-visible .home-card-media,
+  button:hover .asset-library-thumb {
+    border-color: var(--divider-strong);
+    transform: none;
+    box-shadow: none;
+  }
+
+  .home-card:focus-visible .home-card-media,
+  button:focus-visible .asset-library-thumb {
+    outline: 2px solid var(--primary);
+    outline-offset: -2px;
+  }
+
+  :is([data-home-project-card], [data-home-new-project], [data-home-blank-card])
+    [data-home-card-title],
+  [data-home-skill-card] [data-home-card-title] {
+    width: 100%;
+    color: var(--text-tertiary);
+    font-family: var(--font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    text-align: center;
+  }
+
+  [data-home-card-description] {
+    text-align: center;
+  }
+
+  [data-home-new-project] .home-card-media {
+    border: 1px solid var(--divider);
+    background: var(--surface-void);
+    color: var(--text-tertiary);
+  }
+
+  [data-home-composer-dock] {
+    padding-block: 10px;
+    border-top: 1px solid var(--divider);
+    background: var(--surface-base);
+  }
+
+  :is([data-home-prompts], [data-home-composer]) [data-pill],
+  [data-home-suggestions] {
+    border: 1px solid var(--divider-strong);
+    border-radius: var(--radius-control);
+    background: var(--surface-base);
+    color: var(--text-secondary);
+    box-shadow: none;
+  }
+
+  .home-bloom {
+    display: none;
+  }
+
+  [data-home-skill-page] > [data-window-drag-region] {
+    height: var(--resolve-manager-toolbar-height);
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-titlebar);
+  }
+
+  [data-asset-library-dialog] > [data-slot="dialog-header"]:not(.sr-only) {
+    min-height: 34px;
+    height: auto;
+    background: var(--surface-base);
+    border-color: var(--divider);
+  }
+
+  :is([data-asset-use], .asset-library-tile-action:not([aria-haspopup])) {
+    height: 25px;
+    padding-inline: 12px;
+    border: 1px solid var(--divider-strong);
+    border-radius: 13px;
+    background: var(--surface-base);
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  :is([data-asset-use], .asset-library-tile-action:not([aria-haspopup])):hover {
+    border-color: var(--text-tertiary);
+    color: var(--text-primary);
+  }
+
+  [data-asset-browser-grid="page"] {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 196px), 1fr));
+    gap: 24px 32px;
+  }
+
+  [data-asset-browser-grid] > :is(div, button) > :last-child {
+    justify-content: center;
+  }
+
+  [data-asset-browser-grid] > div > :last-child > button:first-child {
+    text-align: center;
+  }
+
+  [data-asset-browser-detail] input:not([type="file"]) {
+    border-radius: var(--radius-control);
+  }
+}
+
+/* The original Home places a separate panel below the macOS controls. */
+:root[data-chatcut-skin="davinci-resolve"][data-visual="original"]
+  [data-app-frame="home"]
+  [data-app-panel] {
+  margin-inline: 0;
+  margin-bottom: 0;
+  border-radius: 0;
+  border-inline: 0;
+}

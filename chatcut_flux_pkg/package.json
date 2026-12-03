@@ -1,0 +1,91 @@
+{
+  "name": "@chatcut/flux",
+  "description": "ChatCut Flux TypeScript SDK",
+  "bin": {
+    "flux": "./dist/platforms/electron/cli/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "main": "./dist/platforms/electron/index.js",
+  "types": "./dist/platforms/electron/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": "./dist/platforms/electron/index.js",
+    "./captions": "./dist/captions/index.js",
+    "./contracts": "./dist/contracts/index.js",
+    "./state": "./dist/state/index.js",
+    "./builtins": "./dist/builtins/index.js",
+    "./project": "./dist/project/index.js",
+    "./runtime": {
+      "react-native": "./dist/platforms/mobile/runtime/mobile.js",
+      "browser": "./dist/runtime/access.js",
+      "default": "./dist/platforms/electron/runtime/renderer.js"
+    },
+    "./editing/*": null,
+    "./captions/*": null,
+    "./contracts/*": null,
+    "./bindings/capability-inputs": null,
+    "./electron/validator/pixel-effect/validation": null,
+    "./state/*": null,
+    "./converters/memory-to-render-operations": null,
+    "./bindings/playback": null,
+    "./mobile/bindings/mobile-player": null,
+    "./models/install": null,
+    "./electron/bindings/renderer": null,
+    "./electron/bindings/renderer-client": null,
+    "./mobile/bindings/mobile-client": null,
+    "./electron/resources/renderer": null,
+    "./capture/session": null,
+    "./export/session": null,
+    "./processing/client": null,
+    "./thumbnail/read": null,
+    "./runtime/*": null,
+    "./project/project": null,
+    "./project/playback": null,
+    "./project/render": null,
+    "./task": null,
+    "./resources/tasks": null,
+    "./platforms/*": null,
+    "./electron/*": "./dist/platforms/electron/*.js",
+    "./mobile/*": "./dist/platforms/mobile/*.js",
+    "./*": "./dist/*.js"
+  },
+  "publishConfig": {
+    "access": "restricted"
+  },
+  "dependencies": {
+    "@noble/hashes": "2.0.1",
+    "acorn": "8.15.0",
+    "acorn-jsx": "5.3.2",
+    "acorn-walk": "8.3.4",
+    "base64-js": "1.5.1",
+    "deep-eql": "5.0.2",
+    "immer": "11.1.4",
+    "lodash": "4.17.21",
+    "opencc-js": "1.4.2",
+    "path-browserify": "1.0.1",
+    "proper-lockfile": "4.1.2",
+    "sucrase": "3.35.0",
+    "text-encoding": "0.7.0",
+    "undici": "7.30.2",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "react-native": ">=0.81.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native": {
+      "optional": true
+    }
+  },
+  "version": "2.0.9",
+  "gitSha": "8ada21cf3d51d7372af89046e6b87233afcfcaed",
+  "optionalDependencies": {
+    "@chatcut/flux-darwin-arm64": "2.0.9",
+    "@chatcut/flux-darwin-x64": "2.0.9",
+    "@chatcut/flux-linux-x64": "2.0.9",
+    "@chatcut/flux-win32-x64": "2.0.9"
+  }
+}

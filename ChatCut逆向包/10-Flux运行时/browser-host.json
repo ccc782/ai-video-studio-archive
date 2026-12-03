@@ -1,0 +1,9 @@
+{
+  "electronVersion": "44.0.0-flux.1",
+  "nodeModuleVersion": 149,
+  "headers": "node-headers",
+  "executable": "browser/electron.exe",
+  "nativeBinary": "browser/electron.exe",
+  "applicationExecutable": "ChatCut.exe",
+  "host": "application"
+}

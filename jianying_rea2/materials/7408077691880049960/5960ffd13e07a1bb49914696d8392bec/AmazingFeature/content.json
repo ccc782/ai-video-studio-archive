@@ -1,0 +1,11 @@
+{
+	"ae_tool" : "AmazingEditor",
+	"content" : {},
+	"needblend" : false,
+	"requirement" : 
+	{
+		"faceDetect" : true
+	},
+	"tag" : "AMG_38158859086164348116476575356245562251",
+	"version" : "1.0"
+}

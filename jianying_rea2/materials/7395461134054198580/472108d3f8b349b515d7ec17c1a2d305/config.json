@@ -1,0 +1,25 @@
+{
+    "ae_tool": "AmazingEditor",
+    "bALG_BACH_CONFIG": true,
+    "effect": {
+        "Link": [
+            {
+                "path": "AmazingFeature_on_face/",
+                "type": "AmazingFeature",
+                "zorder": 2991
+            },
+            {
+                "path": "AmazingFeature_on_shoulder/",
+                "type": "AmazingFeature",
+                "zorder": 2992
+            },
+            {
+                "path": "AmazingFeature_distortion/",
+                "type": "AmazingFeature",
+                "zorder": 3001
+            }
+        ]
+    },
+    "name": "d10e3c30a8f311ed95a7f02f744f36cc",
+    "version": "12.3.0"
+}

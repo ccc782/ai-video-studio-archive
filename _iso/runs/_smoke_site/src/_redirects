@@ -1,0 +1,13 @@
+# Old personal-site paths -> new home
+/notes/                    /           301
+/notes/*                   /           301
+/projects.html             /           301
+/projects                  /           301
+/about.html                /about/     301
+/contact.html              /contact/   301
+/privacy.html              /privacy/   301
+/services/                 /           301
+/solutions/                /           301
+/cases/                    /stars/     301
+/news/                     /stars/     301
+/feed.xml                  /feed.xml   200

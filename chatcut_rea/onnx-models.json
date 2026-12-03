@@ -1,0 +1,57 @@
+{
+ "depth-anything-v2-small/1.0.0/model_fp16.onnx": {
+  "path": "depth-anything-v2-small/1.0.0/model_fp16.onnx",
+  "bytes": 49642442,
+  "ir_version": 9,
+  "producer": "pytorch 2.3.0",
+  "graph": "main_graph",
+  "nodeCount": 838,
+  "opsets": [
+   {
+    "domain": "ai.onnx",
+    "version": 14
+   }
+  ],
+  "metadata": {},
+  "inputs": [
+   {
+    "name": "pixel_values",
+    "dims": [
+     "batch_size",
+     3,
+     "height",
+     "width"
+    ],
+    "elemType": 1
+   }
+  ],
+  "outputs": [
+   {
+    "name": "predicted_depth",
+    "dims": [
+     "floor(1.0*batch_size)",
+     "14*floor(height/14)",
+     "14*floor(width/14)"
+    ],
+    "elemType": 1
+   }
+  ],
+  "topOps": {
+   "Add": 150,
+   "Mul": 90,
+   "Gather": 73,
+   "MatMul": 72,
+   "ReduceMean": 50,
+   "Concat": 42,
+   "Transpose": 42,
+   "Unsqueeze": 41,
+   "Div": 39,
+   "Conv": 31,
+   "Reshape": 30,
+   "Shape": 26,
+   "Sub": 25,
+   "Pow": 25,
+   "Sqrt": 25
+  }
+ }
+}

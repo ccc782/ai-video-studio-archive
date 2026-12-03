@@ -1,0 +1,48 @@
+{
+	"version":	"1.0",
+	"mode":	2,
+	"name":	"2024_02_21_15_56_45_c1ef0f35d08e11ee8ba842383c80bd25",
+	"nodes":	[{
+			"name":	"blit_0",
+			"type":	"blit",
+			"config":	{
+				"size":	{
+					"width":	360,
+					"height":	640
+				},
+				"keyMaps":	{
+					"intParam":	{
+					},
+					"floatParam":	{
+					},
+					"stringParam":	{
+					},
+					"pathParam":	{
+					}
+				}
+			}
+		}, {
+			"name":	"nh_script_0",
+			"type":	"script",
+			"config":	{
+				"keyMaps":	{
+					"intParam":	{
+					},
+					"floatParam":	{
+					},
+					"stringParam":	{
+					},
+					"pathParam":	{
+						"model_name":	"nh_packed.model",
+						"packed_model_group_key":	"script"
+					}
+				}
+			}
+		}],
+	"links":	[{
+			"fromNode":	"blit_0",
+			"fromIndex":	0,
+			"toNode":	"nh_script_0",
+			"toIndex":	0
+		}]
+}

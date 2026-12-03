@@ -1,0 +1,21 @@
+# 仅排除 GitHub 单文件硬限（100MB）之外的大文件，它们走 Release 附件。
+# 见 RELEASE-ASSETS.md 里的完整清单与下载地址。
+
+# 教程视频（24 集，全部 >100MB）
+adudir-tutorials/*.mp4
+
+# 逆向证据大包
+ADu-preserved/_asar/app.asar.original
+chatcut_rea/evidence-main.json
+ChatCut逆向包/06-证据包/evidence-main.json
+jianying_rea/rea/evidence-canvas-agent.json
+jianying-rea-package/extracted/jianying_rea/rea/evidence-canvas-agent.json
+jianying-rea-package/jianying-rea-full-20261202.zip
+_iso/runs/CloakBrowser/out/rea-facts.json
+_iso/runs/CloakBrowser/out/rea.stdout.log
+_rea_out/runtime.evidence.json
+
+# 纯构建垃圾（可随时重建）
+node_modules/
+__pycache__/
+*.pyc

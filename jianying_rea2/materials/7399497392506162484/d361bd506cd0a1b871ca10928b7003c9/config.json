@@ -1,0 +1,22 @@
+{
+    "em_tool": "creator pro", 
+    "updatemode": true, 
+    "name": "2021_08_27_17_22_45_5666c1a3071811eca305acde48001122", 
+    "effect": {
+        "SubLink": null, 
+        "Link": [
+            {
+                "path": "cleanAvatar3D/", 
+                "zorder": 8010, 
+                "type": "AmazingFeature"
+            }
+        ], 
+        "model_names": {
+            "faceDetect": [
+                "tt_face"
+            ]
+        }
+    }, 
+    "bALG_BACH_CONFIG": true, 
+    "version": "9.5.0"
+}

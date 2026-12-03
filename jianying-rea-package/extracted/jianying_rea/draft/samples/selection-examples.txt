@@ -1,0 +1,85 @@
+# Selection Expression 可直接粘贴的语句集
+# 协议：xmldraft/v1 ｜ 来源：references/selection.md + prompts/editing-agent-fornax-sp.md
+# 规则：每条语句以 draft.select() 或 draft.selectAll() 开头，含 ≥1 个 mutation，英文分号收尾。
+#       draft.apply(); 只能最后出现一次。影响 >3 个去重片段时，先只发 mutation，核对 target 后再单独 apply。
+#
+# ---- 0. 单独提交已暂存的修改 ----
+draft.apply();
+
+
+# ---- 1. 整份草稿替换为最小样例（samples/min-001-*.xml 的内容）----
+# 注意：影响片段数 >3 时建议分 main / multi 两步，先不带 apply。
+draft.select("draft").replaceChildrenXml('<main><video id="v1" ref="video1" volume="100"><time duration="5000" material_start="0"/></video></main><multi><audio id="a1" ref="music1" volume="40"><time start="0" duration="5000" material_start="0"/><fade in="500" out="800"/></audio><text id="t1" font_ref="font1"><time start="500" duration="3000"/><content><sub text="开场标题" size="16" color="#FFFFFF"/></content><transform justify-self="center" align-self="start" padding-top="8%" max_width="80%" overflow="scale-down"/></text><subtitle id="s1" font_ref="font1"><time start="0" duration="2000"/><content><sub text="第一句字幕" size="10" color="#FFFFFF"/></content><transform justify-self="center" align-self="end" padding-bottom="12%"/></subtitle></multi>'); draft.apply();
+
+
+# ---- 2. 主轨整体重建（fragment 只放 video/image，不包 <main>）----
+draft.select("main").replaceChildrenXml('<video id="v1" ref="video1" volume="100"><time duration="5000" material_start="0"/></video><video id="v2" ref="video2" volume="100"><time duration="4000" material_start="1000"/></video>'); draft.apply();
+
+
+# ---- 3. 往 multi 追加 overlay（字幕 + 文字 + BGM）----
+draft.select("multi").appendXml('<subtitle id="s1" font_ref="font1"><time start="0" duration="2000"/><content><sub text="第一句字幕" size="10"/></content></subtitle>'); draft.select("multi").appendXml('<text id="t1" font_ref="font1"><time start="500" duration="3000"/><content><sub text="开场标题" size="16"/></content></text>'); draft.select("multi").appendXml('<audio id="a1" ref="music1" volume="40"><time start="0" duration="5000" material_start="0"/></audio>'); draft.apply();
+
+
+# ---- 4. 改文案（只动 content/sub.text，保持时间与样式）----
+draft.select('subtitle[id="s1"] > content > sub').attr("text", "换成这句"); draft.apply();
+
+
+# ---- 5. 全部普通字幕改字号（不命中普通标题 text）----
+draft.selectAll("subtitle > content > sub").attr("size", "10"); draft.apply();
+
+
+# ---- 6. 全部文字/字幕改字间距、行间距（宿主属性，不是独立标签）----
+draft.selectAll("subtitle").attr("letter_spacing", "60"); draft.selectAll("subtitle").attr("line_spacing", "10"); draft.apply();
+
+
+# ---- 7. 调整单段音量与淡入淡出 ----
+draft.select('audio[id="a1"]').attr("volume", "35"); draft.select('audio[id="a1"] > fade').attr("in", "1000"); draft.apply();
+
+
+# ---- 8. 改副轨片段时间（副轨必须有 start）----
+draft.select('audio[id="a1"] > time').attr("start", "1500"); draft.select('audio[id="a1"] > time').attr("duration", "4000"); draft.apply();
+
+
+# ---- 9. 加转场（只能挂在非尾部主轨片段的边界左侧）----
+draft.select('video[id="v1"]').appendXml('<transition id="tr1" ref="transition1" duration="800"/>'); draft.apply();
+
+
+# ---- 10. 加画中画 + 蒙版 ----
+draft.select("multi").appendXml('<image id="pip1" ref="image1"><time start="1000" duration="5000"/><transform layout="absolute" x="0.5" y="0.35" scale="0.4"/><mask ref="mask1" shape="rectangle" width="0.45" height="0.3" center_x="0" center_y="0" feather="0.08"/></image>'); draft.apply();
+
+
+# ---- 11. 删除节点 / 删除属性（必须显式）----
+draft.select('subtitle[id="s1"]').remove(); draft.select('video[id="v1"]').removeAttr("volume"); draft.apply();
+
+
+# ---- 12. 整草稿字幕识别（识别结果由 apply 后回读，表达式内不能引用）----
+draft.select("draft").appendXml('<subtitle_recognize id="recognize_subtitles"/>'); draft.apply();
+
+
+# ---- 13. 只识别某一个视频片段 ----
+draft.select('video[id="v1"]').appendXml('<subtitle_recognize id="subrec_v1"/>'); draft.apply();
+
+
+# ---- 14. 调整画布（必须成对写 positive int width/height）----
+draft.select("draft").attr("width", "1080"); draft.select("draft").attr("height", "1920"); draft.select("draft").attr("ratio", "9:16"); draft.apply();
+
+
+# ---- 15. 重排主轨顺序（逗号分隔直接子节点 id）----
+draft.select("main").reorderChildrenById("v2,v1"); draft.apply();
+
+
+# ============ 反例（提交上去必被拒，不要这么写）============
+# 入口后又调 selectAll：
+#   draft.select("draft").selectAll("text").attr("letter_spacing", "60"); draft.apply();
+# 语句缺英文分号：
+#   draft.select("main").replaceChildrenXml("<video id=\"v1\"/>")
+# replaceChildrenXml 包了被选中节点自身：
+#   draft.select("main").replaceChildrenXml("<main><video id=\"v1\"/></main>");
+# 把 letter_spacing 写成非法标签：
+#   draft.select("multi").appendXml('<text id="t1"><letter_spacing="60"/></text>');
+# 文字片段写 time.speed：
+#   draft.select('text[id="t1"] > time').attr("speed", "1");
+# 尾部主轨片段挂转场：
+#   draft.select('video[id="v2"]').appendXml('<transition id="tr2" ref="transition1" duration="800"/>');   # v2 是最后一段
+# layout=absolute 缺 y：
+#   draft.select("multi").appendXml('<image id="p"><transform layout="absolute" x="0.5"/></image>');

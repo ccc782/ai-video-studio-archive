@@ -1,0 +1,14 @@
+{
+    "effect": {
+        "Link": [
+            {
+                "type": "AmazingFeature",
+                "zorder": 10000,
+                "path": "GESticker_CenterCrop_1/",
+                "sub_type": "audio"
+            }
+        ]
+    },
+    "name": "GESticker_CenterCrop_shangxia_0422_114514",
+    "version": "13.3.0"
+}

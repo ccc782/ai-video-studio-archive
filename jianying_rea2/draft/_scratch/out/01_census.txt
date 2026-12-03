@@ -1,0 +1,163 @@
+# draft_info.json 概览
+顶层键数 = 29
+顶层键: id, name, path, source, version, new_version, canvas_config, fps, duration, color_space, tracks, materials, config, platform, last_modified_platform, keyframes, keyframe_graph_list, cover, create_time, update_time, extra_info, free_render_index_mode_on, render_index_track_mode_on, group_container, mutable_config, relationships, retouch_cover, static_cover_image_path, time_marks
+
+## 标量/关键字段
+- `id` = 'AFC9E2C5-EC83-4C61-80F3-14ADDDFB3BAD'
+- `name` = ''
+- `path` = ''
+- `version` = 360000
+- `new_version` = '110.0.0'
+- `platform` = {"app_id": 3704, "app_source": "lv", "app_version": "5.9.0", "os": "windows"}
+- `fps` = 30
+- `duration` = 894633323
+- `create_time` = 0
+- `update_time` = 0
+- `canvas_config` = {"width": 1920, "height": 1080, "ratio": "original"}
+- `color_space` = 0
+- `config` = {"adjust_max_index": 1, "attachment_info": [], "combination_max_index": 1, "export_range": null, "extract_audio_last_index": 1, "lyrics_recognition_id": "", "lyrics_sync": true, "lyrics_taskinfo": [], "maintrack_adsorb": false, "material_save_mode": 0, "multi_language_current": "none", "multi_langua …
+- `source` = 'default'
+
+## materials 表清单 (共 45 张)
+
+| 表名 | 条数 | 首条键数 | id 前缀示例 |
+|---|---:|---:|---|
+| `ai_translates` | 0 | 0 |  |
+| `audio_balances` | 0 | 0 |  |
+| `audio_effects` | 0 | 0 |  |
+| `audio_fades` | 0 | 0 |  |
+| `audio_track_indexes` | 0 | 0 |  |
+| `audios` | 0 | 0 |  |
+| `beats` | 0 | 0 |  |
+| `canvases` | 0 | 0 |  |
+| `chromas` | 0 | 0 |  |
+| `color_curves` | 0 | 0 |  |
+| `common_mask` | 0 | 0 |  |
+| `digital_humans` | 0 | 0 |  |
+| `drafts` | 0 | 0 |  |
+| `effects` | 0 | 0 |  |
+| `flowers` | 0 | 0 |  |
+| `green_screens` | 0 | 0 |  |
+| `handwrites` | 0 | 0 |  |
+| `hsl` | 0 | 0 |  |
+| `images` | 0 | 0 |  |
+| `log_color_wheels` | 0 | 0 |  |
+| `loudnesses` | 0 | 0 |  |
+| `manual_deformations` | 0 | 0 |  |
+| `material_animations` | 615 | 4 | 03580E40… |
+| `material_colors` | 0 | 0 |  |
+| `multi_language_refs` | 0 | 0 |  |
+| `placeholders` | 0 | 0 |  |
+| `plugin_effects` | 0 | 0 |  |
+| `primary_color_wheels` | 0 | 0 |  |
+| `realtime_denoises` | 0 | 0 |  |
+| `shapes` | 0 | 0 |  |
+| `smart_crops` | 0 | 0 |  |
+| `smart_relights` | 0 | 0 |  |
+| `sound_channel_mappings` | 0 | 0 |  |
+| `speeds` | 433 | 5 | 583eb42f… |
+| `stickers` | 0 | 0 |  |
+| `tail_leaders` | 0 | 0 |  |
+| `text_templates` | 0 | 0 |  |
+| `texts` | 615 | 32 | 3C7B42F7… |
+| `time_marks` | 0 | 0 |  |
+| `transitions` | 0 | 0 |  |
+| `video_effects` | 0 | 0 |  |
+| `video_trackings` | 0 | 0 |  |
+| `videos` | 1 | 17 | b9c2cf49… |
+| `vocal_beautifys` | 0 | 0 |  |
+| `vocal_separations` | 0 | 0 |  |
+
+## tracks (共 2 条)
+
+| # | id | type | flag | attribute | name | segments |
+|---:|---|---|---:|---|---|---:|
+| 0 | `e3d3aeba8b174c00ba752b4b7a5ec165` | `video` | 0 | 0 |  | 433 |
+| 1 | `5876339C-08E3-4D88-A9CF-D9868596912A` | `text` | 0 | 0 |  | 615 |
+
+### track 完整键集合
+- `id`: 出现 2/2 次
+- `type`: 出现 2/2 次
+- `name`: 出现 2/2 次
+- `is_default_name`: 出现 2/2 次
+- `attribute`: 出现 2/2 次
+- `flag`: 出现 2/2 次
+- `segments`: 出现 2/2 次
+
+## segment 类型分布
+
+- track.type=`text` has material_id=True : 615
+- track.type=`video` has material_id=True : 433
+
+## segment 键集合（按 track.type 汇总）
+
+### track.type=video (433 segs)
+- `id` 433/433
+- `material_id` 433/433
+- `extra_material_refs` 433/433
+- `source_timerange` 433/433
+- `target_timerange` 433/433
+- `speed` 433/433
+- `volume` 433/433
+- `last_nonzero_volume` 433/433
+- `visible` 433/433
+- `reverse` 433/433
+- `is_tone_modify` 433/433
+- `render_index` 433/433
+- `track_render_index` 433/433
+- `track_attribute` 433/433
+- `common_keyframes` 433/433
+- `keyframe_refs` 433/433
+- `enable_adjust` 433/433
+- `enable_color_curves` 433/433
+- `enable_color_wheels` 433/433
+- `enable_lut` 433/433
+- `enable_color_correct_adjust` 433/433
+- `enable_color_match_adjust` 433/433
+- `enable_smart_color_adjust` 433/433
+- `clip` 433/433
+- `uniform_scale` 433/433
+
+### track.type=text (615 segs)
+- `id` 615/615
+- `material_id` 615/615
+- `extra_material_refs` 615/615
+- `source_timerange` 615/615
+- `target_timerange` 615/615
+- `render_timerange` 615/615
+- `speed` 615/615
+- `volume` 615/615
+- `last_nonzero_volume` 615/615
+- `visible` 615/615
+- `reverse` 615/615
+- `is_tone_modify` 615/615
+- `hdr_settings` 615/615
+- `clip` 615/615
+- `uniform_scale` 615/615
+- `render_index` 615/615
+- `track_render_index` 615/615
+- `track_attribute` 615/615
+- `common_keyframes` 615/615
+- `keyframe_refs` 615/615
+- `source` 615/615
+- `template_scene` 615/615
+- `state` 615/615
+- `is_loop` 615/615
+- `is_placeholder` 615/615
+- `responsive_layout` 615/615
+- `enable_adjust` 615/615
+- `enable_lut` 615/615
+- `enable_color_curves` 615/615
+- `enable_color_wheels` 615/615
+- `enable_hsl_curves` 615/615
+- `enable_video_mask` 615/615
+- `enable_color_correct_adjust` 615/615
+- `enable_color_match_adjust` 615/615
+- `enable_smart_color_adjust` 615/615
+
+## 顶层其它结构键
+- `platform`: dict keys=['app_id', 'app_source', 'app_version', 'os']
+- `last_modified_platform`: dict keys=['app_id', 'app_source', 'app_version', 'os']
+- `keyframes`: dict keys=['adjusts', 'audios', 'effects', 'filters', 'handwrites', 'stickers', 'texts', 'videos']
+- `keyframe_graph_list`: list[0] []
+- `relationships`: list[0] []

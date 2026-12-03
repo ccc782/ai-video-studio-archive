@@ -1,0 +1,150 @@
+
+====================== processor-script-sdk.mjs (3641 B) ======================
+  export function createProcessorScriptRuntime(executionPath = process.argv[2] ?? process.env.CUSTOM_AGENT_PROCESSOR_EXECUTION_)
+  --- head ---
+  import {
+    existsSync,
+    mkdirSync,
+    readFileSync,
+    renameSync,
+    writeFileSync,
+  } from "node:fs";
+  import { dirname, isAbsolute, join, relative, resolve } from "node:path";
+  
+  const executionSchemas = new Set([
+    "custom-agent.processor-script-execution.v1",
+    "custom-agent.processor-script-execution.v2",
+  ]);
+  const resultSchema = "custom-agent.processor-script-result.v1";
+  
+  export function createProcessorScriptRuntime(executionPath = process.argv[2] ?? process.env.CUSTOM_AGENT_PROCESSOR_EXECUTION_PATH) {
+    if (!executionPath || !existsSync(executionPath)) {
+      throw new Error("PROCESSOR_SCRIPT
+
+====================== skill-model-decision-blocks.mjs (3099 B) ======================
+  export function decisionBlocks(units)
+  export function requireDecisionBlocks(blocks, expectedIds)
+  export function requireTakeGroupBlocks(groups, blocks)
+  export function describeTakeGroupBlockIssues(groups, blocks)
+  --- head ---
+  const number = id => /^u[1-9][0-9]{0,9}$/u.test(id) ? Number(id.slice(1)) : NaN;
+  
+  // 块只表达同素材连续可编辑范围，不按主题、词面或模型答案决定删留。
+  export function decisionBlocks(units) {
+    const blocks = [];
+    for (const unit of units) {
+      const previous = blocks.at(-1);
+      if (previous && previous.assetId === unit.assetId && number(unit.id) === number(previous.units.at(-1)) + 1)
+        previous.units.push(unit.id);
+      else blocks.push({ assetId: unit.assetId, units: [unit.id] });
+    }
+    return blocks.map(block => block.units);
+  }
+  
+  export function requireDecisionBlocks(blocks, expectedIds) {
+    if (!Array.isArray(blocks) 
+
+====================== skill-model-id-binding.mjs (2037 B) ======================
+  export function compileSkillModelIdBindings(declarations, input)
+  export function validateSkillModelIdBindings(result, bindings)
+  --- head ---
+  // Declarative, page-local address checks. The Skill owns the fields and XML vocabulary.
+  const field = v => typeof v === 'string' && /^[a-zA-Z][a-zA-Z0-9_]*$/.test(v)
+    && !['constructor', 'prototype', '__proto__'].includes(v);
+  export function compileSkillModelIdBindings(declarations, input) {
+    if (declarations === undefined) return [];
+    if (!Array.isArray(declarations) || !declarations.length || declarations.length > 16) throw new Error('skill_model_id_bindings_invalid');
+    return declarations.map(d => {
+      if (!d || Object.keys(d).some(k => !['inputXml', 'element', 'outputArray', 'fields'
+
+====================== skill-model-kept-speech.mjs (5034 B) ======================
+  export function sourceUnitSpeech(xml, expectedIds)
+  export function inputUnitSpeech(input, field, expectedIds)
+  export function actualKeptSpeech(group, speech)
+  export function validateKeptSpeech(groups, speech, field = "keptSpeech", whitespacePolicy)
+  --- head ---
+  const unitAddress = /^u[1-9][0-9]{0,9}$/u;
+  const unescapeXml = text => text.replace(/&(amp|lt|gt|quot|apos);/gu,
+    (_, name) => ({ amp: "&", lt: "<", gt: ">", quot: '"', apos: "'" })[name]);
+  
+  // 只绑定冻结输入里的真实原词，不判断语义等价、不修补模型选择。
+  export function sourceUnitSpeech(xml, expectedIds) {
+    if (typeof xml !== "string" || Buffer.byteLength(xml, "utf8") > 1024 * 1024)
+      throw new Error("kept_speech_source_invalid");
+    const speech = Object.create(null);
+    for (const match of xml.matchAll(/<unit\b([^>]*)>([\s\S]*?)<\/unit>/gu)) {
+      const id = /(?:^|\s)id="(u[1-9][0-9]*)"/u.exec(match[1])?.[1];
+      if (!
+
+====================== skill-model-partition-binding.mjs (5900 B) ======================
+  export function compileSkillModelPartitionBinding(value, input)
+  export function renderSkillModelPartitionBinding(binding)
+  export function validateSkillModelPartitionBinding(result, binding)
+  --- head ---
+  import { createHash } from "node:crypto";
+  
+  const version = "custom-agent.skill-model-partition-binding.v1";
+  const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
+  const field = value => typeof value === "string" && /^[A-Za-z][A-Za-z0-9_]{0,63}$/u.test(value)
+    && !["constructor", "prototype", "__proto__"].includes(value);
+  const hash = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
+  const address = value => {
+    const match = typeof value === "string" && /^([A-Za-z]{1,16})([1-9][0-9]{0,9})$/u.exec(value);
+    return match ? { prefix
+
+====================== skill-model-sequence-binding.mjs (3582 B) ======================
+  export function compileSkillModelSequenceBinding(value, input)
+  export function renderSkillModelSequenceBinding(binding)
+  export function validateSkillModelSequenceBinding(result, binding)
+  --- head ---
+  import { createHash } from "node:crypto";
+  
+  // Shared by the model boundary and Artifact consumers. No skill-specific IDs,
+  // dynamic paths, input-provided schemas, or mutation of model results.
+  const version = "custom-agent.skill-model-sequence-binding.v1";
+  const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
+  const own = (value, key) => object(value) && Object.hasOwn(value, key);
+  const hash = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
+  const field = value => typeof value === "string" && /^[A-Za-z][A-Za-z0-9_]{0,63}$/u.test
+
+====================== skill-model-survivor-binding.mjs (8792 B) ======================
+  export function compileSkillModelSurvivorBinding(declaration, input)
+  export function renderSkillModelSurvivorBinding(binding)
+  export function validateSkillModelSurvivorBinding(result, binding)
+  --- head ---
+  import { createHash } from "node:crypto";
+  import { projectTakeGroups } from "./skill-model-take-groups.mjs";
+  import { describeTakeGroupIssues } from "./skill-model-take-group-issues.mjs";
+  import { inputUnitSpeech, validateKeptSpeech } from "./skill-model-kept-speech.mjs";
+  import { requireDecisionBlocks, requireTakeGroupBlocks, describeTakeGroupBlockIssues } from "./skill-model-decision-blocks.mjs";
+  
+  const version = "custom-agent.skill-model-survivor-binding.v1";
+  const field = value => typeof value === "string" && /^[A-Za-z][A-Za-z0-9_]{0,63}$/u.test(value)
+    && !["constructor", "prototype", "_
+
+====================== skill-model-take-group-issues.mjs (3465 B) ======================
+  export function describeTakeGroupIssues(groups, expectedIds)
+  --- head ---
+  const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
+  const address = value => typeof value === "string" && /^u[1-9][0-9]{0,9}$/u.test(value);
+  const label = (ids, maximum = 12) => ids.slice(0, maximum).join(",") + (ids.length > maximum ? ",…" : "");
+  
+  export function describeTakeGroupIssues(groups, expectedIds) {
+    if (!Array.isArray(groups) || groups.length > 256) return [];
+    const owned = new Set(expectedIds), counts = new Map(), issues = [];
+    const add = issue => { if (issues.length < 12) issues.push("survivor_binding: " + issue); };
+    let previousEn
+
+====================== skill-model-take-groups.mjs (3534 B) ======================
+  export function projectTakeGroups(groups, expectedIds, speechField)
+  --- head ---
+  const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
+  const address = value => typeof value === "string" && /^u[1-9][0-9]{0,9}$/u.test(value);
+  const exact = (value, keys) => {
+    if (!object(value) || Object.keys(value).length !== keys.length || keys.some(key => !Object.hasOwn(value, key)))
+      throw new Error("take_group_fields_invalid");
+  };
+  const text = value => typeof value === "string" && value.trim() && [...value].length <= 48;
+  function orderedUnits(ids, maximum = 256) {
+    if (!Array.isArray(ids) || !ids.length || ids.length > maximum
+      || ids.some

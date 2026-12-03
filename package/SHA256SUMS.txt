@@ -1,0 +1,2 @@
+300798184b0bf982c36c2ddf4c583b22dab0745f27178a93087a843e8da4deb4  ADu-Reverse-1.5.3.zip
+731b9f8f7b175f93fd1d46c605bbc20eed1b3f38f7eabca87d7031872c44abe8  ADu-Reverse-1.5.3-extras.zip

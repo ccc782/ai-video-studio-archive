@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "_smoke_site",
+    "target_origin":  "C:\\AI Video Studio工程参考\\tynqueevue-site",
+    "sandbox":  "C:\\AI Video Studio工程参考\\_iso\\runs\\_smoke_site",
+    "rea_argument":  "C:\\AIVIDE~1\\_iso\\runs\\_SMOKE~1\\src",
+    "mode":  "copy",
+    "isolated_at":  "2026-11-23T19:53:45.8947164+08:00",
+    "copy_seconds":  0.1,
+    "tree_sha256":  "b968c5905ab05cd543fa95f231f7d5b7225903687b2d4085ab4362389ad7ca5d",
+    "file_count":  66,
+    "total_bytes":  478227,
+    "rea_version":  "6.10.1",
+    "node_version":  "v24.22.3",
+    "source_paths":  "",
+    "analyze_ok":  true,
+    "analyze_seconds":  6.7,
+    "evidence_id":  "ev_3ad384d87c2f6e99ca51eb31240a6a6db484d82e9768f7349e5ef4ce19af7eca",
+    "facts":  "out/rea-facts.json",
+    "digest":  "out/summary.md",
+    "stdout_log":  "out/rea.stdout.log",
+    "stderr_log":  "out/rea.stderr.log"
+}

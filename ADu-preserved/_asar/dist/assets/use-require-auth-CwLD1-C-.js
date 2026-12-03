@@ -1,0 +1,1 @@
+import{r}from"./vendor-react-C8oVeEnH.js";import{m as t}from"./index-x4yUBsUj.js";function o(){const{user:e}=t();return r.useCallback(()=>e?!0:(window.dispatchEvent(new CustomEvent("open-login",{detail:{reason:"此功能需登录后使用"}})),!1),[e])}export{o as u};

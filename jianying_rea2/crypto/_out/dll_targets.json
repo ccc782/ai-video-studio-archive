@@ -1,0 +1,89 @@
+{
+ "targets": {
+  "draft_encrypt_v2_name": "0x31e7db0",
+  "blob_256B": "0x31e7dd0",
+  "sha1_name": "0x31e8dd8",
+  "err_decrypt_hdr": "0x31e9380",
+  "encrypt_utils_2_cpp": "0x31e9400",
+  "alphabet30": "0x31e9510",
+  "lvmiddlelayer_block": "0x31e9780",
+  "err_decrypt_impl": "0x31e92b0"
+ },
+ "xrefs": {
+  "draft_encrypt_v2_name": [
+   "0x1379b57"
+  ],
+  "blob_256B": [
+   "0x1379c06",
+   "0x137c8c3"
+  ],
+  "sha1_name": [
+   "0x1379fc6",
+   "0x137ae5f"
+  ],
+  "err_decrypt_hdr": [
+   "0x137c220"
+  ],
+  "encrypt_utils_2_cpp": [
+   "0x137c26e"
+  ],
+  "alphabet30": [
+   "0x137f624"
+  ],
+  "lvmiddlelayer_block": [
+   "0x137ee0f"
+  ],
+  "err_decrypt_impl": []
+ },
+ "functions": {
+  "0x1379a10": {
+   "size": 661,
+   "strings": 1,
+   "file": "func_01379a10.txt",
+   "hit": "0x1379b57",
+   "target": "draft_encrypt_v2_name"
+  },
+  "0x137c760": {
+   "size": 3412,
+   "strings": 0,
+   "file": "func_0137c760.txt",
+   "hit": "0x137c8c3",
+   "target": "blob_256B"
+  },
+  "0x1379fa0": {
+   "size": 64,
+   "strings": 1,
+   "file": "func_01379fa0.txt",
+   "hit": "0x1379fc6",
+   "target": "sha1_name"
+  },
+  "0x137ad40": {
+   "size": 799,
+   "strings": 3,
+   "file": "func_0137ad40.txt",
+   "hit": "0x137ae5f",
+   "target": "sha1_name"
+  },
+  "0x137b600": {
+   "size": 4384,
+   "strings": 3,
+   "file": "func_0137b600.txt",
+   "hit": "0x137c220",
+   "target": "err_decrypt_hdr"
+  },
+  "0x137f570": {
+   "size": 406,
+   "strings": 1,
+   "file": "func_0137f570.txt",
+   "hit": "0x137f624",
+   "target": "alphabet30"
+  },
+  "0x137ecf0": {
+   "size": 541,
+   "strings": 2,
+   "file": "func_0137ecf0.txt",
+   "hit": "0x137ee0f",
+   "target": "lvmiddlelayer_block"
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "root": "C:\\AIVIDE~1\\_iso\\runs\\TRAE2A~2\\src",
+ "aggregate": {
+  "files": 0,
+  "total_loc": 0,
+  "classes": 0,
+  "functions": 0,
+  "third_party": {},
+  "urls": [],
+  "api_paths": [],
+  "env_keys": [],
+  "secrets": [],
+  "net_calls": 0,
+  "proc_calls": 0,
+  "db_calls": 0,
+  "writes": 0,
+  "parse_failures": []
+ },
+ "routes": [],
+ "module_edges": [],
+ "modules": {}
+}

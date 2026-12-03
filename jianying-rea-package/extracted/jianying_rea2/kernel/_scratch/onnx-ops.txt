@@ -1,0 +1,104 @@
+
+=== asr-model-classifier.onnx  10.1 MB
+   Mul                      232
+   MatMul                   103
+   Concat                   102
+   Add                      100
+   Slice                    67
+   Transpose                64
+   Gather                   63
+   Reshape                  59
+   Conv                     56
+   Gemm                     37
+   Relu                     32
+   Softmax                  11
+   BatchNormalization       10
+   Sigmoid                  7
+   LayerNorm                6
+   Clip                     5
+   LayerNormalization       2
+   Pad                      1
+
+=== asr-model-decoder.onnx  90.3 MB
+   Mul                      1445
+   MatMul                   1084
+   Add                      1001
+   Transpose                546
+   Reshape                  370
+   Concat                   297
+   Gather                   232
+   LayerNorm                201
+   Relu                     101
+   Conv                     89
+   Softmax                  82
+   LayerNormalization       67
+   Slice                    54
+   Pad                      35
+   LSTM                     15
+   Sigmoid                  10
+   GRU                      8
+   ConvTranspose            6
+   RNN                      5
+   DynamicQuantizeLinear    1
+   名字命中: decoder, logits
+
+=== asr-model-encoder.onnx  154.6 MB
+   Mul                      3728
+   MatMul                   2800
+   Add                      2777
+   Transpose                1550
+   Reshape                  1115
+   Concat                   660
+   Gather                   415
+   LayerNorm                303
+   Conv                     250
+   Relu                     250
+   Softmax                  250
+   LayerNormalization       102
+   Pad                      93
+   Slice                    50
+   RNN                      14
+   GRU                      10
+   Gemm                     1
+   Clip                     1
+   名字命中: encoder, speech, text
+
+=== asr-punc.onnx  171.8 MB
+   Mul                      1592
+   MatMul                   1100
+   Add                      1032
+   Gather                   503
+   Reshape                  459
+   Transpose                444
+   Concat                   310
+   Conv                     168
+   Pad                      159
+   Relu                     144
+   DynamicQuantizeLinear    61
+   Softmax                  60
+   Slice                    60
+   ConvInteger              12
+   RNN                      3
+   Gemm                     1
+   GRU                      1
+   名字命中: decoder, encoder, logits
+
+=== CLIP model_quantized.onnx  182.0 MB
+   Mul                      4300
+   MatMul                   3167
+   Add                      2357
+   LayerNorm                1489
+   Reshape                  907
+   Gather                   811
+   Concat                   740
+   Transpose                576
+   RNN                      501
+   GRU                      466
+   Softmax                  120
+   DynamicQuantizeLinear    99
+   Sigmoid                  60
+   Pad                      28
+   Slice                    21
+   Conv                     15
+   LSTM                     5
+   ConvInteger              1

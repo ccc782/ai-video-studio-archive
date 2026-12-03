@@ -1,0 +1,27 @@
+{
+    "setting": {
+        "effect_adjust_params": [
+            {
+                "effect_key": "effects_adjust_speed",
+                "default": 0.33,
+                "max": 1.0,
+                "min": 0.0
+            },
+            {
+                "effect_key": "effects_adjust_intensity",
+                "default": 0.5,
+                "max": 1.0,
+                "min": 0.0
+            }
+        ],
+        "effect_adjust_v2_params": [
+            {
+                "effect_key": "effects_adjust_volume",
+                "default": 0.2,
+                "max": 1.0,
+                "min": 0.0
+            }
+        ],
+        "video_effect_sub_type": 3
+    }
+}

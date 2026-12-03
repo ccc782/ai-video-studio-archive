@@ -1,0 +1,211 @@
+| # | type | id(8) | parent(8) | start.ms | end.ms | dur.ms | layout |
+|---:|---|---|---|---:|---:|---:|---|
+| 0 | draft | `FF1D1C34` | `` | None | None | None |  |
+| 1 | track | `b3b4a82f` | `FF1D1C34` | None | None | None |  |
+| 2 | video | `A7716AA8` | `FF1D1C34` | 0 | 1233 | 1233 | {"position_x": 0.0, "position_y": 0.0, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 3 | effect | `F5A8AE41` | `A7716AA8` | None | None | None |  |
+| 4 | effect | `3983D896` | `A7716AA8` | None | None | None |  |
+| 5 | effect | `84BD5230` | `A7716AA8` | None | None | None |  |
+| 6 | video | `D0230D98` | `FF1D1C34` | 1233 | 2533 | 1300 | {"position_x": 0.0, "position_y": 0.0, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 7 | effect | `49ECC91F` | `D0230D98` | None | None | None |  |
+| 8 | effect | `84D5008B` | `D0230D98` | None | None | None |  |
+| 9 | effect | `B6BD1158` | `D0230D98` | None | None | None |  |
+| 10 | video | `6D2E339A` | `FF1D1C34` | 2533 | 64033 | 61500 | {"position_x": 0.0, "position_y": 0.0, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 11 | effect | `560DCD9A` | `6D2E339A` | None | None | None |  |
+| 12 | effect | `CAE3ABD2` | `6D2E339A` | None | None | None |  |
+| 13 | effect | `A79F51B9` | `6D2E339A` | None | None | None |  |
+| 14 | track | `97e0c5aa` | `FF1D1C34` | None | None | None |  |
+| 15 | audio | `8496B751` | `FF1D1C34` | 0 | 2633 | 2633 |  |
+| 16 | audio | `437BA994` | `FF1D1C34` | 2633 | 7433 | 4800 |  |
+| 17 | audio | `70385414` | `FF1D1C34` | 32466 | 35099 | 2633 |  |
+| 18 | audio | `ACE7908A` | `FF1D1C34` | 36666 | 41466 | 4800 |  |
+| 19 | track | `E1E83316` | `FF1D1C34` | None | None | None |  |
+| 20 | text | `8A85FD49` | `FF1D1C34` | 0 | 2600 | 2600 | {"layer": 14042, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 21 | text | `2F778808` | `FF1D1C34` | 2633 | 3699 | 1066 | {"layer": 14000, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 22 | text | `EACA701A` | `FF1D1C34` | 3700 | 5400 | 1700 | {"layer": 14001, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 23 | text | `9104A6F0` | `FF1D1C34` | 5400 | 5900 | 500 | {"layer": 14002, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 24 | text | `C9CB6E70` | `FF1D1C34` | 6533 | 7399 | 866 | {"layer": 14003, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 25 | text | `ACD5CCB2` | `FF1D1C34` | 7433 | 10699 | 3266 | {"layer": 14004, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 26 | text | `D9BFAF7E` | `FF1D1C34` | 10733 | 13366 | 2633 | {"layer": 14005, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 27 | text | `794485C2` | `FF1D1C34` | 13400 | 15733 | 2333 | {"layer": 14006, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 28 | text | `510CA9EA` | `FF1D1C34` | 15766 | 16899 | 1133 | {"layer": 14007, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 29 | text | `00769918` | `FF1D1C34` | 16900 | 18433 | 1533 | {"layer": 14008, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 30 | text | `39C98BE4` | `FF1D1C34` | 18433 | 20466 | 2033 | {"layer": 14009, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 31 | text | `3B3A67F9` | `FF1D1C34` | 20466 | 21866 | 1400 | {"layer": 14010, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 32 | text | `ACADCAF9` | `FF1D1C34` | 21933 | 22866 | 933 | {"layer": 14011, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 33 | text | `A0F538D7` | `FF1D1C34` | 22900 | 24333 | 1433 | {"layer": 14012, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 34 | text | `0F71861E` | `FF1D1C34` | 25200 | 25833 | 633 | {"layer": 14013, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 35 | text | `93D8E27D` | `FF1D1C34` | 25866 | 26299 | 433 | {"layer": 14014, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 36 | text | `6EF6C8C5` | `FF1D1C34` | 26333 | 29299 | 2966 | {"layer": 14015, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 37 | text | `216BC697` | `FF1D1C34` | 29333 | 30666 | 1333 | {"layer": 14016, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 38 | text | `95C84634` | `FF1D1C34` | 30666 | 31832 | 1166 | {"layer": 14017, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 39 | text | `420449FC` | `FF1D1C34` | 31833 | 32466 | 633 | {"layer": 14018, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 40 | text | `FCAF66B8` | `FF1D1C34` | 32466 | 35066 | 2600 | {"layer": 14019, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 41 | text | `4CDF495B` | `FF1D1C34` | 35100 | 36666 | 1566 | {"layer": 14020, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 42 | text | `102321B7` | `FF1D1C34` | 36700 | 37766 | 1066 | {"layer": 14021, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 43 | text | `56D0FF51` | `FF1D1C34` | 37766 | 39466 | 1700 | {"layer": 14022, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 44 | text | `5126F4FB` | `FF1D1C34` | 39466 | 39966 | 500 | {"layer": 14023, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 45 | text | `BABA3D78` | `FF1D1C34` | 40600 | 41466 | 866 | {"layer": 14024, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 46 | text | `73C1BC41` | `FF1D1C34` | 41533 | 42399 | 866 | {"layer": 14025, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 47 | text | `6F5165E9` | `FF1D1C34` | 42466 | 44399 | 1933 | {"layer": 14026, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 48 | text | `6DE5FD30` | `FF1D1C34` | 44433 | 45166 | 733 | {"layer": 14027, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 49 | text | `34FBF968` | `FF1D1C34` | 45200 | 45533 | 333 | {"layer": 14028, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 50 | text | `65F3DB34` | `FF1D1C34` | 45533 | 46833 | 1300 | {"layer": 14029, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 51 | text | `CCE88202` | `FF1D1C34` | 46900 | 50500 | 3600 | {"layer": 14030, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 52 | text | `A206B04C` | `FF1D1C34` | 51100 | 52900 | 1800 | {"layer": 14031, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 53 | text | `4BDD2607` | `FF1D1C34` | 52900 | 54700 | 1800 | {"layer": 14032, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 54 | text | `1D05FC1F` | `FF1D1C34` | 54700 | 55300 | 600 | {"layer": 14033, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 55 | text | `F404BB79` | `FF1D1C34` | 55900 | 56933 | 1033 | {"layer": 14034, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 56 | text | `FF431EBF` | `FF1D1C34` | 56966 | 57932 | 966 | {"layer": 14035, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 57 | text | `A2B74BB0` | `FF1D1C34` | 58633 | 59899 | 1266 | {"layer": 14036, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 58 | text | `A5A8B705` | `FF1D1C34` | 59933 | 61066 | 1133 | {"layer": 14037, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 59 | text | `02C423C2` | `FF1D1C34` | 61100 | 61966 | 866 | {"layer": 14038, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 60 | text | `8E888DB4` | `FF1D1C34` | 61966 | 62566 | 600 | {"layer": 14039, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 61 | text | `AB317EE7` | `FF1D1C34` | 62600 | 63333 | 733 | {"layer": 14040, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+| 62 | text | `EC3A2B33` | `FF1D1C34` | 63366 | 64032 | 666 | {"layer": 14041, "position_x": 0.0, "position_y": -0.8, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0} |
+
+## 各 type 的 attributes 键集合
+### type=audio (4 节点)
+- `duration.ms` 4/4
+- `end.ms` 4/4
+- `meta_type` 4/4
+- `source` 4/4
+- `speed` 4/4
+- `start.ms` 4/4
+- `volume` 4/4
+
+### type=draft (1 节点)
+- `height` 1/1
+- `width` 1/1
+
+### type=effect (9 节点)
+- `source` 9/9
+
+### type=text (43 节点)
+- `alignment` 43/43
+- `background_color` 43/43
+- `border_color` 43/43
+- `border_width` 43/43
+- `caption_template` 43/43
+- `content` 43/43
+- `font` 43/43
+- `font_color` 43/43
+- `font_size` 43/43
+- `is_lyric_effect` 43/43
+- `letter_spacing` 43/43
+- `line_spacing` 43/43
+- `lyrics_template` 43/43
+- `meta_type` 43/43
+- `shadow_alpha` 43/43
+- `shadow_angle` 43/43
+- `shadow_color` 43/43
+- `shadow_distance` 43/43
+- `shadow_smoothing` 43/43
+- `text_alpha` 43/43
+- `type_setting` 43/43
+
+### type=track (3 节点)
+- `flag` 3/3
+- `hide` 3/3
+- `lock` 3/3
+- `mute` 3/3
+- `segments` 3/3
+- `track_index` 3/3
+
+### type=video (3 节点)
+- `background.blur` 3/3
+- `background.color` 3/3
+- `background.effect` 3/3
+- `background.image` 3/3
+- `blend_intensity` 3/3
+- `crop` 3/3
+- `duration.ms` 3/3
+- `end.ms` 3/3
+- `height` 3/3
+- `meta_type` 3/3
+- `source` 3/3
+- `speed` 3/3
+- `start.ms` 3/3
+- `volume` 3/3
+- `width` 3/3
+
+## layout 键按 type
+- type=text: {'layer': 43, 'position_x': 43, 'position_y': 43, 'rotation': 43, 'scale_x': 43, 'scale_y': 43}
+- type=video: {'position_x': 3, 'position_y': 3, 'rotation': 3, 'scale_x': 3, 'scale_y': 3}
+
+## 同一 type 内 layer 取值
+- text `8A85FD49` layer=14042
+- text `2F778808` layer=14000
+- text `EACA701A` layer=14001
+- text `9104A6F0` layer=14002
+- text `C9CB6E70` layer=14003
+- text `ACD5CCB2` layer=14004
+- text `D9BFAF7E` layer=14005
+- text `794485C2` layer=14006
+- text `510CA9EA` layer=14007
+- text `00769918` layer=14008
+- text `39C98BE4` layer=14009
+- text `3B3A67F9` layer=14010
+- text `ACADCAF9` layer=14011
+- text `A0F538D7` layer=14012
+- text `0F71861E` layer=14013
+- text `93D8E27D` layer=14014
+- text `6EF6C8C5` layer=14015
+- text `216BC697` layer=14016
+- text `95C84634` layer=14017
+- text `420449FC` layer=14018
+- text `FCAF66B8` layer=14019
+- text `4CDF495B` layer=14020
+- text `102321B7` layer=14021
+- text `56D0FF51` layer=14022
+- text `5126F4FB` layer=14023
+- text `BABA3D78` layer=14024
+- text `73C1BC41` layer=14025
+- text `6F5165E9` layer=14026
+- text `6DE5FD30` layer=14027
+- text `34FBF968` layer=14028
+- text `65F3DB34` layer=14029
+- text `CCE88202` layer=14030
+- text `A206B04C` layer=14031
+- text `4BDD2607` layer=14032
+- text `1D05FC1F` layer=14033
+- text `F404BB79` layer=14034
+- text `FF431EBF` layer=14035
+- text `A2B74BB0` layer=14036
+- text `A5A8B705` layer=14037
+- text `02C423C2` layer=14038
+- text `8E888DB4` layer=14039
+- text `AB317EE7` layer=14040
+- text `EC3A2B33` layer=14041
+
+## 视频轨 3 段 timeline 与 draft.duration 对照
+- 3 段 duration 求和 = 64033 ms ; draft_info.duration = 64033.334 ms
+- seg A7716AA8: timeline.start=0 dur=1233 ; attr.duration.ms=1233333 attr.start.ms=0 attr.width=1920 height=1080 speed=1.0 volume=1.0
+- seg D0230D98: timeline.start=1233 dur=1300 ; attr.duration.ms=1300000 attr.start.ms=1233333 attr.width=1920 height=1080 speed=1.0 volume=1.0
+- seg 6D2E339A: timeline.start=2533 dur=61500 ; attr.duration.ms=61500000 attr.start.ms=2533333 attr.width=1920 height=1080 speed=1.0 volume=1.0
+
+## summary 与 full 差异（summary 少了什么）
+- summary 节点 54 / full 节点 63
+- full 有、summary 无的 type: {'effect': 9}
+- 同一 id 节点在 summary 里缺的键:
+  - video A7716AA8 缺 ['attributes', 'layout']
+- 缺失键汇总: {('video', 'layout'): 3, ('video', 'attributes'): 3, ('audio', 'attributes'): 4, ('text', 'layout'): 43, ('text', 'attributes'): 43}
+
+## 投影里缺失的 JSON 信息（full 也没有的）
+- 投影出现的字段全量: ['alignment', 'background.blur', 'background.color', 'background.effect', 'background.image', 'background_color', 'blend_intensity', 'border_color', 'border_width', 'caption_template', 'content', 'crop', 'duration.ms', 'end.ms', 'flag', 'font', 'font_color', 'font_size', 'height', 'hide', 'is_lyric_effect', 'layout.layer', 'layout.position_x', 'layout.position_y', 'layout.rotation', 'layout.scale_x', 'layout.scale_y', 'letter_spacing', 'line_spacing', 'lock', 'lyrics_template', 'meta_type', 'mute', 'segments', 'shadow_alpha', 'shadow_angle', 'shadow_color', 'shadow_distance', 'shadow_smoothing', 'source', 'speed', 'start.ms', 'text_alpha', 'timeline.duration.ms', 'timeline.end.ms', 'timeline.start.ms', 'track_index', 'type_setting', 'volume', 'width']
+- JSON 侧存在但投影无对应键的候选: ['material_id', 'extra_material_refs', 'keyframe_refs', 'source_timerange', 'render_index', 'track_render_index', 'track_attribute', 'common_keyframes', 'visible', 'reverse', 'last_nonzero_volume', 'is_tone_modify', 'uniform_scale', 'enable_lut', 'enable_adjust', 'speed']
+
+## 投影 attributes.source 语义（effect 子节点）
+- effect `F5A8AE41` parent=A7716AA8 attributes={"source": "7687561012337495358"}
+- effect `3983D896` parent=A7716AA8 attributes={"source": "7399497357248843043"}
+- effect `84BD5230` parent=A7716AA8 attributes={"source": "7399494077831466280"}
+- effect `49ECC91F` parent=D0230D98 attributes={"source": "7687561012337495358"}
+- effect `84D5008B` parent=D0230D98 attributes={"source": "7399497357248843043"}
+- effect `B6BD1158` parent=D0230D98 attributes={"source": "7399494077831466280"}
+- effect `560DCD9A` parent=6D2E339A attributes={"source": "7687561012337495358"}
+- effect `CAE3ABD2` parent=6D2E339A attributes={"source": "7399497357248843043"}
+- effect `A79F51B9` parent=6D2E339A attributes={"source": "7399494077831466280"}
+
+## 引擎体 extra_material_refs 里是否有可对上这些 effect source 的 id
+- effect source 共 3 个，能在引擎体材料表找到的: 0 []
+- 引擎体 materials 里 id 含这些值的表: 无 → effect 是投影/模板层产出的合成节点

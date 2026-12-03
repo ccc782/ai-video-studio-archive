@@ -1,0 +1,16 @@
+{
+	"setting" : 
+	{
+		"effect_adjust_params" : 
+		[
+
+            {
+                "default" : 0.5,
+                "effect_key" : "effects_adjust_range",
+                "max" : 1.0,
+                "min" : 0.0
+            }
+
+		]
+	}
+}

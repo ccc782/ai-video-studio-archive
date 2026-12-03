@@ -1,0 +1,83 @@
+
+[.]  1 files
+  agent_media_asr.db                                             1482752  2026-11-23 23:03:47
+
+[dynamic_options]  0 files
+
+[dynamic_options\media]  29 files
+  104b514850d5de71c86abeef0c2ed2b7.webp                              480  2026-10-12 20:24:10
+  1ab6c55f2d8de1f2627f0dab5a488b48.png                            159137  2026-10-14 15:06:52
+  28c7b5f8f4c83c0ba328ee7dda68d4be.png                            148585  2026-10-14 15:06:52
+  3840a512c4998331f61a636bb2afe807.png                            143279  2026-10-14 15:06:52
+  387cecab51026bd2ff810726b5bbff06.webp                           542354  2026-10-14 15:06:52
+  408859fa9c9658e7146b425ca37f64e1.webp                           970792  2026-10-12 20:24:11
+  44f239d18e71386004c878c69fe0a20c.webp                           937194  2026-10-12 20:24:11
+  5c73569de9383826a2e578398aff2793.png                            158284  2026-10-14 15:06:52
+  5e8fc2503c1e2db5a9fd75da8d731d25.jpg                             16551  2026-10-12 20:24:11
+  68af31ae0e172478f76af3f93ede6fd9.webp                           950724  2026-10-12 20:24:15
+  697622db04afbe3b995fe00d7cb013ea.webp                           929210  2026-10-12 20:24:15
+  70ccae61ca776505b6c64ee1ad173cab.webp                           289550  2026-10-14 15:06:53
+  74ba372768690805b092d60463c008e0.jpg                             15305  2026-10-12 20:24:10
+  7adfdecc9535a9af38a81d1bbb57a9bd.webp                           577668  2026-10-14 15:06:53
+  7d66c3964d5612ff32aaec810a6c0e68.webp                           926742  2026-10-12 20:24:15
+  8eb15a6f9110bb4c3b718aee8278a39e.jpg                             16631  2026-10-12 20:24:10
+  9585b7df790b0fb08578641409a2acd9.webp                           286922  2026-10-14 15:06:52
+  afde229bb2160c5d1eddcd8e1130d488.webp                           623614  2026-10-14 15:06:53
+  b0dddb9cda7653702708fb59ee12e1f7.webp                           982604  2026-10-12 20:24:15
+  be960e63ed20080da737bfecb746d3d0.png                             86624  2026-10-14 15:06:52
+  c5345edf1943eb52f5ae74fd43b48c1a.webp                           982900  2026-10-12 20:24:10
+  c822e5defc2484c6b161e7ff18699f10.webp                           971530  2026-10-12 20:24:10
+  cc6e1f8aa2f4bdf0c603c5ca5837cf89.jpg                             17337  2026-10-12 20:24:10
+  ce0e8d12165c6ff15d2b1337023b291e.webp                           429842  2026-10-14 15:06:52
+  d60c1aa0c21586822cddd62242547d55.png                            119695  2026-10-14 15:06:53
+  e2169a94e618c5601e602e40fd8cb3b2.jpg                             18333  2026-10-12 20:24:11
+  eae3b779c6681301186f1677ff4d09a2.jpg                             16055  2026-10-12 20:24:12
+  f80eecd406b57cd2ba97bda16a5899f9.jpg                             14646  2026-10-12 20:24:11
+  fa9ea7a0df5a0e5a96f95ab740de0c02.jpg                             16938  2026-10-12 20:24:11
+
+[dynamic_options\media\staging]  29 files
+  104b514850d5de71c86abeef0c2ed2b7.webp                              480  2026-10-12 20:24:10
+  1ab6c55f2d8de1f2627f0dab5a488b48.png                            159137  2026-10-14 15:06:52
+  28c7b5f8f4c83c0ba328ee7dda68d4be.png                            148585  2026-10-14 15:06:52
+  3840a512c4998331f61a636bb2afe807.png                            143279  2026-10-14 15:06:52
+  387cecab51026bd2ff810726b5bbff06.webp                           542354  2026-10-14 15:06:52
+  408859fa9c9658e7146b425ca37f64e1.webp                           970792  2026-10-12 20:24:11
+  44f239d18e71386004c878c69fe0a20c.webp                           937194  2026-10-12 20:24:11
+  5c73569de9383826a2e578398aff2793.png                            158284  2026-10-14 15:06:52
+  5e8fc2503c1e2db5a9fd75da8d731d25.jpg                             16551  2026-10-12 20:24:11
+  68af31ae0e172478f76af3f93ede6fd9.webp                           950724  2026-10-12 20:24:15
+  697622db04afbe3b995fe00d7cb013ea.webp                           929210  2026-10-12 20:24:15
+  70ccae61ca776505b6c64ee1ad173cab.webp                           289550  2026-10-14 15:06:53
+  74ba372768690805b092d60463c008e0.jpg                             15305  2026-10-12 20:24:10
+  7adfdecc9535a9af38a81d1bbb57a9bd.webp                           577668  2026-10-14 15:06:53
+  7d66c3964d5612ff32aaec810a6c0e68.webp                           926742  2026-10-12 20:24:15
+  8eb15a6f9110bb4c3b718aee8278a39e.jpg                             16631  2026-10-12 20:24:10
+  9585b7df790b0fb08578641409a2acd9.webp                           286922  2026-10-14 15:06:52
+  afde229bb2160c5d1eddcd8e1130d488.webp                           623614  2026-10-14 15:06:53
+  b0dddb9cda7653702708fb59ee12e1f7.webp                           982604  2026-10-12 20:24:15
+  be960e63ed20080da737bfecb746d3d0.png                             86624  2026-10-14 15:06:52
+  c5345edf1943eb52f5ae74fd43b48c1a.webp                           982900  2026-10-12 20:24:10
+  c822e5defc2484c6b161e7ff18699f10.webp                           971530  2026-10-12 20:24:10
+  cc6e1f8aa2f4bdf0c603c5ca5837cf89.jpg                             17337  2026-10-12 20:24:10
+  ce0e8d12165c6ff15d2b1337023b291e.webp                           429842  2026-10-14 15:06:52
+  d60c1aa0c21586822cddd62242547d55.png                            119695  2026-10-14 15:06:53
+  e2169a94e618c5601e602e40fd8cb3b2.jpg                             18333  2026-10-12 20:24:11
+  eae3b779c6681301186f1677ff4d09a2.jpg                             16055  2026-10-12 20:24:12
+  f80eecd406b57cd2ba97bda16a5899f9.jpg                             14646  2026-10-12 20:24:11
+  fa9ea7a0df5a0e5a96f95ab740de0c02.jpg                             16938  2026-10-12 20:24:11
+
+[dynamic_options\sources]  0 files
+
+[dynamic_options\sources\query_ai_package_text_styles]  1 files
+  manifest.json                                                     5877  2026-11-13 20:51:46
+
+[inspirations]  1 files
+  867981887809786.json                                               874  2026-11-24 15:53:59
+
+[material_preupload]  0 files
+
+[vm_sdk]  0 files
+
+[vm_sdk\cache]  0 files
+
+[vm_sdk\dump]  0 files

@@ -1,0 +1,3 @@
+Flux includes source subsets of Eigen, cpuinfo (including clog), Howard Hinnant date, Microsoft GSL, nlohmann JSON, Boost.MP11, SafeInt, Microsoft WIL and KleidiAI. Their license and copyright notices accompany this file.
+
+Flux maintains the Eigen s390x portability fixes, cpuinfo deinitialization reference counting and Linux sysfs fallback fix, date C++ standard configuration fix, and GSL suppression stringification fix directly in the corresponding dependency source files. Build definitions select the retained production sources; tests, examples, benchmarks and unused dependency download/patch definitions are omitted.

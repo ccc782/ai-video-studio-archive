@@ -1,0 +1,21 @@
+{
+    "ae_tool": "AEExporter:1.4.27",
+    "bALG_BACH_CONFIG": true,
+    "effect": {
+        "Link": [
+            {
+                "path": "AmazingFeature/",
+                "type": "AmazingFeature",
+                "zorder": 8029
+            }
+        ],
+        "model_names": {
+            "alg_model": [
+                "tt_face",
+                "tt_matting"
+            ]
+        }
+    },
+    "name": "AE2Effect_20251029221310044",
+    "version": "14.8.0"
+}

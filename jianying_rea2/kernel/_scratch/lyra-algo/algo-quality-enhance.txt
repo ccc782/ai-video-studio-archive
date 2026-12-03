@@ -1,0 +1,27 @@
+﻿Enhance video/image quality for target segment(s).
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Target segment id (required; raw id, no seg_id= prefix)
+          --level TEXT:{0,1}  Quality enhance level: 0 (HD) or 1 (UHD)
+          --from TEXT         Source track hint, e.g. multi_track (default)
+          --wait              Wait for the submitted algorithm task to reach a terminal state;
+                              omit to return a task id immediately
+          --timeout <duration> 
+                              Execution timeout; explicit unit required, e.g. 5min or 300s
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Enhance a segment at UHD level
+  $ lyra-cli draft algo quality-enhance --level 1 --from multi_track --timeout 5min --wait --seg-id <UUID>

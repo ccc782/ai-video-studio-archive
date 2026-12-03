@@ -1,0 +1,2041 @@
+{
+ "schema": "adudir.bgm-mirror/1",
+ "base": "https://media.openaicut.com/bgm/v1/",
+ "files": {
+  "https://archive.org/download/1bit_013/1bit013_-_01_-_Nicorola_-_Funkinsder.mp3": {
+   "key": "d84a3924510aa11b8a2944b3c40830c1226b235bc0dadc45d7a5068027d1cb43.mp3",
+   "sha256": "d84a3924510aa11b8a2944b3c40830c1226b235bc0dadc45d7a5068027d1cb43",
+   "bytes": 7153792
+  },
+  "https://archive.org/download/1bit_013/1bit013_-_02_-_Mathias_Kaden_-_Turn.mp3": {
+   "key": "58dfd24843ffb1f9953be5b6dfe2125b915411ae6d93a73896f5822e61fe5664.mp3",
+   "sha256": "58dfd24843ffb1f9953be5b6dfe2125b915411ae6d93a73896f5822e61fe5664",
+   "bytes": 11352192
+  },
+  "https://archive.org/download/1bit_013/1bit013_-_03_-_Latex_Distortion_-_Ijjoojji.mp3": {
+   "key": "8b53699c014c811298ceb04f082c73a9af70e7d8a278cd2a7da31cc84f4e925a.mp3",
+   "sha256": "8b53699c014c811298ceb04f082c73a9af70e7d8a278cd2a7da31cc84f4e925a",
+   "bytes": 8474752
+  },
+  "https://archive.org/download/1bit_013/1bit013_-_04_-_Daniel_Stefanik_-_Has_the_Eagle_Really_been_Landed.mp3": {
+   "key": "167157ec29439c1d35ab540b8cb5c9dd0634b3754d0d18a97b0e4a3af91e3fb7.mp3",
+   "sha256": "167157ec29439c1d35ab540b8cb5c9dd0634b3754d0d18a97b0e4a3af91e3fb7",
+   "bytes": 14972928
+  },
+  "https://archive.org/download/AMR045/01_Dark_Ages.mp3": {
+   "key": "4f2ee460faafaaa514766fb4b302c24cda6b18a6ba3f624eba1418e49755cff8.mp3",
+   "sha256": "4f2ee460faafaaa514766fb4b302c24cda6b18a6ba3f624eba1418e49755cff8",
+   "bytes": 10053760
+  },
+  "https://archive.org/download/AMR045/02_Addiction.mp3": {
+   "key": "a3d097aa0805f890d5e1b62dd27125d21ce246a821b56d0055a5cd06989d0ab2.mp3",
+   "sha256": "a3d097aa0805f890d5e1b62dd27125d21ce246a821b56d0055a5cd06989d0ab2",
+   "bytes": 9382016
+  },
+  "https://archive.org/download/AMR045/03_Sturm_Und_Drang.mp3": {
+   "key": "df55f81310639dbe7ff326dd42db033184c7e3aedbbb42fe05e78176300e3a0b.mp3",
+   "sha256": "df55f81310639dbe7ff326dd42db033184c7e3aedbbb42fe05e78176300e3a0b",
+   "bytes": 7880832
+  },
+  "https://archive.org/download/AMR045/04_The_Mad_Arab.mp3": {
+   "key": "97685d83d6499e55bff60185875afcf4161dbbeac5c84bfdca94c2e99538f02c.mp3",
+   "sha256": "97685d83d6499e55bff60185875afcf4161dbbeac5c84bfdca94c2e99538f02c",
+   "bytes": 7352448
+  },
+  "https://archive.org/download/AlbumInADayVol4/01Hospital-Fiona.mp3": {
+   "key": "26dc268a1444e85735e5c23ab69db69f762a52797506e76b1598cb55153991ca.mp3",
+   "sha256": "26dc268a1444e85735e5c23ab69db69f762a52797506e76b1598cb55153991ca",
+   "bytes": 8520912
+  },
+  "https://archive.org/download/AlbumInADayVol4/02Piotro-twentysix.mp3": {
+   "key": "8b05fc9a30e34bcc63eded529854aa48f7207e0e9e213699d9e313fe0d412caa.mp3",
+   "sha256": "8b05fc9a30e34bcc63eded529854aa48f7207e0e9e213699d9e313fe0d412caa",
+   "bytes": 20045091
+  },
+  "https://archive.org/download/AlbumInADayVol4/03TheLovelyMoon-SummerBreeze.mp3": {
+   "key": "f67219b31e4fbc193fbf4690fb1ad965789f3812a500c0e23c421900e9380cc9.mp3",
+   "sha256": "f67219b31e4fbc193fbf4690fb1ad965789f3812a500c0e23c421900e9380cc9",
+   "bytes": 15612728
+  },
+  "https://archive.org/download/AlbumInADayVol4/04CousinSilas-SciFiDub.mp3": {
+   "key": "f527ee1ab3babe22e7bdccc15ae029aae3b305f64a876e4a49826a65979f616b.mp3",
+   "sha256": "f527ee1ab3babe22e7bdccc15ae029aae3b305f64a876e4a49826a65979f616b",
+   "bytes": 15532177
+  },
+  "https://archive.org/download/BAM-ost/01-BAM-Opening_Titles.mp3": {
+   "key": "f863299ee3d334be02bc436df3b30ed3509dc5e837060b202774cb60ab9eb2cd.mp3",
+   "sha256": "f863299ee3d334be02bc436df3b30ed3509dc5e837060b202774cb60ab9eb2cd",
+   "bytes": 2953344
+  },
+  "https://archive.org/download/BAM-ost/01-BAM-Opening_Titles_64kb.mp3": {
+   "key": "c7f5c64baa65ea840dcf380bafa1e32f4dc0d2480f521dbf2858a5d4449fe8a9.mp3",
+   "sha256": "c7f5c64baa65ea840dcf380bafa1e32f4dc0d2480f521dbf2858a5d4449fe8a9",
+   "bytes": 984320
+  },
+  "https://archive.org/download/BAM-ost/01-BAM-Opening_Titles_vbr.mp3": {
+   "key": "3a60b28fc80c22e63d8594e1333b52d59f2feb8a973f68f3b6e33d3f690b66f1.mp3",
+   "sha256": "3a60b28fc80c22e63d8594e1333b52d59f2feb8a973f68f3b6e33d3f690b66f1",
+   "bytes": 2772087
+  },
+  "https://archive.org/download/CorwinTrails-93EP/01 Greatest Hits.mp3": {
+   "key": "fe6b37fa889a616e902e51af6768fcba3fd14b7f2de5b58b207240346d56ef61.mp3",
+   "sha256": "fe6b37fa889a616e902e51af6768fcba3fd14b7f2de5b58b207240346d56ef61",
+   "bytes": 928665
+  },
+  "https://archive.org/download/CorwinTrails-93EP/02 IO Michigan.mp3": {
+   "key": "13f282eaa4217dac6cfc0ab58534cf8df31220ecfe560c0c0e205ff11e66ca62.mp3",
+   "sha256": "13f282eaa4217dac6cfc0ab58534cf8df31220ecfe560c0c0e205ff11e66ca62",
+   "bytes": 2608859
+  },
+  "https://archive.org/download/CorwinTrails-93EP/03 Abandon In Place.mp3": {
+   "key": "9e8aeb2f9ede5845a6ffffe4c27f486870d9c28bbaa16715541d9e5f0266e799.mp3",
+   "sha256": "9e8aeb2f9ede5845a6ffffe4c27f486870d9c28bbaa16715541d9e5f0266e799",
+   "bytes": 5308880
+  },
+  "https://archive.org/download/CorwinTrails-93EP/04 Lachrymal Craquelure.mp3": {
+   "key": "e36bc3e64b45d00077ac6692837f9224d6f8c8a6bdaafc4a146df628699df502.mp3",
+   "sha256": "e36bc3e64b45d00077ac6692837f9224d6f8c8a6bdaafc4a146df628699df502",
+   "bytes": 5048704
+  },
+  "https://archive.org/download/DLR076/01 - Distant Thunder.mp3": {
+   "key": "e8bda651d162cbba9ab895f86b75e951095f594a884c57f8874d155e4c2b0fe7.mp3",
+   "sha256": "e8bda651d162cbba9ab895f86b75e951095f594a884c57f8874d155e4c2b0fe7",
+   "bytes": 10189308
+  },
+  "https://archive.org/download/DLR076/02 - 2 Minutes Agony.mp3": {
+   "key": "e7ba8221e9b0c2dec5d9b826be80bdff1a74eb7f85f2449ebbcc59951383ab8c.mp3",
+   "sha256": "e7ba8221e9b0c2dec5d9b826be80bdff1a74eb7f85f2449ebbcc59951383ab8c",
+   "bytes": 4749569
+  },
+  "https://archive.org/download/DLR076/03 - Axiom (The Ending Hour).mp3": {
+   "key": "970339133da39dc0f109ec38325a6ca7e460a70c4759e5e88bee3b445f01220d.mp3",
+   "sha256": "970339133da39dc0f109ec38325a6ca7e460a70c4759e5e88bee3b445f01220d",
+   "bytes": 8019055
+  },
+  "https://archive.org/download/DLR076/04 - Something New.mp3": {
+   "key": "94f1982476e306f0ce617320ea19b7604eb3ca54f683d4e60733944aeb008d01.mp3",
+   "sha256": "94f1982476e306f0ce617320ea19b7604eb3ca54f683d4e60733944aeb008d01",
+   "bytes": 8105782
+  },
+  "https://archive.org/download/DWK008/Daakoon_-_01_-_Intro.mp3": {
+   "key": "9e6b7150c3b0fc7703cc70cc831cac1427387aaba67add075cfb3b537f975460.mp3",
+   "sha256": "9e6b7150c3b0fc7703cc70cc831cac1427387aaba67add075cfb3b537f975460",
+   "bytes": 4781539
+  },
+  "https://archive.org/download/DWK008/Daakoon_-_01_-_Intro_vbr.mp3": {
+   "key": "692e47333de4ed2f045379bb09d6925c1b385909a01ce28c9173d5834a4dba66.mp3",
+   "sha256": "692e47333de4ed2f045379bb09d6925c1b385909a01ce28c9173d5834a4dba66",
+   "bytes": 2318827
+  },
+  "https://archive.org/download/DWK008/Daakoon_-_02_-_Lost.mp3": {
+   "key": "9daeaabded7f5e8e9f444252d867eef33b7b96518f6b52d6c94498f5c290b2de.mp3",
+   "sha256": "9daeaabded7f5e8e9f444252d867eef33b7b96518f6b52d6c94498f5c290b2de",
+   "bytes": 5627907
+  },
+  "https://archive.org/download/DWK008/Daakoon_-_02_-_Lost_vbr.mp3": {
+   "key": "195864c786a48aa1848b2ac218b8b7e458644b50181c0176faaeb8eb2bbf2370.mp3",
+   "sha256": "195864c786a48aa1848b2ac218b8b7e458644b50181c0176faaeb8eb2bbf2370",
+   "bytes": 2899057
+  },
+  "https://archive.org/download/DWK019/Throwing_Snow_-_01_-_Kettleness.mp3": {
+   "key": "c82f657d1e8b0c3731decee209e1485eafcc2a625a0ba41b680eaf51e7af5ddd.mp3",
+   "sha256": "c82f657d1e8b0c3731decee209e1485eafcc2a625a0ba41b680eaf51e7af5ddd",
+   "bytes": 11141777
+  },
+  "https://archive.org/download/DWK019/Throwing_Snow_-_01_-_Kettleness_64kb.mp3": {
+   "key": "80d60f27743991e65be4385c22bb9c9898bfa64699b7510409522833a3bac197.mp3",
+   "sha256": "80d60f27743991e65be4385c22bb9c9898bfa64699b7510409522833a3bac197",
+   "bytes": 2228340
+  },
+  "https://archive.org/download/DWK019/Throwing_Snow_-_02_-_Twinkle_Toe.mp3": {
+   "key": "9ace51912c8a675f71dd6a784f5b89c5e376257a3787219cf69c2237f5dde558.mp3",
+   "sha256": "9ace51912c8a675f71dd6a784f5b89c5e376257a3787219cf69c2237f5dde558",
+   "bytes": 7365644
+  },
+  "https://archive.org/download/DWK046/DJ_Racy_AJ_-_01_-_Priming.mp3": {
+   "key": "7285b0ab60c353dedafa61dc1c83bb52ba219b784734d9749a1b674d5f9c7097.mp3",
+   "sha256": "7285b0ab60c353dedafa61dc1c83bb52ba219b784734d9749a1b674d5f9c7097",
+   "bytes": 6722981
+  },
+  "https://archive.org/download/DWK046/DJ_Racy_AJ_-_02_-_Far_Ado.mp3": {
+   "key": "da8b9354bd7e4c72601eb0846ddad42efa560b6d42f058e48baeaf58155d7636.mp3",
+   "sha256": "da8b9354bd7e4c72601eb0846ddad42efa560b6d42f058e48baeaf58155d7636",
+   "bytes": 7749070
+  },
+  "https://archive.org/download/DWK046/DJ_Racy_AJ_-_03_-_Thoughtful_Mood.mp3": {
+   "key": "d55af063763dc2f0791259379a46eeecc4ea7c9ca6b07888330647ac96cd27a5.mp3",
+   "sha256": "d55af063763dc2f0791259379a46eeecc4ea7c9ca6b07888330647ac96cd27a5",
+   "bytes": 8020744
+  },
+  "https://archive.org/download/DWK046/DJ_Racy_AJ_-_04_-_Rust_Soul.mp3": {
+   "key": "eb96bcf9a18940846c87ff87274a3dc2e1ac9903000ee34c0a2182f6050c2820.mp3",
+   "sha256": "eb96bcf9a18940846c87ff87274a3dc2e1ac9903000ee34c0a2182f6050c2820",
+   "bytes": 8467960
+  },
+  "https://archive.org/download/DWK057/Elonious_Funk_-_01_-_Audible_Visual_Orcastra.mp3": {
+   "key": "77485ae54f186f5d0c93759d09bc1eb6cf4c4885f7060b5055724ffa638c0a7d.mp3",
+   "sha256": "77485ae54f186f5d0c93759d09bc1eb6cf4c4885f7060b5055724ffa638c0a7d",
+   "bytes": 6644591
+  },
+  "https://archive.org/download/DWK057/Elonious_Funk_-_02_-_Audible_Canvas.mp3": {
+   "key": "f9c44e63eb8c5ba3b2b0fbfa9502a0edefd19356cad94032d35265befabd8cd9.mp3",
+   "sha256": "f9c44e63eb8c5ba3b2b0fbfa9502a0edefd19356cad94032d35265befabd8cd9",
+   "bytes": 11947448
+  },
+  "https://archive.org/download/DWK057/Elonious_Funk_-_03_-_What_I_Like.mp3": {
+   "key": "70b20125cf0b2a54daeacc5cc1f26b681562298ae98c0d1038177fccfa697d0c.mp3",
+   "sha256": "70b20125cf0b2a54daeacc5cc1f26b681562298ae98c0d1038177fccfa697d0c",
+   "bytes": 10425032
+  },
+  "https://archive.org/download/DWK057/Elonious_Funk_-_04_-_That_Cartoon_Villain.mp3": {
+   "key": "b3eadb2c0f58914c69bcb91ff32c207b8cb9698a28a76f9ac147ce45607ecb88.mp3",
+   "sha256": "b3eadb2c0f58914c69bcb91ff32c207b8cb9698a28a76f9ac147ce45607ecb88",
+   "bytes": 9698828
+  },
+  "https://archive.org/download/DWK116/Mizontiq_-_01_-_Open_The_Door.mp3": {
+   "key": "fd42ff3d62fd742d38a86efb1594a64ba823a29b2a9f1e8c35adb0b3c35358a6.mp3",
+   "sha256": "fd42ff3d62fd742d38a86efb1594a64ba823a29b2a9f1e8c35adb0b3c35358a6",
+   "bytes": 5756725
+  },
+  "https://archive.org/download/DWK116/Mizontiq_-_02_-_Days_Of_Daze.mp3": {
+   "key": "8dcfb0668ea41dac7d5195ce87f015e3d955c62c87ea38d83f0c2b16b520fe86.mp3",
+   "sha256": "8dcfb0668ea41dac7d5195ce87f015e3d955c62c87ea38d83f0c2b16b520fe86",
+   "bytes": 8729457
+  },
+  "https://archive.org/download/DWK116/Mizontiq_-_03_-_The_Walls_Have_Ears.mp3": {
+   "key": "73b31d190312a0b01edbfcd3594765a2f675a7248d915d3630eaf4a7ef822a0d.mp3",
+   "sha256": "73b31d190312a0b01edbfcd3594765a2f675a7248d915d3630eaf4a7ef822a0d",
+   "bytes": 5848688
+  },
+  "https://archive.org/download/DWK116/Mizontiq_-_04_-_Time_Doesnt_Exist_Clocks_Exist.mp3": {
+   "key": "33fb889905b94229e16b892e26a3c71af19c6f419c625ba6edb4ecce8e63f0af.mp3",
+   "sha256": "33fb889905b94229e16b892e26a3c71af19c6f419c625ba6edb4ecce8e63f0af",
+   "bytes": 7536224
+  },
+  "https://archive.org/download/DWK139/Soulslept_-_01_-_Nocturnal.mp3": {
+   "key": "42c98052eed32d83a6b9338c0b7a5711d90d669d871ee9cf54d89ec5b6748e3e.mp3",
+   "sha256": "42c98052eed32d83a6b9338c0b7a5711d90d669d871ee9cf54d89ec5b6748e3e",
+   "bytes": 15047662
+  },
+  "https://archive.org/download/DWK139/Soulslept_-_02_-_Dark_Side_of_The_Sun.mp3": {
+   "key": "99cac28b6677848b1e12a65575664153320788695488a61778e1ca5ea09b799a.mp3",
+   "sha256": "99cac28b6677848b1e12a65575664153320788695488a61778e1ca5ea09b799a",
+   "bytes": 8267319
+  },
+  "https://archive.org/download/DWK139/Soulslept_-_03_-_Progression.mp3": {
+   "key": "1ff8e97e486072fbf0bce67a43dd366e9236c2d9d9ec7b6d91413346e0e6b81e.mp3",
+   "sha256": "1ff8e97e486072fbf0bce67a43dd366e9236c2d9d9ec7b6d91413346e0e6b81e",
+   "bytes": 11790715
+  },
+  "https://archive.org/download/DWK139/Soulslept_-_04_-_Hell_On_Earth.mp3": {
+   "key": "d48f9711d0a654a645b84a549d75546db20ec54ba40cf7d993e1a81a55e3ffc0.mp3",
+   "sha256": "d48f9711d0a654a645b84a549d75546db20ec54ba40cf7d993e1a81a55e3ffc0",
+   "bytes": 5810764
+  },
+  "https://archive.org/download/DWK180/Nora_Naughty_-_01_-_You_And_Me.mp3": {
+   "key": "9a0b10bf8e11297c202e2ac90c735b96ebfb0f2b0b178d8a413a471eb3db2e77.mp3",
+   "sha256": "9a0b10bf8e11297c202e2ac90c735b96ebfb0f2b0b178d8a413a471eb3db2e77",
+   "bytes": 6403242
+  },
+  "https://archive.org/download/DWK180/Nora_Naughty_-_02_-_All_Time_Love.mp3": {
+   "key": "33c6a98368376f6f9640fb9c21bfd227113972749dfbb47e4733ee3277280f0a.mp3",
+   "sha256": "33c6a98368376f6f9640fb9c21bfd227113972749dfbb47e4733ee3277280f0a",
+   "bytes": 6836874
+  },
+  "https://archive.org/download/DWK180/Nora_Naughty_-_03_-_Walker.mp3": {
+   "key": "5fc6c28d1a4dcf090ff9c0f2ae183736dc009a23612ea1a2899ecf5010cce313.mp3",
+   "sha256": "5fc6c28d1a4dcf090ff9c0f2ae183736dc009a23612ea1a2899ecf5010cce313",
+   "bytes": 9488825
+  },
+  "https://archive.org/download/DWK180/Nora_Naughty_-_04_-_Deep_Down.mp3": {
+   "key": "5e82dfa9333feb6995340f616aad8efde0073c5979960e2fb0839c63ef66f312.mp3",
+   "sha256": "5e82dfa9333feb6995340f616aad8efde0073c5979960e2fb0839c63ef66f312",
+   "bytes": 10803307
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_01_Original_Songs/01_-_ALIENAQTOR_-_Iminente_Ameaca.mp3": {
+   "key": "fcde5ee901b5b6d54b1aeded2dcb43ff503193b71057848de5585377a56b03cb.mp3",
+   "sha256": "fcde5ee901b5b6d54b1aeded2dcb43ff503193b71057848de5585377a56b03cb",
+   "bytes": 7016448
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_01_Original_Songs/01_-_ALIENAQTOR_-_Iminente_Ameaca_64kb.mp3": {
+   "key": "377afa52e27cad5c3bfb86a2258910bf0d0a030086c2b09ea45372ce20b1b781.mp3",
+   "sha256": "377afa52e27cad5c3bfb86a2258910bf0d0a030086c2b09ea45372ce20b1b781",
+   "bytes": 1405448
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_01_Original_Songs/01_-_ALIENAQTOR_-_Iminente_Ameaca_vbr.mp3": {
+   "key": "4e406bc8f849ceff776cc304230fba854627f114688e2a25d5a6a4194e8bf9a2.mp3",
+   "sha256": "4e406bc8f849ceff776cc304230fba854627f114688e2a25d5a6a4194e8bf9a2",
+   "bytes": 3945810
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_01_Original_Songs/02_-_STUMBLEFATHER_-_Vejo__SYNTAX_THE_NERD_Elementar_Spin__.mp3": {
+   "key": "fd2c9b04f6e7c1a74566fb1b9fe78fb3c11f8b6f100f3ae188b86ce4fa207edd.mp3",
+   "sha256": "fd2c9b04f6e7c1a74566fb1b9fe78fb3c11f8b6f100f3ae188b86ce4fa207edd",
+   "bytes": 8888320
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_02_Original_Score/01_SATELITE__Satellite.mp3": {
+   "key": "1e7b9d7e6258d8066ecf24172979a8caca50749f1f4ad086557d7675e2f6a1f1.mp3",
+   "sha256": "1e7b9d7e6258d8066ecf24172979a8caca50749f1f4ad086557d7675e2f6a1f1",
+   "bytes": 3903488
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_02_Original_Score/01_SATELITE__Satellite_64kb.mp3": {
+   "key": "d0eed0308efa7e01c95efa1f5e5ebfca70d6d52fc6a6304d4c78ba4c1c3e8d99.mp3",
+   "sha256": "d0eed0308efa7e01c95efa1f5e5ebfca70d6d52fc6a6304d4c78ba4c1c3e8d99",
+   "bytes": 782034
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_02_Original_Score/01_SATELITE__Satellite_vbr.mp3": {
+   "key": "2ca224c76360993a8764ff737771efe09744604a19b66e17c4c05cbbb52db942.mp3",
+   "sha256": "2ca224c76360993a8764ff737771efe09744604a19b66e17c4c05cbbb52db942",
+   "bytes": 2702384
+  },
+  "https://archive.org/download/Era_dos_Mortos_Original_Soundtrack_Parte_02_Original_Score/02_INTERMISSION.mp3": {
+   "key": "748b94c97e9a49a9e4085d3cde00c24115da9c0bcdf5c35b68bfd288c1c8f4c3.mp3",
+   "sha256": "748b94c97e9a49a9e4085d3cde00c24115da9c0bcdf5c35b68bfd288c1c8f4c3",
+   "bytes": 4214784
+  },
+  "https://archive.org/download/JosefNadek-zak/JosefNadek-zak.mp3": {
+   "key": "84b88173624a20b8b12578500ead8bad1ae3bd6f4d053a0647eff65fda6be388.mp3",
+   "sha256": "84b88173624a20b8b12578500ead8bad1ae3bd6f4d053a0647eff65fda6be388",
+   "bytes": 65206464
+  },
+  "https://archive.org/download/LBN003_-_Elisa_Luu_-_The_time_of_waiting/01lbn003_01_-_elisa_luu_-_r735.mp3.mp3": {
+   "key": "36892f18344adf370df64da086d3346269a0e11fc5c29028a855317025fed6b4.mp3",
+   "sha256": "36892f18344adf370df64da086d3346269a0e11fc5c29028a855317025fed6b4",
+   "bytes": 12038272
+  },
+  "https://archive.org/download/LBN003_-_Elisa_Luu_-_The_time_of_waiting/02lbn003_02_-_elisa_luu_-_22_Marz.mp3.mp3": {
+   "key": "4686573f2d00b52b36cbb123b44cbbff8ddb0fc186554f435575f93b923703c1.mp3",
+   "sha256": "4686573f2d00b52b36cbb123b44cbbff8ddb0fc186554f435575f93b923703c1",
+   "bytes": 11638078
+  },
+  "https://archive.org/download/LBN003_-_Elisa_Luu_-_The_time_of_waiting/03lbn003_03_-_elisa_luu_-_flow_time.mp3.mp3": {
+   "key": "bf880f480fa48ad9af7ee41d3e816c9851aa3c4d4a5eb386a0d40dd5dd0ad6ab.mp3",
+   "sha256": "bf880f480fa48ad9af7ee41d3e816c9851aa3c4d4a5eb386a0d40dd5dd0ad6ab",
+   "bytes": 10597363
+  },
+  "https://archive.org/download/LBN003_-_Elisa_Luu_-_The_time_of_waiting/04lbn003_04_-_elisa_luu_-_13_maggio.mp3.mp3": {
+   "key": "c99615ab7d333ae6415a3bcb1a9772edc096d0390ff2db3b2c54245460666160.mp3",
+   "sha256": "c99615ab7d333ae6415a3bcb1a9772edc096d0390ff2db3b2c54245460666160",
+   "bytes": 15397624
+  },
+  "https://archive.org/download/MIXG031/01_Intoxicated_Piano_-_Animosity.mp3": {
+   "key": "be59e0ac1d9253d7139e52e662f8a2d20cb707d30ac4653807ee1757dfc37d29.mp3",
+   "sha256": "be59e0ac1d9253d7139e52e662f8a2d20cb707d30ac4653807ee1757dfc37d29",
+   "bytes": 6030811
+  },
+  "https://archive.org/download/MIXG031/02_Intoxicated_Piano_-_In_My_Dreams.mp3": {
+   "key": "2f8fe98ca30c5db8a02282488a348bfa365dd5c89ebb8227bf3a2b58d4aee0fe.mp3",
+   "sha256": "2f8fe98ca30c5db8a02282488a348bfa365dd5c89ebb8227bf3a2b58d4aee0fe",
+   "bytes": 8920999
+  },
+  "https://archive.org/download/MIXG031/03_Intoxicated_Piano_-_Independent_Girl.mp3": {
+   "key": "1a81f52033550f1aebbc07ecf09e4928ded0ab444f855ea326524581230d8224.mp3",
+   "sha256": "1a81f52033550f1aebbc07ecf09e4928ded0ab444f855ea326524581230d8224",
+   "bytes": 10071432
+  },
+  "https://archive.org/download/MIXG031/04_Intoxicated_Piano_-_Mr_and_Mrs_Rains.mp3": {
+   "key": "6e0e423333c9ae6a6519c7ef015e6a7f6b330a8fcb9f63f5dc54efb4a14e9ac7.mp3",
+   "sha256": "6e0e423333c9ae6a6519c7ef015e6a7f6b330a8fcb9f63f5dc54efb4a14e9ac7",
+   "bytes": 8590811
+  },
+  "https://archive.org/download/MNMN442/01. Airto - I've Lost My Cat On Empty Fields.mp3": {
+   "key": "823870417b9d161b192a46dd5d7ff8fc255b5ffe0c8200d6a01215ef2428629a.mp3",
+   "sha256": "823870417b9d161b192a46dd5d7ff8fc255b5ffe0c8200d6a01215ef2428629a",
+   "bytes": 7032320
+  },
+  "https://archive.org/download/MNMN442/02. csum - My Crooked Orbit.mp3": {
+   "key": "0f6d73071fe496c29b299173d9750bbeee9c95c414b7c9ac5285ef6ffbf15262.mp3",
+   "sha256": "0f6d73071fe496c29b299173d9750bbeee9c95c414b7c9ac5285ef6ffbf15262",
+   "bytes": 5655552
+  },
+  "https://archive.org/download/MNMN442/03. Erick Upheaval - Riftwalking II.mp3": {
+   "key": "da330b3568206ce1bfec411c2b7a886a393f9b5e2d9b88e918375e8f0411adcb.mp3",
+   "sha256": "da330b3568206ce1bfec411c2b7a886a393f9b5e2d9b88e918375e8f0411adcb",
+   "bytes": 4801024
+  },
+  "https://archive.org/download/MNMN442/04. Hobotek - Geostationary Orbit.mp3": {
+   "key": "d6aa48832906833928e8249398d908b61b862dec3d094d35358645cdb2152b9d.mp3",
+   "sha256": "d6aa48832906833928e8249398d908b61b862dec3d094d35358645cdb2152b9d",
+   "bytes": 6437888
+  },
+  "https://archive.org/download/NS019/01-NS019-Country_Tune.mp3": {
+   "key": "c0ac9279a6a73e6cc0710b33fe94893fab83c022c1232a7a53b8c6e8520c5e25.mp3",
+   "sha256": "c0ac9279a6a73e6cc0710b33fe94893fab83c022c1232a7a53b8c6e8520c5e25",
+   "bytes": 5924442
+  },
+  "https://archive.org/download/NS019/02-NS019-ct310.mp3": {
+   "key": "bff96b266680a4db61d92d345140b203e79eb45a3b2fac050008c520d4ab0371.mp3",
+   "sha256": "bff96b266680a4db61d92d345140b203e79eb45a3b2fac050008c520d4ab0371",
+   "bytes": 5348280
+  },
+  "https://archive.org/download/NS019/03-NS019-Spring_Breezes.mp3": {
+   "key": "e98e479a6463a86ceb19e3f0a1fbac69aaec3c5115c59fb1baf297f033e62844.mp3",
+   "sha256": "e98e479a6463a86ceb19e3f0a1fbac69aaec3c5115c59fb1baf297f033e62844",
+   "bytes": 10028385
+  },
+  "https://archive.org/download/NS019/04-NS019-Of_or_Like_Twilight_V2.mp3": {
+   "key": "b377dc51f371320b7479fc7cceff09c5ff02238b7af45fd17bfcc57f59c92d26.mp3",
+   "sha256": "b377dc51f371320b7479fc7cceff09c5ff02238b7af45fd17bfcc57f59c92d26",
+   "bytes": 6752014
+  },
+  "https://archive.org/download/NS050/01-NS050-Multi-Panel_Christmas-With-Mr-Rice.mp3": {
+   "key": "225a4f8de8c4c5a0a6522f820a12891875db0516dcdadf123adcc629d44820e3.mp3",
+   "sha256": "225a4f8de8c4c5a0a6522f820a12891875db0516dcdadf123adcc629d44820e3",
+   "bytes": 3854504
+  },
+  "https://archive.org/download/NS050/02-NS050-Full-Source_Prior-To-alt-ver.mp3": {
+   "key": "93d2a540a7f72676d0e850bfe35ad0ce40c0e29e98c80b2820e43b0967696fcb.mp3",
+   "sha256": "93d2a540a7f72676d0e850bfe35ad0ce40c0e29e98c80b2820e43b0967696fcb",
+   "bytes": 4031288
+  },
+  "https://archive.org/download/NS050/03-NS050-Cocolixe_Swing-Low.mp3": {
+   "key": "2c3c68297cc19445eb08250e554c785e8ddb744db24a23f633e149d37f924002.mp3",
+   "sha256": "2c3c68297cc19445eb08250e554c785e8ddb744db24a23f633e149d37f924002",
+   "bytes": 8017210
+  },
+  "https://archive.org/download/NS050/04-NS050-Tardiss_The-Light-Between.mp3": {
+   "key": "28fe0e9241499a21fb9bb41f2ba81583587863e0aca0ecbb4d4ea355cb0cf21d.mp3",
+   "sha256": "28fe0e9241499a21fb9bb41f2ba81583587863e0aca0ecbb4d4ea355cb0cf21d",
+   "bytes": 7327582
+  },
+  "https://archive.org/download/Necktar2017Volume9/001.Dawn_JimiMod_Necktar_2017_V9.mp3": {
+   "key": "f7d3275617da765ff0e958c63aa416213b188d15249519a759df67b3e60375a6.mp3",
+   "sha256": "f7d3275617da765ff0e958c63aa416213b188d15249519a759df67b3e60375a6",
+   "bytes": 24139049
+  },
+  "https://archive.org/download/Necktar2017Volume9/002.NEW_SKIN_RG_Rough_Necktar_2017_V9.mp3": {
+   "key": "b0e74dd88cb631702f0a4a9d8a56c2004eadd6f45e3f6684f178738908cc0017.mp3",
+   "sha256": "b0e74dd88cb631702f0a4a9d8a56c2004eadd6f45e3f6684f178738908cc0017",
+   "bytes": 14361777
+  },
+  "https://archive.org/download/Necktar2017Volume9/003.Laguna_DENIS_FRAJERMAN_Necktar_2017_V9.mp3": {
+   "key": "76a93ab7ae4146fc650a1a31f0e9864c1099f38d0e96bdac763c98d164f0d27d.mp3",
+   "sha256": "76a93ab7ae4146fc650a1a31f0e9864c1099f38d0e96bdac763c98d164f0d27d",
+   "bytes": 10674332
+  },
+  "https://archive.org/download/Necktar2017Volume9/004.St_Paul_In_The_Yantra__Tsenovo_Version__Susan_Matthews_Necktar_2017_V9.mp3": {
+   "key": "e2da094722b643c3c2779526208948df2e3ec75028b6442afb68af104c9ef021.mp3",
+   "sha256": "e2da094722b643c3c2779526208948df2e3ec75028b6442afb68af104c9ef021",
+   "bytes": 10415197
+  },
+  "https://archive.org/download/PoodleplayArkestra-TheoryOfColour/1-Winter_Flowers.mp3": {
+   "key": "06519749c7bba0f201397325f272cec7143bde8e417a6a4f3f002b56d268c102.mp3",
+   "sha256": "06519749c7bba0f201397325f272cec7143bde8e417a6a4f3f002b56d268c102",
+   "bytes": 8661964
+  },
+  "https://archive.org/download/PoodleplayArkestra-TheoryOfColour/2-Twenty_Squares_Of_Light.mp3": {
+   "key": "317d83196e90e663d6fe16897a1b393ba6bf8a4de4c0edd3ad492de1a13942e2.mp3",
+   "sha256": "317d83196e90e663d6fe16897a1b393ba6bf8a4de4c0edd3ad492de1a13942e2",
+   "bytes": 10044364
+  },
+  "https://archive.org/download/PoodleplayArkestra-TheoryOfColour/3-Theory_Of_Colour.mp3": {
+   "key": "3c21c6eea5619696f47d66866f175c3d07f5223ae8970f80418b40bd5d926a59.mp3",
+   "sha256": "3c21c6eea5619696f47d66866f175c3d07f5223ae8970f80418b40bd5d926a59",
+   "bytes": 10839532
+  },
+  "https://archive.org/download/PoodleplayArkestra-TheoryOfColour/4-Interlude.mp3": {
+   "key": "6067f71cd361ac789e890e7a5c140bbf93f467a7f80ed5ccf1b1c9d3c430833d.mp3",
+   "sha256": "6067f71cd361ac789e890e7a5c140bbf93f467a7f80ed5ccf1b1c9d3c430833d",
+   "bytes": 4149050
+  },
+  "https://archive.org/download/PsicotropicodeliaMusicVol.3jan232008/1.01_-_THE_POETIZE_CODE_-_Atari_Rap__Neo_Geo_Era__.mp3": {
+   "key": "30e666a80210a71ffcc142b86a7adc95872492bdd21c582e8cd87cf5314cc823.mp3",
+   "sha256": "30e666a80210a71ffcc142b86a7adc95872492bdd21c582e8cd87cf5314cc823",
+   "bytes": 3635328
+  },
+  "https://archive.org/download/PsicotropicodeliaMusicVol.3jan232008/1.01_-_THE_POETIZE_CODE_-_Atari_Rap__Neo_Geo_Era___64kb.mp3": {
+   "key": "f9eeb6d0c4d1c4d4780095c79d4b6b169626bf7887242a24215c338bddeda779.mp3",
+   "sha256": "f9eeb6d0c4d1c4d4780095c79d4b6b169626bf7887242a24215c338bddeda779",
+   "bytes": 726925
+  },
+  "https://archive.org/download/PsicotropicodeliaMusicVol.3jan232008/1.02_-_N0_C0P5_C0RP0R4T10N_-_Biodynamic__A-TEK_Remix__-_The_Running_Man.mp3": {
+   "key": "cce29b34dc59b791eb2326a2b158ac0f4c7bff2d71cac4dae7a9faf72cbe1ddc.mp3",
+   "sha256": "cce29b34dc59b791eb2326a2b158ac0f4c7bff2d71cac4dae7a9faf72cbe1ddc",
+   "bytes": 16545792
+  },
+  "https://archive.org/download/PsicotropicodeliaMusicVol.3jan232008/1.02_-_N0_C0P5_C0RP0R4T10N_-_Biodynamic__A-TEK_Remix__-_The_Running_Man_64kb.mp3": {
+   "key": "5005e93966d7561b1eb3f6794e34cf5db889bc6ac179533df8fffea0ba2192c1.mp3",
+   "sha256": "5005e93966d7561b1eb3f6794e34cf5db889bc6ac179533df8fffea0ba2192c1",
+   "bytes": 3309325
+  },
+  "https://archive.org/download/SDD/01_Pink_Fish_Signs_V1_vbr.mp3": {
+   "key": "0cb4f9e2653d250e60e6c27a8109683b84c4632ee4c37b9bf8e6c90ba46a74db.mp3",
+   "sha256": "0cb4f9e2653d250e60e6c27a8109683b84c4632ee4c37b9bf8e6c90ba46a74db",
+   "bytes": 1239040
+  },
+  "https://archive.org/download/SDD/02_Carry_Me_From_vbr.mp3": {
+   "key": "5611373b3a055a6aeae271014932f834dac739d978800d2afbc0a5bfead232db.mp3",
+   "sha256": "5611373b3a055a6aeae271014932f834dac739d978800d2afbc0a5bfead232db",
+   "bytes": 12634112
+  },
+  "https://archive.org/download/SDD/03_Danse_Burlesque_vbr.mp3": {
+   "key": "75f598d65e036a9e70a76db076462310c6dfe7afe734305e8326dd60130aa890.mp3",
+   "sha256": "75f598d65e036a9e70a76db076462310c6dfe7afe734305e8326dd60130aa890",
+   "bytes": 8493056
+  },
+  "https://archive.org/download/SDD/04_A_Fatefull_Wheel_vbr.mp3": {
+   "key": "d0c3836c9257527b43d035901754acbc5845fa129bc62572d7e8731d36ef4a58.mp3",
+   "sha256": "d0c3836c9257527b43d035901754acbc5845fa129bc62572d7e8731d36ef4a58",
+   "bytes": 25587712
+  },
+  "https://archive.org/download/TFR100-VA-TornFleshRecordsPresentsVestigialSickness/01-AbsoluteEntity01Elephantknuckle-TornFleshRecordsPresentsVestigialSicknessintro.mp3": {
+   "key": "db6db54ceb22c4a29bdb140f0736cb764d4a8a089b659ea825eb7e7eccd78aac.mp3",
+   "sha256": "db6db54ceb22c4a29bdb140f0736cb764d4a8a089b659ea825eb7e7eccd78aac",
+   "bytes": 1085171
+  },
+  "https://archive.org/download/TFR100-VA-TornFleshRecordsPresentsVestigialSickness/02-Damokis-HellFuck.yeah.mp3": {
+   "key": "0200c92ab958f36b355718612bd3b9223964928d4f58aacf4fb8ed96f2e9a917.mp3",
+   "sha256": "0200c92ab958f36b355718612bd3b9223964928d4f58aacf4fb8ed96f2e9a917",
+   "bytes": 1807927
+  },
+  "https://archive.org/download/TFR100-VA-TornFleshRecordsPresentsVestigialSickness/03-Stillbirth-RiotAufferBuehne.mp3": {
+   "key": "be42036b02c7e379890d61da94e0a2f27821a0e32b023f95907d243fe59ae2e4.mp3",
+   "sha256": "be42036b02c7e379890d61da94e0a2f27821a0e32b023f95907d243fe59ae2e4",
+   "bytes": 6264031
+  },
+  "https://archive.org/download/TFR100-VA-TornFleshRecordsPresentsVestigialSickness/04-GoreObsessed-CritterFromTheShitter.mp3": {
+   "key": "0c6cbbf1de13d6b1121304ea76a43f882432b5fee05208af077735c7c50b3157.mp3",
+   "sha256": "0c6cbbf1de13d6b1121304ea76a43f882432b5fee05208af077735c7c50b3157",
+   "bytes": 6119079
+  },
+  "https://archive.org/download/TFR167-Cryptomnesia-PrimordialOddity/01-TheGrandAwakening.mp3": {
+   "key": "e8fa25328556101214b880df548c9c35f1b16b6c208fa2494352bdb9c5c05254.mp3",
+   "sha256": "e8fa25328556101214b880df548c9c35f1b16b6c208fa2494352bdb9c5c05254",
+   "bytes": 4446700
+  },
+  "https://archive.org/download/TFR167-Cryptomnesia-PrimordialOddity/02-SlaughteringTheInnocentTheyRide.mp3": {
+   "key": "6b5dd83d768dda4a397bc395f18733a331b1a6ebce18cab7c6061d68a01df4ca.mp3",
+   "sha256": "6b5dd83d768dda4a397bc395f18733a331b1a6ebce18cab7c6061d68a01df4ca",
+   "bytes": 13974244
+  },
+  "https://archive.org/download/TFR167-Cryptomnesia-PrimordialOddity/03-TheFuryOfTheRighteousWillPrevail.mp3": {
+   "key": "db0f78f71ff3ee9ee1cb5dfb3545d8b7cec0baf294b1d6c00e86eba375ce322f.mp3",
+   "sha256": "db0f78f71ff3ee9ee1cb5dfb3545d8b7cec0baf294b1d6c00e86eba375ce322f",
+   "bytes": 13955452
+  },
+  "https://archive.org/download/TFR167-Cryptomnesia-PrimordialOddity/04-EnteringTheBeastsSanctuary.mp3": {
+   "key": "1a6113af50ec840cd3a99afa8cbc351a1f6fe58fa3bd04484060624a78ecd79c.mp3",
+   "sha256": "1a6113af50ec840cd3a99afa8cbc351a1f6fe58fa3bd04484060624a78ecd79c",
+   "bytes": 5211952
+  },
+  "https://archive.org/download/TFR55-LechonesSangrientosAndVulgarDisease-VidaYonqui-LiveAtPaultoolMadrigueras/02-LechonesSangrientosVulgarDisease-ChanclotDancerMarihuana.mp3": {
+   "key": "369e1f7b7416447f3509b810cb87e853d4df7d8250a7287fc20af450b8b1c9cf.mp3",
+   "sha256": "369e1f7b7416447f3509b810cb87e853d4df7d8250a7287fc20af450b8b1c9cf",
+   "bytes": 17767761
+  },
+  "https://archive.org/download/TFR55-LechonesSangrientosAndVulgarDisease-VidaYonqui-LiveAtPaultoolMadrigueras/03-LechonesSangrientosVulgarDisease-MotaracersFromLaChingada.mp3": {
+   "key": "e55194e6c651b6a090536dc681986a07e2ae80b03f0008a68e3adfcbfd8c9e0c.mp3",
+   "sha256": "e55194e6c651b6a090536dc681986a07e2ae80b03f0008a68e3adfcbfd8c9e0c",
+   "bytes": 19251516
+  },
+  "https://archive.org/download/TFR55-LechonesSangrientosAndVulgarDisease-VidaYonqui-LiveAtPaultoolMadrigueras/04-LechonesSangrientosVulgarDisease-AvonMara.mp3": {
+   "key": "d75c60dcd99380521042d9d6eaed3e4bf038044cab398f0d2c9774754b2624ef.mp3",
+   "sha256": "d75c60dcd99380521042d9d6eaed3e4bf038044cab398f0d2c9774754b2624ef",
+   "bytes": 11617910
+  },
+  "https://archive.org/download/ThatCroonerfromNowhere_Cummingsoon_EP/01_ToastedSushiBar.mp3": {
+   "key": "caab635edb202a03097e3917bd531fd1e89e589526d9d2ef8e78cbbcb5eb4531.mp3",
+   "sha256": "caab635edb202a03097e3917bd531fd1e89e589526d9d2ef8e78cbbcb5eb4531",
+   "bytes": 1914151
+  },
+  "https://archive.org/download/ThatCroonerfromNowhere_Cummingsoon_EP/02_TheHudsuckerwon.mp3": {
+   "key": "84138f2c670397461fcb2eec026a455114c1e56d99576180be8d1ef0e6fd52ae.mp3",
+   "sha256": "84138f2c670397461fcb2eec026a455114c1e56d99576180be8d1ef0e6fd52ae",
+   "bytes": 1643732
+  },
+  "https://archive.org/download/ThatCroonerfromNowhere_Cummingsoon_EP/03_Gimmesomethingnice.mp3": {
+   "key": "21d99a3442f1441c2d9391af6ca1c1fa0dc2cf1b82d919c88b70275854eec0dc.mp3",
+   "sha256": "21d99a3442f1441c2d9391af6ca1c1fa0dc2cf1b82d919c88b70275854eec0dc",
+   "bytes": 1306021
+  },
+  "https://archive.org/download/ThatCroonerfromNowhere_Cummingsoon_EP/04_intermezzo.mp3": {
+   "key": "9fdf17f585f2437209a3fb2e43b3ba222f487a5b9307b4da6bff7971ab1d46a7.mp3",
+   "sha256": "9fdf17f585f2437209a3fb2e43b3ba222f487a5b9307b4da6bff7971ab1d46a7",
+   "bytes": 340117
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._1/01_-_SONIDO_SINTETICO_-_A_Bifurcacao_Da_Dobra_Quantica.mp3": {
+   "key": "efec3463082ac5bf0af342d2381b028c8e027602b0569d1e4db24124092bb11e.mp3",
+   "sha256": "efec3463082ac5bf0af342d2381b028c8e027602b0569d1e4db24124092bb11e",
+   "bytes": 8175744
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._1/01_-_SONIDO_SINTETICO_-_A_Bifurcacao_Da_Dobra_Quantica_64kb.mp3": {
+   "key": "4b94984efe4e39c3c0dd255527f2afd8f615e098c5604b94558460655f8443e1.mp3",
+   "sha256": "4b94984efe4e39c3c0dd255527f2afd8f615e098c5604b94558460655f8443e1",
+   "bytes": 2724384
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._1/01_-_SONIDO_SINTETICO_-_A_Bifurcacao_Da_Dobra_Quantica_vbr.mp3": {
+   "key": "29d580a230edad772eda7d776698b96ebd980ca2549a6b46608a7c081882c1fa.mp3",
+   "sha256": "29d580a230edad772eda7d776698b96ebd980ca2549a6b46608a7c081882c1fa",
+   "bytes": 7322261
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._1/02_-_MUZITECH_-_Mirage.mp3": {
+   "key": "6b00a648197743f3aa61090362c56fe2966a145fe91a6d51386a8e2930d6cf17.mp3",
+   "sha256": "6b00a648197743f3aa61090362c56fe2966a145fe91a6d51386a8e2930d6cf17",
+   "bytes": 4605869
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._2/01_-_PSYCHO_HOSHI_-_Ghost_In_The_Shell.mp3": {
+   "key": "1256146ed92571b628cd5241a83fecc5654761c94047a9404c8f9865d7935ef5.mp3",
+   "sha256": "1256146ed92571b628cd5241a83fecc5654761c94047a9404c8f9865d7935ef5",
+   "bytes": 10815232
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._2/01_-_PSYCHO_HOSHI_-_Ghost_In_The_Shell_64kb.mp3": {
+   "key": "32bdfe77fd8783e57816dee6fae52b4dab31a61048f8e4c08eafba654d1b9c97.mp3",
+   "sha256": "32bdfe77fd8783e57816dee6fae52b4dab31a61048f8e4c08eafba654d1b9c97",
+   "bytes": 2165782
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._2/01_-_PSYCHO_HOSHI_-_Ghost_In_The_Shell_vbr.mp3": {
+   "key": "1d0f5b36506c788c7bbb7d515b6f1460f7daf1a6ae7a15ab7f47b87361c61487.mp3",
+   "sha256": "1d0f5b36506c788c7bbb7d515b6f1460f7daf1a6ae7a15ab7f47b87361c61487",
+   "bytes": 5624729
+  },
+  "https://archive.org/download/Various_Artists_-_Psicotropicodelia_Music_Vol._2/02_-_AVB_-_Juniper_and_The_Black_Dog.mp3": {
+   "key": "31b354ab3cba539692ac7a322f2fd6b1e11d44536d83a2b520ab0a95ee4e85ce.mp3",
+   "sha256": "31b354ab3cba539692ac7a322f2fd6b1e11d44536d83a2b520ab0a95ee4e85ce",
+   "bytes": 14613302
+  },
+  "https://archive.org/download/Vkrsnl037CandlegravityAMomentForMyself/Candlegravity-AMomentForMyself-01-SomewhereElse.mp3": {
+   "key": "d38b9abaa08b9956cfce9bf1aa75b16c7cc5ee795198669eb6751b4aba618fa5.mp3",
+   "sha256": "d38b9abaa08b9956cfce9bf1aa75b16c7cc5ee795198669eb6751b4aba618fa5",
+   "bytes": 9296918
+  },
+  "https://archive.org/download/Vkrsnl037CandlegravityAMomentForMyself/Candlegravity-AMomentForMyself-02-LoveBreaks.mp3": {
+   "key": "0ee9f16207b8ad05a9912c76a0214904ac12f5c0f23dee1aca067aedc0961735.mp3",
+   "sha256": "0ee9f16207b8ad05a9912c76a0214904ac12f5c0f23dee1aca067aedc0961735",
+   "bytes": 10527389
+  },
+  "https://archive.org/download/Vkrsnl037CandlegravityAMomentForMyself/Candlegravity-AMomentForMyself-03-IRemember.mp3": {
+   "key": "7d28dbeedafb499681060ffbf0a418053816389ccb95d02b30a158bd28dda459.mp3",
+   "sha256": "7d28dbeedafb499681060ffbf0a418053816389ccb95d02b30a158bd28dda459",
+   "bytes": 9054501
+  },
+  "https://archive.org/download/Vkrsnl037CandlegravityAMomentForMyself/Candlegravity-AMomentForMyself-04-TheBalladOfRufusRutherford.mp3": {
+   "key": "4704aa6fc764492ed5f1cbe35e385514a3815a94dc2dea50c28f0a8c7c4530fd.mp3",
+   "sha256": "4704aa6fc764492ed5f1cbe35e385514a3815a94dc2dea50c28f0a8c7c4530fd",
+   "bytes": 8557966
+  },
+  "https://archive.org/download/WkBw0034/01-Monochromatic-Immobility-.mp3": {
+   "key": "81cd36c2ecb54220abbb38d366a501495c015c77b0e822915fdc896d4a101361.mp3",
+   "sha256": "81cd36c2ecb54220abbb38d366a501495c015c77b0e822915fdc896d4a101361",
+   "bytes": 13524289
+  },
+  "https://archive.org/download/WkBw0034/02-Monochromatic-DipInSweat-.mp3": {
+   "key": "82ebf938fea7f8379a5e668d36f976ac0b882018f938d1996baea0323387a954.mp3",
+   "sha256": "82ebf938fea7f8379a5e668d36f976ac0b882018f938d1996baea0323387a954",
+   "bytes": 9219313
+  },
+  "https://archive.org/download/WkBw0034/03-Monochromatic-LastNightFairytale-.mp3": {
+   "key": "7b17c1e959593fe830e72e4f34daf4e2d8e262e03c96c7397e811d9caa2e22b0.mp3",
+   "sha256": "7b17c1e959593fe830e72e4f34daf4e2d8e262e03c96c7397e811d9caa2e22b0",
+   "bytes": 9112749
+  },
+  "https://archive.org/download/WkBw0034/04-Monochromatic-SongForYou-.mp3": {
+   "key": "f5ed2de6224aab0fd4f34270313c9af625f0d3c7cca764df7f849638bbc2d1c4.mp3",
+   "sha256": "f5ed2de6224aab0fd4f34270313c9af625f0d3c7cca764df7f849638bbc2d1c4",
+   "bytes": 10604848
+  },
+  "https://archive.org/download/aer002/01_the_royal_horse_gala-avalyn4.mp3": {
+   "key": "217234ac2c686f5282075ec564d842ebb98ae80f4917030a000fa52e54a40c93.mp3",
+   "sha256": "217234ac2c686f5282075ec564d842ebb98ae80f4917030a000fa52e54a40c93",
+   "bytes": 3248033
+  },
+  "https://archive.org/download/aer002/01_the_royal_horse_gala-avalyn4_64kb.mp3": {
+   "key": "2af65a58db54c5aeba1a580735d8bae4faecd6977d424a35e7885d2f3f02beca.mp3",
+   "sha256": "2af65a58db54c5aeba1a580735d8bae4faecd6977d424a35e7885d2f3f02beca",
+   "bytes": 1082577
+  },
+  "https://archive.org/download/aer002/01_the_royal_horse_gala-avalyn4_vbr.mp3": {
+   "key": "5fcfd98287ae87a393d80ac04467b72a01ad2da809c93a0340bd1b11d596ec1c.mp3",
+   "sha256": "5fcfd98287ae87a393d80ac04467b72a01ad2da809c93a0340bd1b11d596ec1c",
+   "bytes": 2992573
+  },
+  "https://archive.org/download/aer002/02_7oi-leave_me_alone_I_am_thinking.mp3": {
+   "key": "826d80176642289a29b38ba7b2c0e036274719a5bcd6a5e53911a9e8d4f0ff31.mp3",
+   "sha256": "826d80176642289a29b38ba7b2c0e036274719a5bcd6a5e53911a9e8d4f0ff31",
+   "bytes": 7238440
+  },
+  "https://archive.org/download/aer004/01_cantaloup-jonathan_falls_into_sleep.mp3": {
+   "key": "365e19fed6c73e6d6d8a5e4c48054fca077c0ee222cc9294c880340deafc9d77.mp3",
+   "sha256": "365e19fed6c73e6d6d8a5e4c48054fca077c0ee222cc9294c880340deafc9d77",
+   "bytes": 9033856
+  },
+  "https://archive.org/download/aer004/01_cantaloup-jonathan_falls_into_sleep_64kb.mp3": {
+   "key": "e2f21eefb330425c878ec2e3524f31fc2609c5a856c229677bfa978d33f52f07.mp3",
+   "sha256": "e2f21eefb330425c878ec2e3524f31fc2609c5a856c229677bfa978d33f52f07",
+   "bytes": 3010896
+  },
+  "https://archive.org/download/aer004/01_cantaloup-jonathan_falls_into_sleep_vbr.mp3": {
+   "key": "8608c741197af7296110a8835e85aaefdd4f31e72a54cbfeb710b69055f27cc6.mp3",
+   "sha256": "8608c741197af7296110a8835e85aaefdd4f31e72a54cbfeb710b69055f27cc6",
+   "bytes": 6134410
+  },
+  "https://archive.org/download/aer004/03_cantaloup-closer.mp3": {
+   "key": "e1512f6f6be9c145fb23ab2b9a4e3362651b6c913342e0d9d8df76b4d01a4a5c.mp3",
+   "sha256": "e1512f6f6be9c145fb23ab2b9a4e3362651b6c913342e0d9d8df76b4d01a4a5c",
+   "bytes": 3965056
+  },
+  "https://archive.org/download/afm004_allmyfaults_neonoir/01gesenkteshaupt.mp3": {
+   "key": "2f1ec36ef75e56e3b8c7e16f80b1452fec7edc948ba42e85385d1ef74cf0d3f6.mp3",
+   "sha256": "2f1ec36ef75e56e3b8c7e16f80b1452fec7edc948ba42e85385d1ef74cf0d3f6",
+   "bytes": 6987776
+  },
+  "https://archive.org/download/afm004_allmyfaults_neonoir/01gesenkteshaupt_64kb.mp3": {
+   "key": "eccaeda45d342197b40ee75c74f225287aa9f653711c8d01c7d97302c2ecca2d.mp3",
+   "sha256": "eccaeda45d342197b40ee75c74f225287aa9f653711c8d01c7d97302c2ecca2d",
+   "bytes": 2318892
+  },
+  "https://archive.org/download/afm004_allmyfaults_neonoir/01gesenkteshaupt_vbr.mp3": {
+   "key": "5543ab5fd79eefb18cd3605700628be4cae0def8aa112a94efdef0688e5e9b89.mp3",
+   "sha256": "5543ab5fd79eefb18cd3605700628be4cae0def8aa112a94efdef0688e5e9b89",
+   "bytes": 6598361
+  },
+  "https://archive.org/download/afm004_allmyfaults_neonoir/02canyouhearthesefootsteps.mp3": {
+   "key": "a99d0ce3fdd8870d49d72ee5c244781fc8e9d5aff65b3870c38e3e557d705fd4.mp3",
+   "sha256": "a99d0ce3fdd8870d49d72ee5c244781fc8e9d5aff65b3870c38e3e557d705fd4",
+   "bytes": 7725056
+  },
+  "https://archive.org/download/afm020_noctiflora_0407/01-ogham.mp3": {
+   "key": "7647c56ef747640672913073797062be4fe27a0fae2bccef96f17aa5372d1284.mp3",
+   "sha256": "7647c56ef747640672913073797062be4fe27a0fae2bccef96f17aa5372d1284",
+   "bytes": 3768448
+  },
+  "https://archive.org/download/afm020_noctiflora_0407/01-ogham_64kb.mp3": {
+   "key": "e6e857c0cd337d8d447bee4fcdd175593a8928ea5a9ca3df245fed4d8205c42c.mp3",
+   "sha256": "e6e857c0cd337d8d447bee4fcdd175593a8928ea5a9ca3df245fed4d8205c42c",
+   "bytes": 1255885
+  },
+  "https://archive.org/download/afm020_noctiflora_0407/01-ogham_vbr.mp3": {
+   "key": "409db0b241ac5221ec24fbbbdba79873a8c7fa6e71b85bf6692f1f4d9abcaf95.mp3",
+   "sha256": "409db0b241ac5221ec24fbbbdba79873a8c7fa6e71b85bf6692f1f4d9abcaf95",
+   "bytes": 3526467
+  },
+  "https://archive.org/download/afm020_noctiflora_0407/02-pan.mp3": {
+   "key": "f16dbfa04562b5e6b123da056364bd0ff0ae633401d1c5f3af8399e80916728f.mp3",
+   "sha256": "f16dbfa04562b5e6b123da056364bd0ff0ae633401d1c5f3af8399e80916728f",
+   "bytes": 8564864
+  },
+  "https://archive.org/download/ambientcollective005/01.alone-in-the-dark-by-Na-Koja-Abad.mp3": {
+   "key": "d654cca9a64c51272574e6dfb69a2453d0424083f99284a59f9ff16439e6e5fd.mp3",
+   "sha256": "d654cca9a64c51272574e6dfb69a2453d0424083f99284a59f9ff16439e6e5fd",
+   "bytes": 9752576
+  },
+  "https://archive.org/download/ambientcollective005/01.alone-in-the-dark-by-Na-Koja-Abad_64kb.mp3": {
+   "key": "36586352f46d27d522101696967064530672e699011c5e030e8f78f5bab40227.mp3",
+   "sha256": "36586352f46d27d522101696967064530672e699011c5e030e8f78f5bab40227",
+   "bytes": 3251161
+  },
+  "https://archive.org/download/ambientcollective005/01.alone-in-the-dark-by-Na-Koja-Abad_vbr.mp3": {
+   "key": "ce2e0454e132b38a47556ef016acf70b0f79258a65cd2c50b4ba017e66e580f2.mp3",
+   "sha256": "ce2e0454e132b38a47556ef016acf70b0f79258a65cd2c50b4ba017e66e580f2",
+   "bytes": 10212322
+  },
+  "https://archive.org/download/ambientcollective005/02.the-distant-city-lights-by-anaboat.mp3": {
+   "key": "15ca91e7314fb7346a00fa439725f26a81b2ce77f8428a80dc3b7a454fc46702.mp3",
+   "sha256": "15ca91e7314fb7346a00fa439725f26a81b2ce77f8428a80dc3b7a454fc46702",
+   "bytes": 7872612
+  },
+  "https://archive.org/download/apl020/apl020-01-tlon_-_subways.mp3": {
+   "key": "c83a698a82eac3f552538b88ec4ca65e9587c0bfc15fc5ad6463f17b677acd69.mp3",
+   "sha256": "c83a698a82eac3f552538b88ec4ca65e9587c0bfc15fc5ad6463f17b677acd69",
+   "bytes": 6631424
+  },
+  "https://archive.org/download/apl020/apl020-02-krill_minima_-_cocon.mp3": {
+   "key": "8f40b10768770cfb08a8528b1a744f477d0aed25e994104db3b2219ff1507c22.mp3",
+   "sha256": "8f40b10768770cfb08a8528b1a744f477d0aed25e994104db3b2219ff1507c22",
+   "bytes": 11618304
+  },
+  "https://archive.org/download/apl020/apl020-03-konrad_bayer_-_kumulation.mp3": {
+   "key": "cede428f426c3c67ed5a6652dc24f969679cbcf4468515def28c3a9a25acfaff.mp3",
+   "sha256": "cede428f426c3c67ed5a6652dc24f969679cbcf4468515def28c3a9a25acfaff",
+   "bytes": 4689920
+  },
+  "https://archive.org/download/apl020/apl020-04-silent_q_-_lofty_gomez.mp3": {
+   "key": "7261729e6dc4a62b50ab2ee6068a994b0030e034318be0e3402669fd2bddecbf.mp3",
+   "sha256": "7261729e6dc4a62b50ab2ee6068a994b0030e034318be0e3402669fd2bddecbf",
+   "bytes": 3987584
+  },
+  "https://archive.org/download/badpanda002/CjLavoire-TheFirstOfTheYear.mp3": {
+   "key": "487a87a50b69b6325284662dae5bad5a8aa47e86b979fb826861c5ec7b4453ed.mp3",
+   "sha256": "487a87a50b69b6325284662dae5bad5a8aa47e86b979fb826861c5ec7b4453ed",
+   "bytes": 15647573
+  },
+  "https://archive.org/download/birdsong028/01_Cherly_KaCherly-Drop.mp3": {
+   "key": "923e0af69ecdc5d889f8f672112e54a27aa3f5e31063c581b13a7aee0f4a8feb.mp3",
+   "sha256": "923e0af69ecdc5d889f8f672112e54a27aa3f5e31063c581b13a7aee0f4a8feb",
+   "bytes": 2795392
+  },
+  "https://archive.org/download/birdsong028/01_Cherly_KaCherly-Drop_64kb.mp3": {
+   "key": "be78cb59650450991997b7cf9ad929c543d36e1afc1cadc5078bbf5fa9b71062.mp3",
+   "sha256": "be78cb59650450991997b7cf9ad929c543d36e1afc1cadc5078bbf5fa9b71062",
+   "bytes": 1042048
+  },
+  "https://archive.org/download/birdsong028/02_Cherly_KaCherly-Drop.mp3": {
+   "key": "03b844de9906919898a695f8e9ef9efef3ea8f8dde77c81b5c1fd485383aeca4.mp3",
+   "sha256": "03b844de9906919898a695f8e9ef9efef3ea8f8dde77c81b5c1fd485383aeca4",
+   "bytes": 2199552
+  },
+  "https://archive.org/download/birdsong028/02_Cherly_KaCherly-Drop_64kb.mp3": {
+   "key": "bb1a1fa5b30bc78f9e17ccd4ed373b2f7686f5876969dde766e46039db82d3d9.mp3",
+   "sha256": "bb1a1fa5b30bc78f9e17ccd4ed373b2f7686f5876969dde766e46039db82d3d9",
+   "bytes": 701612
+  },
+  "https://archive.org/download/brokenkites_the_envious_dead/brokenkites_-_01_revised_youth.mp3": {
+   "key": "a2e8788020b47b594443485dfcab728309e185adbba7d4a1fd4fc3a09bcbc8f6.mp3",
+   "sha256": "a2e8788020b47b594443485dfcab728309e185adbba7d4a1fd4fc3a09bcbc8f6",
+   "bytes": 9462640
+  },
+  "https://archive.org/download/brokenkites_the_envious_dead/brokenkites_-_01_revised_youth_64kb.mp3": {
+   "key": "5c37c4ff09042eb3f5d54b124c8e97d7e3448cee7c40e73d5fef1f17dc5a0974.mp3",
+   "sha256": "5c37c4ff09042eb3f5d54b124c8e97d7e3448cee7c40e73d5fef1f17dc5a0974",
+   "bytes": 1892646
+  },
+  "https://archive.org/download/brokenkites_the_envious_dead/brokenkites_-_01_revised_youth_vbr.mp3": {
+   "key": "151aa0c1559573c23f0d1204a4a7e6f410632e1a0c200581994274f775dd51f5.mp3",
+   "sha256": "151aa0c1559573c23f0d1204a4a7e6f410632e1a0c200581994274f775dd51f5",
+   "bytes": 5686564
+  },
+  "https://archive.org/download/brokenkites_the_envious_dead/brokenkites_-_02_the_lost_kids.mp3": {
+   "key": "2f3692b3c88e029197517c913abe61d9471a466ddf8fbf05f56abaeef1a3f31a.mp3",
+   "sha256": "2f3692b3c88e029197517c913abe61d9471a466ddf8fbf05f56abaeef1a3f31a",
+   "bytes": 10268257
+  },
+  "https://archive.org/download/ca015_va_cs/101.Etat_Des_Stocks_Klassikkos.mp3": {
+   "key": "837e633776320f462d599971c16f34c89761df956c1b089cfcd92a78a486d5b2.mp3",
+   "sha256": "837e633776320f462d599971c16f34c89761df956c1b089cfcd92a78a486d5b2",
+   "bytes": 6294846
+  },
+  "https://archive.org/download/ca015_va_cs/101.Etat_Des_Stocks_Klassikkos_64kb.mp3": {
+   "key": "b566c8bbe5cdf147881290220c92cdbb7b7fe083040c1aaed30c5553666032af.mp3",
+   "sha256": "b566c8bbe5cdf147881290220c92cdbb7b7fe083040c1aaed30c5553666032af",
+   "bytes": 2098237
+  },
+  "https://archive.org/download/ca015_va_cs/101.Etat_Des_Stocks_Klassikkos_vbr.mp3": {
+   "key": "fd8f3ea4effedc364878c1a7ff0de23c9cb5e8a2de49fcc645f5e7af27270aa9.mp3",
+   "sha256": "fd8f3ea4effedc364878c1a7ff0de23c9cb5e8a2de49fcc645f5e7af27270aa9",
+   "bytes": 5969181
+  },
+  "https://archive.org/download/ca015_va_cs/102.Toby_Dammit_I_Corpi_Presentano_Tracce.mp3": {
+   "key": "a4a35a883246acca9553895aebb783e037adb5d3dad0f0bcfeffadf0100c48a2.mp3",
+   "sha256": "a4a35a883246acca9553895aebb783e037adb5d3dad0f0bcfeffadf0100c48a2",
+   "bytes": 6485442
+  },
+  "https://archive.org/download/ca180_je/01_Pedalo.mp3": {
+   "key": "1d81bbe99584d4b6392a62251a97fc043414084f903f1d737b0fbdaf0b19ef66.mp3",
+   "sha256": "1d81bbe99584d4b6392a62251a97fc043414084f903f1d737b0fbdaf0b19ef66",
+   "bytes": 4035447
+  },
+  "https://archive.org/download/ca180_je/02_Elephant_Goes_Bad.mp3": {
+   "key": "059138874fa911c604c515e0733e6724c6980a3e37eb9dc1e876489c25340b61.mp3",
+   "sha256": "059138874fa911c604c515e0733e6724c6980a3e37eb9dc1e876489c25340b61",
+   "bytes": 5490983
+  },
+  "https://archive.org/download/ca180_je/03_Stuttergun.mp3": {
+   "key": "4b139bf6d5931249ef833512adfe9425a6b9a0033ccf592da5cf514413a890fe.mp3",
+   "sha256": "4b139bf6d5931249ef833512adfe9425a6b9a0033ccf592da5cf514413a890fe",
+   "bytes": 13268264
+  },
+  "https://archive.org/download/ca180_je/04_Fall_Down_Screaming.mp3": {
+   "key": "3b3f82c18480cd7dc57ae3cce5c9b9a2bb3895fcd3fdfb7456ad1b96029a202c.mp3",
+   "sha256": "3b3f82c18480cd7dc57ae3cce5c9b9a2bb3895fcd3fdfb7456ad1b96029a202c",
+   "bytes": 9574447
+  },
+  "https://archive.org/download/ca200_cjazz/101_Strings_Of_Consciousness__Asphodel.mp3": {
+   "key": "d2a6c8b951cb0fc72b822a308c6003b64a3df265469f7ce42391d4d7eaf1b5b0.mp3",
+   "sha256": "d2a6c8b951cb0fc72b822a308c6003b64a3df265469f7ce42391d4d7eaf1b5b0",
+   "bytes": 14313066
+  },
+  "https://archive.org/download/ca200_cjazz/102_The_Black_Hakawati__There_s_a_Hole_at_the_End_of_the_Tunnel.mp3": {
+   "key": "d53c3eeaaeef6986a938946732fce609b02c971cb04db0ff9c61686b511364ab.mp3",
+   "sha256": "d53c3eeaaeef6986a938946732fce609b02c971cb04db0ff9c61686b511364ab",
+   "bytes": 12960054
+  },
+  "https://archive.org/download/ca200_cjazz/103_Professor_Psygrooves_friends__Scales_Special_Version.mp3": {
+   "key": "2855104b2fc0e0d2fa0d90ad4728cb2bea7221b097459c5304a0713cf8308d5c.mp3",
+   "sha256": "2855104b2fc0e0d2fa0d90ad4728cb2bea7221b097459c5304a0713cf8308d5c",
+   "bytes": 33268486
+  },
+  "https://archive.org/download/ca200_cjazz/104_Damo_Suzuki_and_NOW__Metro_Girl__unedited_20_min_version.mp3": {
+   "key": "4f1331572b7b5185f9e4c8f71b9b17423dfe906abd2c1aca0c9ca5899eb1afa5.mp3",
+   "sha256": "4f1331572b7b5185f9e4c8f71b9b17423dfe906abd2c1aca0c9ca5899eb1afa5",
+   "bytes": 47845008
+  },
+  "https://archive.org/download/ca217_av/01_1.mp3": {
+   "key": "72b13e91daef8a49ff700883946e116f926b807068504edf029d0d1d4033803d.mp3",
+   "sha256": "72b13e91daef8a49ff700883946e116f926b807068504edf029d0d1d4033803d",
+   "bytes": 9801348
+  },
+  "https://archive.org/download/ca217_av/02_2.mp3": {
+   "key": "f435d56eb5a25a8c9d7f29ca04166d9a4c871ae79107f53b6e1866c0c2ab6157.mp3",
+   "sha256": "f435d56eb5a25a8c9d7f29ca04166d9a4c871ae79107f53b6e1866c0c2ab6157",
+   "bytes": 13001871
+  },
+  "https://archive.org/download/ca217_av/03_3.mp3": {
+   "key": "0c976d8c60b50712e4155ab343a906ed23e55be879d017de57f5e6fdf1ca0422.mp3",
+   "sha256": "0c976d8c60b50712e4155ab343a906ed23e55be879d017de57f5e6fdf1ca0422",
+   "bytes": 3521512
+  },
+  "https://archive.org/download/ca217_av/04_4.mp3": {
+   "key": "f49aa8cfabb792ef1a201c2654ea1aa64007a460d5983f0f83b07e39b5b8b23b.mp3",
+   "sha256": "f49aa8cfabb792ef1a201c2654ea1aa64007a460d5983f0f83b07e39b5b8b23b",
+   "bytes": 9081414
+  },
+  "https://archive.org/download/ca231_zn/01_The_winter_book.mp3": {
+   "key": "4bc90de8af2791013b8120b754c3601ed9ef064d606c6d800a0d190b8207f26d.mp3",
+   "sha256": "4bc90de8af2791013b8120b754c3601ed9ef064d606c6d800a0d190b8207f26d",
+   "bytes": 69484918
+  },
+  "https://archive.org/download/ca257_s/01_Youth_Without_Youth.mp3": {
+   "key": "283623b89a58b199e442e659a12354cccb6e3821e07c765cde55ed5093912695.mp3",
+   "sha256": "283623b89a58b199e442e659a12354cccb6e3821e07c765cde55ed5093912695",
+   "bytes": 20119563
+  },
+  "https://archive.org/download/ca257_s/02_Let_There_Be_Light.mp3": {
+   "key": "1010eae5e81e89aa593681e727da43af74a92df926d7ad0fb7649c1df1cca406.mp3",
+   "sha256": "1010eae5e81e89aa593681e727da43af74a92df926d7ad0fb7649c1df1cca406",
+   "bytes": 12599431
+  },
+  "https://archive.org/download/ca257_s/03_Frozen_Tide.mp3": {
+   "key": "29a7f5c713283d982b8140a8e86adc580127487b34ddc717cd312abe366edbe1.mp3",
+   "sha256": "29a7f5c713283d982b8140a8e86adc580127487b34ddc717cd312abe366edbe1",
+   "bytes": 15479163
+  },
+  "https://archive.org/download/ca257_s/04_Detuned_Buzz.mp3": {
+   "key": "bb260643f4e57b8686587f1ab0fbc396024cf07a75c56ee85c8c0ac73986bcf3.mp3",
+   "sha256": "bb260643f4e57b8686587f1ab0fbc396024cf07a75c56ee85c8c0ac73986bcf3",
+   "bytes": 14199164
+  },
+  "https://archive.org/download/ca258_hls/01_Ancestors.mp3": {
+   "key": "1fb255f9d8c9e5ff7904ac257ace26fb4df7a37248c552700df479af33e13577.mp3",
+   "sha256": "1fb255f9d8c9e5ff7904ac257ace26fb4df7a37248c552700df479af33e13577",
+   "bytes": 5321460
+  },
+  "https://archive.org/download/ca258_hls/02_The_New_Land.mp3": {
+   "key": "579e311a37c1a9c2806b424ecf174a4b8702833f97bd59d43bb9801c71f034b8.mp3",
+   "sha256": "579e311a37c1a9c2806b424ecf174a4b8702833f97bd59d43bb9801c71f034b8",
+   "bytes": 7275060
+  },
+  "https://archive.org/download/ca258_hls/03_Laughing_Together.mp3": {
+   "key": "305128f60abe7638951e85ba7e1190a678aa8966a231491d34ec80b392c47a70.mp3",
+   "sha256": "305128f60abe7638951e85ba7e1190a678aa8966a231491d34ec80b392c47a70",
+   "bytes": 5570100
+  },
+  "https://archive.org/download/ca258_hls/04_Shanuq.mp3": {
+   "key": "c7772f0188d82f0fddc3996bf0aadf6d6128950c51b9aeb7114275dd9e53be97.mp3",
+   "sha256": "c7772f0188d82f0fddc3996bf0aadf6d6128950c51b9aeb7114275dd9e53be97",
+   "bytes": 11865780
+  },
+  "https://archive.org/download/ca300_ca/101_ZAUS__Amanita_my_Love.mp3": {
+   "key": "0e1c5033bfa7dd05c167a4e2314f6d17b51e2d5ab2496529615407dad0ea7ece.mp3",
+   "sha256": "0e1c5033bfa7dd05c167a4e2314f6d17b51e2d5ab2496529615407dad0ea7ece",
+   "bytes": 10855621
+  },
+  "https://archive.org/download/ca300_ca/102_Pandoras_box__Golden_Spoon.mp3": {
+   "key": "ebfee41d7afb06bd62b6962ead578ad137f246899be410c2380cfdff1a477203.mp3",
+   "sha256": "ebfee41d7afb06bd62b6962ead578ad137f246899be410c2380cfdff1a477203",
+   "bytes": 9799235
+  },
+  "https://archive.org/download/ca300_ca/103_John_Ellis__Stuttergun.mp3": {
+   "key": "07dba82abeb86dbcede8037f4f2fc2d613e2f3dcd3ac74282f56b5171b4831d5.mp3",
+   "sha256": "07dba82abeb86dbcede8037f4f2fc2d613e2f3dcd3ac74282f56b5171b4831d5",
+   "bytes": 13271426
+  },
+  "https://archive.org/download/ca300_ca/104_March_Rosetta__Berlin_Lights.mp3": {
+   "key": "a2d74430707ab537a78b1ee227605248d381191bff41ae82e150c7cdf2e7a60a.mp3",
+   "sha256": "a2d74430707ab537a78b1ee227605248d381191bff41ae82e150c7cdf2e7a60a",
+   "bytes": 12607935
+  },
+  "https://archive.org/download/ca350_g/01_i_know_i_know.mp3": {
+   "key": "61d39d554a96d03d15cf862d24966540203772d426186f880f0f41abd95786bd.mp3",
+   "sha256": "61d39d554a96d03d15cf862d24966540203772d426186f880f0f41abd95786bd",
+   "bytes": 2319481
+  },
+  "https://archive.org/download/ca350_g/02_de_mannetjesolifant_gaat_op_reis.mp3": {
+   "key": "163af2217589ca938aed2426598345cdd702e2c2d16836bfa516d603e19504ea.mp3",
+   "sha256": "163af2217589ca938aed2426598345cdd702e2c2d16836bfa516d603e19504ea",
+   "bytes": 19439141
+  },
+  "https://archive.org/download/ca350_g/03_sh-dah.mp3": {
+   "key": "7b370670352adf05de27a083e3fcaac17935ede4ae89754354c370c64c859885.mp3",
+   "sha256": "7b370670352adf05de27a083e3fcaac17935ede4ae89754354c370c64c859885",
+   "bytes": 8958763
+  },
+  "https://archive.org/download/ca350_g/04_instrumental_2.mp3": {
+   "key": "2cedcb0d54867f87b1eaf834cd94fa52c9a8366c9fa2295982ff7cbc2945ad95.mp3",
+   "sha256": "2cedcb0d54867f87b1eaf834cd94fa52c9a8366c9fa2295982ff7cbc2945ad95",
+   "bytes": 6518926
+  },
+  "https://archive.org/download/ca430_th/01-Prelude.mp3": {
+   "key": "d0afee1ea61508208b48f8288e1e4167247c54f8f7f5bce1c27e3e55f0ecf3ae.mp3",
+   "sha256": "d0afee1ea61508208b48f8288e1e4167247c54f8f7f5bce1c27e3e55f0ecf3ae",
+   "bytes": 9959990
+  },
+  "https://archive.org/download/ca430_th/02-AWellKnownMan.mp3": {
+   "key": "38a57d7e0be102f6f679359739e182e93db4368fa0ac10c47adff01030b7ddb2.mp3",
+   "sha256": "38a57d7e0be102f6f679359739e182e93db4368fa0ac10c47adff01030b7ddb2",
+   "bytes": 8964202
+  },
+  "https://archive.org/download/ca430_th/03-Orly.mp3": {
+   "key": "420dc9fa9252aa473477d337e86cd3d19c52797ac4ba5785ae487f0b94304422.mp3",
+   "sha256": "420dc9fa9252aa473477d337e86cd3d19c52797ac4ba5785ae487f0b94304422",
+   "bytes": 6880675
+  },
+  "https://archive.org/download/ca430_th/04-Videotape.mp3": {
+   "key": "d7cd62134f178a82c531ec1f53c1868737cb64b453475ead941f4255a6d39886.mp3",
+   "sha256": "d7cd62134f178a82c531ec1f53c1868737cb64b453475ead941f4255a6d39886",
+   "bytes": 5143010
+  },
+  "https://archive.org/download/camix03/01-TobiasHerzzHallbauer-Orly.mp3": {
+   "key": "67b988084fc72a426fcb7894223c3f17a6abc3525dd6a7b5777a809a0be6416b.mp3",
+   "sha256": "67b988084fc72a426fcb7894223c3f17a6abc3525dd6a7b5777a809a0be6416b",
+   "bytes": 7141429
+  },
+  "https://archive.org/download/camix03/02-TheCruels-Infesto.mp3": {
+   "key": "451515bfd611d7d4075cb1419012a4058d62fa678e3e34d8ae800ed358e74105.mp3",
+   "sha256": "451515bfd611d7d4075cb1419012a4058d62fa678e3e34d8ae800ed358e74105",
+   "bytes": 6771328
+  },
+  "https://archive.org/download/camix03/03-SaykissMe-Letdown.mp3": {
+   "key": "e5d5580a05ae4c0fe80fa4b6a8392c32a736b702be8a1400449582b987e6fd88.mp3",
+   "sha256": "e5d5580a05ae4c0fe80fa4b6a8392c32a736b702be8a1400449582b987e6fd88",
+   "bytes": 12528129
+  },
+  "https://archive.org/download/camix03/04-Dmyra-StarCove.mp3": {
+   "key": "1f229e9ca3560ef92d34b8891e0d840c493dcc58bae2ae063e5f5840e714a248.mp3",
+   "sha256": "1f229e9ca3560ef92d34b8891e0d840c493dcc58bae2ae063e5f5840e714a248",
+   "bytes": 11899654
+  },
+  "https://archive.org/download/camomille053/Cam53a-footsteps_xerxes.mp3": {
+   "key": "dbc5bf82f155c073a6102f7835f0345d46e276187d7984610552fcea190d019e.mp3",
+   "sha256": "dbc5bf82f155c073a6102f7835f0345d46e276187d7984610552fcea190d019e",
+   "bytes": 5443584
+  },
+  "https://archive.org/download/camomille053/Cam53b-justonce_xerxes.mp3": {
+   "key": "9f5dbcc9468863805c01b7acb14a2174a1f72cdc2e25e253cf2aa200583ec048.mp3",
+   "sha256": "9f5dbcc9468863805c01b7acb14a2174a1f72cdc2e25e253cf2aa200583ec048",
+   "bytes": 4229248
+  },
+  "https://archive.org/download/camomille053/Cam53c-fall_xerxes.mp3": {
+   "key": "71f52dc47ccd4f39e6b49a3adf975a175f3e2fbf69978be85408c4a567098e4a.mp3",
+   "sha256": "71f52dc47ccd4f39e6b49a3adf975a175f3e2fbf69978be85408c4a567098e4a",
+   "bytes": 5372763
+  },
+  "https://archive.org/download/camomille053/Cam53d-flyawayfromthisplace_xerxestake__mfyrek.mp3": {
+   "key": "f76170143e0d56bdcaa225ea58000c4c5972d478d4333ece0ce98729ecb4a11a.mp3",
+   "sha256": "f76170143e0d56bdcaa225ea58000c4c5972d478d4333ece0ce98729ecb4a11a",
+   "bytes": 7913220
+  },
+  "https://archive.org/download/camomille088/Cam88-lamentofthefishingrobotep-01-piacento-sailingalone-_makunouchibento.mp3": {
+   "key": "061920feca525c7d9e84bcfa1bd1ca409b3005dca0707fd5ad2b1a46e1edd45f.mp3",
+   "sha256": "061920feca525c7d9e84bcfa1bd1ca409b3005dca0707fd5ad2b1a46e1edd45f",
+   "bytes": 3115008
+  },
+  "https://archive.org/download/camomille088/Cam88-lamentofthefishingrobotep-02-boatjustbeginningtoleaf_makunouchibento.mp3": {
+   "key": "bb2f2fa4806aae2979b944f9c80c407a593e02a1efc70db0df2781a87070d170.mp3",
+   "sha256": "bb2f2fa4806aae2979b944f9c80c407a593e02a1efc70db0df2781a87070d170",
+   "bytes": 3792896
+  },
+  "https://archive.org/download/camomille088/Cam88-lamentofthefishingrobotep-03-lamentofthefishingrobot_makunouchibento.mp3": {
+   "key": "e56558f31a72291bda2c393630d0219024ee2fcae8760dc22ef73af441622465.mp3",
+   "sha256": "e56558f31a72291bda2c393630d0219024ee2fcae8760dc22ef73af441622465",
+   "bytes": 7593984
+  },
+  "https://archive.org/download/cior-192-occult-teen-orgy-ep/01 - Illuminated Witch.mp3": {
+   "key": "d3bd4e0552d824cd696cec153f23d91124c6772a9568bb63ec90749ce58a5498.mp3",
+   "sha256": "d3bd4e0552d824cd696cec153f23d91124c6772a9568bb63ec90749ce58a5498",
+   "bytes": 12069308
+  },
+  "https://archive.org/download/cior-192-occult-teen-orgy-ep/02 - Nymphs.mp3": {
+   "key": "9b80483191b74da73835f352f963ec7ca1d416152715f4c427caa7286d3bbef6.mp3",
+   "sha256": "9b80483191b74da73835f352f963ec7ca1d416152715f4c427caa7286d3bbef6",
+   "bytes": 8075268
+  },
+  "https://archive.org/download/cior-192-occult-teen-orgy-ep/03 - Psyop.exe.mp3": {
+   "key": "bbcfe82dad4a6494b1dac72cc092c4fb11d085fb0c24ad53586bfd9a8447783f.mp3",
+   "sha256": "bbcfe82dad4a6494b1dac72cc092c4fb11d085fb0c24ad53586bfd9a8447783f",
+   "bytes": 13257935
+  },
+  "https://archive.org/download/cior-192-occult-teen-orgy-ep/04 - Ultrafreak.mp3": {
+   "key": "b26bbbb0fb83f73256ff4684b992105d808fe9206390c0efd7c1e6b032829bd2.mp3",
+   "sha256": "b26bbbb0fb83f73256ff4684b992105d808fe9206390c0efd7c1e6b032829bd2",
+   "bytes": 10790339
+  },
+  "https://archive.org/download/csr002/csr002-01-twizzle-falling.mp3": {
+   "key": "a4df078517cc8ed4c4ff7e87173e59baded780fe29fc925bca37172694939418.mp3",
+   "sha256": "a4df078517cc8ed4c4ff7e87173e59baded780fe29fc925bca37172694939418",
+   "bytes": 6463239
+  },
+  "https://archive.org/download/csr002/csr002-02-twizzle-black-elk-mountain.mp3": {
+   "key": "7002fc154a8feaac00cef3db6c299d1bc69b053952fd5a3b944e5940da88b309.mp3",
+   "sha256": "7002fc154a8feaac00cef3db6c299d1bc69b053952fd5a3b944e5940da88b309",
+   "bytes": 6316536
+  },
+  "https://archive.org/download/csr002/csr002-03-twizzle-this-is-no-chanson.mp3": {
+   "key": "cfaf70d01dea971e16e2faed10ce7463870f3181f85665da4254859006774953.mp3",
+   "sha256": "cfaf70d01dea971e16e2faed10ce7463870f3181f85665da4254859006774953",
+   "bytes": 3724771
+  },
+  "https://archive.org/download/csr002/csr002-04-twizzle-barefoot-girl-pebble-road.mp3": {
+   "key": "719ae55d2768f46c52070d70f4afb9b1dbf8d2329263865051d96918df99ab29.mp3",
+   "sha256": "719ae55d2768f46c52070d70f4afb9b1dbf8d2329263865051d96918df99ab29",
+   "bytes": 4291523
+  },
+  "https://archive.org/download/csr008/csr008-01-rsm_say-man.mp3": {
+   "key": "002aeaedd4c692eef51433d7e2ecfc29cf49f38c7752e5ac1b59b43f79f1faa7.mp3",
+   "sha256": "002aeaedd4c692eef51433d7e2ecfc29cf49f38c7752e5ac1b59b43f79f1faa7",
+   "bytes": 13496320
+  },
+  "https://archive.org/download/csr008/csr008-02-rsm_reefer.mp3": {
+   "key": "8f6eeac524d5d7d35398742ee43a11c6edec1e3c691d3d6c4545e372afef3cc5.mp3",
+   "sha256": "8f6eeac524d5d7d35398742ee43a11c6edec1e3c691d3d6c4545e372afef3cc5",
+   "bytes": 5765120
+  },
+  "https://archive.org/download/csr008/csr008-03-rsm_a-clever-combo.mp3": {
+   "key": "951cf0161915e15d1691eade8a649b5beb8ff982216bf5880a8907f9962242a8.mp3",
+   "sha256": "951cf0161915e15d1691eade8a649b5beb8ff982216bf5880a8907f9962242a8",
+   "bytes": 5701632
+  },
+  "https://archive.org/download/csr008/csr008-04-rsm_technical_difficulty.mp3": {
+   "key": "a2d5919db22c00e70598b6f6cfd82ff2806f7a0635d7fb22c3fca168e2adf440.mp3",
+   "sha256": "a2d5919db22c00e70598b6f6cfd82ff2806f7a0635d7fb22c3fca168e2adf440",
+   "bytes": 3975168
+  },
+  "https://archive.org/download/csr020/csr020_1-01_lee-rosevere_-_ascent.mp3": {
+   "key": "b0cf7a74a1d22a9a55451a59c7dd2d3b38ede31454093844b4052f30e3fb62d7.mp3",
+   "sha256": "b0cf7a74a1d22a9a55451a59c7dd2d3b38ede31454093844b4052f30e3fb62d7",
+   "bytes": 2334720
+  },
+  "https://archive.org/download/csr020/csr020_1-03_ap3s_-_god-morgon.mp3": {
+   "key": "d23d787424e95aebc3c71ad0a019642e46e580e4108dd804db567c7fd950a107.mp3",
+   "sha256": "d23d787424e95aebc3c71ad0a019642e46e580e4108dd804db567c7fd950a107",
+   "bytes": 5896192
+  },
+  "https://archive.org/download/csr020/csr020_1-04_the-apartment_-_viva-la-urano.mp3": {
+   "key": "de7445ff59a0a1766979360ca0ecb34567dc708dd80b0a058eaa0a33f6646fc9.mp3",
+   "sha256": "de7445ff59a0a1766979360ca0ecb34567dc708dd80b0a058eaa0a33f6646fc9",
+   "bytes": 4888576
+  },
+  "https://archive.org/download/csr020/csr020_1-05_nova-social_-_orbit-around-the-moon.mp3": {
+   "key": "9ef49919b53ebcbf594469d4826c9da164c287a40ba4e10cd5bc084ab4a558c0.mp3",
+   "sha256": "9ef49919b53ebcbf594469d4826c9da164c287a40ba4e10cd5bc084ab4a558c0",
+   "bytes": 3905536
+  },
+  "https://archive.org/download/csr054/csr054_pdstwetoo_1-01_christ2oootm_hemi-powered-hear-me.mp3": {
+   "key": "389750f384b478c2d24cd82d74aaad62b614321dce930b7e6aae5a4dbd89df32.mp3",
+   "sha256": "389750f384b478c2d24cd82d74aaad62b614321dce930b7e6aae5a4dbd89df32",
+   "bytes": 1196643
+  },
+  "https://archive.org/download/csr054/csr054_pdstwetoo_1-02_the-apartment_electromusetic-sound.mp3": {
+   "key": "076e80a625a5ea2bfca7cb0cd14553198fac5ddf6bc920d62532932efaf0c14d.mp3",
+   "sha256": "076e80a625a5ea2bfca7cb0cd14553198fac5ddf6bc920d62532932efaf0c14d",
+   "bytes": 5755743
+  },
+  "https://archive.org/download/csr054/csr054_pdstwetoo_1-03_brion-kinne_where-did-all-these-dust-bunnies-come-from.mp3": {
+   "key": "adb40fd868dc824db23f9443f10a7d22fdfece5f60af2fd8562c98ce1a918515.mp3",
+   "sha256": "adb40fd868dc824db23f9443f10a7d22fdfece5f60af2fd8562c98ce1a918515",
+   "bytes": 6388343
+  },
+  "https://archive.org/download/csr054/csr054_pdstwetoo_1-04_toby-paddock_magnambience_m3.mp3": {
+   "key": "c20481e1eaf9581e5996561ca00953e6a2475156afc5c83ae2c786088cd2efba.mp3",
+   "sha256": "c20481e1eaf9581e5996561ca00953e6a2475156afc5c83ae2c786088cd2efba",
+   "bytes": 8960020
+  },
+  "https://archive.org/download/csr501/csr501_messer-chups_a-side_intro-monstro-crescendo.mp3": {
+   "key": "1d015004012a64bbab9f4d29ae2aca89e38b538a9b0e29d58787125ec7a87e01.mp3",
+   "sha256": "1d015004012a64bbab9f4d29ae2aca89e38b538a9b0e29d58787125ec7a87e01",
+   "bytes": 3465216
+  },
+  "https://archive.org/download/csr501/csr501_messer-chups_b-side_devil-exit-from-fashion.mp3": {
+   "key": "1ebfd4125861f3507c2caa75f9d23f030dd5c667151c90a5a1705b34cc6ee74f.mp3",
+   "sha256": "1ebfd4125861f3507c2caa75f9d23f030dd5c667151c90a5a1705b34cc6ee74f",
+   "bytes": 4257792
+  },
+  "https://archive.org/download/diymAR08/01-Only_Music_Radio_Edit-Sasha_Raskin.mp3": {
+   "key": "298a0366163a8cd9346f3b055e77932ef3d2e6ffa709f1c2cb2f8f60c9f31b19.mp3",
+   "sha256": "298a0366163a8cd9346f3b055e77932ef3d2e6ffa709f1c2cb2f8f60c9f31b19",
+   "bytes": 10048542
+  },
+  "https://archive.org/download/diymAR08/02-Cocaine_Love_feat_Adaya-Sasha_Raskin.mp3": {
+   "key": "6b1bd5a209aec79b4519d9a2c10b85b94c626df140ea94e65132b79b894f35df.mp3",
+   "sha256": "6b1bd5a209aec79b4519d9a2c10b85b94c626df140ea94e65132b79b894f35df",
+   "bytes": 11965177
+  },
+  "https://archive.org/download/diymAR08/03-Quantum_Love-Sasha_Raskin.mp3": {
+   "key": "e0ee83374a25c26f961aea49587b41cdb9c9a746a240522e8b783f735a7d1acc.mp3",
+   "sha256": "e0ee83374a25c26f961aea49587b41cdb9c9a746a240522e8b783f735a7d1acc",
+   "bytes": 6567297
+  },
+  "https://archive.org/download/diymAR08/04-Requiem_For_Beginnings-Sasha_Raskin.mp3": {
+   "key": "a37454ad88899d1e7df2cb2d831b081906d9492ab964ac560b5e70f03f947b34.mp3",
+   "sha256": "a37454ad88899d1e7df2cb2d831b081906d9492ab964ac560b5e70f03f947b34",
+   "bytes": 5572617
+  },
+  "https://archive.org/download/dlnet010/four.mp3": {
+   "key": "91e5d79130881e212e656d1f3d9473f10d7f800f86debbc5776bd6646860b4cf.mp3",
+   "sha256": "91e5d79130881e212e656d1f3d9473f10d7f800f86debbc5776bd6646860b4cf",
+   "bytes": 2402610
+  },
+  "https://archive.org/download/dlnet010/one.mp3": {
+   "key": "0e093918b5927cc392dd353044decf99ad218538eafbf9c8c59f39e96eaf3a2a.mp3",
+   "sha256": "0e093918b5927cc392dd353044decf99ad218538eafbf9c8c59f39e96eaf3a2a",
+   "bytes": 2467968
+  },
+  "https://archive.org/download/dlnet010/three.mp3": {
+   "key": "496a7ffcafc2e5cba4d96df35427c5e02891775c27cc3ebc5a55efe090449159.mp3",
+   "sha256": "496a7ffcafc2e5cba4d96df35427c5e02891775c27cc3ebc5a55efe090449159",
+   "bytes": 5437777
+  },
+  "https://archive.org/download/dlnet010/two.mp3": {
+   "key": "1de331d4c0d148f379d812ba965d4ee0b518db3fcbc783505bf0dbca9a7aeeae.mp3",
+   "sha256": "1de331d4c0d148f379d812ba965d4ee0b518db3fcbc783505bf0dbca9a7aeeae",
+   "bytes": 2347136
+  },
+  "https://archive.org/download/enrcmp23_-_meet_me_at_kuiper_s/100_various_artists_-_pluto.mp3": {
+   "key": "aa6c0c03d954efa7d1de0c9f468fb8693cb178303bc84529d431a639e456355a.mp3",
+   "sha256": "aa6c0c03d954efa7d1de0c9f468fb8693cb178303bc84529d431a639e456355a",
+   "bytes": 117169581
+  },
+  "https://archive.org/download/enrcmp23_-_meet_me_at_kuiper_s/101_stereophoney_-_thunder.mp3": {
+   "key": "9f1b2a56cd44751da709c53b5345792477eda9985f9ca577b599656c4598a43f.mp3",
+   "sha256": "9f1b2a56cd44751da709c53b5345792477eda9985f9ca577b599656c4598a43f",
+   "bytes": 7401033
+  },
+  "https://archive.org/download/enrcmp23_-_meet_me_at_kuiper_s/102_the_abdukted_-_chasing_lights.mp3": {
+   "key": "68b5bb83a1a13ce5ebf71270c794afce9f75d6e9496059948b2cc750c7045158.mp3",
+   "sha256": "68b5bb83a1a13ce5ebf71270c794afce9f75d6e9496059948b2cc750c7045158",
+   "bytes": 11025814
+  },
+  "https://archive.org/download/enrcmp23_-_meet_me_at_kuiper_s/103_the_outsider_87s_-_midnight_runner.mp3": {
+   "key": "387fc167e3b257f8a662a7e3141e64e37a490f790006fdf67884d7e14fbbfd64.mp3",
+   "sha256": "387fc167e3b257f8a662a7e3141e64e37a490f790006fdf67884d7e14fbbfd64",
+   "bytes": 10875366
+  },
+  "https://archive.org/download/enrmp345_herr_doktor_-_199x/01_herr_doktor_-_the_night_theme_intro.mp3": {
+   "key": "88570a89d6dbd27218181048783f851a903897f00ae43b93ce67fdcff6239222.mp3",
+   "sha256": "88570a89d6dbd27218181048783f851a903897f00ae43b93ce67fdcff6239222",
+   "bytes": 2187251
+  },
+  "https://archive.org/download/enrmp345_herr_doktor_-_199x/02_herr_doktor_-_miami_call.mp3": {
+   "key": "86e3c34a74efe83cde82152f0e223951f389b31a34c6488f91915f8a5468af1b.mp3",
+   "sha256": "86e3c34a74efe83cde82152f0e223951f389b31a34c6488f91915f8a5468af1b",
+   "bytes": 7844318
+  },
+  "https://archive.org/download/enrmp345_herr_doktor_-_199x/03_herr_doktor_-_inner_city_lights.mp3": {
+   "key": "eaf108f62964d17c06dbcb78add8ac6938ac7c74a1acf5440a588352a4f2cebc.mp3",
+   "sha256": "eaf108f62964d17c06dbcb78add8ac6938ac7c74a1acf5440a588352a4f2cebc",
+   "bytes": 8729353
+  },
+  "https://archive.org/download/enrmp345_herr_doktor_-_199x/04_herr_doktor_-_can_you_kiss_me_first__synthwave_cover_.mp3": {
+   "key": "42763c1fe24d28a45e2b1ddb35254fc43814d190e2d79c6f67f8467a23c231e6.mp3",
+   "sha256": "42763c1fe24d28a45e2b1ddb35254fc43814d190e2d79c6f67f8467a23c231e6",
+   "bytes": 8986420
+  },
+  "https://archive.org/download/enrmp409_as_above_so_below_-_ritos_ii/01_as_above_so_below_-_severance__ prologue_.mp3": {
+   "key": "43b5f6707425757739ad5b3cb120fef0d19036d042e701e0ee70f286f78e73be.mp3",
+   "sha256": "43b5f6707425757739ad5b3cb120fef0d19036d042e701e0ee70f286f78e73be",
+   "bytes": 5098102
+  },
+  "https://archive.org/download/enrmp409_as_above_so_below_-_ritos_ii/02_as_above_so_below_-_the_ash_methodology.mp3": {
+   "key": "2d9824ee3dc63cd9ef3116364008c737593ff5e2ee1c1954fbbeda015eae550e.mp3",
+   "sha256": "2d9824ee3dc63cd9ef3116364008c737593ff5e2ee1c1954fbbeda015eae550e",
+   "bytes": 15395785
+  },
+  "https://archive.org/download/enrmp409_as_above_so_below_-_ritos_ii/03_as_above_so_below_-_abel.mp3": {
+   "key": "800af6a8b4a44bceccbbd2f31a630c2cbec204651af3e592525a5ef52de6b294.mp3",
+   "sha256": "800af6a8b4a44bceccbbd2f31a630c2cbec204651af3e592525a5ef52de6b294",
+   "bytes": 9016878
+  },
+  "https://archive.org/download/enrmp409_as_above_so_below_-_ritos_ii/04_as_above_so_below_-_orchards_of_the_foremother.mp3": {
+   "key": "3b2a4ac3f95066042057bface8875d378a6e1a97e5bef0ef45f9d733c84e8df0.mp3",
+   "sha256": "3b2a4ac3f95066042057bface8875d378a6e1a97e5bef0ef45f9d733c84e8df0",
+   "bytes": 10899388
+  },
+  "https://archive.org/download/enrmp461_alex_mason_-_albion/01_alex_mason_-_the_neon_demon.mp3": {
+   "key": "16204fae64c4e8fe5f75f986d9a7f6786bff3de13201638d25a026723b34c841.mp3",
+   "sha256": "16204fae64c4e8fe5f75f986d9a7f6786bff3de13201638d25a026723b34c841",
+   "bytes": 15101733
+  },
+  "https://archive.org/download/enrmp461_alex_mason_-_albion/02_alex_mason_-_despair.mp3": {
+   "key": "9431f19e88947b90007a9bc7ec05bc7de8366952614d47c82cae257c5cbb6112.mp3",
+   "sha256": "9431f19e88947b90007a9bc7ec05bc7de8366952614d47c82cae257c5cbb6112",
+   "bytes": 8433181
+  },
+  "https://archive.org/download/enrmp461_alex_mason_-_albion/03_alex_mason_-_beginning.mp3": {
+   "key": "8cb57247445d9baf2101b306afa0c6e956449152b62f154236137fa2dfa7d504.mp3",
+   "sha256": "8cb57247445d9baf2101b306afa0c6e956449152b62f154236137fa2dfa7d504",
+   "bytes": 7261855
+  },
+  "https://archive.org/download/enrmp461_alex_mason_-_albion/04_alex_mason_-_attempts.mp3": {
+   "key": "f53627c658acc3992eb95ada4593d0916c7868a158921c0c6c920ff44ff639df.mp3",
+   "sha256": "f53627c658acc3992eb95ada4593d0916c7868a158921c0c6c920ff44ff639df",
+   "bytes": 6711191
+  },
+  "https://archive.org/download/ffs100/ffs100_01_antuan_graftio_ffs.mp3": {
+   "key": "4b981941898b977b7135f0e569efe1ed8a6414d3377b5178c339224ae5b86137.mp3",
+   "sha256": "4b981941898b977b7135f0e569efe1ed8a6414d3377b5178c339224ae5b86137",
+   "bytes": 4323200
+  },
+  "https://archive.org/download/ffs100/ffs100_01_antuan_graftio_ffs_64kb.mp3": {
+   "key": "1f62a78b7fae11b2dcea7d48d75919fde05d78a803214ce43ce0378b26548308.mp3",
+   "sha256": "1f62a78b7fae11b2dcea7d48d75919fde05d78a803214ce43ce0378b26548308",
+   "bytes": 1441250
+  },
+  "https://archive.org/download/ffs100/ffs100_01_antuan_graftio_ffs_vbr.mp3": {
+   "key": "44175d1aa22eba808c3fdd368b5549d624a2aeb7cab23d70d0f4279fbf6ed948.mp3",
+   "sha256": "44175d1aa22eba808c3fdd368b5549d624a2aeb7cab23d70d0f4279fbf6ed948",
+   "bytes": 4549472
+  },
+  "https://archive.org/download/ffs100/ffs100_02_mystified_sogen_feat_dj_redskeye.mp3": {
+   "key": "c6a80196bac636ab0b7af3fdb5ec0fd51fafaf22de25ddd181040ec2bbb7ebfd.mp3",
+   "sha256": "c6a80196bac636ab0b7af3fdb5ec0fd51fafaf22de25ddd181040ec2bbb7ebfd",
+   "bytes": 2377600
+  },
+  "https://archive.org/download/ffs104/ffs104_antuan_graftio_01_fla_mix.mp3": {
+   "key": "e788f764ad5fb3ae0b6cde9ce44cc7122ea5d26b599b54eb0dde3544315b4ebf.mp3",
+   "sha256": "e788f764ad5fb3ae0b6cde9ce44cc7122ea5d26b599b54eb0dde3544315b4ebf",
+   "bytes": 5825408
+  },
+  "https://archive.org/download/ffs104/ffs104_antuan_graftio_01_fla_mix_64kb.mp3": {
+   "key": "5bdbdbc3a1d9a7486254fa3aa97ed09f90c928143bba66af7f854e14b9859736.mp3",
+   "sha256": "5bdbdbc3a1d9a7486254fa3aa97ed09f90c928143bba66af7f854e14b9859736",
+   "bytes": 2913302
+  },
+  "https://archive.org/download/ffs104/ffs104_antuan_graftio_02_the_leather.mp3": {
+   "key": "25d9d42299d1f4dfff40c2fdd6a2fb965a4bee52a85be7c201fd1a6deaaa0499.mp3",
+   "sha256": "25d9d42299d1f4dfff40c2fdd6a2fb965a4bee52a85be7c201fd1a6deaaa0499",
+   "bytes": 8498816
+  },
+  "https://archive.org/download/ffs104/ffs104_antuan_graftio_02_the_leather_64kb.mp3": {
+   "key": "401fc73fbc07256dce3ea522f7c899a3f55531b03bbd7f751431dc7c51bd3f0c.mp3",
+   "sha256": "401fc73fbc07256dce3ea522f7c899a3f55531b03bbd7f751431dc7c51bd3f0c",
+   "bytes": 4249936
+  },
+  "https://archive.org/download/foot018/foot018_01-chico_correa_electronic_band-eu_pisei_na_pedra.mp3": {
+   "key": "18c39b6376ae005bde83b957242f3fff880e3129a19c946378d7e9a041480136.mp3",
+   "sha256": "18c39b6376ae005bde83b957242f3fff880e3129a19c946378d7e9a041480136",
+   "bytes": 7864984
+  },
+  "https://archive.org/download/foot018/foot018_02-chico_correa_electronic_band-cantador.mp3": {
+   "key": "521edb27c6bac2350afbadad98ca36d23e9d531a9268b22b994a4fcf00aaed02.mp3",
+   "sha256": "521edb27c6bac2350afbadad98ca36d23e9d531a9268b22b994a4fcf00aaed02",
+   "bytes": 2897532
+  },
+  "https://archive.org/download/foot018/foot018_03-chico_correa_electronic_band-manganga.mp3": {
+   "key": "797c1aaf8f460227b987bcf9546f28674c9453bfb3acc92e9313f0f850bc2aa0.mp3",
+   "sha256": "797c1aaf8f460227b987bcf9546f28674c9453bfb3acc92e9313f0f850bc2aa0",
+   "bytes": 8456998
+  },
+  "https://archive.org/download/foot018/foot018_04-chico_correa_electronic_band-bossinha.mp3": {
+   "key": "41c735c76e24b3e4f0d4af421cff75181c5af9ed87622d71462f432f58e32683.mp3",
+   "sha256": "41c735c76e24b3e4f0d4af421cff75181c5af9ed87622d71462f432f58e32683",
+   "bytes": 6301032
+  },
+  "https://archive.org/download/foot149/foot149_01-duis-ea1.mp3": {
+   "key": "d21dbe357692ba423db231cd11a3380e0ca245f3622b36dcf860670aa751e87e.mp3",
+   "sha256": "d21dbe357692ba423db231cd11a3380e0ca245f3622b36dcf860670aa751e87e",
+   "bytes": 4602905
+  },
+  "https://archive.org/download/foot149/foot149_02-duis-watch_the.mp3": {
+   "key": "2d484e338b94c91eef11e3db3411fbb11d66421ff1733e061d0840738f688747.mp3",
+   "sha256": "2d484e338b94c91eef11e3db3411fbb11d66421ff1733e061d0840738f688747",
+   "bytes": 5311770
+  },
+  "https://archive.org/download/foot149/foot149_03-duis-1900_and_2004.mp3": {
+   "key": "f42ba1d934404de153dd5f91142e081452f84aeaacb76264d079006ea5e6e6dd.mp3",
+   "sha256": "f42ba1d934404de153dd5f91142e081452f84aeaacb76264d079006ea5e6e6dd",
+   "bytes": 7287048
+  },
+  "https://archive.org/download/foot149/foot149_04-duis-dancing_elephant.mp3": {
+   "key": "7ad862c0248b29c643fbf4448222f1774e8f9d9cdfed56ba87d8470c440f04bc.mp3",
+   "sha256": "7ad862c0248b29c643fbf4448222f1774e8f9d9cdfed56ba87d8470c440f04bc",
+   "bytes": 6801384
+  },
+  "https://archive.org/download/hc151_hippocamp_winter_compilation/hc151_01_bathwater_rust_metal_and_rain_by_autistici.mp3": {
+   "key": "550a53462f5d991701ffe80a26ea02a21cd32423cafc57e90c9f2b8b720c0eec.mp3",
+   "sha256": "550a53462f5d991701ffe80a26ea02a21cd32423cafc57e90c9f2b8b720c0eec",
+   "bytes": 3551232
+  },
+  "https://archive.org/download/hc151_hippocamp_winter_compilation/hc151_01_bathwater_rust_metal_and_rain_by_autistici_64kb.mp3": {
+   "key": "cbf257404e02e3a0656ce766d9485e85697e63fe200955484b9016ded11667e0.mp3",
+   "sha256": "cbf257404e02e3a0656ce766d9485e85697e63fe200955484b9016ded11667e0",
+   "bytes": 1183808
+  },
+  "https://archive.org/download/hc151_hippocamp_winter_compilation/hc151_01_bathwater_rust_metal_and_rain_by_autistici_vbr.mp3": {
+   "key": "62b760dbb12c2cd937c28b4ade057d0123f0c58120106b58d32df2bb4561522a.mp3",
+   "sha256": "62b760dbb12c2cd937c28b4ade057d0123f0c58120106b58d32df2bb4561522a",
+   "bytes": 3013470
+  },
+  "https://archive.org/download/hc151_hippocamp_winter_compilation/hc151_02_theme_of_the_lonely_baby_ghost_by_michL_bridge.mp3": {
+   "key": "457786ee1eef9b482751b420e38676d17fab1b3656b77db7d982fccc088e4185.mp3",
+   "sha256": "457786ee1eef9b482751b420e38676d17fab1b3656b77db7d982fccc088e4185",
+   "bytes": 3594240
+  },
+  "https://archive.org/download/kpu072/kpu072-01-march-they-are-looking-for-a-country-of-their-own.mp3": {
+   "key": "e482303f9853d8a2047a3a8587bb00672821ca437893e3d907f956d5e06a6163.mp3",
+   "sha256": "e482303f9853d8a2047a3a8587bb00672821ca437893e3d907f956d5e06a6163",
+   "bytes": 15124608
+  },
+  "https://archive.org/download/kpu072/kpu072-01-march-they-are-looking-for-a-country-of-their-own_64kb.mp3": {
+   "key": "e284295b4c4a4b6d4b834872f56e6366cb4c8211b5d39b145d1e74c54941ff51.mp3",
+   "sha256": "e284295b4c4a4b6d4b834872f56e6366cb4c8211b5d39b145d1e74c54941ff51",
+   "bytes": 3681994
+  },
+  "https://archive.org/download/kpu072/kpu072-01-march-they-are-looking-for-a-country-of-their-own_vbr.mp3": {
+   "key": "c4fe681384df6f88d19fa516477f531e997a50ca1d7045076dfb6b3e901f3b36.mp3",
+   "sha256": "c4fe681384df6f88d19fa516477f531e997a50ca1d7045076dfb6b3e901f3b36",
+   "bytes": 10570815
+  },
+  "https://archive.org/download/kpu072/kpu072-02-agnes-high-quality-falsehood-version-i.mp3": {
+   "key": "e89730254abb211b5726256736f647a516d9efa880c8cebf4320460c874a40e8.mp3",
+   "sha256": "e89730254abb211b5726256736f647a516d9efa880c8cebf4320460c874a40e8",
+   "bytes": 11348096
+  },
+  "https://archive.org/download/lbn002Menion-OutOfSoundoutOfSilence/01lbn002_01_-_menion_-_colazioneSuSaturno.mp3.mp3": {
+   "key": "66c7cfc42b277704aeb2c369659580e9fcf37160c63b234fb6b2c6ea05fa0455.mp3",
+   "sha256": "66c7cfc42b277704aeb2c369659580e9fcf37160c63b234fb6b2c6ea05fa0455",
+   "bytes": 13819724
+  },
+  "https://archive.org/download/lbn002Menion-OutOfSoundoutOfSilence/02lbn002_02_-_menion_-_myNeuralForest.mp3.mp3": {
+   "key": "f41b1ea320d980dda0804e12625b4e06c4696260ed6779866eb672ec5323a6df.mp3",
+   "sha256": "f41b1ea320d980dda0804e12625b4e06c4696260ed6779866eb672ec5323a6df",
+   "bytes": 10761304
+  },
+  "https://archive.org/download/lbn002Menion-OutOfSoundoutOfSilence/03lbn002_03_-_menion_-_dearDad.mp3.mp3": {
+   "key": "8f3841c03b4f81974570de5cd191bea0bf72961afb7af769c8f1d2f722f08c3e.mp3",
+   "sha256": "8f3841c03b4f81974570de5cd191bea0bf72961afb7af769c8f1d2f722f08c3e",
+   "bytes": 13976989
+  },
+  "https://archive.org/download/lbn002Menion-OutOfSoundoutOfSilence/04lbn002_04_-_menion_-_compostela.mp3.mp3": {
+   "key": "ba422adf4c54c72480fbe3bcdaae2e35fb8c7ea649239f92036db74e4a573635.mp3",
+   "sha256": "ba422adf4c54c72480fbe3bcdaae2e35fb8c7ea649239f92036db74e4a573635",
+   "bytes": 13920025
+  },
+  "https://archive.org/download/lbn015VariousArtists-laBelsFriends/01.plusplus-GreekTragedy.mp3": {
+   "key": "1a4dd55fe34399e332e624a44b15eddbbcb8841074c0d282aebea130d48c8cdb.mp3",
+   "sha256": "1a4dd55fe34399e332e624a44b15eddbbcb8841074c0d282aebea130d48c8cdb",
+   "bytes": 13696194
+  },
+  "https://archive.org/download/lbn015VariousArtists-laBelsFriends/02.nickRiveraFeat.Neeva-HaLeChiaviDellaJeep.mp3": {
+   "key": "75e3c048bdd133051101028aa0947fdc5e9e94a8e92e950e5168773e4ee0decb.mp3",
+   "sha256": "75e3c048bdd133051101028aa0947fdc5e9e94a8e92e950e5168773e4ee0decb",
+   "bytes": 5594058
+  },
+  "https://archive.org/download/lbn015VariousArtists-laBelsFriends/03.menion-SopraUnAereoplaninoDiCarta.mp3": {
+   "key": "41f07245b73cab1424e23e60744b3088e287dd9b92e0b76a4369b17303601bef.mp3",
+   "sha256": "41f07245b73cab1424e23e60744b3088e287dd9b92e0b76a4369b17303601bef",
+   "bytes": 13581253
+  },
+  "https://archive.org/download/lbn015VariousArtists-laBelsFriends/04.lauraMuraFeat.AlessandroCoronas-SmeraldoCleanDaHouse.mp3": {
+   "key": "9071a983edbb7f621bd7e8797b438b9216a450c3d3f4567b70f49d70c740c6e2.mp3",
+   "sha256": "9071a983edbb7f621bd7e8797b438b9216a450c3d3f4567b70f49d70c740c6e2",
+   "bytes": 8383935
+  },
+  "https://archive.org/download/lv001-rdSpacebirds-Spacebirds-12010DeluxeEdition/01Weightlessness_by_Spacebirds.mp3": {
+   "key": "eb908aea7477f610164095e58a789967bff9d1c231bb5d1971da232ec5567227.mp3",
+   "sha256": "eb908aea7477f610164095e58a789967bff9d1c231bb5d1971da232ec5567227",
+   "bytes": 3884974
+  },
+  "https://archive.org/download/lv001-rdSpacebirds-Spacebirds-12010DeluxeEdition/02Child_In_Space_by_Spacebirds.mp3": {
+   "key": "878d0be690baf0a6623d495c6829e88e9542226ca0fa697420b12cb0673ba5f9.mp3",
+   "sha256": "878d0be690baf0a6623d495c6829e88e9542226ca0fa697420b12cb0673ba5f9",
+   "bytes": 9609970
+  },
+  "https://archive.org/download/lv001-rdSpacebirds-Spacebirds-12010DeluxeEdition/03Constellation_Of_The_Sagittarius_by_Spacebirds.mp3": {
+   "key": "b011a19a3f9603cb2badf76069fc9c8bb70e8970bce81bd2b2b665ccdf16bab9.mp3",
+   "sha256": "b011a19a3f9603cb2badf76069fc9c8bb70e8970bce81bd2b2b665ccdf16bab9",
+   "bytes": 9339341
+  },
+  "https://archive.org/download/lv001-rdSpacebirds-Spacebirds-12010DeluxeEdition/04Spacebirds_by_Spacebirds.mp3": {
+   "key": "e0d7b077ec22e39c8ba8360a3d896e0d191a5d69443e29a6ad3ca2fa8fb95ff7.mp3",
+   "sha256": "e0d7b077ec22e39c8ba8360a3d896e0d191a5d69443e29a6ad3ca2fa8fb95ff7",
+   "bytes": 9302770
+  },
+  "https://archive.org/download/mescalibur_the_dark_side_of_wonderland/01.Breaking_Free_Mescalibur_The_Dark_Side_Of_Wonderland.mp3": {
+   "key": "957ed76083d83afd5d12ef5ff8257fb52469c1bcbe7ab620a3634488a966cc26.mp3",
+   "sha256": "957ed76083d83afd5d12ef5ff8257fb52469c1bcbe7ab620a3634488a966cc26",
+   "bytes": 17672665
+  },
+  "https://archive.org/download/mescalibur_the_dark_side_of_wonderland/02.The_Transparent_Rabbit_Mystery_Mescalibur_The_Dark_Side_Of_Wonderland.mp3": {
+   "key": "3f003436ecf125432e4318f893bdf2b7b13131ad44320956dc656a3c4c81aca4.mp3",
+   "sha256": "3f003436ecf125432e4318f893bdf2b7b13131ad44320956dc656a3c4c81aca4",
+   "bytes": 22539423
+  },
+  "https://archive.org/download/mescalibur_the_dark_side_of_wonderland/03.The_Freak_Machine_Mescalibur_The_Dark_Side_Of_Wonderland.mp3": {
+   "key": "74573ad725782f69e707906bddabe1f99816524d361efb51e355b49a5115e632.mp3",
+   "sha256": "74573ad725782f69e707906bddabe1f99816524d361efb51e355b49a5115e632",
+   "bytes": 23777409
+  },
+  "https://archive.org/download/mhrk252/Tokee - Stages - 01 Infancy.mp3": {
+   "key": "93df83114081bcce7eed7dc84d2d59bb320d76f604a7ab46b3f6ee4a6f397608.mp3",
+   "sha256": "93df83114081bcce7eed7dc84d2d59bb320d76f604a7ab46b3f6ee4a6f397608",
+   "bytes": 11662972
+  },
+  "https://archive.org/download/mia042/mia42a_makunouchi_bento_-_prologue.mp3": {
+   "key": "35f8e9b3717e7afa9df082a5a60194e027417e439350d67ac0a8239a2b8aa185.mp3",
+   "sha256": "35f8e9b3717e7afa9df082a5a60194e027417e439350d67ac0a8239a2b8aa185",
+   "bytes": 2329204
+  },
+  "https://archive.org/download/mia042/mia42b_makunouchi_bento_-_mipoetri.mp3": {
+   "key": "8c2088f8cf680b081f41c5ec827ddade2fda173773e24aacabde7ff5e749af0d.mp3",
+   "sha256": "8c2088f8cf680b081f41c5ec827ddade2fda173773e24aacabde7ff5e749af0d",
+   "bytes": 9537868
+  },
+  "https://archive.org/download/mia042/mia42c_makunouchi_bento_-_bouche_du_metro.mp3": {
+   "key": "b73e8b6213e03237d7a1f4c7426a3fd778ff87cee1aa393e16ad2b244370f3ec.mp3",
+   "sha256": "b73e8b6213e03237d7a1f4c7426a3fd778ff87cee1aa393e16ad2b244370f3ec",
+   "bytes": 8412293
+  },
+  "https://archive.org/download/moulin007/PROPERGOL_Y_COLARGOL_-_Charly_Roger_Songs_For_Fuzzycandy_LP_-_01_-_No_Particular_Destination.mp3": {
+   "key": "0345e298a9e0a391b6aff99f303782a54d9ad6792e574576fe4d71a0f3c6fd98.mp3",
+   "sha256": "0345e298a9e0a391b6aff99f303782a54d9ad6792e574576fe4d71a0f3c6fd98",
+   "bytes": 6002561
+  },
+  "https://archive.org/download/moulin007/PROPERGOL_Y_COLARGOL_-_Charly_Roger_Songs_For_Fuzzycandy_LP_-_02_-_Il_Covo_Club.mp3": {
+   "key": "d043508ee6419704f5bc2be422d0765bfa82944f5ba93f5a3b28f01667656c6d.mp3",
+   "sha256": "d043508ee6419704f5bc2be422d0765bfa82944f5ba93f5a3b28f01667656c6d",
+   "bytes": 6307163
+  },
+  "https://archive.org/download/moulin007/PROPERGOL_Y_COLARGOL_-_Charly_Roger_Songs_For_Fuzzycandy_LP_-_03_-_Aunties_Annies.mp3": {
+   "key": "e38c18ebed86fa96c079c663ca1217816f9ac8438d764026640a6b967ceaa162.mp3",
+   "sha256": "e38c18ebed86fa96c079c663ca1217816f9ac8438d764026640a6b967ceaa162",
+   "bytes": 4706602
+  },
+  "https://archive.org/download/moulin007/PROPERGOL_Y_COLARGOL_-_Charly_Roger_Songs_For_Fuzzycandy_LP_-_04_-_Ass_Music_Etna_Zo_Club.mp3": {
+   "key": "ee6691536618c6afeec373e2388194f59e634a53cdeab54aabaa56ccc164da7b.mp3",
+   "sha256": "ee6691536618c6afeec373e2388194f59e634a53cdeab54aabaa56ccc164da7b",
+   "bytes": 8478322
+  },
+  "https://archive.org/download/mt008/01_-_I_used_to_talk_to_you_all_the_time_even_though_I_was_alone.mp3": {
+   "key": "bb95c087de70b6eba26e5d8e7f79c3b43a48764bb2e80df2168623e93f6fef3e.mp3",
+   "sha256": "bb95c087de70b6eba26e5d8e7f79c3b43a48764bb2e80df2168623e93f6fef3e",
+   "bytes": 25841664
+  },
+  "https://archive.org/download/mt008/02_-_That_fine_line_from_your_ear_to_your_chin_is_not_so_obvious_anymore.mp3": {
+   "key": "e53a8350dfbd5a302f5f915690896e6a30d66c6c09e6cf76729032a5f4b7f3c0.mp3",
+   "sha256": "e53a8350dfbd5a302f5f915690896e6a30d66c6c09e6cf76729032a5f4b7f3c0",
+   "bytes": 31594496
+  },
+  "https://archive.org/download/mt008/03_-_And_if_I_have_no_love_I_will_be_nothing.mp3": {
+   "key": "4fbe349fa205169a25edcb384872eed33adf4c9ea56cc43c83fbfd79108ff092.mp3",
+   "sha256": "4fbe349fa205169a25edcb384872eed33adf4c9ea56cc43c83fbfd79108ff092",
+   "bytes": 29689856
+  },
+  "https://archive.org/download/mt008/04_-_As_soon_as_I_close_my_eyes_I_cant_recall_what_my_face_is_like.mp3": {
+   "key": "3236fb0281f6af4b2489e4ca84634a8f89a35587d7b5656406ab3611ab81af9b.mp3",
+   "sha256": "3236fb0281f6af4b2489e4ca84634a8f89a35587d7b5656406ab3611ab81af9b",
+   "bytes": 18577408
+  },
+  "https://archive.org/download/mtcomp001/mtk001-jiva-sous-leau-a-pied.mp3": {
+   "key": "87b6b2375d3e909aea3e043cc2fb09fa54acc34d04e4a4836da5146d66cc219c.mp3",
+   "sha256": "87b6b2375d3e909aea3e043cc2fb09fa54acc34d04e4a4836da5146d66cc219c",
+   "bytes": 3617979
+  },
+  "https://archive.org/download/mtcomp001/mtk002-distance-gobblad.mp3": {
+   "key": "b55284bb2f07e60be19f2641fd4c47e1a5a9644eadf975fdcaf083f4f0427e0a.mp3",
+   "sha256": "b55284bb2f07e60be19f2641fd4c47e1a5a9644eadf975fdcaf083f4f0427e0a",
+   "bytes": 4689624
+  },
+  "https://archive.org/download/mtcomp001/mtk003-hoffman-deep-impact.mp3": {
+   "key": "5b702e3b5a97aadc87a3ee2e5faf33651a6218a41de18f3c51a32905b46391c6.mp3",
+   "sha256": "5b702e3b5a97aadc87a3ee2e5faf33651a6218a41de18f3c51a32905b46391c6",
+   "bytes": 5488265
+  },
+  "https://archive.org/download/mtcomp001/mtk004-3818919w-702.mp3": {
+   "key": "438759ef62381ffbfa1b045b90a006a335a0d0de2021c7d506ec9f65db896fb0.mp3",
+   "sha256": "438759ef62381ffbfa1b045b90a006a335a0d0de2021c7d506ec9f65db896fb0",
+   "bytes": 4323079
+  },
+  "https://archive.org/download/mtcomp003/mtk091-toby1-01-european.mp3": {
+   "key": "2961686ff4ab86b8cceae8742d58103d429fde89dd96826e5b1da8791d5e338a.mp3",
+   "sha256": "2961686ff4ab86b8cceae8742d58103d429fde89dd96826e5b1da8791d5e338a",
+   "bytes": 6855266
+  },
+  "https://archive.org/download/mtcomp003/mtk091-toby1-02-homely.mp3": {
+   "key": "95fee4c689e04ea65252f32ce692b7c134d239709a76cfc3fc6bee96df2c7deb.mp3",
+   "sha256": "95fee4c689e04ea65252f32ce692b7c134d239709a76cfc3fc6bee96df2c7deb",
+   "bytes": 6084654
+  },
+  "https://archive.org/download/mtcomp003/mtk092-esem-thinmute.mp3": {
+   "key": "7dca15d12b661df9cc4970d60a9ea90cf27c2b302f9e556eb6af5f0110d29ca0.mp3",
+   "sha256": "7dca15d12b661df9cc4970d60a9ea90cf27c2b302f9e556eb6af5f0110d29ca0",
+   "bytes": 5239769
+  },
+  "https://archive.org/download/mtcomp003/mtk093-super-science-01-you-my-glimmering-satellite.mp3": {
+   "key": "57177a3228b29fa4db6a6cf5cef9154e01d78cf091c812d9c87261fdb0a6fe97.mp3",
+   "sha256": "57177a3228b29fa4db6a6cf5cef9154e01d78cf091c812d9c87261fdb0a6fe97",
+   "bytes": 5316568
+  },
+  "https://archive.org/download/mtk140/mtk140-ST-01-csanca.mp3": {
+   "key": "4a1a9a3fe22d75ebb0605e73b3ee18ddc05a0881b15eff45166c51924b87256f.mp3",
+   "sha256": "4a1a9a3fe22d75ebb0605e73b3ee18ddc05a0881b15eff45166c51924b87256f",
+   "bytes": 6531072
+  },
+  "https://archive.org/download/mtk140/mtk140-ST-02-ill-meet-you-there.mp3": {
+   "key": "8f632f09ab52c27ccbe8bcac689955742d7c58d0074c52ec185b361d61dbefd1.mp3",
+   "sha256": "8f632f09ab52c27ccbe8bcac689955742d7c58d0074c52ec185b361d61dbefd1",
+   "bytes": 5203968
+  },
+  "https://archive.org/download/mtk140/mtk140-ST-03-i-met-a-girl-with-butterfly-wings.mp3": {
+   "key": "ced928ce5b8fa4471be9f2b3c76b0df74fe6f59968d25e2beeb3a5c9f5d4763a.mp3",
+   "sha256": "ced928ce5b8fa4471be9f2b3c76b0df74fe6f59968d25e2beeb3a5c9f5d4763a",
+   "bytes": 5453824
+  },
+  "https://archive.org/download/mz001_Mademoi_Selle/01_Anima_Delusions.mp3": {
+   "key": "a9dcc87b75b2594fa1d32cf81d9192fa36d2b9c1e7ef711c741f5d8bedba4da8.mp3",
+   "sha256": "a9dcc87b75b2594fa1d32cf81d9192fa36d2b9c1e7ef711c741f5d8bedba4da8",
+   "bytes": 2914424
+  },
+  "https://archive.org/download/mz001_Mademoi_Selle/02_Hazardous.mp3": {
+   "key": "6e1c4e8659da68faacf241a7876e239da8c8beae8d4bdb1b6b733c228cae96cc.mp3",
+   "sha256": "6e1c4e8659da68faacf241a7876e239da8c8beae8d4bdb1b6b733c228cae96cc",
+   "bytes": 3259757
+  },
+  "https://archive.org/download/mz001_Mademoi_Selle/03_Psyche_s_Key.mp3": {
+   "key": "4c5d80754dd69d42cbafde9162a2d461e80990b1239d32cd4be71329d7eee633.mp3",
+   "sha256": "4c5d80754dd69d42cbafde9162a2d461e80990b1239d32cd4be71329d7eee633",
+   "bytes": 3237817
+  },
+  "https://archive.org/download/mz001_Mademoi_Selle/04_Himitsu.mp3": {
+   "key": "9866899ccf4c183c9d18ffad5bbf069f9c6f56dc493b386bb6a2dea9ec818339.mp3",
+   "sha256": "9866899ccf4c183c9d18ffad5bbf069f9c6f56dc493b386bb6a2dea9ec818339",
+   "bytes": 4332213
+  },
+  "https://archive.org/download/nullbomb/A-class-music1.mp3": {
+   "key": "ee02fe155a78eab617a7de44f5dcb23f026ef42af9bf5744b4775213655cdbb5.mp3",
+   "sha256": "ee02fe155a78eab617a7de44f5dcb23f026ef42af9bf5744b4775213655cdbb5",
+   "bytes": 4964324
+  },
+  "https://archive.org/download/nullbomb/A-class-music1_64kb.mp3": {
+   "key": "cedc8ec0bc76565ce44e319b60840857813ad1f4bdb1d27c548683e65961c60d.mp3",
+   "sha256": "cedc8ec0bc76565ce44e319b60840857813ad1f4bdb1d27c548683e65961c60d",
+   "bytes": 1654618
+  },
+  "https://archive.org/download/nullbomb/A-class-music1_vbr.mp3": {
+   "key": "003b25157ad63fa612b392bc4d8bc25dd8ee9cc517df74e16a0dfc7e097c4740.mp3",
+   "sha256": "003b25157ad63fa612b392bc4d8bc25dd8ee9cc517df74e16a0dfc7e097c4740",
+   "bytes": 4346706
+  },
+  "https://archive.org/download/nullbomb/TT.mp3": {
+   "key": "1e263422bce4614587c563245a162e8f0683e62def753fc18f8d3fed53c9e553.mp3",
+   "sha256": "1e263422bce4614587c563245a162e8f0683e62def753fc18f8d3fed53c9e553",
+   "bytes": 5356777
+  },
+  "https://archive.org/download/nws142/01ToroTwilight.mp3": {
+   "key": "2062a1d3bf99dff4b716dff3964d83a3b034e096ce97759be0a546b283c376dc.mp3",
+   "sha256": "2062a1d3bf99dff4b716dff3964d83a3b034e096ce97759be0a546b283c376dc",
+   "bytes": 15487965
+  },
+  "https://archive.org/download/nws142/02Hz.mp3": {
+   "key": "dff3c0b2cd270d7ab7df4d54a3a6904a81bb69269e8550974abd33b5a377abbb.mp3",
+   "sha256": "dff3c0b2cd270d7ab7df4d54a3a6904a81bb69269e8550974abd33b5a377abbb",
+   "bytes": 12574928
+  },
+  "https://archive.org/download/nws142/03BrotherEye.mp3": {
+   "key": "3f255255c8cb5b8344e502696acbddd930891933091413e6552629a567736cc9.mp3",
+   "sha256": "3f255255c8cb5b8344e502696acbddd930891933091413e6552629a567736cc9",
+   "bytes": 20724193
+  },
+  "https://archive.org/download/nws142/04ResizeYourMind.mp3": {
+   "key": "00c969e7dc2814aef921d132f10dd9428a8641a8fbc4deebd103547b10dd4424.mp3",
+   "sha256": "00c969e7dc2814aef921d132f10dd9428a8641a8fbc4deebd103547b10dd4424",
+   "bytes": 16493702
+  },
+  "https://archive.org/download/pcr089EmilDavydov-Sketches/pcr089_01_emil_davydov_sketch_no1.mp3": {
+   "key": "ae337bd1405ea2b57b2eb8966febfcfce3721d64ad36c2934fb1be4324e48df7.mp3",
+   "sha256": "ae337bd1405ea2b57b2eb8966febfcfce3721d64ad36c2934fb1be4324e48df7",
+   "bytes": 6335089
+  },
+  "https://archive.org/download/pcr089EmilDavydov-Sketches/pcr089_02_emil_davydov_sketch_no2.mp3": {
+   "key": "f3bc77c53fe784eeda105396c6385887e77ba06e412c81e84ab6593ef1872b1d.mp3",
+   "sha256": "f3bc77c53fe784eeda105396c6385887e77ba06e412c81e84ab6593ef1872b1d",
+   "bytes": 5161599
+  },
+  "https://archive.org/download/pcr089EmilDavydov-Sketches/pcr089_03_emil_davydov_sketch_no3.mp3": {
+   "key": "4cc59c7f0f9b3538554fc6913cef3ee9babc41785ad602a4e3ceb873b6993ed8.mp3",
+   "sha256": "4cc59c7f0f9b3538554fc6913cef3ee9babc41785ad602a4e3ceb873b6993ed8",
+   "bytes": 7492834
+  },
+  "https://archive.org/download/phoke30/phoke30-_-01-_-deftype-_-intro.mp3": {
+   "key": "99432b1689a8a5628fea6395b6c64a27ec6543c9d324970b4d5134f62f091744.mp3",
+   "sha256": "99432b1689a8a5628fea6395b6c64a27ec6543c9d324970b4d5134f62f091744",
+   "bytes": 6232310
+  },
+  "https://archive.org/download/phoke30/phoke30-_-01-_-deftype-_-intro_64kb.mp3": {
+   "key": "c13d2cd592a76f744bf79040542f6bddb88e9f5d43b03cade461c773732e4c1c.mp3",
+   "sha256": "c13d2cd592a76f744bf79040542f6bddb88e9f5d43b03cade461c773732e4c1c",
+   "bytes": 1806413
+  },
+  "https://archive.org/download/phoke30/phoke30-_-02-_-deftype-_-heros_theme.mp3": {
+   "key": "301fade1b46f3d55f7385b1d1dfd05b6adb2e23e5cbfd8772a3653b563bf9fec.mp3",
+   "sha256": "301fade1b46f3d55f7385b1d1dfd05b6adb2e23e5cbfd8772a3653b563bf9fec",
+   "bytes": 5648381
+  },
+  "https://archive.org/download/phoke30/phoke30-_-02-_-deftype-_-heros_theme_64kb.mp3": {
+   "key": "412aaba5fc8c9931eef365d17ba0e77e8dbc580df1c61205fec3529d75ed3899.mp3",
+   "sha256": "412aaba5fc8c9931eef365d17ba0e77e8dbc580df1c61205fec3529d75ed3899",
+   "bytes": 1549577
+  },
+  "https://archive.org/download/phoke32/phoke32-_-01-_-transalp-_-krauwt.mp3": {
+   "key": "c0510659aeb2c29e53892a249a2445f64b436e97ef6fb71d67a8cbe206d0067e.mp3",
+   "sha256": "c0510659aeb2c29e53892a249a2445f64b436e97ef6fb71d67a8cbe206d0067e",
+   "bytes": 8384643
+  },
+  "https://archive.org/download/phoke32/phoke32-_-02-_-transalp-_-lied_der_bergarbeiter.mp3": {
+   "key": "2fd3a658612619381faa132f8b4c849be67bbc0d4c5eba90d1c9ff9ae859e5bd.mp3",
+   "sha256": "2fd3a658612619381faa132f8b4c849be67bbc0d4c5eba90d1c9ff9ae859e5bd",
+   "bytes": 8467553
+  },
+  "https://archive.org/download/phoke32/phoke32-_-03-_-transalp-_-sternzwirn.mp3": {
+   "key": "227cc319be287b5b76a80eeba09d3c1e6ceeb469bd1680c32490f8d7e96e1b34.mp3",
+   "sha256": "227cc319be287b5b76a80eeba09d3c1e6ceeb469bd1680c32490f8d7e96e1b34",
+   "bytes": 6330702
+  },
+  "https://archive.org/download/phoke32/phoke32-_-04-_-transalp-_-rueck.mp3": {
+   "key": "259be584e128dbdf968a05b220f003ab11e0f4c3cbc0f5f258c4eb45759fa451.mp3",
+   "sha256": "259be584e128dbdf968a05b220f003ab11e0f4c3cbc0f5f258c4eb45759fa451",
+   "bytes": 5940294
+  },
+  "https://archive.org/download/pn037/pn037_01_f-pinto_triangle.mp3": {
+   "key": "f69f807b2c3fc54feb95b9b6ddca43ea5d1f13f550e2617d3fbd347decf6ad25.mp3",
+   "sha256": "f69f807b2c3fc54feb95b9b6ddca43ea5d1f13f550e2617d3fbd347decf6ad25",
+   "bytes": 12631381
+  },
+  "https://archive.org/download/pn037/pn037_02_f-pinto_boo-boo.mp3": {
+   "key": "ca3a840be8a01347c08ae0cefe10bf6333baf536ced46508450b35d4b839bcbe.mp3",
+   "sha256": "ca3a840be8a01347c08ae0cefe10bf6333baf536ced46508450b35d4b839bcbe",
+   "bytes": 11351385
+  },
+  "https://archive.org/download/pn037/pn037_03_f-pinto_topos.mp3": {
+   "key": "c53fcb3de2007fe656a875ba89307c5c93470180d5dae09a100762de5f5ab044.mp3",
+   "sha256": "c53fcb3de2007fe656a875ba89307c5c93470180d5dae09a100762de5f5ab044",
+   "bytes": 9671182
+  },
+  "https://archive.org/download/pn037/pn037_04_f-pinto_marisol.mp3": {
+   "key": "96d05d3706d036b9b073d1f554b4af31e993520314a257a5785299098df1c46b.mp3",
+   "sha256": "96d05d3706d036b9b073d1f554b4af31e993520314a257a5785299098df1c46b",
+   "bytes": 10308580
+  },
+  "https://archive.org/download/pn043/pn043_01_01_synco_g-figueroa.mp3": {
+   "key": "9c80e6ed76f37c28f0689dbb822785c7620aad91a96958563a62d5e3568483b7.mp3",
+   "sha256": "9c80e6ed76f37c28f0689dbb822785c7620aad91a96958563a62d5e3568483b7",
+   "bytes": 1692755
+  },
+  "https://archive.org/download/pn043/pn043_02_02_synco_j-moraga.mp3": {
+   "key": "1cd6e7bc413e39df6adddb0724a6475a08ce828973e7dca6f701154a8db61ba1.mp3",
+   "sha256": "1cd6e7bc413e39df6adddb0724a6475a08ce828973e7dca6f701154a8db61ba1",
+   "bytes": 11497252
+  },
+  "https://archive.org/download/pn043/pn043_03_03_synco_b-holmes.mp3": {
+   "key": "962dad8eabce1dd22c8b3ec8960bb94364be7143c1dfed5ff7ff569c0af53f8c.mp3",
+   "sha256": "962dad8eabce1dd22c8b3ec8960bb94364be7143c1dfed5ff7ff569c0af53f8c",
+   "bytes": 9692500
+  },
+  "https://archive.org/download/pn043/pn043_04_04_synco_darisbo-perales.mp3": {
+   "key": "1a0c7c8acc41f093df81e81030b72f2c4a6c0c8ef9f2c5a0784f38681d00d62e.mp3",
+   "sha256": "1a0c7c8acc41f093df81e81030b72f2c4a6c0c8ef9f2c5a0784f38681d00d62e",
+   "bytes": 11075990
+  },
+  "https://archive.org/download/quiz050/quiz050-01-ryan_l-untitled.mp3": {
+   "key": "23cc978d37155fc7be273c4a5da899122a6067cfcf2aac0068cbe6061588504f.mp3",
+   "sha256": "23cc978d37155fc7be273c4a5da899122a6067cfcf2aac0068cbe6061588504f",
+   "bytes": 14684160
+  },
+  "https://archive.org/download/quiz050/quiz050-01-ryan_l-untitled_64kb.mp3": {
+   "key": "6f1c040ceacdcec4a8516f3a63ca662e6b97ce8c1fa6a0008c1a8a511bd4e12f.mp3",
+   "sha256": "6f1c040ceacdcec4a8516f3a63ca662e6b97ce8c1fa6a0008c1a8a511bd4e12f",
+   "bytes": 2937271
+  },
+  "https://archive.org/download/quiz050/quiz050-01-ryan_l-untitled_vbr.mp3": {
+   "key": "da16d6e1695271f855a5a01865837983905488fe11d40981101f69c283ee7886.mp3",
+   "sha256": "da16d6e1695271f855a5a01865837983905488fe11d40981101f69c283ee7886",
+   "bytes": 8795514
+  },
+  "https://archive.org/download/quiz050/quiz050-02-nuthre-ten_thousand_leagues.mp3": {
+   "key": "bcf4915417b27b2c9cf77038e338d397011cc1b3dc6ab55c5b2c65d0a7df0391.mp3",
+   "sha256": "bcf4915417b27b2c9cf77038e338d397011cc1b3dc6ab55c5b2c65d0a7df0391",
+   "bytes": 11257856
+  },
+  "https://archive.org/download/rest025/rest025-01-quenok_-_rausch_in_peace-001.mp3": {
+   "key": "1cb6d941a936c611b01b62f5265db5bd1e9e7969a00f934ad8513542c317f39c.mp3",
+   "sha256": "1cb6d941a936c611b01b62f5265db5bd1e9e7969a00f934ad8513542c317f39c",
+   "bytes": 3086336
+  },
+  "https://archive.org/download/rest025/rest025-02-solz300_-_galacticus_battelus.mp3": {
+   "key": "fb268c91f8f06285ce004c25690b9df36c9d8719eb65165201d408ee2ded0bf8.mp3",
+   "sha256": "fb268c91f8f06285ce004c25690b9df36c9d8719eb65165201d408ee2ded0bf8",
+   "bytes": 9680896
+  },
+  "https://archive.org/download/rest025/rest025-03-philipp_weigl_-_un-familiar.mp3": {
+   "key": "b5612b2ec479a28c507815815712217544a5aed3ef9ae548e97fc78c1f88dca9.mp3",
+   "sha256": "b5612b2ec479a28c507815815712217544a5aed3ef9ae548e97fc78c1f88dca9",
+   "bytes": 9394176
+  },
+  "https://archive.org/download/rest025/rest025-04-nika_japaridze_-_baby_monster.mp3": {
+   "key": "6eb0841f19c42b610d17e7aa5a18cb6510cf6bedd2f729be529ee93ca8545d1a.mp3",
+   "sha256": "6eb0841f19c42b610d17e7aa5a18cb6510cf6bedd2f729be529ee93ca8545d1a",
+   "bytes": 7806976
+  },
+  "https://archive.org/download/sfn022/01perception.mp3": {
+   "key": "b2c398843961f7e6696b2bf0a8abdaba9215037d3b62f627bb884272f990c401.mp3",
+   "sha256": "b2c398843961f7e6696b2bf0a8abdaba9215037d3b62f627bb884272f990c401",
+   "bytes": 1955307
+  },
+  "https://archive.org/download/sfn022/01perception_64kb.mp3": {
+   "key": "d392a39180a0e0f4fdaa92dbbbf35f859071cc1f505a79e64dc1bb83ee9b03eb.mp3",
+   "sha256": "d392a39180a0e0f4fdaa92dbbbf35f859071cc1f505a79e64dc1bb83ee9b03eb",
+   "bytes": 977106
+  },
+  "https://archive.org/download/sfn022/02iwas.mp3": {
+   "key": "7dc8c2c746300573d00c5e6571ed11d962ea51abb3c8377b547be31f6a88df43.mp3",
+   "sha256": "7dc8c2c746300573d00c5e6571ed11d962ea51abb3c8377b547be31f6a88df43",
+   "bytes": 3390574
+  },
+  "https://archive.org/download/sfn022/02iwas_64kb.mp3": {
+   "key": "5d0f0d14e17beae2e5bfc673188707381159fb0a9daf8c78c42c57202151580a.mp3",
+   "sha256": "5d0f0d14e17beae2e5bfc673188707381159fb0a9daf8c78c42c57202151580a",
+   "bytes": 1694742
+  },
+  "https://archive.org/download/sfp04/coax-01-ziobelia.mp3": {
+   "key": "5c5d6f37f75be9fc93a2e64a7dd04568ebcc3db50920e5e051dc1db7118b7e01.mp3",
+   "sha256": "5c5d6f37f75be9fc93a2e64a7dd04568ebcc3db50920e5e051dc1db7118b7e01",
+   "bytes": 3997697
+  },
+  "https://archive.org/download/sfp04/coax-02-blue_racer.mp3": {
+   "key": "0b41e16d7ade2487925fae31bcaf5cdcf9ddb632969885912bf7e5134170ca2c.mp3",
+   "sha256": "0b41e16d7ade2487925fae31bcaf5cdcf9ddb632969885912bf7e5134170ca2c",
+   "bytes": 10435199
+  },
+  "https://archive.org/download/sfp04/coax-03-artemis_dream_1.mp3": {
+   "key": "2b58394a666ad45ca7d125801138b10df6f6644c3b59d9bae1b4965c249371dd.mp3",
+   "sha256": "2b58394a666ad45ca7d125801138b10df6f6644c3b59d9bae1b4965c249371dd",
+   "bytes": 3104308
+  },
+  "https://archive.org/download/sfp04/coax-04-the_gate.mp3": {
+   "key": "4eda7ef8936c4154ce65d98fb257515c4920be3056a9f1414ac5ff25c974c27b.mp3",
+   "sha256": "4eda7ef8936c4154ce65d98fb257515c4920be3056a9f1414ac5ff25c974c27b",
+   "bytes": 2423583
+  },
+  "https://archive.org/download/siro463SisterSoleil-HauntedEp/01-SisterSoleil-Eyesfeat.Dolphin.mp3": {
+   "key": "c7bc03a6938f7f4b37acbdf61a9af16e5803b92cb3cf4afbc8f9eb216e4db0eb.mp3",
+   "sha256": "c7bc03a6938f7f4b37acbdf61a9af16e5803b92cb3cf4afbc8f9eb216e4db0eb",
+   "bytes": 10500982
+  },
+  "https://archive.org/download/siro463SisterSoleil-HauntedEp/02-SisterSoleil-IllumTangendoproducedByTrentReznor.mp3": {
+   "key": "354dd931de137f9916ef35ff6e32edc98d9a0d55d01a0ddf792a3de0a3d14986.mp3",
+   "sha256": "354dd931de137f9916ef35ff6e32edc98d9a0d55d01a0ddf792a3de0a3d14986",
+   "bytes": 7829157
+  },
+  "https://archive.org/download/siro463SisterSoleil-HauntedEp/03-SisterSoleil-EyesmewarkRemix.mp3": {
+   "key": "dff6ba9746c95effb4827b2203b16b484551b65ef989edfa047e056ea908edea.mp3",
+   "sha256": "dff6ba9746c95effb4827b2203b16b484551b65ef989edfa047e056ea908edea",
+   "bytes": 11928313
+  },
+  "https://archive.org/download/siro463SisterSoleil-HauntedEp/04-SisterSoleil-SilentNightmare.mp3": {
+   "key": "1f4d546fc785a3c955a48652d2d36abaa6ea743c8556eb99a2cc0a6fb2477e3c.mp3",
+   "sha256": "1f4d546fc785a3c955a48652d2d36abaa6ea743c8556eb99a2cc0a6fb2477e3c",
+   "bytes": 10006746
+  },
+  "https://archive.org/download/siro504A.n.k.h-PostMortem/01-A.n.k.h-Phase5Part1.1V.mp3": {
+   "key": "ada66eeb58ef8eea7b319abbc5e5ddd0162c8e1ac5f734ceedb5606ac3bdb45e.mp3",
+   "sha256": "ada66eeb58ef8eea7b319abbc5e5ddd0162c8e1ac5f734ceedb5606ac3bdb45e",
+   "bytes": 17000812
+  },
+  "https://archive.org/download/siro504A.n.k.h-PostMortem/02-A.n.k.h-BlackBlood.mp3": {
+   "key": "7261e9b2e11b7c007f10b18ff71bfc9bbcf0528990ec00b3ccc0c5c222b678bb.mp3",
+   "sha256": "7261e9b2e11b7c007f10b18ff71bfc9bbcf0528990ec00b3ccc0c5c222b678bb",
+   "bytes": 13361432
+  },
+  "https://archive.org/download/siro504A.n.k.h-PostMortem/03-A.n.k.h--PostMortemTormentedSoul.mp3": {
+   "key": "fe740a28c6fc053167d769b8e3cb54080d3a591ee02abda5dfdf2a52ead09619.mp3",
+   "sha256": "fe740a28c6fc053167d769b8e3cb54080d3a591ee02abda5dfdf2a52ead09619",
+   "bytes": 9881922
+  },
+  "https://archive.org/download/siro504A.n.k.h-PostMortem/04-A.n.k.h-TheOversight.mp3": {
+   "key": "02ff584979fd20f4bec5f265db7d13d238bbcbe7466626cedffd2e07056c62ef.mp3",
+   "sha256": "02ff584979fd20f4bec5f265db7d13d238bbcbe7466626cedffd2e07056c62ef",
+   "bytes": 9814004
+  },
+  "https://archive.org/download/slc36.chuzausen-mr_default/01.Chuzausen-Chin_Chun-MrDefault-SLC36.mp3": {
+   "key": "b531d3c36740ae2b322aa285611ab1434b33c90dd9edb03d1648501a9a2b9ca6.mp3",
+   "sha256": "b531d3c36740ae2b322aa285611ab1434b33c90dd9edb03d1648501a9a2b9ca6",
+   "bytes": 15111072
+  },
+  "https://archive.org/download/slc36.chuzausen-mr_default/02.Chuzausen-Elektro_Attitude-MrDefault-SLC36.mp3": {
+   "key": "2e6cff82aec7a2bd40ec034d7ab7bb1155fbcdf2ab698dd3deb188d298fc303e.mp3",
+   "sha256": "2e6cff82aec7a2bd40ec034d7ab7bb1155fbcdf2ab698dd3deb188d298fc303e",
+   "bytes": 13472640
+  },
+  "https://archive.org/download/slc36.chuzausen-mr_default/03.Chuzausen-Pharan-MrDefault-SLC36.mp3": {
+   "key": "1d389526e5f7c53b37d5b82061eafe8b112067032e8bcfc4131d0c2b6e8a2858.mp3",
+   "sha256": "1d389526e5f7c53b37d5b82061eafe8b112067032e8bcfc4131d0c2b6e8a2858",
+   "bytes": 12299520
+  },
+  "https://archive.org/download/slc36.chuzausen-mr_default/04.Chuzausen-MrDefault-MrDefault-SLC36.mp3": {
+   "key": "5bdf6518b1aae0e33ebc7336e2ae5ccbac83aec4af242007d8131c909c2774aa.mp3",
+   "sha256": "5bdf6518b1aae0e33ebc7336e2ae5ccbac83aec4af242007d8131c909c2774aa",
+   "bytes": 19206336
+  },
+  "https://archive.org/download/starfrosch-mostwanted/Fight for your Reit (feat. Light-foot, Emily Coy).mp3": {
+   "key": "4bc3c887feed662cc4696a2d2dd36acf0fce2e7b9e6f2fd01bebe64646e669f2.mp3",
+   "sha256": "4bc3c887feed662cc4696a2d2dd36acf0fce2e7b9e6f2fd01bebe64646e669f2",
+   "bytes": 5141528
+  },
+  "https://archive.org/download/starfrosch-mostwanted/JerrySpoon-KalteOhrenfeat.JerrySpoonStarfrosch.mp3": {
+   "key": "5ddc4c8175caf1d51bf3f022e8c4fb33f21bf4fba7c872ceacb4a0546b9c3be8.mp3",
+   "sha256": "5ddc4c8175caf1d51bf3f022e8c4fb33f21bf4fba7c872ceacb4a0546b9c3be8",
+   "bytes": 9379840
+  },
+  "https://archive.org/download/starfrosch-mostwanted/Starfrosch-AngelFutureDisco.mp3": {
+   "key": "b1af8c0fb091fa78d01a4fa8283ce38021df8681e19d0715705e2ac0f6201c78.mp3",
+   "sha256": "b1af8c0fb091fa78d01a4fa8283ce38021df8681e19d0715705e2ac0f6201c78",
+   "bytes": 6305038
+  },
+  "https://archive.org/download/starfrosch-mostwanted/Starfrosch-AngelFutureRnb.mp3": {
+   "key": "7a8699dfc15367e24b9bafc3ce2b7de7487d8e29e4bd8acf518726f3975aaef0.mp3",
+   "sha256": "7a8699dfc15367e24b9bafc3ce2b7de7487d8e29e4bd8acf518726f3975aaef0",
+   "bytes": 6132202
+  },
+  "https://archive.org/download/toulp11/01_frau_holle_ascending_souls.mp3": {
+   "key": "32af9177e23d7ecbb4df5568b19955281b678794c5483564bc9c13e9245ae5a9.mp3",
+   "sha256": "32af9177e23d7ecbb4df5568b19955281b678794c5483564bc9c13e9245ae5a9",
+   "bytes": 12596567
+  },
+  "https://archive.org/download/toulp11/02_frau_holle_accretion_disc_quasar_i.mp3": {
+   "key": "5412cc41b3fc90d4f605b4789feacfefc3bb7f0889a4538e4b7136d4d3337fcc.mp3",
+   "sha256": "5412cc41b3fc90d4f605b4789feacfefc3bb7f0889a4538e4b7136d4d3337fcc",
+   "bytes": 10633015
+  },
+  "https://archive.org/download/toulp11/03_frau_holle_centre_quasar_ii.mp3": {
+   "key": "422b1dbf258ddf9f23e3476b19a37fceeaf94297f2cee7ef29b5713e549a2309.mp3",
+   "sha256": "422b1dbf258ddf9f23e3476b19a37fceeaf94297f2cee7ef29b5713e549a2309",
+   "bytes": 15815695
+  },
+  "https://archive.org/download/toulp11/04_frau_holle_big_rip_dark_energy_mix.mp3": {
+   "key": "282e82cfb7428ea3a826a8bb134c8488afeb9dd42e2bf31717928c94cf139dcf.mp3",
+   "sha256": "282e82cfb7428ea3a826a8bb134c8488afeb9dd42e2bf31717928c94cf139dcf",
+   "bytes": 20156633
+  },
+  "https://archive.org/download/v-a-goth-underground/01 - CORE_9669 - Dawnbreaker.mp3": {
+   "key": "7693771921e9fbc6aed4a2f5ad712d20aa0a72d5fce7f24db8e41dc34b2a21a9.mp3",
+   "sha256": "7693771921e9fbc6aed4a2f5ad712d20aa0a72d5fce7f24db8e41dc34b2a21a9",
+   "bytes": 4255681
+  },
+  "https://archive.org/download/v-a-goth-underground/02 - Andri from Pagefire - Death Before Dawn.mp3": {
+   "key": "ea0058cc7c0f9e8ef79ad118ba9f84478eb526f976d6512a31ce063532220a88.mp3",
+   "sha256": "ea0058cc7c0f9e8ef79ad118ba9f84478eb526f976d6512a31ce063532220a88",
+   "bytes": 8772784
+  },
+  "https://archive.org/download/v-a-goth-underground/03 - John Tasoulas - The Dead.mp3": {
+   "key": "031d210f3f3fa40943228d4457814dfe9847d28794b62e5327dbd0ba750613a9.mp3",
+   "sha256": "031d210f3f3fa40943228d4457814dfe9847d28794b62e5327dbd0ba750613a9",
+   "bytes": 4019468
+  },
+  "https://archive.org/download/v-a-goth-underground/04 - Delirium - Χαμένα Αισθήματα (Hamena Esthimata) (Lost Feelings).mp3": {
+   "key": "1a4a663cb82d40758f2ad9e51617bd49f6a866bf596b51de4df076b978f5d761.mp3",
+   "sha256": "1a4a663cb82d40758f2ad9e51617bd49f6a866bf596b51de4df076b978f5d761",
+   "bytes": 8645134
+  },
+  "https://archive.org/download/wh007/wh007_01_owlandpussycat.mp3": {
+   "key": "3deb1d6d3565d5e5435f244752d9b7a13f6529a98b9acb845cf11327d90b4a11.mp3",
+   "sha256": "3deb1d6d3565d5e5435f244752d9b7a13f6529a98b9acb845cf11327d90b4a11",
+   "bytes": 6944102
+  },
+  "https://archive.org/download/wh007/wh007_02_ayulella.mp3": {
+   "key": "8265d63d9f58411da9bf86c961f57a6ebd285322cb3be3eaf7a11fff41f5ce53.mp3",
+   "sha256": "8265d63d9f58411da9bf86c961f57a6ebd285322cb3be3eaf7a11fff41f5ce53",
+   "bytes": 6797858
+  },
+  "https://archive.org/download/wh007/wh007_03_coyotewithtwo.mp3": {
+   "key": "b76101afd12970d72c22c6dae8b38c1b44efc5daf1f211ee694ca65a7691e8ab.mp3",
+   "sha256": "b76101afd12970d72c22c6dae8b38c1b44efc5daf1f211ee694ca65a7691e8ab",
+   "bytes": 6846132
+  },
+  "https://archive.org/download/wh157/wh157_Nasienie_01_Land-and-Sea.mp3": {
+   "key": "64381de0cf487bd972ec8ca21e2bdd60be6549dc68963d5e530a7735c6a0faa2.mp3",
+   "sha256": "64381de0cf487bd972ec8ca21e2bdd60be6549dc68963d5e530a7735c6a0faa2",
+   "bytes": 9034334
+  },
+  "https://archive.org/download/wh157/wh157_Nasienie_02_Insomnia.mp3": {
+   "key": "6d1df2a027a7ab80ac14b728b46ab7de981c92bb46a5e1501bbbea0cc227ed22.mp3",
+   "sha256": "6d1df2a027a7ab80ac14b728b46ab7de981c92bb46a5e1501bbbea0cc227ed22",
+   "bytes": 5487787
+  },
+  "https://archive.org/download/wh157/wh157_Nasienie_03_Old-Enough-To-Know-Better.mp3": {
+   "key": "9614a2dee4b4540ece8d07c1dbcf3b33e7be2c5150f01c7833bba63f7c22eb06.mp3",
+   "sha256": "9614a2dee4b4540ece8d07c1dbcf3b33e7be2c5150f01c7833bba63f7c22eb06",
+   "bytes": 4848956
+  },
+  "https://archive.org/download/zero135a/Garbled_Hitler.mp3": {
+   "key": "173bf913699bcbaf8914d9d06a80bd0bf4d65827a5d0beea1134a0ceffb6f737.mp3",
+   "sha256": "173bf913699bcbaf8914d9d06a80bd0bf4d65827a5d0beea1134a0ceffb6f737",
+   "bytes": 4862138
+  },
+  "https://archive.org/download/zero135a/Garbled_Hitler_64kb.mp3": {
+   "key": "bf0154fc8139d721fa6ad51c303468b3d04913b95a67cf6f73c26d9a7d5161d6.mp3",
+   "sha256": "bf0154fc8139d721fa6ad51c303468b3d04913b95a67cf6f73c26d9a7d5161d6",
+   "bytes": 1620554
+  },
+  "https://archive.org/download/zero135a/Garbled_Hitler_vbr.mp3": {
+   "key": "69b51831217f8dccd916989754665963c2d8c66998211e1e3a74d6c105f3e46a.mp3",
+   "sha256": "69b51831217f8dccd916989754665963c2d8c66998211e1e3a74d6c105f3e46a",
+   "bytes": 5826804
+  },
+  "https://archive.org/download/zero135a/In_Memory_of_Betty_Page_13.mp3": {
+   "key": "cf73617e3db8ba9edb2b138f827cc6f3855cc7d0e9d788e409f3da4e7e41916e.mp3",
+   "sha256": "cf73617e3db8ba9edb2b138f827cc6f3855cc7d0e9d788e409f3da4e7e41916e",
+   "bytes": 5338611
+  },
+  "https://opengameart.org/sites/default/files/007_Synthwave_421k.mp3": {
+   "key": "5d5cb73be5a1e3e42c12171d7e51ef1ed168ff931ff008b8bc37d1a548b1fbd2.mp3",
+   "sha256": "5d5cb73be5a1e3e42c12171d7e51ef1ed168ff931ff008b8bc37d1a548b1fbd2",
+   "bytes": 18976382
+  },
+  "https://opengameart.org/sites/default/files/ChoirChordsBassMaster.wav": {
+   "key": "3cf6f2cb4eb4c22d86da2a5fc6dbada9d9484f57f42e017f5c9b7e6096796bd6.wav",
+   "sha256": "3cf6f2cb4eb4c22d86da2a5fc6dbada9d9484f57f42e017f5c9b7e6096796bd6",
+   "bytes": 32182224
+  },
+  "https://opengameart.org/sites/default/files/DST-GrassLands.mp3": {
+   "key": "351a69f4da524d20b76577b12bee8387dc3dd1cc7cbbb2d29059cc344274143a.mp3",
+   "sha256": "351a69f4da524d20b76577b12bee8387dc3dd1cc7cbbb2d29059cc344274143a",
+   "bytes": 6576546
+  },
+  "https://opengameart.org/sites/default/files/Evil%20Approach.wav": {
+   "key": "83d7026741ec6a34922acc39d1b1562caff2387bcea5f50cea676c96856ca5b3.wav",
+   "sha256": "83d7026741ec6a34922acc39d1b1562caff2387bcea5f50cea676c96856ca5b3",
+   "bytes": 19541668
+  },
+  "https://opengameart.org/sites/default/files/Heavy%20Concept%20A%20Bass%20Master.wav": {
+   "key": "f0cbc3f72525df74f1de3be122e13e8c4116f109a3344df0d94aa9579b96a715.wav",
+   "sha256": "f0cbc3f72525df74f1de3be122e13e8c4116f109a3344df0d94aa9579b96a715",
+   "bytes": 7045424
+  },
+  "https://opengameart.org/sites/default/files/Mysterious.wav": {
+   "key": "8c2a346f60fbdfe4b22cf03487988a3a41568db07c2f3aa62773527d97ce78aa.wav",
+   "sha256": "8c2a346f60fbdfe4b22cf03487988a3a41568db07c2f3aa62773527d97ce78aa",
+   "bytes": 23020378
+  },
+  "https://opengameart.org/sites/default/files/Opening.ogg": {
+   "key": "cf0f4d3b36fc0a80c79380d5bf6dcd9e3577a7e9a1d0df7395d0eb76db1c789a.ogg",
+   "sha256": "cf0f4d3b36fc0a80c79380d5bf6dcd9e3577a7e9a1d0df7395d0eb76db1c789a",
+   "bytes": 3042342
+  },
+  "https://opengameart.org/sites/default/files/Oriental.wav": {
+   "key": "6204ca54e074cf1c1e6438c63f7c1efc6104c4a254e6b4cf3eb16e3125794d5c.wav",
+   "sha256": "6204ca54e074cf1c1e6438c63f7c1efc6104c4a254e6b4cf3eb16e3125794d5c",
+   "bytes": 3969070
+  },
+  "https://opengameart.org/sites/default/files/Peaceful%20Forest.wav": {
+   "key": "acf1576167caffddf87599bec49d1d37f83c4dd0b11c7d744cc12ea30232ebc0.wav",
+   "sha256": "acf1576167caffddf87599bec49d1d37f83c4dd0b11c7d744cc12ea30232ebc0",
+   "bytes": 22265130
+  },
+  "https://opengameart.org/sites/default/files/haunting%20piano_0.mp3": {
+   "key": "54721bfb4515ac0d50eb6f29e9176aff58e19f900b52b7cdd52dd422177e7685.mp3",
+   "sha256": "54721bfb4515ac0d50eb6f29e9176aff58e19f900b52b7cdd52dd422177e7685",
+   "bytes": 2336600
+  },
+  "https://opengameart.org/sites/default/files/keyframe_audio-inspirational-cinematic-ambient-after-the-storm-133540.mp3": {
+   "key": "ccb69827e5fb034ced9752a5559024ae844a3ca0a667f7de9497a4887e226dd0.mp3",
+   "sha256": "ccb69827e5fb034ced9752a5559024ae844a3ca0a667f7de9497a4887e226dd0",
+   "bytes": 3943027
+  }
+ }
+}

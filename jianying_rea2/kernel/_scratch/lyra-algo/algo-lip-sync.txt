@@ -1,0 +1,79 @@
+﻿Synchronize one video or photo subject's lip motion to audio or synthesized
+speech.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video or photo segment id (raw id, no seg_id= prefix)
+          --input TEXT:{audio,text} 
+                              Driving input: audio or text
+          --driver-audio-seg-id TEXT 
+                              Draft audio segment used to drive the target video's lip motion
+          --driver-audio-path TEXT 
+                              Readable local audio file used to drive lip motion
+          --driver-start <duration> 
+                              Start within --driver-audio-path; explicit us/ms/s/min unit
+                              required
+          --driver-duration <duration> 
+                              Duration from --driver-audio-path; explicit us/ms/s/min unit
+                              required
+          --text TEXT         Text to synthesize and use as the lip-sync driving audio
+          --speaker TEXT      TTS voice speaker id recognized by the TTS service
+          --resource-id TEXT  Optional TTS voice material resource id
+          --speed TEXT        Positive TTS synthesis speed (default 1.0)
+          --emotion TEXT      Optional TTS emotion tag
+          --retain-background-audio 
+                              Retain the target video's original background audio
+          --duration-policy TEXT:{reject,extend} 
+                              When driving audio is longer than the video: reject or extend
+                              (default reject)
+          --wait TEXT:{true,false} 
+                              Wait for a terminal result; v1 accepts only true (default true)
+          --timeout <duration> 
+                              Terminal wait timeout; explicit us/ms/s/min unit required
+                              (default 20min)
+          --disable           Remove lip sync from the target and cancel no new task
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Drive lip motion from an audio segment and retain background sound
+  $ lyra-cli draft algo lip-sync --ref local://demo \
+      --seg-id <VIDEO_UUID> --input audio \
+      --driver-audio-seg-id <AUDIO_UUID> \
+      --retain-background-audio --timeout 20min
+  # Drive lip motion from a readable local audio window
+  $ lyra-cli draft algo lip-sync --ref local://demo \
+      --seg-id <VIDEO_UUID> --input audio \
+      --driver-audio-path /absolute/path/voice.wav \
+      --driver-start 2s --driver-duration 8s
+  # Synthesize speech and use it as the driving audio
+  $ lyra-cli draft algo lip-sync --ref local://demo \
+      --seg-id <VIDEO_UUID> --input text \
+      --text "Hello" --speaker BV001_fast_streaming
+  # Animate a photo with synthesized speech
+  $ lyra-cli draft algo lip-sync --ref local://demo \
+      --seg-id <PHOTO_UUID> --input text \
+      --text "Hello" --speaker BV001_fast_streaming
+  # Remove lip sync from the target
+  $ lyra-cli draft algo lip-sync --ref local://demo \
+      --seg-id <VIDEO_UUID> --disable
+
+NOTES
+  - The target must be exactly one video or photo segment; reversed video is unsupported.
+  - Audio input requires exactly one of --driver-audio-seg-id or --driver-audio-path.
+  - Text input requires --text and --speaker.
+  - --retain-background-audio is available only for video targets.
+  - Photo targets need a clear real-person face with sufficient pixel detail.
+  - For video, --duration-policy defaults to reject; use extend when driving audio is longer. Photo output follows the driving audio duration.
+  - v1 waits for a terminal result and rejects --wait false.

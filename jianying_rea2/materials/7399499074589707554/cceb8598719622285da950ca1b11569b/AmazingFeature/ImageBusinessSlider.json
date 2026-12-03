@@ -1,0 +1,81 @@
+{
+	"ImageBusinessSlider" : 
+	{
+		"LV" : 
+		{
+			"color" : 
+			{
+				"materialValue" : 
+				{
+					"9386916849609176681,9236558144651325079" : 
+					{
+						"u_Index" : 
+						{
+							"entityName" : "Mix",
+							"maxValue" : 1.0,
+							"minValue" : 0.0
+						}
+					}
+				},
+				"sliderIntensity" : 25.069999694824219
+			},
+			"filter" : 
+			{
+				"materialValue" : 
+				{
+					"11622310031211134369,13479829164194415028" : 
+					{
+						"u_Alpha" : 
+						{
+							"entityName" : "Filter",
+							"maxValue" : 1.0,
+							"minValue" : 0.0
+						}
+					}
+				},
+				"sliderIntensity" : 71.550003051757812
+			},
+			"intensity" : 
+			{
+				"materialValue" : 
+				{
+					"9386916849609176681,9236558144651325079" : 
+					{
+						"u_SrcStrength" : 
+						{
+							"entityName" : "Mix",
+							"maxValue" : 2.0,
+							"minValue" : 1.0
+						}
+					}
+				},
+				"sliderIntensity" : 26.450000762939453
+			},
+			"range" : 
+			{
+				"materialValue" : 
+				{
+					"14935766276997357724,4509184466214590088" : 
+					{
+						"blur_size" : 
+						{
+							"entityName" : "Blur2",
+							"maxValue" : 2.0,
+							"minValue" : 0.5
+						}
+					},
+					"6359356978816971682,2585845897849160113" : 
+					{
+						"blur_size" : 
+						{
+							"entityName" : "Blur1",
+							"maxValue" : 2.0,
+							"minValue" : 0.5
+						}
+					}
+				},
+				"sliderIntensity" : 100.0
+			}
+		}
+	}
+}

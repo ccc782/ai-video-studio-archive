@@ -1,0 +1,43 @@
+{
+    "transition": {
+        "defaultDura": 2.0,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "\u6548\u679c\u8fdb\u5ea6",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "jitterStrength",
+                "effect_key_cn": "\u6296\u52a8\u5f3a\u5ea6",
+                "type": "float",
+                "default": 0.1,
+                "min": 0,
+                "max": 0.5
+            },
+            {
+                "effect_key": "aberrationStrength",
+                "effect_key_cn": "\u50cf\u5dee\u5f3a\u5ea6",
+                "type": "float",
+                "default": 0.03,
+                "min": 0,
+                "max": 0.1
+            },
+            {
+                "effect_key": "strobeFreq",
+                "effect_key_cn": "\u9891\u95ea\u9891\u7387",
+                "type": "float",
+                "default": 30,
+                "min": 10,
+                "max": 60
+            }
+        ]
+    }
+}

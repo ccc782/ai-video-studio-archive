@@ -1,0 +1,163 @@
+01379a10  mov qword ptr [rsp + 8], rbx                      
+01379a15  mov qword ptr [rsp + 0x18], rsi                   
+01379a1a  push rbp                                          
+01379a1b  push rdi                                          
+01379a1c  push r14                                          
+01379a1e  lea rbp, [rsp - 0x100]                            
+01379a26  sub rsp, 0x200                                    
+01379a2d  mov rax, qword ptr [rip + 0x2cea7b4]              
+01379a34  xor rax, rsp                                      
+01379a37  mov qword ptr [rbp + 0xf0], rax                   
+01379a3e  mov rbx, rdx                                      
+01379a41  mov qword ptr [rsp + 0x50], rdx                   
+01379a46  xor r14d, r14d                                    
+01379a49  mov dword ptr [rsp + 0x48], r14d                  
+01379a4e  mov qword ptr [rdx], r14                          
+01379a51  mov qword ptr [rdx + 0x10], r14                   
+01379a55  mov qword ptr [rdx + 0x18], 0xf                   
+01379a5d  mov byte ptr [rdx], r14b                          
+01379a60  mov dword ptr [rsp + 0x48], 1                     
+01379a68  mov dl, 1                                         
+01379a6a  lea rcx, [rsp + 0x60]                             
+01379a6f  call 0x2e28c90                                    
+01379a74  mov qword ptr [rsp + 0x68], r14                   
+01379a79  movdqa xmm0, xmmword ptr [rip + 0x1db4f5f]        
+01379a81  movdqu xmmword ptr [rbp - 0x48], xmm0             
+01379a86  mov byte ptr [rbp - 0x4f], 1                      
+01379a8a  lea rax, [rsp + 0x70]                             
+01379a8f  mov qword ptr [rbp - 0x38], rax                   
+01379a93  movdqu xmmword ptr [rbp + 0x20], xmm0             
+01379a98  mov byte ptr [rbp + 0x19], 1                      
+01379a9c  lea rsi, [rbp - 0x30]                             
+01379aa0  mov rax, rsi                                      
+01379aa3  and eax, 0xf                                      
+01379aa6  lea rcx, [rbp - 0x30]                             
+01379aaa  add rcx, rax                                      
+01379aad  mov qword ptr [rbp + 0x30], rcx                   
+01379ab1  call 0x2e4d610                                    
+01379ab6  nop                                               
+01379ab7  lea rax, [rip + 0x1ddc63a]                        
+01379abe  mov qword ptr [rsp + 0x60], rax                   
+01379ac3  lea ecx, [r14 + 0x20]                             
+01379ac7  call 0x2e91b68                                    
+01379acc  mov rdi, rax                                      
+01379acf  mov qword ptr [rsp + 0x58], rax                   
+01379ad4  test rax, rax                                     
+01379ad7  je 0x1379afe                                      
+01379ad9  xor edx, edx                                      
+01379adb  mov rcx, rax                                      
+01379ade  call 0x2e28c90                                    
+01379ae3  lea rax, [rip + 0x1db417e]                        
+01379aea  mov qword ptr [rdi], rax                          
+01379aed  lea rax, [rip + 0x1db42e4]                        
+01379af4  mov qword ptr [rdi + 8], rax                      
+01379af8  mov qword ptr [rdi + 0x18], rbx                   
+01379afc  jmp 0x1379b01                                     
+01379afe  mov rdi, r14                                      
+01379b01  lea rax, [rip + 0x2cea4a0]                        
+01379b08  mov qword ptr [rsp + 0x30], rax                   
+01379b0d  mov qword ptr [rsp + 0x28], rax                   
+01379b12  mov dword ptr [rsp + 0x20], 0xffffffff            
+01379b1a  xor r9d, r9d                                      
+01379b1d  mov r8, rdi                                       
+01379b20  lea rdx, [rsp + 0x60]                             
+01379b25  lea rcx, [rbp + 0x40]                             
+01379b29  call 0x2e2d740                                    
+01379b2e  nop                                               
+01379b2f  mov r9b, 1                                        
+01379b32  mov edx, 0x19                                     
+01379b37  lea r8d, [rdx - 0x18]                             
+01379b3b  lea rcx, [rbp + 0x40]                             
+01379b3f  call 0x2e2aaf0                                    
+01379b44  mov rax, qword ptr [rbp + 0x40]                   
+01379b48  mov byte ptr [rsp + 0x20], 1                      
+01379b4d  xor r9d, r9d                                      
+01379b50  lea r8d, [r9 + 0x19]                              
+01379b54  lea rdx, [rip + 0x1e6e255]                          ; "jianying_draft_encrypt_v2"
+01379b5b  lea rcx, [rbp + 0x40]                             
+01379b5f  call qword ptr [rax + 0x30]                       
+01379b62  mov r9b, 1                                        
+01379b65  mov edx, 3                                        
+01379b6a  lea r8d, [rdx - 2]                                
+01379b6e  lea rcx, [rbp + 0x40]                             
+01379b72  call 0x2e2aaf0                                    
+01379b77  mov byte ptr [rsp + 0x40], 1                      
+01379b7c  mov rax, qword ptr [rbp + 0x40]                   
+01379b80  mov byte ptr [rsp + 0x20], 1                      
+01379b85  xor r9d, r9d                                      
+01379b88  lea r8d, [r9 + 1]                                 
+01379b8c  lea rdx, [rsp + 0x40]                             
+01379b91  lea rcx, [rbp + 0x40]                             
+01379b95  call qword ptr [rax + 0x30]                       
+01379b98  mov byte ptr [rsp + 0x40], 0                      
+01379b9d  mov rax, qword ptr [rbp + 0x40]                   
+01379ba1  mov byte ptr [rsp + 0x20], 1                      
+01379ba6  xor r9d, r9d                                      
+01379ba9  lea r8d, [r9 + 1]                                 
+01379bad  lea rdx, [rsp + 0x40]                             
+01379bb2  lea rcx, [rbp + 0x40]                             
+01379bb6  call qword ptr [rax + 0x30]                       
+01379bb9  mov byte ptr [rsp + 0x40], 1                      
+01379bbe  mov rax, qword ptr [rbp + 0x40]                   
+01379bc2  mov byte ptr [rsp + 0x20], 1                      
+01379bc7  xor r9d, r9d                                      
+01379bca  lea r8d, [r9 + 1]                                 
+01379bce  lea rdx, [rsp + 0x40]                             
+01379bd3  lea rcx, [rbp + 0x40]                             
+01379bd7  call qword ptr [rax + 0x30]                       
+01379bda  mov r9b, 1                                        
+01379bdd  mov edx, 0x100                                    
+01379be2  mov r8d, 1                                        
+01379be8  lea rcx, [rbp + 0x40]                             
+01379bec  call 0x2e2aaf0                                    
+01379bf1  mov rax, qword ptr [rbp + 0x40]                   
+01379bf5  mov byte ptr [rsp + 0x20], 1                      
+01379bfa  xor r9d, r9d                                      
+01379bfd  mov r8d, 0x100                                    
+01379c03  lea rdx, [rip + 0x1e6e1c6]                        
+01379c0a  lea rcx, [rbp + 0x40]                             
+01379c0e  call qword ptr [rax + 0x30]                       
+01379c11  mov rax, qword ptr [rbp + 0x40]                   
+01379c15  mov byte ptr [rsp + 0x20], 1                      
+01379c1a  mov r9d, 0xffffffff                               
+01379c20  xor r8d, r8d                                      
+01379c23  xor edx, edx                                      
+01379c25  lea rcx, [rbp + 0x40]                             
+01379c29  call qword ptr [rax + 0x30]                       
+01379c2c  nop                                               
+01379c2d  lea rcx, [rbp + 0x40]                             
+01379c31  call 0x1379760                                    
+01379c36  nop                                               
+01379c37  mov rcx, qword ptr [rbp + 0x28]                   
+01379c3b  cmp qword ptr [rbp + 0x20], rcx                   
+01379c3f  cmovb rcx, qword ptr [rbp + 0x20]                 
+01379c44  and esi, 0xf                                      
+01379c47  lea rax, [rbp - 0x30]                             
+01379c4b  add rax, rsi                                      
+01379c4e  mov rdi, qword ptr [rbp + 0x30]                   
+01379c52  cmp rdi, rax                                      
+01379c55  jne 0x1379c5b                                     
+01379c57  xor eax, eax                                      
+01379c59  rep stosd dword ptr [rdi], eax                    
+01379c5b  mov rcx, qword ptr [rbp - 0x40]                   
+01379c5f  cmp qword ptr [rbp - 0x48], rcx                   
+01379c63  cmovb rcx, qword ptr [rbp - 0x48]                 
+01379c68  lea rax, [rsp + 0x70]                             
+01379c6d  mov rdi, qword ptr [rbp - 0x38]                   
+01379c71  cmp rdi, rax                                      
+01379c74  jne 0x1379c7a                                     
+01379c76  xor eax, eax                                      
+01379c78  rep stosd dword ptr [rdi], eax                    
+01379c7a  mov rax, rbx                                      
+01379c7d  mov rcx, qword ptr [rbp + 0xf0]                   
+01379c84  xor rcx, rsp                                      
+01379c87  call 0x2e92040                                    
+01379c8c  lea r11, [rsp + 0x200]                            
+01379c94  mov rbx, qword ptr [r11 + 0x20]                   
+01379c98  mov rsi, qword ptr [r11 + 0x30]                   
+01379c9c  mov rsp, r11                                      
+01379c9f  pop r14                                           
+01379ca1  pop rdi                                           
+01379ca2  pop rbp                                           
+01379ca3  ret                                               
+01379ca4  int3                                              

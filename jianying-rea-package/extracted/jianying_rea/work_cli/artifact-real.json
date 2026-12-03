@@ -1,0 +1,21 @@
+{
+ "baseRevision": 0,
+ "lyraCommands": [
+  {
+   "subcommand": "edit",
+   "args": [
+    "--update",
+    "text=1;content=补丁后XYZ",
+    "--target",
+    "seg_id=B4638F99-3F2B-40C5-A09C-420B225B901D"
+   ]
+  }
+ ],
+ "lyraDraftRef": "local://cli_probe_a",
+ "operations": [],
+ "runId": "local-run",
+ "schemaVersion": 1,
+ "summary": "planned draft patch; apply requires PC confirmation and a real lyra-cli runtime",
+ "targetProjectId": "cli_probe_a",
+ "type": "draft_patch"
+}

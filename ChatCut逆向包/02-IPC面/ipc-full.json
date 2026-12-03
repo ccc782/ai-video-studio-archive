@@ -1,0 +1,6220 @@
+{
+ "totalRecords": 415,
+ "uniqueChannels": 413,
+ "channels": {
+  "file:begin-binary-write": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "storage:set-auth-tokens": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.release": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_NATIVE_CHANNEL.closeServices": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SCHEDULE_CHAT_RUN_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "APPEARANCE_CHANNELS.read": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.begin": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.listDrafts": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "window:set-locale": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acquisition:pending": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "WORKSPACE_LAYOUT_CHANNELS.read": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENAME_LOCAL_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:get-local-content-sha256": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:state": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.save": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:dev-login": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:download-now": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acquisition:identity": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DOCTOR_RECOMMENDATION_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "assets:file-copy-progress": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.modelFilesCancel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:get-catalog": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_PROJECT_DELETION_STATE_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "FEEDBACK_DIAGNOSTICS_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_ASSET_CHANNEL.retire": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "file:save-url-progress": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "assets:pick-local-paths": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:resolve-chat-path": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_DESIGN_STYLE_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.installationHealth.event": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "auth:probe-google": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "WORKSPACE_LAYOUT_CHANNELS.listPresets": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "agent:isolate-voice-request": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "READ_BUNDLED_FILM_LUT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:get-partnershare-portal": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "agent:state": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "DESKTOP_GENERATION_RESUME_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:refresh-jwt": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "MEMORY_PROJECT_TOOL_REPLY_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DOWNLOAD_PROJECT_COVER_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:describe-local-paths": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "BACKEND_CONNECTIVITY_CHANNELS.retry": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:save-url": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acquisition:installer-flush": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SKILL_WORKFLOW_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:local-read-error": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "asset-library:tracked": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.appShell.openPricing": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "mcp:inspect-asset-capture-request": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.appShell.getApplicationMenu": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.reload": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:install-desktop-template": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_GENERATION_SAVE_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:schedule-prepare-open": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PROJECT_PACKAGE_CHANNELS.import": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:sign-in": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.list": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:materialize-motion-graphic-preview-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PLUGIN_AGENTS_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:connect-claude-code": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.mutationFailure": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.assertProject": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:schedule-claim-chat-run": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:read-code-asset-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_PROJECT_BACKUP_LIST_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:get-workbuddy-connection": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "storage:get-token": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.rendererLifecycle": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "mcp:get-auto-register-result": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "storage:set-token": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.open": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.requestHistory": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "project:chat:append": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "WORKSPACE_LAYOUT_CHANNELS.initialize": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "MEMORY_PROJECT_TOOL_READY_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:connect-chatgpt": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:desktop-login-mint": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:export-request": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "options.replyChannel": {
+   "main": 2,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SCHEDULE_TRACKING_READY_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.screenCapture.sourceRequestExpired": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.visibility": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.appShell.requestReload": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.list": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:open-partnershare-portal": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.screenCapture.replySourceRequest": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:move-to-applications": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acquisition:acknowledge": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PLUGIN_AGENTS_EVENT": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.configuration": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.mainEntryReady": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_STARTUP_MONITOR_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.detect": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_TRANSCRIPTION_RESUME_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.screenCapture.openSystemSettings": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "CLIP_TRACKING_CHANNELS.stagePlanarAsset": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "project:chat:create": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "voice-tools:open": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_USER_FILES_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "BACKEND_CONNECTIVITY_CHANNELS.status": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "assets:synchronize-project-files": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "storage:get-auth-tokens": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "VOICE_WINDOW_POINTER_CHANGED": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.cacheWritten": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:retain-file-revision": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.openSkill": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "url-import:cancel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.log": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:open-path": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DELETE_LOCAL_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "lifecycle.shownChannel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SCHEDULE_TRACKED_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "project:chat:list": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:describe-chat-path": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:pick-local-files": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.scratchDispose": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "storage:get-auth-session": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:open-workbuddy-connector": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:inspect-file-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "agent:chat-history-updated": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "mcp:detect-installed-agents": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.installationHealth.repair": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SHORTCUT_PREFERENCES_CHANNELS.read": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:dismiss": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_TRANSCRIPTION_EVENT_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "SCHEDULE_TRACKING_STOP_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "render:reference-still": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:preview-timeline-frames-request": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "acp-agents:elicitation-response": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "storage:clear-token": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SHORTCUT_PREFERENCES_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.previewResource": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:list-chat-folder": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:goal-control": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "CLOUD_PROJECT_IMPORT_PROGRESS_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "LOCAL_PROJECT_BACKUP_DELETE_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SAVE_PROJECT_COVER_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.installationHealth.getStatus": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:list": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acquisition:defer": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:reopen-authentication": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:validate-motion-graphic-edit": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "voice-tools:close": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_COMPATIBILITY_CHANNEL.checkNow": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:default-directory": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DOCTOR_PROGRESS_CHANNEL": {
+   "main": 1,
+   "renderer": 1,
+   "files": [
+    "out/main/application-Buoe_VPC.js",
+    "out/preload/index.mjs"
+   ]
+  },
+  "DOCTOR_AVAILABILITY_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:close-home": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:authenticate": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:validate-current-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.prepareRendererGoneReady": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_ASSET_CHANNEL.closeMedia": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.fonts.remove": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "`connectors:${channel2}`": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.detectRefresh": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.add": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_TRANSCRIPTION_TRACKED_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "auth:get-session": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.getPreferredSystemLanguages": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "dialog:save": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.luts.list": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:project:open-in-window": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:schedule": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:pin-file-source-history": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:read-document": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SCHEDULE_CHANGED_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "PROJECT_PACKAGE_CHANNELS.cancelEstimate": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:desktop-login-verify": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:copy-caption-template": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.openCheckout": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.timelineMutationFailure": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "READ_LOCAL_PROJECT_METADATA_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "CANCEL_CLOUD_PROJECT_IMPORT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:install-now": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:read-file-window": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:event": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_NATIVE_CHANNEL.initialization": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:purge-deletion": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:retain-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:ensure-local-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:hash-local-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.newProject": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.luts.ensure": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:open-elicitation-url": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.cacheAcquire": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:get-state": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.fluxWarning": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "JIANYING_CHANNELS.scratchCreate": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:locator-changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "file:describe-chat-attachment": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:release-file-source-history": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:get-local-preview-url": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "window:full-screen-changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.mainEntryInactive": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:installation-location": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:local-tool-call-tracked": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "render:check-disk-space": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.luts.remove": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.audioProcessing.scope": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "FEEDBACK_CAPTURE_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:leave-project": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "storage:set-auth-user": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "voice-tools:call": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "window:set-full-screen": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:select": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.getSystemTelemetry": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.publish": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PROJECT_PLUGINS_CHANGED": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "file:reveal-in-folder": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:select-directory": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "GENERAL_PREFERENCES_CHANNELS.boot": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.generationGuard.request": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "acp-agents:verify-authentication": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:materialize-code-asset-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.nativeHostFailure": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.telemetry": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.resolveAssetSource": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:chat-media-url": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:check-now": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "GENERAL_PREFERENCES_CHANNELS.read": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.importFile": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:set-active-project": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.configuration": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.refresh": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:refresh": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "CANCEL_LOCAL_PROJECT_DELETION_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:retry": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.generationGuard.cancelled": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "file:write-text": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "GENERAL_PREFERENCES_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "SCENE_DETECTION_CHANNELS.detect": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "GENERAL_PREFERENCES_CHANNELS.initialize": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:open-download-page": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:navigate-to-project": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.playbackSessionFailure": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "window:minimized-changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "DESKTOP_GENERATION_READ_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.setWindowMinimumContentWidth": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_COMPATIBILITY_CHANNEL.getState": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_TRANSCRIPTION_START_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:delete-local-asset": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:auto-register-completed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "agent-skills:tracked": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "document:export": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_PROJECT_BACKUP_READ_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_PROJECT_BACKUP_CREATE_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:read-native-file-drag-metadata": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "project:chat:delete": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:probe": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LIST_CLOUD_PROJECT_MEDIA_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "font:resolve": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "FORGET_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "APPEARANCE_CHANNELS.boot": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.cancel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:detect-presence": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:finish-binary-write": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:pick-local-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SHORTCUT_PREFERENCES_CHANNELS.update": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.popupApplicationMenu": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.getAppVersion": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RETRY_CLOUD_PROJECT_MEDIA_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.quit": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "GENERAL_PREFERENCES_CHANNELS.update": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "project:chat:context": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:bind-file-publication-bases": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "INFERENCE_PREPARATION_CHANNELS.getState": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_COMPATIBILITY_CHANNEL.event": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "WRITE_MARKED_FRAME_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.newProjectReady": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "route.channel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:save-file-copy": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:probe-local-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:project-navigation-ready": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "lifecycle.queuedChannel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:set-config-option": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:session-changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "jianying:export-progress": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "DUPLICATE_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:validate-prepared-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.focusApplicationMenu": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "assets:set-local-source-watch": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:add-file-to-fonts": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "options.progressChannel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:stage-deletion": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.luts.directory": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.mediaPermissions.requestAccess": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.importDraft": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:schedule-run": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.restart": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "OPEN_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:get-partnershare-dashboard": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "auth:sign-out": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:restore-deletion": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:list-materializing": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "MATERIALIZE_CLOUD_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.findUnavailableFamilies": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PROJECT_COVER_CHANGED_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "acp-agents:steer": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.exportSlow": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "SKILL_APP_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:installation-guide": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.luts.refresh": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "WORKSPACE_LAYOUT_CHANNELS.write": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acquisition:discard": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "CLIP_TRACKING_CHANNELS.finishPlanarAsset": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:connect-workbuddy": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:get-hermes-connection": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "project:chat:execution-target:set": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "font:resolve-preview": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.directory": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:abort-binary-write": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "SHORTCUT_PREFERENCES_CHANNELS.initialize": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "window:set-background-color": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "updater:install-on-quit": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_DESIGN_STYLE_CHANNELS.get": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "REGISTER_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.importDraftFromFolder": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.slowExport": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:persist-bytes": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "project:chat:execution-target:read": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PROJECT_PACKAGE_CHANNELS.export": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:get-chatgpt-connection": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.mediaPermissions.openSystemSettings": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:materialize-spring-zoom-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:open-agent-chat": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "GET_PROJECT_PATH_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "MEMORY_PROJECT_TOOL_REQUEST_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "mcp:connect-hermes": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.remove": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:materialization-progress": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "resetChannel": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "xml-export:convert-media": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCATE_PROJECT_PATH_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.openSettings": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "SCENE_DETECTION_CHANNELS.cancel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_PROJECT_BACKUP_RENAME_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:cancel-probe": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "JIANYING_CHANNELS.export": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.modelFilesEnsure": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.mainEntry": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "project:chat:read": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "channel2": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:complete-prepared-file": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "MEMORY_PROJECT_TOOL_CANCEL_CHANNEL": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "project:chat:update": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PLUGIN_NATIVE_TOOLS_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:project:focus-open": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:collect-desktop-template": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "agent:progress-wake-ready": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "MEMORY_PROJECT_TOOL_BEGIN_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:open-chatgpt-chat": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:project:prepare-open": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.installationHealth.openManualDownload": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RESOLVE_PROJECT_PATH_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.screenCapture.getPermissionStatus": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.record": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "chatcut:skill-app:cancel": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.prepareRendererGone": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "project:chat:reserve": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.checkoutReturn": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "project:chat:select": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.cacheRelease": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "LOCAL_PROJECT_BACKUP_RESTORE_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "agent:terminated": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "IPC_CHANNEL.appShell.closeWindow": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:materialize-motion-graphic-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "INFERENCE_PREPARATION_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "window:close-canceled": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "APPEARANCE_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "`connectors:media:${name}`": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "RENDERER_TIMELINE_CHANNEL.effectProgress": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "WORKSPACE_LAYOUT_CHANNELS.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "assets:probe-local-media": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.applicationMenuChanged": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "BACKEND_CONNECTIVITY_CHANNELS.getStatus": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.setWindowContent": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.mediaPermissions.getStatus": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:clone-local-sources": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:materialize-special-effects-motion-graphic": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.luts.add": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:error": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "CLOUD_PROJECT_BACKUP_SNAPSHOT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PROJECT_PLUGINS_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "window:is-full-screen": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:start": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:resolve-local-source": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "PROJECT_PACKAGE_CHANNELS.estimate": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.telemetry.gpuProcessGone": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "assets:list-local-sources": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "READ_MARKED_FRAME_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:get-claude-code-connection": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "agent:event": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "file:write-binary-chunk": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "mcp:disconnect-hermes": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.appShell.windowVisibilityChanged": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "RENDERER_RENDER_CHANNEL.end": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.fonts.listSystemFamilies": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.screenCapture.sourceRequest": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "LOCAL_DESIGN_STYLE_CHANNELS.set": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "acp-agents:magpie-models": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "assets:read-clipboard-local-paths": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "url-import:tracked": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "mcp:list-integrations": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DOCTOR_CANCEL_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "file:discard-desktop-template": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "CLOSE_PROJECT_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "DESKTOP_TRANSCRIPTION_CANCEL_CHANNEL": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "connectors:authorization-changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  },
+  "BRAND_KIT_CHANNELS.get": {
+   "main": 1,
+   "renderer": 0,
+   "files": [
+    "out/main/application-Buoe_VPC.js"
+   ]
+  },
+  "IPC_CHANNEL.luts.changed": {
+   "main": 0,
+   "renderer": 1,
+   "files": [
+    "out/preload/index.mjs"
+   ]
+  }
+ },
+ "records": [
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:begin-binary-write",
+   "line": 52307,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:set-auth-tokens",
+   "line": 81743,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.release",
+   "line": 37640,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_NATIVE_CHANNEL.closeServices",
+   "line": 34289,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "SCHEDULE_CHAT_RUN_CHANNEL",
+   "line": 12434,
+   "col": 48
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "APPEARANCE_CHANNELS.read",
+   "line": 3793,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.begin",
+   "line": 37591,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.listDrafts",
+   "line": 71919,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "window:set-locale",
+   "line": 62418,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acquisition:pending",
+   "line": 28598,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "WORKSPACE_LAYOUT_CHANNELS.read",
+   "line": 4839,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENAME_LOCAL_PROJECT_CHANNEL",
+   "line": 8587,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:get-local-content-sha256",
+   "line": 51059,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "acp-agents:state",
+   "line": 13402,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BRAND_KIT_CHANNELS.save",
+   "line": 35959,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:dev-login",
+   "line": 66312,
+   "col": 35
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:download-now",
+   "line": 26239,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acquisition:identity",
+   "line": 28605,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "DOCTOR_RECOMMENDATION_CHANNEL",
+   "line": 13438,
+   "col": 52
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "assets:file-copy-progress",
+   "line": 13090,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "RENDERER_TIMELINE_CHANNEL.modelFilesCancel",
+   "line": 34228,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:get-catalog",
+   "line": 59332,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_DELETION_STATE_CHANNEL",
+   "line": 8600,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "FEEDBACK_DIAGNOSTICS_CHANNEL",
+   "line": 4157,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "RENDERER_ASSET_CHANNEL.retire",
+   "line": 604,
+   "col": 2
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "file:save-url-progress",
+   "line": 13337,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:pick-local-paths",
+   "line": 52217,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:resolve-chat-path",
+   "line": 51780,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "LOCAL_DESIGN_STYLE_CHANNELS.changed",
+   "line": 12775,
+   "col": 58
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.installationHealth.event",
+   "line": 13593,
+   "col": 59
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:probe-google",
+   "line": 66203,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "WORKSPACE_LAYOUT_CHANNELS.listPresets",
+   "line": 4856,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent:isolate-voice-request",
+   "line": 13185,
+   "col": 52
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "READ_BUNDLED_FILM_LUT_CHANNEL",
+   "line": 34989,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:get-partnershare-portal",
+   "line": 66241,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent:state",
+   "line": 13208,
+   "col": 36
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_GENERATION_RESUME_CHANNEL",
+   "line": 69772,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:refresh-jwt",
+   "line": 66223,
+   "col": 37
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "MEMORY_PROJECT_TOOL_REPLY_CHANNEL",
+   "line": 3871,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DOWNLOAD_PROJECT_COVER_CHANNEL",
+   "line": 8530,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:describe-local-paths",
+   "line": 52210,
+   "col": 48
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BACKEND_CONNECTIVITY_CHANNELS.retry",
+   "line": 66441,
+   "col": 54
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:save-url",
+   "line": 52311,
+   "col": 34
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acquisition:installer-flush",
+   "line": 28324,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SKILL_WORKFLOW_CHANNEL",
+   "line": 70336,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "assets:local-read-error",
+   "line": 13114,
+   "col": 48
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "asset-library:tracked",
+   "line": 13257,
+   "col": 46
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.openPricing",
+   "line": 13671,
+   "col": 55
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:inspect-asset-capture-request",
+   "line": 13480,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.getApplicationMenu",
+   "line": 61704,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.reload",
+   "line": 62468,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:install-desktop-template",
+   "line": 52278,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_GENERATION_SAVE_CHANNEL",
+   "line": 69782,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:schedule-prepare-open",
+   "line": 10347,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PROJECT_PACKAGE_CHANNELS.import",
+   "line": 69739,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:sign-in",
+   "line": 66196,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.list",
+   "line": 35724,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:materialize-motion-graphic-preview-source",
+   "line": 52223,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PLUGIN_AGENTS_CHANNEL",
+   "line": 80992,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:connect-claude-code",
+   "line": 79447,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "RENDERER_TIMELINE_CHANNEL.mutationFailure",
+   "line": 34269,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_TIMELINE_CHANNEL.assertProject",
+   "line": 34236,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:schedule-claim-chat-run",
+   "line": 10357,
+   "col": 52
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:read-code-asset-source",
+   "line": 52248,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_BACKUP_LIST_CHANNEL",
+   "line": 8482,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:get-workbuddy-connection",
+   "line": 79461,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:get-token",
+   "line": 81735,
+   "col": 38
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.rendererLifecycle",
+   "line": 12925,
+   "col": 62
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:get-auto-register-result",
+   "line": 79468,
+   "col": 49
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:set-token",
+   "line": 81736,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.open",
+   "line": 71954,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.requestHistory",
+   "line": 12364,
+   "col": 2
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:append",
+   "line": 7192,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "WORKSPACE_LAYOUT_CHANNELS.initialize",
+   "line": 4843,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "MEMORY_PROJECT_TOOL_READY_CHANNEL",
+   "line": 3858,
+   "col": 48
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:connect-chatgpt",
+   "line": 79438,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:desktop-login-mint",
+   "line": 66344,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:export-request",
+   "line": 13488,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "options.replyChannel",
+   "line": 33538,
+   "col": 37
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "SCHEDULE_TRACKING_READY_CHANNEL",
+   "line": 10156,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.screenCapture.sourceRequestExpired",
+   "line": 13004,
+   "col": 69
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "RENDERER_TIMELINE_CHANNEL.visibility",
+   "line": 10209,
+   "col": 55
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.requestReload",
+   "line": 12370,
+   "col": 2
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BRAND_KIT_CHANNELS.list",
+   "line": 35955,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:open-partnershare-portal",
+   "line": 66277,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.screenCapture.replySourceRequest",
+   "line": 81602,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:move-to-applications",
+   "line": 11049,
+   "col": 49
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acquisition:acknowledge",
+   "line": 28610,
+   "col": 44
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "PLUGIN_AGENTS_EVENT",
+   "line": 12476,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_TIMELINE_CHANNEL.configuration",
+   "line": 34232,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.mainEntryReady",
+   "line": 2522,
+   "col": 51
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "DESKTOP_STARTUP_MONITOR_CHANNEL",
+   "line": 61572,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.detect",
+   "line": 71882,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_TRANSCRIPTION_RESUME_CHANNEL",
+   "line": 82114,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.screenCapture.openSystemSettings",
+   "line": 81593,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "CLIP_TRACKING_CHANNELS.stagePlanarAsset",
+   "line": 34209,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:create",
+   "line": 7245,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "voice-tools:open",
+   "line": 1207,
+   "col": 37
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "DESKTOP_USER_FILES_CHANNEL",
+   "line": 3428,
+   "col": 41
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "BACKEND_CONNECTIVITY_CHANNELS.status",
+   "line": 13140,
+   "col": 59
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:synchronize-project-files",
+   "line": 50820,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:get-auth-tokens",
+   "line": 81739,
+   "col": 44
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "VOICE_WINDOW_POINTER_CHANGED",
+   "line": 13726,
+   "col": 51
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "RENDERER_TIMELINE_CHANNEL.cacheWritten",
+   "line": 34255,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:retain-file-revision",
+   "line": 50874,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.openSkill",
+   "line": 13698,
+   "col": 53
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "BRAND_KIT_CHANNELS.changed",
+   "line": 13277,
+   "col": 49
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:cancel",
+   "line": 82220,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.log",
+   "line": 68706,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:open-path",
+   "line": 52218,
+   "col": 35
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DELETE_LOCAL_PROJECT_CHANNEL",
+   "line": 8591,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "lifecycle.shownChannel",
+   "line": 10602,
+   "col": 39
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "SCHEDULE_TRACKED_CHANNEL",
+   "line": 12418,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:list",
+   "line": 7218,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:describe-chat-path",
+   "line": 51788,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:pick-local-files",
+   "line": 52216,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.scratchDispose",
+   "line": 71915,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:get-auth-session",
+   "line": 81740,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:open-workbuddy-connector",
+   "line": 79475,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:inspect-file-source",
+   "line": 50941,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent:chat-history-updated",
+   "line": 13175,
+   "col": 51
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:detect-installed-agents",
+   "line": 79435,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.fonts.changed",
+   "line": 13361,
+   "col": 48
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.installationHealth.repair",
+   "line": 68691,
+   "col": 56
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SHORTCUT_PREFERENCES_CHANNELS.read",
+   "line": 36668,
+   "col": 53
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:dismiss",
+   "line": 82228,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "DESKTOP_TRANSCRIPTION_EVENT_CHANNEL",
+   "line": 12740,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "SCHEDULE_TRACKING_STOP_CHANNEL",
+   "line": 10170,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "render:reference-still",
+   "line": 79646,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:preview-timeline-frames-request",
+   "line": 13530,
+   "col": 60
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:elicitation-response",
+   "line": 59387,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "url-import:changed",
+   "line": 13245,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:clear-token",
+   "line": 81773,
+   "col": 40
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "SHORTCUT_PREFERENCES_CHANNELS.changed",
+   "line": 12679,
+   "col": 60
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BRAND_KIT_CHANNELS.previewResource",
+   "line": 35971,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:list-chat-folder",
+   "line": 51820,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:goal-control",
+   "line": 59370,
+   "col": 44
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "CLOUD_PROJECT_IMPORT_PROGRESS_CHANNEL",
+   "line": 12807,
+   "col": 60
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_BACKUP_DELETE_CHANNEL",
+   "line": 8522,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SAVE_PROJECT_COVER_CHANNEL",
+   "line": 8526,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.installationHealth.getStatus",
+   "line": 68689,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:list",
+   "line": 82216,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acquisition:defer",
+   "line": 28620,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:reopen-authentication",
+   "line": 59512,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:validate-motion-graphic-edit",
+   "line": 52203,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "voice-tools:close",
+   "line": 1296,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_COMPATIBILITY_CHANNEL.checkNow",
+   "line": 68680,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:default-directory",
+   "line": 82232,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DOCTOR_PROGRESS_CHANNEL",
+   "line": 75179,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DOCTOR_AVAILABILITY_CHANNEL",
+   "line": 75137,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:close-home",
+   "line": 59335,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:authenticate",
+   "line": 59497,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:validate-current-file",
+   "line": 50843,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.prepareRendererGoneReady",
+   "line": 10770,
+   "col": 60
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "RENDERER_ASSET_CHANNEL.closeMedia",
+   "line": 565,
+   "col": 2
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.remove",
+   "line": 35727,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "`connectors:${channel2}`",
+   "line": 64412,
+   "col": 81
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.detectRefresh",
+   "line": 71886,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.add",
+   "line": 35712,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "DESKTOP_TRANSCRIPTION_TRACKED_CHANNEL",
+   "line": 12728,
+   "col": 60
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:get-session",
+   "line": 66205,
+   "col": 37
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.getPreferredSystemLanguages",
+   "line": 62452,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "dialog:save",
+   "line": 52209,
+   "col": 32
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.luts.list",
+   "line": 35146,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:project:open-in-window",
+   "line": 83672,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:schedule",
+   "line": 10336,
+   "col": 37
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:pin-file-source-history",
+   "line": 50861,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:read-document",
+   "line": 51808,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "SCHEDULE_CHANGED_CHANNEL",
+   "line": 12428,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PROJECT_PACKAGE_CHANNELS.cancelEstimate",
+   "line": 69631,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:desktop-login-verify",
+   "line": 66323,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:copy-caption-template",
+   "line": 52274,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.openCheckout",
+   "line": 62456,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.timelineMutationFailure",
+   "line": 13028,
+   "col": 68
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "READ_LOCAL_PROJECT_METADATA_CHANNEL",
+   "line": 8569,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "CANCEL_CLOUD_PROJECT_IMPORT_CHANNEL",
+   "line": 8557,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:install-now",
+   "line": 26247,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:read-file-window",
+   "line": 50934,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "updater:event",
+   "line": 13632,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "RENDERER_NATIVE_CHANNEL.initialization",
+   "line": 33343,
+   "col": 53
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:purge-deletion",
+   "line": 51055,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:retain-file",
+   "line": 50884,
+   "col": 39
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:ensure-local-source",
+   "line": 51027,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:hash-local-file",
+   "line": 51066,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.newProject",
+   "line": 13684,
+   "col": 54
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.luts.ensure",
+   "line": 35160,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:open-elicitation-url",
+   "line": 59405,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_TIMELINE_CHANNEL.cacheAcquire",
+   "line": 34247,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:get-state",
+   "line": 59361,
+   "col": 41
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.fluxWarning",
+   "line": 12912,
+   "col": 56
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.scratchCreate",
+   "line": 71911,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "assets:locator-changed",
+   "line": 13066,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:describe-chat-attachment",
+   "line": 51797,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:release-file-source-history",
+   "line": 50868,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:get-local-preview-url",
+   "line": 50976,
+   "col": 49
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "window:full-screen-changed",
+   "line": 13732,
+   "col": 51
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.mainEntryInactive",
+   "line": 2533,
+   "col": 54
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:installation-location",
+   "line": 11045,
+   "col": 50
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:local-tool-call-tracked",
+   "line": 13493,
+   "col": 52
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "render:check-disk-space",
+   "line": 79621,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.luts.remove",
+   "line": 35149,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.audioProcessing.scope",
+   "line": 71960,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "FEEDBACK_CAPTURE_CHANNEL",
+   "line": 4144,
+   "col": 43
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:leave-project",
+   "line": 13507,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "storage:set-auth-user",
+   "line": 81764,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "voice-tools:call",
+   "line": 1269,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "window:set-full-screen",
+   "line": 62479,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:select",
+   "line": 59452,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.telemetry.getSystemTelemetry",
+   "line": 68712,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.publish",
+   "line": 37666,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "PROJECT_PLUGINS_CHANGED",
+   "line": 12512,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:reveal-in-folder",
+   "line": 52219,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:select-directory",
+   "line": 82236,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "GENERAL_PREFERENCES_CHANNELS.boot",
+   "line": 3385,
+   "col": 48
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.generationGuard.request",
+   "line": 13190,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:verify-authentication",
+   "line": 59466,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:materialize-code-asset-source",
+   "line": 52244,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.nativeHostFailure",
+   "line": 12904,
+   "col": 62
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.telemetry",
+   "line": 37706,
+   "col": 52
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_TIMELINE_CHANNEL.resolveAssetSource",
+   "line": 34297,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:chat-media-url",
+   "line": 51816,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:check-now",
+   "line": 26235,
+   "col": 38
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "GENERAL_PREFERENCES_CHANNELS.read",
+   "line": 3386,
+   "col": 52
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BRAND_KIT_CHANNELS.importFile",
+   "line": 35967,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:set-active-project",
+   "line": 79427,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.configuration",
+   "line": 79585,
+   "col": 56
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.refresh",
+   "line": 35723,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:refresh",
+   "line": 26253,
+   "col": 36
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "CANCEL_LOCAL_PROJECT_DELETION_CHANNEL",
+   "line": 8608,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:retry",
+   "line": 82224,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.generationGuard.cancelled",
+   "line": 13200,
+   "col": 60
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:write-text",
+   "line": 52220,
+   "col": 36
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "GENERAL_PREFERENCES_CHANNELS.changed",
+   "line": 12647,
+   "col": 59
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SCENE_DETECTION_CHANNELS.detect",
+   "line": 29374,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "GENERAL_PREFERENCES_CHANNELS.initialize",
+   "line": 3389,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:open-download-page",
+   "line": 26250,
+   "col": 47
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:navigate-to-project",
+   "line": 13498,
+   "col": 48
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.playbackSessionFailure",
+   "line": 12917,
+   "col": 67
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "window:minimized-changed",
+   "line": 13721,
+   "col": 49
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_GENERATION_READ_CHANNEL",
+   "line": 69774,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.setWindowMinimumContentWidth",
+   "line": 62429,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_COMPATIBILITY_CHANNEL.getState",
+   "line": 68676,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_TRANSCRIPTION_START_CHANNEL",
+   "line": 82106,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:delete-local-asset",
+   "line": 51041,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "mcp:auto-register-completed",
+   "line": 13475,
+   "col": 52
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent-skills:tracked",
+   "line": 13264,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "document:export",
+   "line": 11320,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_BACKUP_READ_CHANNEL",
+   "line": 8510,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_BACKUP_CREATE_CHANNEL",
+   "line": 8489,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "options.replyChannel",
+   "line": 10549,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:read-native-file-drag-metadata",
+   "line": 50979,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:delete",
+   "line": 7222,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:probe",
+   "line": 82191,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LIST_CLOUD_PROJECT_MEDIA_CHANNEL",
+   "line": 8565,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "font:resolve",
+   "line": 35700,
+   "col": 33
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "FORGET_PROJECT_CHANNEL",
+   "line": 8799,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "APPEARANCE_CHANNELS.boot",
+   "line": 3792,
+   "col": 39
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.cancel",
+   "line": 37630,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:detect-presence",
+   "line": 59331,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:finish-binary-write",
+   "line": 52309,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:pick-local-file",
+   "line": 52215,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SHORTCUT_PREFERENCES_CHANNELS.update",
+   "line": 36675,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.popupApplicationMenu",
+   "line": 61710,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.getAppVersion",
+   "line": 62449,
+   "col": 53
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RETRY_CLOUD_PROJECT_MEDIA_CHANNEL",
+   "line": 8561,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.quit",
+   "line": 62462,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "GENERAL_PREFERENCES_CHANNELS.update",
+   "line": 3393,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:context",
+   "line": 7214,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:bind-file-publication-bases",
+   "line": 50834,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "INFERENCE_PREPARATION_CHANNELS.getState",
+   "line": 34293,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "DESKTOP_COMPATIBILITY_CHANNEL.event",
+   "line": 12691,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "WRITE_MARKED_FRAME_CHANNEL",
+   "line": 7356,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.newProjectReady",
+   "line": 82711,
+   "col": 49
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "route.channel",
+   "line": 42331,
+   "col": 6
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:save-file-copy",
+   "line": 50948,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:probe-local-file",
+   "line": 51068,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "mcp:project-navigation-ready",
+   "line": 79424,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "lifecycle.queuedChannel",
+   "line": 10577,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:set-config-option",
+   "line": 59481,
+   "col": 49
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "auth:session-changed",
+   "line": 13128,
+   "col": 45
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "jianying:export-progress",
+   "line": 13557,
+   "col": 49
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DUPLICATE_PROJECT_CHANNEL",
+   "line": 8540,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:validate-prepared-file",
+   "line": 50914,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.focusApplicationMenu",
+   "line": 13649,
+   "col": 64
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:set-local-source-watch",
+   "line": 51006,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:add-file-to-fonts",
+   "line": 50971,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "options.progressChannel",
+   "line": 10539,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:stage-deletion",
+   "line": 51045,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.luts.directory",
+   "line": 35144,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.mediaPermissions.requestAccess",
+   "line": 31635,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.importDraft",
+   "line": 71930,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:schedule-run",
+   "line": 10363,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.restart",
+   "line": 62463,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "OPEN_PROJECT_CHANNEL",
+   "line": 8813,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:get-partnershare-dashboard",
+   "line": 66285,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "auth:sign-out",
+   "line": 66204,
+   "col": 34
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:restore-deletion",
+   "line": 51051,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:list-materializing",
+   "line": 50994,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "MATERIALIZE_CLOUD_PROJECT_CHANNEL",
+   "line": 8550,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.findUnavailableFamilies",
+   "line": 35720,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "PROJECT_COVER_CHANGED_CHANNEL",
+   "line": 12798,
+   "col": 52
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:steer",
+   "line": 59430,
+   "col": 37
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.exportSlow",
+   "line": 12899,
+   "col": 55
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SKILL_APP_CHANNEL",
+   "line": 70389,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:installation-guide",
+   "line": 11053,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.luts.refresh",
+   "line": 35145,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "WORKSPACE_LAYOUT_CHANNELS.write",
+   "line": 4847,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acquisition:discard",
+   "line": 28629,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "CLIP_TRACKING_CHANNELS.finishPlanarAsset",
+   "line": 34213,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:connect-workbuddy",
+   "line": 79463,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:get-hermes-connection",
+   "line": 79452,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:execution-target:set",
+   "line": 7241,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "font:resolve-preview",
+   "line": 35703,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.directory",
+   "line": 35722,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:abort-binary-write",
+   "line": 52310,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SHORTCUT_PREFERENCES_CHANNELS.initialize",
+   "line": 36671,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "window:set-background-color",
+   "line": 62489,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "updater:install-on-quit",
+   "line": 26243,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_DESIGN_STYLE_CHANNELS.get",
+   "line": 79734,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "REGISTER_PROJECT_CHANNEL",
+   "line": 8642,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.importDraftFromFolder",
+   "line": 71942,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "RENDERER_RENDER_CHANNEL.slowExport",
+   "line": 79617,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:persist-bytes",
+   "line": 51078,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:execution-target:read",
+   "line": 7237,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PROJECT_PACKAGE_CHANNELS.export",
+   "line": 69675,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:get-chatgpt-connection",
+   "line": 79437,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.mediaPermissions.openSystemSettings",
+   "line": 31645,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:materialize-spring-zoom-source",
+   "line": 52305,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:open-agent-chat",
+   "line": 79477,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "GET_PROJECT_PATH_CHANNEL",
+   "line": 8841,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "MEMORY_PROJECT_TOOL_REQUEST_CHANNEL",
+   "line": 13512,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:connect-hermes",
+   "line": 79453,
+   "col": 39
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BRAND_KIT_CHANNELS.remove",
+   "line": 35963,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "assets:materialization-progress",
+   "line": 13061,
+   "col": 56
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "resetChannel",
+   "line": 10218,
+   "col": 31
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "xml-export:convert-media",
+   "line": 52314,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCATE_PROJECT_PATH_CHANNEL",
+   "line": 8858,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.openSettings",
+   "line": 13693,
+   "col": 56
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "SCENE_DETECTION_CHANNELS.cancel",
+   "line": 29400,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_BACKUP_RENAME_CHANNEL",
+   "line": 8518,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:cancel-probe",
+   "line": 82207,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "JIANYING_CHANNELS.export",
+   "line": 71890,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_TIMELINE_CHANNEL.modelFilesEnsure",
+   "line": 34217,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.mainEntry",
+   "line": 12873,
+   "col": 54
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:read",
+   "line": 7184,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "channel2",
+   "line": 75139,
+   "col": 73
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:complete-prepared-file",
+   "line": 50921,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "DOCTOR_PROGRESS_CHANNEL",
+   "line": 13446,
+   "col": 46
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "MEMORY_PROJECT_TOOL_CANCEL_CHANNEL",
+   "line": 13524,
+   "col": 57
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:update",
+   "line": 7203,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PLUGIN_NATIVE_TOOLS_CHANNEL",
+   "line": 81317,
+   "col": 46
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:project:focus-open",
+   "line": 83634,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:collect-desktop-template",
+   "line": 52252,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent:progress-wake-ready",
+   "line": 13154,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "MEMORY_PROJECT_TOOL_BEGIN_CHANNEL",
+   "line": 3875,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:open-chatgpt-chat",
+   "line": 79471,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:project:prepare-open",
+   "line": 83642,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.installationHealth.openManualDownload",
+   "line": 68696,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RESOLVE_PROJECT_PATH_CHANNEL",
+   "line": 8873,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.screenCapture.getPermissionStatus",
+   "line": 81585,
+   "col": 64
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.record",
+   "line": 37652,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "chatcut:skill-app:cancel",
+   "line": 70377,
+   "col": 45
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.prepareRendererGone",
+   "line": 12378,
+   "col": 2
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:reserve",
+   "line": 7188,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.checkoutReturn",
+   "line": 13676,
+   "col": 58
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "project:chat:select",
+   "line": 7256,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_TIMELINE_CHANNEL.cacheRelease",
+   "line": 34251,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_PROJECT_BACKUP_RESTORE_CHANNEL",
+   "line": 8514,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent:terminated",
+   "line": 13213,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.closeWindow",
+   "line": 62458,
+   "col": 51
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:materialize-motion-graphic-source",
+   "line": 52227,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "INFERENCE_PREPARATION_CHANNELS.changed",
+   "line": 12702,
+   "col": 61
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "window:close-canceled",
+   "line": 13658,
+   "col": 46
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "APPEARANCE_CHANNELS.changed",
+   "line": 12445,
+   "col": 50
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "`connectors:media:${name}`",
+   "line": 65415,
+   "col": 47
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "on",
+   "channel": "RENDERER_TIMELINE_CHANNEL.effectProgress",
+   "line": 34262,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "WORKSPACE_LAYOUT_CHANNELS.changed",
+   "line": 12665,
+   "col": 56
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:probe-local-media",
+   "line": 51084,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.applicationMenuChanged",
+   "line": 13641,
+   "col": 66
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BACKEND_CONNECTIVITY_CHANNELS.getStatus",
+   "line": 66439,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.appShell.setWindowContent",
+   "line": 62442,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.mediaPermissions.getStatus",
+   "line": 31626,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:clone-local-sources",
+   "line": 51000,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:materialize-special-effects-motion-graphic",
+   "line": 52231,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.luts.add",
+   "line": 35168,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "acp-agents:error",
+   "line": 13397,
+   "col": 41
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "CLOUD_PROJECT_BACKUP_SNAPSHOT_CHANNEL",
+   "line": 8502,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PROJECT_PLUGINS_CHANNEL",
+   "line": 79791,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "window:is-full-screen",
+   "line": 62475,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "url-import:start",
+   "line": 82212,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:resolve-local-source",
+   "line": 51034,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "PROJECT_PACKAGE_CHANNELS.estimate",
+   "line": 69566,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.telemetry.gpuProcessGone",
+   "line": 12891,
+   "col": 59
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:list-local-sources",
+   "line": 50989,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "READ_MARKED_FRAME_CHANNEL",
+   "line": 7348,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:get-claude-code-connection",
+   "line": 79445,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "agent:event",
+   "line": 13180,
+   "col": 36
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:write-binary-chunk",
+   "line": 52308,
+   "col": 44
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:disconnect-hermes",
+   "line": 79458,
+   "col": 42
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.appShell.windowVisibilityChanged",
+   "line": 13712,
+   "col": 67
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "RENDERER_RENDER_CHANNEL.end",
+   "line": 37648,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "IPC_CHANNEL.fonts.listSystemFamilies",
+   "line": 35716,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.screenCapture.sourceRequest",
+   "line": 13012,
+   "col": 62
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "LOCAL_DESIGN_STYLE_CHANNELS.set",
+   "line": 79740,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "acp-agents:magpie-models",
+   "line": 59337,
+   "col": 45
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "assets:read-clipboard-local-paths",
+   "line": 52213,
+   "col": 4
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "url-import:tracked",
+   "line": 13250,
+   "col": 43
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "mcp:list-integrations",
+   "line": 79432,
+   "col": 42
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DOCTOR_CANCEL_CHANNEL",
+   "line": 75173,
+   "col": 40
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "file:discard-desktop-template",
+   "line": 52267,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "CLOSE_PROJECT_CHANNEL",
+   "line": 8620,
+   "col": 4
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "DESKTOP_TRANSCRIPTION_CANCEL_CHANNEL",
+   "line": 82108,
+   "col": 55
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "connectors:authorization-changed",
+   "line": 12567,
+   "col": 57
+  },
+  {
+   "file": "out/main/application-Buoe_VPC.js",
+   "side": "main",
+   "op": "handle",
+   "channel": "BRAND_KIT_CHANNELS.get",
+   "line": 35956,
+   "col": 41
+  },
+  {
+   "file": "out/preload/index.mjs",
+   "side": "renderer",
+   "op": "on",
+   "channel": "IPC_CHANNEL.luts.changed",
+   "line": 13290,
+   "col": 47
+  }
+ ]
+}

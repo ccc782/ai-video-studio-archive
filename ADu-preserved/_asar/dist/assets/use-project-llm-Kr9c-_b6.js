@@ -1,0 +1,1 @@
+import{r as l}from"./vendor-react-C8oVeEnH.js";import{llmProviderFor as s,LLM_MODELS as a,getExecutionLLMModel as c}from"./models-BBQk00pp.js";function i(m){const r=c(),t=s(r),e=a.find(o=>o.id===r),d=l.useCallback(o=>{},[]);return{model:r,provider:t,displayName:(e==null?void 0:e.name)??r,providerLabel:(e==null?void 0:e.providerLabel)??"",setModel:d}}export{i as u};

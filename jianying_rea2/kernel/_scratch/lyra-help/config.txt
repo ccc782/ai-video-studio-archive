@@ -1,0 +1,22 @@
+﻿Configure draft-level settings (no target).
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --ratio TEXT REQUIRED 
+                              Canvas ratio, e.g. 16:9 / 9:16 / 1:1
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Set the draft canvas aspect ratio to 9:16 (vertical)
+  $ lyra-cli draft config --ratio 9:16

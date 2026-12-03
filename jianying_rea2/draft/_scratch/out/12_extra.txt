@@ -1,0 +1,74 @@
+# draft.extra 帧结构解析尝试
+## 视频切片 (26 B)
+- head hex: 69060000006900000000656900000000020000007b7d99c0
+- TLV(u8 tag + u32le len) 解析: [(0, '0x69', 6), (11, '0x69', 0), (16, '0x2', 2063597568, 'len 越界/过大，停止')] -> 停于 offset 16
+- hdr=22, 去掉末 4B 后 0 字符 base64 成功 -> 0 B, 前 8B=
+- 末 8 字节 hex: 00007b7d99c065c3
+
+## 批量剪辑视频 (13016 B)
+- head hex: 69060000006901000000656901000000c032000061443042
+- TLV(u8 tag + u32le len) 解析: [(0, '0x69', 6), (11, '0x69', 1), (17, '0x32', 1147207680, 'len 越界/过大，停止')] -> 停于 offset 17
+- hdr=20, 去掉末 4B 后 12992 字符 base64 成功 -> 9742 B, 前 8B=683d01c415347c38
+- 末 8 字节 hex: 34413d3dd15036a9
+
+# sub_draft_config.json（子草稿注册表）
+## 697D288B-203F-4cef-8E40-F7742141E221
+```json
+{"audio_path":"","cover_height":180,"cover_path":"draft_cover.jpg","cover_width":320,"create_time":1795315241,"draft_json_file":"draft_content.json","id":"697D288B-203F-4cef-8E40-F7742141E221","import_time_ms":1795315241430,"is_from_multi_timeline":false,"is_from_sub_draft":true,"material_color_tag":"","name":"复合片段2","project_id":"697D288B-203F-4cef-8E40-F7742141E221","rough_cut_duration":873000000,"rough_cut_start":0,"source":"timeline","type":"video"}
+```
+## D15F83FA-D315-4d91-9DFE-9B3DF757A6B9
+```json
+{"audio_path":"","cover_height":180,"cover_path":"draft_cover.jpg","cover_width":320,"create_time":1795315195,"draft_json_file":"draft_content.json","id":"D15F83FA-D315-4d91-9DFE-9B3DF757A6B9","import_time_ms":1795315195346,"is_from_multi_timeline":false,"is_from_sub_draft":true,"material_color_tag":"","name":"复合片段1","project_id":"D15F83FA-D315-4d91-9DFE-9B3DF757A6B9","rough_cut_duration":21633333,"rough_cut_start":0,"source":"timeline","type":"video"}
+```
+
+# draft_settings（INI 明文，草稿生命周期计数）
+## 11月24日
+```ini
+[General]
+cloud_last_modify_platform=windows
+draft_create_time=1795496730
+draft_last_edit_time=1795496979
+real_edit_seconds=135
+real_edit_keys=1
+
+```
+## 批量剪辑视频
+```ini
+[General]
+draft_create_time=1795446149
+draft_last_edit_time=1795447422
+real_edit_keys=1
+real_edit_seconds=1195
+cloud_last_modify_platform=windows
+
+```
+## snaptest
+```ini
+[General]
+draft_create_time=1795446149
+draft_last_edit_time=1795447422
+real_edit_keys=1
+real_edit_seconds=1195
+cloud_last_modify_platform=windows
+
+```
+
+# draft_meta_info.json（明文，草稿列表元信息）
+```json
+{"cloud_draft_cover":false,"cloud_draft_sync":false,"cloud_package_completed_time":"","draft_cloud_capcut_purchase_info":"","draft_cloud_last_action_download":false,"draft_cloud_package_type":"","draft_cloud_purchase_info":"","draft_cloud_template_id":"","draft_cloud_tutorial_info":"","draft_cloud_videocut_purchase_info":"","draft_cover":"draft_cover.jpg","draft_deeplink_url":"","draft_enterprise_info":{"draft_enterprise_extra":"","draft_enterprise_id":"","draft_enterprise_name":"","enterprise_material":[]},"draft_fold_path":"C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/11月24日","draft_has_unfinished_aigc_video_effect":false,"draft_id":"47A4EBA3-5AAD-4762-9367-DC48041509EE","draft_is_ae_produce":false,"draft_is_ai_packaging_used":false,"draft_is_ai_shorts":false,"draft_is_ai_translate":false,"draft_is_article_video_draft":false,"draft_is_cloud_temp_draft":false,"draft_is_from_deeplink":"false","draft_is_infinite_canvas_draft":false,"draft_is_invisible":false,"draft_is_pippit_draft":false,"draft_is_web_article_video":false,"draft_materials":[{"type":0,"value":[{"ai_group_type":"","create_time":1795181568,"duration":220440000,"enter_from":0,"extra_info":"1.飘柔直接宣告倒闭？.mp4","file_Path":"D:/BaiduNetdiskDownload/1.飘柔直接宣告倒闭？.mp4","height":2160,"id":"c426b7cf-4a12-483d-88c1-168d4bd08430","import_time":1795496737,"import_time_ms":1795496736168876,"item_source":1,"material_color_tag":"","md5":"","metetype":"video","roughcut_time_range":{"duration":220440000,"start":0},"sub_time_range":{"duration":-1,"start":-1},"type":0,"width":3840}]},{"type":1,"value":[]},{"type":2,"value":[]},{"type":3,"value":[]},{"type":6,"value":[]},{"type":7,"value":[]},{"type":8,"value":[]}],"draft_materials_copied_info":[],"draft_name":"11月24日","draft_need_rename_folder":false,"draft_new_version":"","draft_removable_storage_device":"","draft_root_path":"C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft","draft_segment_extra_info":[],"draft_timeline_materials_size_":0,"draft_type":"","draft_web_article_video_enter_from":"","pippit_avatar_url":"","pippit_extra_info":"","pippit_id":"","pippit_user_name":"","tm_draft_cloud_completed":"","tm_draft_cloud_entry_id":-1,"tm_draft_cloud_modified":0,"tm_draft_cloud_parent_entry_id":-1,"tm_draft_cloud_space_id":-1,"tm_draft_cloud_user_id":-1,"tm_draft_create":1795496730029316,"tm_draft_modified":1795496979900223,"tm_draft_removed":0,"tm_duration":220466666}
+```
+
+# 视频切片 subdraft draft_content 的关键差异（是否有 draft_type / 内嵌 drafts 表）
+## 697D288B-203F-4cef-8E40-F7742141E221 (2375785 B)
+- top keys=36: canvas_config, color_space, config, cover, create_time, draft_type, duration, extra_info, fps, free_render_index_mode_on, function_assistant_info, group_container, id, is_drop_frame_timecode, keyframe_graph_list, keyframes, last_modified_platform, lyrics_effects, materials, mixed_track_mode_on, mutable_config, name, new_version, path, platform, relationships, render_index_track_mode_on, retouch_cover, smart_ads_info, source, static_cover_image_path, time_marks, tracks, uneven_animation_template_info, update_time, version
+- duration=0 fps=30.0 canvas={'background': None, 'height': 0, 'ratio': 'original', 'width': 0} draft_type=video id=25DEBA1A-6920-4044-84B3-E6FB58814EFA
+- materials.drafts: [{"aimusic_mv_template_info": null, "category_id": "", "category_name": "", "combination_id": "2C0567C0-BF29-4934-9325-C2B203A912A6", "combination_type": "none", "draft": {"canvas_config": {"background": null, "height": 1080, "ratio": "original", "width": 1920}, "color_space": 0, "config": {"adjust_max_index": 1, "attachment_info": [], "combination_max_index": 1, "export_range": null, "extract_audio_last_index": 1, "hdr_vivid": false, "lyrics_recognition_id": "", "lyrics_sync": true, "lyrics_taskinfo": [], "maintrack_adsorb": false, "material_save_mode": 0, "multi_language_current": "none", "m
+- tracks=1, 类型=['video']
+- version=360000 new_version=189.0.0
+
+## D15F83FA-D315-4d91-9DFE-9B3DF757A6B9 (171906 B)
+- top keys=36: canvas_config, color_space, config, cover, create_time, draft_type, duration, extra_info, fps, free_render_index_mode_on, function_assistant_info, group_container, id, is_drop_frame_timecode, keyframe_graph_list, keyframes, last_modified_platform, lyrics_effects, materials, mixed_track_mode_on, mutable_config, name, new_version, path, platform, relationships, render_index_track_mode_on, retouch_cover, smart_ads_info, source, static_cover_image_path, time_marks, tracks, uneven_animation_template_info, update_time, version
+- duration=0 fps=30.0 canvas={'background': None, 'height': 0, 'ratio': 'original', 'width': 0} draft_type=video id=8FF47495-C004-47fc-8AB2-292D1FBF4278
+- materials.drafts: [{"aimusic_mv_template_info": null, "category_id": "", "category_name": "", "combination_id": "F4CE2A23-2465-48b8-A92F-F77A59E7C6D6", "combination_type": "none", "draft": {"canvas_config": {"background": null, "height": 1080, "ratio": "original", "width": 1920}, "color_space": 0, "config": {"adjust_max_index": 1, "attachment_info": [], "combination_max_index": 1, "export_range": null, "extract_audio_last_index": 1, "hdr_vivid": false, "lyrics_recognition_id": "", "lyrics_sync": true, "lyrics_taskinfo": [], "maintrack_adsorb": false, "material_save_mode": 0, "multi_language_current": "none", "m
+- tracks=1, 类型=['video']
+- version=360000 new_version=189.0.0

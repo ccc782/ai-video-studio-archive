@@ -1,0 +1,17 @@
+01379fa0  push rbx                                          
+01379fa2  sub rsp, 0x20                                     
+01379fa6  xor eax, eax                                      
+01379fa8  mov qword ptr [rdx + 0x18], 0xf                   
+01379fb0  mov qword ptr [rdx], rax                          
+01379fb3  mov rbx, rdx                                      
+01379fb6  mov byte ptr [rdx], al                            
+01379fb8  mov rcx, rbx                                      
+01379fbb  mov qword ptr [rdx + 0x10], 5                     
+01379fc3  lea rdx, [rip + 0x1e6ee0e]                          ; "SHA-1"
+01379fca  lea r8d, [rax + 5]                                
+01379fce  call 0x2e930b6                                    
+01379fd3  mov rax, rbx                                      
+01379fd6  mov byte ptr [rbx + 5], 0                         
+01379fda  add rsp, 0x20                                     
+01379fde  pop rbx                                           
+01379fdf  ret                                               

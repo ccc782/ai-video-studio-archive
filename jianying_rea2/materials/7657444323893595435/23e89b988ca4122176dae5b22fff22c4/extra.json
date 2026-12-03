@@ -1,0 +1,43 @@
+{
+    "transition": {
+        "defaultDura": 2.0,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "\u6548\u679c\u8fdb\u5ea6",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "edgeWidth",
+                "effect_key_cn": "\u8fb9\u5bbd",
+                "type": "float",
+                "default": 0.12,
+                "min": 0.01,
+                "max": 0.4
+            },
+            {
+                "effect_key": "tumblePower",
+                "effect_key_cn": "\u7ffb\u6eda\u529f\u7387",
+                "type": "float",
+                "default": 1.2,
+                "min": 0.5,
+                "max": 3
+            },
+            {
+                "effect_key": "bFaceMinBrightness",
+                "effect_key_cn": "b \u9762\u6700\u5c0f\u4eae",
+                "type": "float",
+                "default": 0.22,
+                "min": 0,
+                "max": 1
+            }
+        ]
+    }
+}

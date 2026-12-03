@@ -1,0 +1,13 @@
+{
+    "effect": {
+        "Link": [
+            {
+                "type": "AmazingFeature",
+                "zorder": 10000,
+                "path": "AmazingFeature/"
+            }
+        ]
+    },
+    "name": "AmazingAuto_bdebb7627ea4e7fcdd61412ada184e24",
+    "version": "13.3.0"
+}

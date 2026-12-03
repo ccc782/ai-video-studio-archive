@@ -1,0 +1,41 @@
+﻿lyra-cli — Jianying/Capcut CLI tool.
+> To edit Draft seamlessly with Jianying/CapCut from the command line.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+CLI management:
+  auth                        Authenticate with Lyra account
+  upgrade                     Upgrade lyra-cli to the latest version.
+
+LYRA DOMAINS:
+  draft                       Manage / Edit Jianying/Capcut drafts.
+  material                    Search and download materials (stickers, audio, ...) from the
+                              Jianying/Capcut platform.
+  media                       Local media processing tasks / AIGC media tasks.
+  lint                        Validate lyra-cli command contracts and acceptance evidence.
+
+EXAMPLES
+  $ lyra-cli auth login
+  $ lyra-cli draft project create --ref local://example
+  $ lyra-cli draft video add --resource local:///x/y.mp4
+  $ lyra-cli draft algo subtitle-recognize --language zh
+  $ lyra-cli draft blueprint apply --workspace ./bp_ws --ref local://example
+  $ lyra-cli media compress --input /tmp/in.mp4 --output /tmp/out.mp4 --width 1280 --height 720
+  $ lyra-cli media trim-video --input /tmp/in.mp4 --output /tmp/clip.mp4 --start 1s --end 5s
+  $ lyra-cli media asr --input /tmp/speech.m4a --language auto
+  $ lyra-cli material search --type sticker --prompt "flower"
+
+LEARN MORE
+  Use `lyra-cli <command> <subcommand> --help` for more information about a command.

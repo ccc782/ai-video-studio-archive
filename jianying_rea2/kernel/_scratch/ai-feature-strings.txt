@@ -1,0 +1,125 @@
+
+===== videoeditor.dll (72547608 B) =====
+-- smart_relight: 3+ hits
+   0x030d7b43 deoeditor\lyra\generated\draft\material_smart_relight.cpp....NodeWrapperMaterialSmartRelightCachePath.........rM.
+   0x030dd8e8 ted.....is_video_copilot_aigc_content...smart_relight_applied...local_material_from.....smart_match_info........b
+   0x030f0f30 human_model_dressing....smart_crop......smart_relight...smart_crop_version......digital_human_local_render_versio
+-- relight: 3+ hits
+   0x030d7b49 tor\lyra\generated\draft\material_smart_relight.cpp....NodeWrapperMaterialSmartRelightCachePath.........rM.
+   0x030dd8ee ..is_video_copilot_aigc_content...smart_relight_applied...local_material_from.....smart_match_info........b
+   0x030f0f36 model_dressing....smart_crop......smart_relight...smart_crop_version......digital_human_local_render_versio
+-- outpaint: 3+ hits
+   0x030c28a8 ence....beat_source.....beat_gear.......outpainting_ratio.......ref_material_replaceable........transition_p
+   0x030e493a \32139\videoeditor\lyra\generated\draft\outpainting_ratio.cpp.left_ratio......right_ratio.....top_ratio.....
+   0x03164a7c 114.0.0"] = {downgrade_114_to_113_video_outpainting,......... downgrade_114_to_113_subtitle_keywords,.......
+-- camera_move: 1+ hits
+   0x031ebda6 ump.......7298366024972373254.....video_camera_move.......7298366024972274950.....img2video3d_v2..7298366024972
+-- eye_: 3+ hits
+   0x00e12f3c apM9.u.A.x.tionu.......H...r.H..H...u#H.eye_corrH9.u.f.y.ecu..y.tu.......3..H.\$.H.t$.WH.. H.y.H..H.q.H.
+   0x011d160d ..u..8makeu.f.x.uptWH..H...r.H..H...u.I.eye_contL9.u.f.x.acu..x.tt(H..H...r.H..H...u/L..H..H..iD...^....
+   0x03094338 enter_from......profile_entrance_type...eye_correct_enabled_multi_face_time.....ai_shorts_info..ai_remov
+-- background_fill: 3+ hits
+   0x030d95f8 operation_type..rich_text_command.......background_fill.single_char_bg_vertical_offset..single_char_bg_horizontal_o
+   0x031fa224 ....canvasAdvancedInfo......stickerInfo.background_fill.....convert_to_text_params..C:\32139\videoeditor\lyra\trash
+   0x032f8381 ound_horizontal_offset".      },.      "background_fill": {.        "default": "",.        "type": "std::string",. 
+-- motion_blur: 3+ hits
+   0x030b5ca1 videoeditor\lyra\generated\draft\backup_motion_blur_effect.cpp.is_global.......backup_motion_blur......BackupMo
+   0x030b5ccf _blur_effect.cpp.is_global.......backup_motion_blur......BackupMotionBlurEffect...'J..............@............
+   0x030c7c60 \videoeditor\lyra\generated\draft\lyric_motion_blur.cpp.blur....multiple_blur...blur_frame_type.LyricMotionBlur
+-- intelligent_crop: 2+ hits
+   0x0312f778 _name_intelligent_conversion_ratio......intelligent_crop........pc_super_resolution.....pc_smart_frame..motion_inter
+   0x03e32756 @feature@lvve@@2VFeatureCommonInfo@2@B.?intelligent_crop@feature@lvve@@2VFeatureCommonInfo@2@B.?intelligent_matting@
+-- auto_reframe: 1+ hits
+   0x031363b6 frame_filling.....smart_lighting..smart_auto_reframe......remove_flickers.smart_move_screen.......tracking_objec
+-- track_: 3+ hits
+   0x018d5a05 ..{.H....b..........H.D$8....H.D$0....H.track_idH.D$ .D$(.H.T$ H.....~.H......H...].|..H.D$8H...r3H.P.H.L$
+   0x018de1bd L..L..H....{........tvH.E.....H.E.....H.track_idH.E..E..H.U.I...G.}.I.U.H....X|..H.U.H...r1H..H.M.H..H....
+   0x018df85f .[.H..w.z.H...W.....tvH.E.....H.E.....H.track_idH.E..E..H.U.H....z}.H.W8H....B|..H.U.H...r1H..H.M.H..H....
+-- corner_pin: 3+ hits
+   0x030babaa \32139\videoeditor\lyra\generated\draft\corner_pin.cpp........enable_corner_pin.......temporary_disable_corner
+   0x030babc7 ated\draft\corner_pin.cpp........enable_corner_pin.......temporary_disable_corner_pin....corner_pin_info.Corne
+   0x030babea able_corner_pin.......temporary_disable_corner_pin....corner_pin_info.CornerPin.........J..............@......
+-- round_corner: 3+ hits
+   0x03260b00 ags.....mask_effect_type....maskId......round_corner....aspect_ratio....loader_workspace........text_mask_scale.
+   0x033556d0 center_y........rotation........feather.round_corner....aspect_ratio....invert..anim_type.......duration.ms.sour
+   0x03355b60 center_y........rotation........feather.round_corner....aspect_ratio....invert..anim_type.......duration.ms.sour
+-- mix_mode: 3+ hits
+   0x00e138f2 audiu..x.ou..F).....H..H...r.H..H...u.H.mix_modeH9.u..F/.....H..H...r.H..H...u..8adjuu.f.x.stu..F2.....H..H.
+   0x030f0d68 ume.....audio_fade..beauty..anim........mix_mode........transition......video_mask......enable_video_mask...
+   0x03182c33 t['type'] ~= nil and effect['type'] == 'mix_mode') or (effect['type'] ~= nil and effect['type'] == 'text_sha
+
+===== VECreator.dll (272498456 B) =====
+-- smart_relight: 3+ hits
+   0x07e08a20 e_correct.......video_mouth_shape.......smart_relight...video_smart_crop........video_super_resolution..video_def
+   0x09835ed4 e_sum.......transition_time_sum.....use_smart_relight_time_sum......delete_clone_voice_status.......draw_custom_g
+   0x09a13350 ........smart_cut.smart_cut_enable......smart_relight.enable....inteligent_qulity.flag..MaterialEncrypt.encry...v
+-- relight: 3+ hits
+   0x07e08a26 ect.......video_mouth_shape.......smart_relight...video_smart_crop........video_super_resolution..video_def
+   0x09835eda ......transition_time_sum.....use_smart_relight_time_sum......delete_clone_voice_status.......draw_custom_g
+   0x0983a890 record_spot_cnt.reference_line_status...relight_cnt.....relight_info....remove_filler_segment_status....rem
+-- outpaint: 3+ hits
+   0x07e089b6 ent.......video_noise_reduction...video_outpainting.......video_ai_repaint........video_ai_erase..video_eye_
+   0x07e25da0 p.......P.................F.............outpainting.....apply_count.....pc_cancel.......pc_aimusic_popup_mob
+   0x07e297d2 xt_template...editor-feature-ai_stylize-outpainting...editor-feature-ai_stylize-inpainting....editor-feature
+-- camera_move: 3+ hits
+   0x098b3e41 ...............................pc_multi_camera_move_angle_to...pc_clipper_clips_ready..................pc_user_
+   0x0c19a548 i.n.v.o.k.e.N.o.d.e.....require_audio...camera_movement.] invocation resolved, toolcall_id =...., requested_mod
+   0x0d12b89a tput is null.., require_audio =......., camera_movement =.....f.a.i.l.e.d. .t.o. .a.p.p.e.n.d. .s.p.e.c.i.f.i.c
+-- eye_: 3+ hits
+   0x07e089f6 ai_repaint........video_ai_erase..video_eye_correct.......video_mouth_shape.......smart_relight...video_
+   0x07e2baa8 sk......adjust_collection.......matting.eye_contact.............0.......`.......@...............word....
+   0x08b84662 CUT ? 68 : 56....    title: i18n.tr("pc_eye_contact_entrance")..    width: parent.width..    useReset: f
+-- background_fill: 2+ hits
+   0x099fd2c3 _agreement_n.......AE................pc_background_fill..............pc_text_pic_ai_generate.pc_loading_base_compon
+   0x0f8ed357 mWatcher@@QEAA_NAEBVQString@@@Z....?get_background_fill@MaterialText@lvve@@QEBAAEBV?$basic_string@DU?$char_traits@D
+-- motion_blur: 3+ hits
+   0x07e09088 ........text_stroke.....text_background.motion_blur.....text_glow.......text_shadow.....text_curve......effect_
+   0x0983a230 e.......min_speed.......mix_mode_all....motion_blur_cnt.motion_interpolation_client_cnt.motion_interpolation_cl
+   0x098b05fb .............pc_unlink_ytb_confirm...pc_motion_blur..*...............................................company_ha
+-- intelligent_crop: 3+ hits
+   0x07e0f578 d_.......w.......t...... {......`Q......intelligent_crop_tool...draft_content.json......ClipFlowService.createClipFl
+   0x09292502 1"..            pluginWorkspace: "/lvop_intelligent_crop"..            pluginDevServer: baseViewModel.debugUrl()..  
+   0x09f17d80 ................@...............p.......intelligent_crop........intelligent_crop_export.param error.....`.P.........
+-- auto_reframe: 3+ hits
+   0x08f3d521 hortsBannerViewModel.showToast(i18n.tr("auto_reframed_processing_not_publish"))..            return..        }..
+   0x098d5bb7 uter_can_use_clipping_smoothly...export_auto_reframed_ratio......pc_voice_tab_documentary.......................
+   0x0992f7bb amina Seedance ..............pc_feature_auto_reframe............................................................
+-- track_: 3+ hits
+   0x03fbabaf ..M;...c...H.D$ H......H.D$!H.......W.H.track_id3.H.E..E...H .[....H.@.....H.@.....H...@..H.E.H.E.H.E..E..
+   0x07e117f8 material_start..material_duration.......track_index.startT..x...y...scale.......rotation........draft_cont
+   0x07e342f3 .i.n.e.r.....drag....hung_detect_config.track_top_latency_items_depths.......s.u.m.......:................
+-- corner_pin: 3+ hits
+   0x07e08ae6 render_layer......ai_background...video_corner_pin........video_matting_ai........video_matting_custom....vide
+   0x09a19230 che_cookie_when_response_account_info...corner_pin.enable.......cloud_noise_reduction.enable....cloud_noise_re
+   0x09a19350 sub_draft_common_text_opt.enable........corner_pin_config.enable_draw_corner_pin........corner_pin_config.chec
+-- round_corner: 2+ hits
+   0x0d44f605 ...mask_rotation...mask_feather....mask_round_corner.......mask_expansion..color_wheel_slider......log_color_whe
+   0x0d44f820 ower_left.......deform_lower_right......round_corner....shadow_blur.....gradient_opacity........gradient_percent
+-- mix_mode: 3+ hits
+   0x03fbc4ca .)...H..............H..H...r.H..H...u:H.mix_modeH9.u+3.H.C.....H..D.F.H.C.H......H..........J...H..H...r.H..
+   0x0983a220 arch_running_time.......min_speed.......mix_mode_all....motion_blur_cnt.motion_interpolation_client_cnt.moti
+   0x098aeb13 uhd_storage_insufficient_retry.......pc_mix_mode.....pc_charts_value_field_name......color_fade.............
+
+===== cccreator.dll (158499608 B) =====
+-- smart_relight: 1+ hits
+   0x048c869b MultiObjectMask......ve config: %s...lv-smart_relight........smart_motion....input points require more than 4....
+-- relight: 1+ hits
+   0x048c86a1 bjectMask......ve config: %s...lv-smart_relight........smart_motion....input points require more than 4....
+-- outpaint: 1+ hits
+   0x04439a9a threshold.....rgbd2mesh.......rgbd2mesh_outpaint_scale........rgbd2mesh_depth_scale...rgbd2mesh_fov...rgbd2m
+-- eye_: 3+ hits
+   0x0175dc49 s_segH9.u.D.F.H..RY.......H..H...r.H..I.eye_partH...u.L90u.D.F.H..9Y.......H..H...r.H..H...uB.8pupiu:.x.
+   0x0175de69 .2u.D.F.H...W.......H..H...r.H..H...u'H.eye_detaH9.u.f.x.ilu.D.F.H...W.......H..H...r.H..H...u$.8masku.f
+   0x01cfc70d ..H.\$0H.t$8H.. _.H.S.H..H.K.H...r.H..I.eye_partH...u.L9.tdH..H...r.H..H...u..8pupiu..x.ltDH..H...r.H..I
+-- motion_blur: 3+ hits
+   0x0488e230 ransform........resize_transform........motion_blur.....lens_video_deflicker....%s success, create and connect 
+   0x048c1060 VMB:"algorithm process frame failed"....motion_blur_unit........can not find filter param.......updateAlgorithm
+   0x048f3fe8 _reader_234.....subseq_output_235.......motion_blur_unit_228....custom_render_unit_229..invisible_watermark_uni
+-- track_: 3+ hits
+   0x0422230f .first_frame_force_algorithm.....enable_track_share_effectnode...enable_track_set_output_size....enable_tr
+   0x0422232f .enable_track_share_effectnode...enable_track_set_output_size....enable_track_enable_texture_attribute...e
+   0x0422234f .enable_track_set_output_size....enable_track_enable_texture_attribute...enable_auxiliary_texture_support_
+-- corner_pin: 1+ hits
+   0x050c2b6e gment_free_params.bef_swing_segment_get_corner_pin_transform.bef_swing_segment_get_info_sticker_data.bef_swing
+
+===== lens.dll (88471832 B) =====

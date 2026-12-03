@@ -1,0 +1,2354 @@
+!This program cannot be run in DOS mode.
+dRich
+.text
+`.rdata
+@.data
+.pdata
+@.idata
+@.gfids
+@.00cfg
+@.rsrc
+@.reloc
+d$ UAVAWH
+UUUUUUU
+u]L9=
+)D$ L
+A_A^]
+t$ WH
+rTfA;
+@SVWATAUAVAWH
+l$@E3
+D$xfD
+A_A^A]A\_^[
+@SVWH
+)L$0f
+(D$ I
+t$ WATAUAVAW
+|$HE3
+D9t$Xv&
+D;t$Xr
+L$d;L$h
+D;t$Xr
+D;l$h
+D;t$Xr
+|$PE;
+A_A^A]A\_
+)L$@H
+VWAVH
+)d$`H
+|$ AVH
+L10;_
+@UWATH
+UATAUAWI
+D$@ff
+A_A]A\]
+@SVWATAUAVAWH
+l$ E3
+A_A^A]A\_^[
+SVWATAUAVAWH
+ A_A^A]A\_^[
+l$ WH
+D$8H;S
+\$ VH
+L$@E3
+t$ WH
+|$ UH
+|$ E3
+fB94@u
+WAVAWH
+0A_A^_
+|$ AVH
+)D$ A
+)D$@H
+L$pH3
+@USVWATAUAVAWH
+D$89C
+D$<9C
+A_A^A]A\_^[]
+t$ AWH
+|$ ATAVAWH
+ A_A^A\
+D$pE3
+L$ E3
+VWAVH
+\$pE3
+\$(E3
+u~9|$`ux
+0A^_^
+D$PE3
+CD$(H
+CD$(H
+L$HH3
+CD$(H
+L$HH3
+\$ UVWH
+CD$(H
+L$HH3
+CD$(H
+L$HH3
+@SUVWH
+CD$(H
+L$HH3
+X_^][
+\$ UVWH
+)D$ L
+CD$8H
+L$XH3
+@UVWAUAWH
+ A_A]_^]
+SVWATAUAVAWH
+ A_A^A]A\_^[
+SVWATAUAVAWH
+ A_A^A]A\_^[
+SVWATAUAVAWH
+ A_A^A]A\_^[
+@SWAUAVH
+l$PE3
+(A^A]_[
+@SWAVAWH
+(A_A^_[
+t$ AVH
+t$ AVH
+E;X(s
+D;Z(s
+B(A9@(r
+@(9B(s
+t$ AVH
+t$ AVH
+WATAUAVAWH
+\$ E2
+@A_A^A]A\_
+x ATAVAWH
+tIfff
+A_A^A\
+|$ AVH
+tdD90t_A
+CD$@H
+CD$@H
+L$`H3
+|$ UATAUAVAWH
+t^90tZ
+A_A^A]A\]
+|$ UATAUAVAWH
+A_A^A]A\]
+UVWATAUAVAWH
+D$8I;
+|$@I+
+u%8Cht 8Cpt
+A_A^A]A\_^]
+L$ tt
+H;F(u
+CD$(H
+L$HH3
+fB94@u
+UUUUUUU
+|$ UATAUAVAWH
+fF9,@u
+UUUUUUU
+A_A^A]A\]
+UVWATAUAVAWH
+T$HfD
+F@I+F8H
+UUUUUUU
+CD$0fD
+F@I+F8H
+L$PH3
+`A_A^A]A\_^]
+t$ UWATAVAWH
+UUUUUUU
+A_A^A\_]
+|$ UH
+WAVAWH
+ A_A^_
+\$ UVWATAUAVAWH
+D$@HcH
+D$@HcH
+UUUUUUU
+L$@HcQ
+L$@HcQ
+A_A^A]A\_^]
+VWAVH
+D$(I;
+D$(H;
+CD$@H
+L$`H3
+VWAVH
+tfE91taA
+9q`tzH
+CD$(H
+L$HH3
+PA^_^
+|$ UATAUAVAWH
+te91ta
+t$`A8
+L$@L;
+D;t$`s
+D;t$ds
+D;t$4L
+D$xA8
+t$PD;
+t$XH;
+l$@I;_
+L$XE2
+A_A^A]A\]
+L$ tZ91tV
+tBH9{
+H9{ t
+E9H,usM
+CD$(H
+L$HH3
+UVWATAUAVAWH
+C\$XH
+CL$XL
+D;l$4
+A_A^A]A\_^]
+tM90tI
+CD$(H
+L$HH3
+x@udH
+|$ UATAUAVAWH
+A_A^A]A\]
+VWAWH
+ A__^
+WATAUAVAWH
+ A_A^A]A\_
+v?fD;
+|$ AV
+H9Qhs
+I9Khs
+WATAUAVAWH
+\$pM;
+ A_A^A]A\_
+WATAUAVAWH
+\$pM;
+ A_A^A]A\_
+SVWATAUAVAWH
+ A_A^A]A\_^[
+|$8ff
+E9H }1I
+D;I |pI
+$D9@ }
+E;K |
+L$PH3
+L$PH3
+|$ AVI
+|$(A^
+UVWATAUAVAWH
+d$4E9e
+t$xI;
+C\$`H
+t$8L;
+L$`fH
+d$4E;e
+A_A^A]A\_^]
+t$ WAVAWH
+ A_A^_
+@SWAUAVH
+(A^A]_[
+T$xH+
+T$XH+
+T$8H+
+SVWATAUAVAWH
+ A_A^A]A\_^[
+SVWAVAWH
+ A_A^_^[
+VWATAVAWH
+ A_A^A\_^
+VWATAVAWH
+ A_A^A\_^
+SVWATAUAVAWH
+ A_A^A]A\_^[
+WATAUAVAWH
+\$ @2
+@A_A^A]A\_
+@SUVWATAUAVAWH
+D$`H;
+A_A^A]A\_^][
+UVWATAUAVAWH
+D$`H;
+A_A^A]A\_^]
+VWAVH
+@SVWH
+VWAVH
+ A^_^
+UVWAVAWH
+D$`H+
+A_A^_^]
+VWAVH
+ A^_^
+l$0I+
+|$ E3
+UVWATAUAVAWH
+T$HI;T$Pt
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$PHcH
+D$PHcH
+UUUUUUU
+|$ H9t$(
+EPHcH
+EPHcH
+EPHcH
+EPHcH
+D$PHcH
+D$PHcH
+EPHcH
+EPHcH
+D$PHcH
+D$PHcH
+A_A^A]A\_^]
+WATAUAVAWH
+L$@A9
+L$HA9
+D;T$Pr
+;\$Xs
+ ;L$`w
+D;T$dr
+A_A^A]A\_
+WATAUAVAWH
+D;T$Pr
+D;\$Xs
+ ;L$`w
+D;T$dr
+A_A^A]A\_
+UVWATAUAVAWH
+t!E9g$t
+G0fA9
+L$`H3
+pA_A^A]A\_^]
+t$ WATAUAVAWH
+H;\$(
+L$pH3
+A_A^A]A\_
+L$ A9
+WATAUAVAWH
+L$@A9
+L$HA9
+L$dA9
+ ;L$Pw
+D;T$Xr
+;\$`r
+A_A^A]A\_
+t$ WATAUAVAWH
+L$hH3
+A_A^A]A\_
+t$ WATAUAVAWH
+L$hH3
+A_A^A]A\_
+t$ WATAUAVAWH
+L$@H3
+A_A^A]A\_
+t$ WATAUAVAWH
+L$hH3
+A_A^A]A\_
+L$HH3
+SVWATAUAVAWH
+H;\$p
+H;\$x
+A_A^A]A\_^[
+\$ UVWATAUAVAWH
+D$@HcH
+D$@HcH
+UUUUUUU
+|$ L9d$(
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+WAVAWH
+ue;y |`H;
+@A_A^_
+u!;Q |
+UVWATAUAVAWH
+D$#E2
+D$ E2
+UUUUUUU
+H9D$8
+H;\$0H
+A_A^A]A\_^]
+C$9C w
+|$ ATAVAWH
+0A_A^A\
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+t$HE3
+@UATAUAVAWH
+ A_A^A]A\]
+Cx<bu
+trHcSt
+rpH9S8vjH
+\$ UVWH
+t$ WH
+\$0H+
+t$ WH
+udH;~ u^
+|$ AVH
+Cx<cu\
+l<xu#
+E<uu#
+{|-ufH
+{||usH
+|$ AVH
+|$ AVH
+UVWATAUAVAWH
+A_A^A]A\_^]
+USVWATAUAVAWH
+\$ H+
+ugH9]
+A_A^A]A\_^[]
+UVWATAUAVAWH
+E;n }1E
+A_A^A]A\_^]
+t$ WH
+(9Q|u
+@SUVH
+(D$ L
+(L$0A
+L$0M;
+UVWATAUAVAWH
+T$HI+
+`A_A^A]A\_^]
+t$ WH
+{|?uu@2
+y|?uP
+WAVAWH
+@A_A^_
+)D$0L
+\$ E3
+D$0M+
+)D$0M
+L$0I+
+(D$ f
+t$ WH
+L$hH3
+|$ ATAVAWH
+AXHc8H
+ A_A^A\
+\$ UVAWH
+ A_^]
+ A_^]
+|$ AVH
+(D$ H
+(D$ L
+(L$0H
+|$ AV
+L9Qhs
+I9Jhs
+L$XH3
+L$@H3
+UVWATAUAVAWH
+A_A^A]A\_^]
+UVWATAUAVAWH
+fD9,Vu
+A_A^A]A\_^]
+UWAVH
+tLD90tGA
+H;G(u
+H;G(u
+D9J,t
+L$ SVH
+L$ SVWH
+@SVWH
+WAVAWH
+|$ D9
+A_A^_
+UVWAVAWH
+A_A^_^]
+UVWATAUAVAWH
+A_A^A]A\_^]
+@SUVWATAUAVAWH
+L$pH3
+A_A^A]A\_^][
+L$XH3
+D$8H+
+L$XH3
+\$ WH
+D$XH+
+H9D$P
+L$xH3
+{ AVH
+D$@HcH
+D$@HcH
+D$@HcH
+D$@HcH
+D$@HcH
+H;\$0
+D$@HcH
+D$@HcH
+D$@HcH
+D$@HcH
+t$ WH
+|$ UATAUAVAWH
+A_A^A]A\]
+t$ AVH
+|$ AVH
+l$0H+
+L$ SUVWH
+8_^][
+@SUVWH
+L$pH3
+t4D8H
+t+D8H
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+UVWATAUAVAWH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+D$`HcH
+A_A^A]A\_^]
+@SWAUAVH
+(A^A]_[
+t$ WAVAWH
+H;|$ tGA
+>"tMA
+L$PH3
+A_A^_
+@SVWH
+\$ UVWATAUAVAWH
+L$XE3
+d$0I;
+>D8;u
+L$PH;
+A_A^A]A\_^]
+=DAFM
+=MCTF
+=ISTB
+=DNI2wjtY
+tF=FRC t0=DET t
+=ROT 
+=CDO2t0=CDO3t
+=MVPB
+=PTSEwmt\=VCSCtF=TMCDt0=AUXDt
+=SPRE
+-DUSEt.
+=EROI
+=MBFIwktZ-1SEGtD
+=DEFIt0=ENFIt
+=DROI
+=VSCLwmt\=MROItF=ENSIt0=VVSIt
+=ENUI
+-9TMLt.
+=COSP
+=ENCP
+=RNDOwmt\=HYPMtF=MDSMt0=CLINt
+=VSIN
+=ENROt0=FPROt
+=265P
+=PBOPwmt\=THDPtF=PAMPt0=VCMPt
+=UTMP
+=CDOPt0=CROPt
+=MBQP
+=A1RS
+=MIRRwmt\=COVPtF=9PARt0=PCMRt
+=DERR
+=A1BSt0=LLISt
+=DNIS
+=TDLTwStB=RLTSt,=DCVSt
+=265TuQL
+=RLSTt2=EPWTt
+=DECVt
+@SVWH
+L$`H3
+UVWAVAWH
+FilmGraiH9
+nFlau"f
+GrainSeeH9
+8RefIu"f
+NumYPoinH9
+NumCbPoiH9
+NumCrPoiH9
+GrainScaH9
+lingMinuH9H
+ArCoeffLH9
+ArCoeffSH9
+hiftMinuH9H
+8CbMuu(f
+ltu I
+CbLumaMuH9
+ltu I
+CbOffsetH9
+8CrMuu(f
+ltu I
+CrLumaMuH9
+ltu I
+CrOffsetH9
+ArCoeffsH9
+YPlus128H9H
+[]u(I
+PointY[]H
+.Valu/f
+ueu'I
+.ScalingH9H
+].ScalinH
+PointCb[H9
+u4L9`
+PointCr[H9
+u1L9c
+@A_A^_^]
+FrameWidL9
+FrameHeiH9
+SegmentIH9
+dBlockSiH9P
+zeu'H
+NumSegmeI
+ntIdAlloH9P
+Segment[H9
+].FeaturH9P
+eEnabledH9P
+NumTileRL9
+NumTileCL9
+olumu$f
+NumTileGH9
+roupu"
+|$ UAVAWH
+FrameOrdH9
+PicStrucH9
+LongTermH9
+8MAu 
+BRCPanicH9
+Modeu
+SecondFiH9
+eldOffseH9H
+@A_A^]
+\$ UVWAVAWH
+NumRefIdH
+xL0ActivH9H
+xL1ActivH9H
+ApplyLonH9
+gTermIdxH9H
+RefList[I
+].ViewIdH
+RejectedH9
+u7L9`
+u1L9h
+LongTermH9
+u4L9`
+u.L9h
+@A_A^_^]
+@SUVWAVH
+NumRefIdH
+xL0ActivH9H
+@A^_^][
+xL1ActivH9H
+@A^_^][
+RefPicLiI
+ameOrderH
+uDL9 u?H
+st0[].FrH9H
+u/L9x
+uDL9 u?H
+st1[].FrH9H
+u/L9x
+@A^_^][
+VWAVH
+@A^_^
+BaseLayeL9
+rPIDu
+Layer[].H9
+Scalu/
+|$ AVH
+ChromaLoH9
+cInfoPreH9H
+sentFlagH9H
+|$ UAVAWH
+IntRefTyH9
+IntRefQPH9
+Deltu#
+MaxFrameH9
+Sizeu
+MaxSliceH9
+Sizeu
+BitrateLH9
+imitu
+8MBBRu#
+8ExtBu%f
+LookAheaH
+dDepu%f
+8Trelu+f
+RepeatPPH9
+BRefTypeH9
+AdaptiveH
+NumMbPerH9
+Slicu#
+SkipFramH9
+8MaxQu%f
+8MinQu%f
+8MinQu%f
+8MaxQu%f
+8MinQu%f
+8MaxQu%f
+FixedFraH9
+meRau%f
+DisableDH9
+eblockinH9H
+gIdcu
+DisableVH9
+BufferinH9
+gPeriodSH9H
+EnableMAH9
+UseRawReH9
+@A_A^]
+\$ UVWAVAWH
+NumSliceH
+WinBRCMaH9
+xAvgKbpsH9H
+WinBRCSiH9
+QVBRQualH9
+EnableMBH
+DirectBiH9
+asAdjustH9H
+mentu
+MBDisablH9
+eSkipMapH9H
+WeightedH
+Predu
+BiPru%f
+TimingInH9
+foPresenH9H
+BitstreaH9
+mRestricH9H
+tionu
+LowDelayH
+u0L9 u+f
+ScenarioH9
+Infou
+ContentIH9
+PRefTypeH9
+FadeDeteH9
+ctiou#
+8GPu#
+MaxFrameH
+u1L9(u,
+Sizeu#
+u1L9(u,
+Sizeu#
+EnableQPH9
+Offsu%f
+QPOffsetH9
+[]u(I
+NumRefAcH
+tiveBL0[H9H
+tiveBL1[H9H
+TransforH9
+mSkiu&
+TargetBiH
+tDepthLuH9H
+mau I
+tDepthChH9H
+romau I
+BRCPanicH9
+Modeu I
+u3L9 u.f
+EnableMBH9
+ForceIntH9H
+rau I
+AdaptiveH
+u4L9 u/L9h
+Sizeu I
+EncodedUH9
+nitsInfoH9H
+EnableNaH9
+lUnitTypH9H
+u3L9 u.f
+u0L9 u+f
+ExtBrcAdH9
+aptiveLTH9C
+@A_A^_^]
+|$ UAVAWH
+RateDistH9
+ortionOpH9H
+MECostTyH9
+MESearchH9
+Typeu
+FramePicH9
+tureu
+8CAVLu 
+RecoveryH9
+PointSEIH9H
+ViewOutpH9
+NalHrdCoH9
+nformancH9H
+SingleSeH9
+iNalUnitH9H
+RefPicLiH9
+stReordeH9H
+ringu
+ResetRefH9
+Listu
+RefPicMaH9
+rkReu#
+FieldOutH9
+dBlockSiH
+IntraPreH9
+u+H9P
+InterPreH9
+u+H9P
+MVPrecisH9
+MaxDecFrH9
+ameBuffeH9H
+ringu
+AUDelimiH9
+PicTiminH9
+gSEIu
+MVSearchH
+Window.xH9H
+Window.yH9H
+EndOfStrH9
+EndOfSeqH9
+uencu 
+@A_A^]
+SPSBufSiL9
+PPSBufSiL9
+8SPSIu"
+9PPSIu"
+8VPSIu"
+VPSBufSiH9
+ChromaSiH9
+tingu
+|$ AVH
+MaxConteH9
+ntLightLH9H
+evelu
+In.CropXI9
+In.CropYL9
+In.CropWL9
+In.CropHL9
+Out.FourL9
+CCu#I
+Out.ChroL9
+maFormatL9R
+Out.WidtL9
+Out.HeigL9
+htu#I
+Out.CropI
+ErrorTypH9
+FrameTypH9
+NumSubDeL9
+viceu%
+DeviceIDH9
+[]u"H
+8NumRu*f
+Rect[].LL9
+Rect[].TL9
+opu)H
+Rect[].RL9
+ightu)H
+Rect[].BH9
+ottou/
+VWAVH
+SliceSizH9
+eOverfloH9H
+NumSliceH9
+SizeAlloH9C
+@A^_^
+NumUnitsH9
+Allou*
+MBPerSecH9
+8NumAu*f
+:NumRu%fA
+:ROIMu-f
+ROI[].LeL9
+ftu,I
+ROI[].ToL9
+ROI[].RiL9
+ROI[].BoL9
+ttomu,I
+ROI[].PrL9
+ioriu4f
+tyu,I
+ROI[].DeH9
+ltaQu2
+StartNewH9
+SequenceH9H
+VWAVH
+SampleAdH9
+aptiveOfH9H
+fsetu
+;LCUSu)f
+@A^_^
+RegionIdL9
+RegionTyL9
+RegionEnH9
+codiu$f
+NumTileRL9
+NumTileCH9
+olumu$f
+Crops.LeL9
+Crops.ToL9
+Crops.RiL9
+Crops.BoH9
+ttomu
+8SPu"
+9PPu"
+8MapSu*f
+8MapSu*f
+8Modeu
+BlockSizL9
+NumQPAllH9
+StickTopL9
+StickBotL9
+StickLefL9
+StickRigH9
+VWAVH
+WhitePoiH
+@A^_^
+VWAVH
+8NumRu)f
+Rect[].DH
+estTu3f
+opu+I
+estRightH9H
+estBottoH9H
+Rect[].SH
+ourceLefH9H
+ourceTopH9C
+@A^_^
+BlockSizL9
+GranularH9
+UVWAVAWH
+TimeStamH
+uEL9 u@H
+p[].CtTyH9H
+peu(I
+uML9 uHH
+p[].CounH9H
+tingTypeH9H
+uML9 uHH
+p[].SecoH9H
+ndsValueH9H
+uML9 uHH
+p[].MinuH9H
+tesValueH9H
+@A_A^_^]
+VWAVH
+LumaWeigH9
+htFlag[]H9H
+ChromaWeH9
+ightFlagH9H
+[]u)I
+Weights[H9
+@A^_^
+NumLayerL9
+BaseLayeH9
+rPIDu
+NumThreaL9
+ScheduliL9
+ngTyu$f
+PriorityH9
+l$ VWAVH
+DropFramH9
+eFlau!
+TimeCodeH
+u/L98u*
+Houru!
+u0L9;u+H
+PicturesH9C
+@A^_^
+VWAVH
+FrameWidH9
+FrameHeiH9
+QIndexDeH9
+ltaLumaDH9H
+NumTileRH9
+NumTileCH9
+olumu#f
+@A^_^
+l$ VWAVH
+NumSegmeH
+SegmentIH9
+dBlockSiH9H
+zeu!I
+ntIdAlloH9H
+Segment[H
+uNL98uIH
+].FeaturH9H
+eEnabledH9H
+uKL9;uFH
+].RefereH9C
+nceFrameH9C
+@A^_^
+|$ AVH
+Layer[].H9
+TargetKbH9C
+psu&I
+UVWAVAWH
+pA_A^_^]
+8Enabu$f
+NumTilesL9
+NumInputL9
+Streu'f
+|$ AVH
+8Modeu
+TelecineH9
+LocationH9C
+StrengthI9
+DenoiseFH9
+actou"
+DetailFaH9
+ctoru
+8NumAu$f
+8NumAu$f
+8Modeu
+8InFiu*f
+OutFieldH9
+AlgorithH9
+8Modeu
+8Typeu
+BrightneI9
+ContrastL9
+:Huu%
+SaturatiH9
+8Anglu"
+ScalingMH9
+VWAVH
+In.TransH9
+ferMatriH9H
+Out.TranH9
+sferMatrH9H
+Out.NomiH9
+nalRangeH9H
+TransferH9
+Matru#f
+NominalRH9
+@A^_^
+VWAVH
+VideoForH9
+VideoFulH9
+lRanu#f
+ColourDeH9
+scriptioH9H
+nPresentH9H
+MatrixCoH9
+efficienH9C
+@A^_^
+VWAVH
+SpatialCH9
+omplexitH9H
+TemporalH9
+ComplexiH9H
+PicStrucH9
+RepeatedH9
+Framu!
+@A^_^
+FilterStH9
+rengu$f
+UVWAVAWH
+A_A^_^]
+t$ WAVAWH
+H;|$ tTA
+>"tZH=
+L$PH3
+A_A^_
+t$ WAVAWH
+H;t$ t[A
+>"taH
+L$PH3
+A_A^_
+t$ WAVAWH
+H;|$ tUA
+>"t[H=
+L$PH3
+A_A^_
+t$ WAVAWH
+H;t$ t^A
+L$PH3
+A_A^_
+t$ WAVAWH
+H;|$ tVA
+L$PH3
+A_A^_
+t$ WAVAWH
+H;t$ tfA
+>"tlf
+L$PH3
+A_A^_
+t$ WH
+L$XH3
+t$ WAVAWH
+H;|$ tGA
+>"tMI
+L$PH3
+A_A^_
+l$ WATAVH
+ A^A\_
+x AVH
+WAVAWH
+0A_A^_
+SVWAVH
+8A^_^[
+WAVAWH
+\$8H;
+A_A^_
+LcA<A
+HcA<H
+|$ AVH
+VWAVH
+@A^_^
+D$H9D$ s"
+\$ WH
+@SVWH
+ntelA
+GenuD
+ED$`H
+u0HcH<H
+M H1E
+ H3E H3E
+\$ UH
+M H1E
+ H3E H3E
+CM_Get_Device_ID_ListW
+CM_Get_Device_ID_List_SizeW
+CM_Locate_DevNodeW
+CM_Open_DevNode_Key
+)98&F
+]$C9"D
+PDNya
+3!XI-X
+K$ZQH
+-qZ~C
+la^iEE
+la^iEE
+$3VeK
+1"EYg-
+XVEPG?bC
+Unknown exception
+bad array new length
+Direct3DCreate9
+Direct3DCreate9Ex
+CreateDXGIFactory1
+vector too long
+MFXInit
+MFXClose
+MFXQueryIMPL
+MFXQueryVersion
+MFXVideoCORE_GetHandle
+MFXJoinSession
+MFXDisjoinSession
+MFXCloneSession
+MFXSetPriority
+MFXGetPriority
+MFXInitEx
+MFXVideoCORE_SetFrameAllocator
+MFXVideoCORE_SetHandle
+MFXVideoCORE_SyncOperation
+MFXVideoENCODE_Query
+MFXVideoENCODE_QueryIOSurf
+MFXVideoENCODE_Init
+MFXVideoENCODE_Reset
+MFXVideoENCODE_Close
+MFXVideoENCODE_GetVideoParam
+MFXVideoENCODE_GetEncodeStat
+MFXVideoENCODE_EncodeFrameAsync
+MFXVideoDECODE_Query
+MFXVideoDECODE_DecodeHeader
+MFXVideoDECODE_QueryIOSurf
+MFXVideoDECODE_Init
+MFXVideoDECODE_Reset
+MFXVideoDECODE_Close
+MFXVideoDECODE_GetVideoParam
+MFXVideoDECODE_GetDecodeStat
+MFXVideoDECODE_SetSkipMode
+MFXVideoDECODE_GetPayload
+MFXVideoDECODE_DecodeFrameAsync
+MFXVideoVPP_Query
+MFXVideoVPP_QueryIOSurf
+MFXVideoVPP_Init
+MFXVideoVPP_Reset
+MFXVideoVPP_Close
+MFXVideoVPP_GetVideoParam
+MFXVideoVPP_GetVPPStat
+MFXVideoVPP_RunFrameVPPAsync
+MFXVideoCORE_QueryPlatform
+MFXQueryImplsDescription
+MFXReleaseImplDescription
+MFXMemory_GetSurfaceForVPP
+MFXMemory_GetSurfaceForEncode
+MFXMemory_GetSurfaceForDecode
+MFXInitialize
+MFXMemory_GetSurfaceForVPPOut
+MFXVideoDECODE_VPP_Init
+MFXVideoDECODE_VPP_DecodeFrameAsync
+MFXVideoDECODE_VPP_Reset
+MFXVideoDECODE_VPP_GetChannelParam
+MFXVideoDECODE_VPP_Close
+MFXVideoVPP_ProcessFrameAsync
+string too long
+invalid string position
+function: %s (enter)
+function: %s (return)
+MFXCreateConfig
+MFXSetConfigFilterProperty
+MFXEnumImplementations
+MFXCreateSession
+message:  low latency mode enabled
+message:  low latency mode disabled
+MFXDispReleaseImplDescription
+MFXQueryImplsProperties
+LoaderCtxVPL::BuildListOfCandidateLibs
+LoaderCtxVPL::CheckValidLibraries
+LoaderCtxVPL::UnloadAllLibraries
+LoaderCtxVPL::QueryLibraryCaps
+LoaderCtxVPL::QueryImpl
+LoaderCtxVPL::ReleaseImpl
+LoaderCtxVPL::UpdateValidImplList
+LoaderCtxVPL::PrioritizeImplList
+LoaderCtxVPL::CreateSession
+message:  extBuf enabled -- NumThread (%d)
+LoaderCtxVPL::AddConfigFilter
+LoaderCtxVPL::FreeConfigFilters
+ONEVPL_DISPATCHER_LOG
+ONEVPL_DISPATCHER_LOG_FILE
+list too long
+mfxImplDescription
+mfxImplDescription.mfxDecoderDescription
+mfxImplDescription.mfxEncoderDescription
+mfxImplDescription.mfxVPPDescription
+mfxImplDescription.mfxDecoderDescription.decoder.CodecID
+mfxImplDescription.mfxEncoderDescription.encoder.CodecID
+mfxImplDescription.mfxVPPDescription.filter.FilterFourCC
+ePropMain_Impl
+ePropMain_AccelerationMode
+ePropMain_ApiVersion
+ePropMain_ApiVersion_Major
+ePropMain_ApiVersion_Minor
+ePropMain_ImplName
+ePropMain_License
+ePropMain_Keywords
+ePropMain_VendorID
+ePropMain_VendorImplID
+ePropMain_PoolAllocationPolicy
+ePropDevice_DeviceID
+ePropDevice_DeviceIDStr
+ePropDevice_MediaAdapterType
+ePropDec_CodecID
+ePropDec_MaxcodecLevel
+ePropDec_Profile
+ePropDec_MemHandleType
+ePropDec_Width
+ePropDec_Height
+ePropDec_ColorFormats
+ePropEnc_CodecID
+ePropEnc_MaxcodecLevel
+ePropEnc_BiDirectionalPrediction
+ePropEnc_Profile
+ePropEnc_MemHandleType
+ePropEnc_Width
+ePropEnc_Height
+ePropEnc_ColorFormats
+ePropVPP_FilterFourCC
+ePropVPP_MaxDelayInFrames
+ePropVPP_MemHandleType
+ePropVPP_Width
+ePropVPP_Height
+ePropVPP_InFormat
+ePropVPP_OutFormat
+ePropExtDev_VendorID
+ePropExtDev_DeviceID
+ePropExtDev_PCIDomain
+ePropExtDev_PCIBus
+ePropExtDev_PCIDevice
+ePropExtDev_PCIFunction
+ePropExtDev_DeviceLUID
+ePropExtDev_LUIDDeviceNodeMask
+ePropExtDev_DRMRenderNodeNum
+ePropExtDev_DRMPrimaryNodeNum
+ePropExtDev_RevisionID
+ePropExtDev_DeviceName
+ePropSurface_SurfaceType
+ePropSurface_SurfaceComponent
+ePropSurface_SurfaceFlags
+ePropSpecial_HandleType
+ePropSpecial_Handle
+ePropSpecial_NumThread
+ePropSpecial_DeviceCopy
+ePropSpecial_ExtBuffer
+ePropSpecial_DXGIAdapterIndex
+ePropFunc_FunctionName
+ePropQuery_ImplOnly
+ePropQuery_AllDec
+ePropQuery_AllEnc
+ePropQuery_AllVPP
+map/set too long
+bad cast
+invalid stoi argument
+stoi argument out of range
+decoder
+CodecID
+MaxcodecLevel
+decprofile
+Profile
+decmemdesc
+MemHandleType
+Width
+Height
+ColorFormat
+ColorFormats
+encoder
+BiDirectionalPrediction
+encprofile
+encmemdesc
+filter
+FilterFourCC
+MaxDelayInFrames
+memdesc
+format
+InFormat
+OutFormat
+OutFormats
+surftype
+SurfaceType
+surfcomp
+SurfaceComponent
+SurfaceFlags
+mfxHandleType
+mfxHDL
+NumThread
+DeviceCopy
+ExtBuffer
+DXGIAdapterIndex
+mfxImplementedFunctions
+FunctionsName
+mfxExtendedDeviceId
+VendorID
+DeviceID
+PCIDomain
+PCIBus
+PCIDevice
+PCIFunction
+DeviceLUID
+LUIDDeviceNodeMask
+DRMRenderNodeNum
+DRMPrimaryNodeNum
+RevisionID
+DeviceName
+mfxSurfaceTypesSupported
+AccelerationMode
+mfxSurfacePoolMode
+ApiVersion
+Version
+Major
+Minor
+ImplName
+License
+Keywords
+VendorImplID
+mfxDeviceDescription
+device
+MediaAdapterType
+mfxDecoderDescription
+mfxEncoderDescription
+mfxVPPDescription
+mfx-gen
+[0-9a-fA-F]+/[0-9]+
+[0-9a-fA-F]+
+vector<bool> too long
+()$^.*+?[]|\-{},:=!
+alnum
+alpha
+blank
+cntrl
+digit
+graph
+lower
+print
+punct
+space
+upper
+xdigit
+LoaderCtxVPL::LoadLibsLowLatency
+mfxhw64
+mfxImplDescription.ImplName
+Warning - unable to create logfile %s
+Log output will be sent to stdout
+mfxhw64
+MSDK,x64
+invalid stoul argument
+stoul argument out of range
+%x/%d
+mfxExt
+HEVCParam
+CodingOption2
+CodingOption
+CodingOption3
+VPPDoNotUse
+VPPFrameRateConversion
+VPPImageStab
+MasteringDisplayColourVolume
+ContentLightLevelInfo
+AvcTemporalLayers
+VPPComposite
+VPPVideoSignalInfo
+VPPDeinterlacing
+AVCRefLists
+VPPFieldProcessing
+DecVideoProcessing
+ChromaLocInfo
+HEVCTiles
+VPPRotation
+VPPScaling
+VPPMirroring
+VPPColorFill
+ColorConversion
+VP9Segmentation
+VP9TemporalLayers
+AV1FilmGrainParam
+AV1ResolutionParam
+AV1Segmentation
+AV1TileParam
+AVCEncodedFrameInfo
+AVCRefListCtrl
+AVCRoundingOffset
+EncodedSlicesInfo
+HEVCRegion
+InCrops
+InsertHeaders
+MVOverPicBoundaries
+VP9Param
+TimeCode
+CodingOptionSPSPPS
+CodingOptionVPS
+VideoSignalInfo
+VppAuxData
+VppMctf
+TemporalLayers
+PartialBitstreamParam
+PredWeightTable
+EncodedUnitsInfo
+AV1BitstreamParam
+EncoderROI
+DecodeErrorReport
+DecodedFrameInfo
+EncoderCapability
+DeviceAffinityMask
+DirtyRect
+EncoderIPCMArea
+EncoderResetOption
+MBDisableSkipMap
+MBForceIntra
+MoveRect
+VPPProcAmp
+HyperModeParam
+ThreadsParam
+VPP3DLut
+VPPDenoise
+VPPDenoise2
+VPPDetail
+VPPDoUse
+PictureTimingSEI
+VPPAISuperResolution
+VPPAIFrameInterpolation
+invalid stoll argument
+stoll argument out of range
+invalid stoull argument
+stoull argument out of range
+invalid stold argument
+stold argument out of range
+AllocId
+AsyncDepth
+Protected
+IOPattern
+NumExtParam
+LowPower
+BRCParamMultiplier
+CodecId
+CodecProfile
+CodecLevel
+TargetUsage
+GopPicSize
+GopRefDist
+GopOptFlag
+IdrInterval
+RateControlMethod
+InitialDelayInKB
+Accuracy
+BufferSizeInKB
+TargetKbps
+ICQQuality
+MaxKbps
+Convergence
+NumSlice
+NumRefFrame
+EncodedOrder
+DecodedOrder
+ExtendedPicStruct
+TimeStampCalc
+SliceGroupsPresent
+MaxDecFrameBuffering
+EnableReallocRequest
+FilmGrain
+IgnoreLevelConstrain
+SkipOutput
+JPEGChromaFormat
+Rotation
+JPEGColorFormat
+InterleavedDec
+Interleaved
+Quality
+RestartInterval
+ChannelId
+BitDepthLuma
+BitDepthChroma
+Shift
+FourCC
+CropX
+CropY
+CropW
+CropH
+BufferSize
+FrameRateExtN
+FrameRateExtD
+AspectRatioW
+AspectRatioH
+PicStruct
+ChromaFormat
+SamplingFactorH[]
+SamplingFactorV[]
+FrameId.TemporalId
+FrameId.PriorityId
+FrameId.DependencyId
+FrameId.QualityId
+FrameId.ViewId
+vpp.In.ChannelId
+vpp.In.BitDepthLuma
+vpp.In.BitDepthChroma
+vpp.In.Shift
+vpp.In.FourCC
+vpp.In.Width
+vpp.In.Height
+vpp.In.CropX
+vpp.In.CropY
+vpp.In.CropW
+vpp.In.CropH
+vpp.In.BufferSize
+vpp.In.FrameRateExtN
+vpp.In.FrameRateExtD
+vpp.In.AspectRatioW
+vpp.In.AspectRatioH
+vpp.In.PicStruct
+vpp.In.ChromaFormat
+vpp.In.FrameId.TemporalId
+vpp.In.FrameId.PriorityId
+vpp.In.FrameId.DependencyId
+vpp.In.FrameId.QualityId
+vpp.In.FrameId.ViewId
+vpp.Out.ChannelId
+vpp.Out.BitDepthLuma
+vpp.Out.BitDepthChroma
+vpp.Out.Shift
+vpp.Out.FourCC
+vpp.Out.Width
+vpp.Out.Height
+vpp.Out.CropX
+vpp.Out.CropY
+vpp.Out.CropW
+vpp.Out.CropH
+vpp.Out.BufferSize
+vpp.Out.FrameRateExtN
+vpp.Out.FrameRateExtD
+vpp.Out.AspectRatioW
+vpp.Out.AspectRatioH
+vpp.Out.PicStruct
+vpp.Out.ChromaFormat
+vpp.Out.FrameId.TemporalId
+vpp.Out.FrameId.PriorityId
+vpp.Out.FrameId.DependencyId
+vpp.Out.FrameId.QualityId
+vpp.Out.FrameId.ViewId
+PicWidthInLumaSamples
+PicHeightInLumaSamples
+GeneralConstraintFlags
+IntRefCycleSize
+VuiVclHrdParameters
+VuiNalHrdParameters
+IntRefCycleDist
+GlobalMotionBiasAdjustment
+MVCostScalingFactor
+AspectRatioInfoPresent
+OverscanInfoPresent
+OverscanAppropriate
+MotionVectorsOverPicBoundaries
+NumRefActiveP[]
+TargetChromaFormatPlus1
+RepartitionCheckEnable
+InsertPayloadToggle
+DisplayPrimariesX[]
+DisplayPrimariesY[]
+MaxDisplayMasteringLuminance
+MinDisplayMasteringLuminance
+MaxPicAverageLightLevel
+In.NominalRange
+TelecinePattern
+RefPicList0[].PicStruct
+RefPicList1[].PicStruct
+ChromaSampleLocTypeTopField
+ChromaSampleLocTypeBottomField
+InterpolationMethod
+Segment[].QIndexDelta
+Segment[].LoopFilterLevelDelta
+Layer[].FrameRateScale
+GrainScaleShift
+ArCoeffsCbPlus128[]
+ArCoeffsCrPlus128[]
+PointCb[].Value
+PointCr[].Value
+Segment[].AltQIndex
+UsedRefListL0[].FrameOrder
+UsedRefListL0[].PicStruct
+UsedRefListL0[].LongTermIdx
+UsedRefListL1[].FrameOrder
+UsedRefListL1[].PicStruct
+UsedRefListL1[].LongTermIdx
+PreferredRefList[].FrameOrder
+PreferredRefList[].PicStruct
+PreferredRefList[].ViewId
+PreferredRefList[].LongTermIdx
+RejectedRefList[].FrameOrder
+RejectedRefList[].PicStruct
+RejectedRefList[].LongTermIdx
+LongTermRefList[].FrameOrder
+LongTermRefList[].PicStruct
+LongTermRefList[].LongTermIdx
+EnableRoundingIntra
+RoundingOffsetIntra
+EnableRoundingInter
+RoundingOffsetInter
+NumSliceNonCopliant
+NumEncodedSlice
+WriteIVFHeaders
+QIndexDeltaChromaAC
+QIndexDeltaChromaDC
+TimeCodeMinutes
+TimeCodeSeconds
+ColourPrimaries
+TransferCharacteristics
+SceneChangeRate
+LumaLog2WeightDenom
+ChromaLog2WeightDenom
+NumUnitsEncoded
+Rect[].DestLeft
+ChannelMapping
+BufferType
+SystemBuffer.Channel[].DataType
+SystemBuffer.Channel[].Size
+VideoBuffer.DataType
+VideoBuffer.MemLayout
+TimeStamp[].ClockTimestampFlag
+TimeStamp[].NuitFieldBasedFlag
+TimeStamp[].FullTimestampFlag
+TimeStamp[].DiscontinuityFlag
+TimeStamp[].CntDroppedFlag
+TimeStamp[].NFrames
+TimeStamp[].SecondsFlag
+TimeStamp[].MinutesFlag
+TimeStamp[].HoursFlag
+TimeStamp[].HoursValue
+TimeStamp[].TimeOffset
+SFMfA
+23L\M4<H
+VDEST
+-np1A
+^v7XY
+'+?2LF
+bad allocation
+C:\74957\intel-oneVPL\sln_x64\RelWithDebInfo\libvpl.pdb
+`08N'
+@08v'
+@`hp~'
+hpJp,
+P08~'
+P08~'
+libvpl.dll
+MFXCloneSession
+MFXClose
+MFXCreateConfig
+MFXCreateSession
+MFXDisjoinSession
+MFXDispReleaseImplDescription
+MFXEnumImplementations
+MFXGetPriority
+MFXInit
+MFXInitEx
+MFXJoinSession
+MFXLoad
+MFXMemory_GetSurfaceForDecode
+MFXMemory_GetSurfaceForEncode
+MFXMemory_GetSurfaceForVPP
+MFXMemory_GetSurfaceForVPPOut
+MFXQueryAdapters
+MFXQueryAdaptersDecode
+MFXQueryAdaptersNumber
+MFXQueryIMPL
+MFXQueryVersion
+MFXSetConfigFilterProperty
+MFXSetPriority
+MFXUnload
+MFXVideoCORE_GetHandle
+MFXVideoCORE_QueryPlatform
+MFXVideoCORE_SetFrameAllocator
+MFXVideoCORE_SetHandle
+MFXVideoCORE_SyncOperation
+MFXVideoDECODE_Close
+MFXVideoDECODE_DecodeFrameAsync
+MFXVideoDECODE_DecodeHeader
+MFXVideoDECODE_GetDecodeStat
+MFXVideoDECODE_GetPayload
+MFXVideoDECODE_GetVideoParam
+MFXVideoDECODE_Init
+MFXVideoDECODE_Query
+MFXVideoDECODE_QueryIOSurf
+MFXVideoDECODE_Reset
+MFXVideoDECODE_SetSkipMode
+MFXVideoDECODE_VPP_Close
+MFXVideoDECODE_VPP_DecodeFrameAsync
+MFXVideoDECODE_VPP_GetChannelParam
+MFXVideoDECODE_VPP_Init
+MFXVideoDECODE_VPP_Reset
+MFXVideoENCODE_Close
+MFXVideoENCODE_EncodeFrameAsync
+MFXVideoENCODE_GetEncodeStat
+MFXVideoENCODE_GetVideoParam
+MFXVideoENCODE_Init
+MFXVideoENCODE_Query
+MFXVideoENCODE_QueryIOSurf
+MFXVideoENCODE_Reset
+MFXVideoVPP_Close
+MFXVideoVPP_GetVPPStat
+MFXVideoVPP_GetVideoParam
+MFXVideoVPP_Init
+MFXVideoVPP_ProcessFrameAsync
+MFXVideoVPP_Query
+MFXVideoVPP_QueryIOSurf
+MFXVideoVPP_Reset
+MFXVideoVPP_RunFrameVPPAsync
+CDO2D
+CDOP@
+FRC H
+.?AVbad_array_new_length@std@@
+.?AVbad_alloc@std@@
+.?AVexception@std@@
+.?AVbad_cast@std@@
+.?AVinvalid_argument@std@@
+.?AVout_of_range@std@@
+.?AV?$MFXVector@PEAUMFX_DISP_HANDLE_EX@@@MFX@@
+.?AVMFXVideoSession@@
+.?AV?$MFXVector@UmfxAdapterInfo@@@MFX@@
+.?AV?$MFXVector@_W@MFX@@
+.?AVDXDevice@MFX@@
+.?AVD3D9Device@MFX@@
+.?AVDXGI1Device@MFX@@
+.?AV?$basic_stringbuf@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@
+.?AV?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@
+.?AV?$basic_stringstream@_WU?$char_traits@_W@std@@V?$allocator@_W@2@@std@@
+.?AV?$basic_iostream@_WU?$char_traits@_W@std@@@std@@
+.?AV?$basic_istream@_WU?$char_traits@_W@std@@@std@@
+.?AV?$basic_ios@_WU?$char_traits@_W@std@@@std@@
+.?AVios_base@std@@
+.?AV?$_Iosb@H@std@@
+.?AV?$basic_ostream@_WU?$char_traits@_W@std@@@std@@
+.?AULibInfo@@
+.?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+.?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+.?AVfacet@locale@std@@
+.?AV_Facet_base@std@@
+.?AU_Crt_new_delete@std@@
+.?AV?$collate@D@std@@
+.?AV_Node_base@std@@
+.?AV_Root_node@std@@
+.?AV_Node_end_group@std@@
+.?AV_Node_assert@std@@
+.?AV_Node_capture@std@@
+.?AV_Node_back@std@@
+.?AV_Node_endif@std@@
+.?AV_Node_if@std@@
+.?AV_Node_rep@std@@
+.?AV_Node_end_rep@std@@
+.?AV?$_Node_class@DV?$regex_traits@D@std@@@std@@
+.?AV?$_Node_str@D@std@@
+.?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@
+.?AVtype_info@@
+GetModuleFileNameW
+SwitchToThread
+SetThreadErrorMode
+FreeLibrary
+GetProcAddress
+LoadLibraryExW
+GetModuleHandleW
+GetModuleHandleExW
+GetEnvironmentVariableA
+GetEnvironmentVariableW
+GetCurrentDirectoryW
+FindClose
+FindFirstFileW
+FindNextFileW
+GetFullPathNameW
+KERNEL32.dll
+StringFromGUID2
+ole32.dll
+RegCloseKey
+RegQueryValueExW
+RegEnumKeyExW
+RegEnumValueW
+RegOpenKeyExW
+RegQueryInfoKeyW
+ADVAPI32.dll
+?_Xlength_error@std@@YAXPEBD@Z
+?_Xout_of_range@std@@YAXPEBD@Z
+?_Xbad_alloc@std@@YAXXZ
+??0?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAA@XZ
+??1?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAA@XZ
+?sbumpc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ
+?sgetc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ
+?snextc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ
+?_Pninc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@IEAAPEA_WXZ
+??1?$basic_ios@_WU?$char_traits@_W@std@@@std@@UEAA@XZ
+?setstate@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEAAXH_N@Z
+??0?$basic_ios@_WU?$char_traits@_W@std@@@std@@IEAA@XZ
+?_Ipfx@?$basic_istream@_WU?$char_traits@_W@std@@@std@@QEAA_N_N@Z
+??0?$basic_iostream@_WU?$char_traits@_W@std@@@std@@QEAA@PEAV?$basic_streambuf@_WU?$char_traits@_W@std@@@1@@Z
+??1?$basic_iostream@_WU?$char_traits@_W@std@@@std@@UEAA@XZ
+?_Lock@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAAXXZ
+?_Unlock@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@UEAAXXZ
+?imbue@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAXAEBVlocale@2@@Z
+?setbuf@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAPEAV12@PEA_W_J@Z
+?showmanyc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JXZ
+?sync@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAHXZ
+?uflow@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAAGXZ
+?xsgetn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JPEA_W_J@Z
+?xsputn@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@MEAA_JPEB_W_J@Z
+??0_Lockit@std@@QEAA@H@Z
+??1_Lockit@std@@QEAA@XZ
+?_Xinvalid_argument@std@@YAXPEBD@Z
+_Mbrtowc
+_Strcoll
+_Strxfrm
+??0_Locinfo@std@@QEAA@PEBD@Z
+??1_Locinfo@std@@QEAA@XZ
+?_Getcoll@_Locinfo@std@@QEBA?AU_Collvec@@XZ
+?_Getcvt@_Locinfo@std@@QEBA?AU_Cvtvec@@XZ
+?_W_Getdays@_Locinfo@std@@QEBAPEBGXZ
+?_W_Getmonths@_Locinfo@std@@QEBAPEBGXZ
+?c_str@?$_Yarn@D@std@@QEBAPEBDXZ
+??Bid@locale@std@@QEAA_KXZ
+??0facet@locale@std@@IEAA@_K@Z
+??1facet@locale@std@@MEAA@XZ
+?_Init@locale@std@@CAPEAV_Locimp@12@_N@Z
+?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ
+?tolower@?$ctype@D@std@@QEBADD@Z
+?tolower@?$ctype@D@std@@QEBAPEBDPEADPEBD@Z
+?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ
+??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?sbumpc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ
+?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ
+?snextc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ
+?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ
+??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?setstate@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z
+??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ
+?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z
+??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z
+??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?_Xregex_error@std@@YAXW4error_type@regex_constants@1@@Z
+?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ
+?_Incref@facet@locale@std@@UEAAXXZ
+?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ
+?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z
+?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z
+?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ
+?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ
+?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ
+?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z
+?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z
+?id@?$ctype@D@std@@2V0locale@2@A
+?id@?$collate@D@std@@2V0locale@2@A
+?always_noconv@codecvt_base@std@@QEBA_NXZ
+?in@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z
+?out@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEBD1AEAPEBDPEAD3AEAPEAD@Z
+?unshift@?$codecvt@DDU_Mbstatet@@@std@@QEBAHAEAU_Mbstatet@@PEAD1AEAPEAD@Z
+?_Getcat@?$codecvt@DDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z
+?getloc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEBA?AVlocale@2@XZ
+?_Init@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXXZ
+?widen@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBADD@Z
+??0?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z
+??1?$basic_istream@DU?$char_traits@D@std@@@std@@UEAA@XZ
+?_Fiopen@std@@YAPEAU_iobuf@@PEBDHH@Z
+?id@?$codecvt@DDU_Mbstatet@@@std@@2V0locale@2@A
+MSVCP140.dll
+__std_terminate
+__CxxFrameHandler4
+memset
+wcsstr
+_purecall
+__std_exception_copy
+__std_exception_destroy
+_CxxThrowException
+memmove
+wcsrchr
+memcpy
+memcmp
+strchr
+memchr
+__C_specific_handler
+__current_exception
+__current_exception_context
+__std_type_info_destroy_list
+VCRUNTIME140.dll
+VCRUNTIME140_1.dll
+qsort
+wcscat_s
+wcstoul
+_invalid_parameter_noinfo_noreturn
+wcscpy_s
+wcstombs_s
+calloc
+realloc
+_errno
+strtol
+__acrt_iob_func
+fopen_s
+fclose
+__stdio_common_vfprintf
+strtoul
+_get_stream_buffer_pointers
+fflush
+fgetc
+fgetpos
+fputc
+fread
+fsetpos
+_fseeki64
+fwrite
+setvbuf
+ungetc
+_lock_file
+_unlock_file
+__stdio_common_vsprintf
+strncpy_s
+strtold
+strtoll
+strtoull
+isspace
+_callnewh
+malloc
+terminate
+_seh_filter_dll
+_configure_narrow_argv
+_initialize_narrow_environment
+_initialize_onexit_table
+_register_onexit_function
+_execute_onexit_table
+_crt_atexit
+_crt_at_quick_exit
+_cexit
+_initterm
+_initterm_e
+api-ms-win-crt-utility-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-crt-convert-l1-1-0.dll
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-filesystem-l1-1-0.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+GetCurrentProcess
+TerminateProcess
+IsProcessorFeaturePresent
+IsDebuggerPresent
+GetStartupInfoW
+QueryPerformanceCounter
+GetCurrentProcessId
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+DisableThreadLibraryCalls
+InitializeSListHead
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<assembly xmlns='urn:schemas-microsoft-com:asm.v1' manifestVersion='1.0'>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level='asInvoker' uiAccess='false' />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+</assembly>
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+130801120000Z
+380115120000Z0b1
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+]J<0"0i3
+v=Y]Bv
+|Lu?c
+6I]Dc
+Y9"SD
+Pz}b!
+PAq=?Mp#
+L?n(Zy&
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+210429000000Z
+360428235959Z0i1
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+>Mp$d
+6*f(_
+[K]taM?
+J>@G_
+SA|X=G
+k0i0$
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+<0:08
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+jj@0HK4
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+231018000000Z
+261020235959Z0
+Private Organization1
+9144030008867405X21
+ryCdGr
+'->)Z
+j\(}/e
+c)Es0=
+60402
+http://www.digicert.com/CPS0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+~~(wy
+:Rs?o
+498T#
+Mj(7j
+0}0i1
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+uD$9(}
+a/xDT
+Rk_Co
+20261008122957Z
+Greater London1
+Sectigo Limited100.
+'Sectigo Public Time Stamping Signer R37
+Sectigo Limited1,0*
+#Sectigo Public Time Stamping CA R410
+260325000000Z
+370624235959Z0r1
+Greater London1
+Sectigo Limited100.
+'Sectigo Public Time Stamping Signer R370
+I%`n6
+zl1J*
+\TWc\=u
+C ]I:D
+*@-w=B
+o1:q?
+https://sectigo.com/CPS0J
+C0A0?
+9http://crl.sectigo.com/SectigoPublicTimeStampingCAR41.crl0z
+n0l0E
+9http://crt.sectigo.com/SectigoPublicTimeStampingCAR41.crt0#
+http://ocsp.sectigo.com0
+Sectigo Limited1.0,
+%Sectigo Public Time Stamping Root R460
+260325000000Z
+410324235959Z0U1
+Sectigo Limited1,0*
+#Sectigo Public Time Stamping CA R410
+XD(v10
+Ly<j}bx^H
+DGYbN
+z.3hh\#
+__dQv5
+mhg+^
+ N`!Ov
+E0C0A
+;http://crl.sectigo.com/SectigoPublicTimeStampingRootR46.crl0|
+p0n0G
+;http://crt.sectigo.com/SectigoPublicTimeStampingRootR46.p7c0#
+http://ocsp.sectigo.com0
+66V4qw'
+New Jersey1
+Jersey City1
+The USERTRUST Network1.0,
+%USERTrust RSA Certification Authority0
+210322000000Z
+380118235959Z0W1
+Sectigo Limited1.0,
+%Sectigo Public Time Stamping Root R460
+8hm)(od
+@Eu&u
+I0G0E
+?http://crl.usertrust.com/USERTrustRSACertificationAuthority.crl05
+)0'0%
+http://ocsp.usertrust.com0
+avI&Q_
+.TPfo:
+az"/>
+0j0U1
+Sectigo Limited1,0*
+#Sectigo Public Time Stamping CA R41
+261008122957Z0?
+(io}NP,
+O0p0[
+Sectigo Limited1.0,
+%Sectigo Public Time Stamping Root R46
+New Jersey1
+Jersey City1
+The USERTRUST Network1.0,
+%USERTrust RSA Certification Authority
+}TE7{7j:

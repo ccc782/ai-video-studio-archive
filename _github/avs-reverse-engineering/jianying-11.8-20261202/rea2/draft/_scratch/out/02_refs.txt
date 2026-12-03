@@ -1,0 +1,128 @@
+## 1. videos 表（全量）
+```json
+{
+ "id": "b9c2cf496c9243fba777b41726d85415",
+ "material_id": "b9c2cf496c9243fba777b41726d85415",
+ "local_material_id": "",
+ "material_name": "2.陪玩乱玩梗直接飞升.mp4",
+ "path": "C:\\Users\\xinwang\\AppData\\Local\\JianyingPro\\User Data\\Projects\\com.lveditor.draft\\视频切片\\media\\2.陪玩乱玩梗直接飞升.mp4",
+ "media_path": "",
+ "type": "video",
+ "duration": 1911240000,
+ "width": 1920,
+ "height": 1080,
+ "category_id": "",
+ "category_name": "local",
+ "check_flag": 63487,
+ "audio_fade": null,
+ "crop": {
+  "upper_left_x": 0,
+  "upper_left_y": 0,
+  "upper_right_x": 1,
+  "upper_right_y": 0,
+  "lower_left_x": 0,
+  "lower_left_y": 1,
+  "lower_right_x": 1,
+  "lower_right_y": 1
+ },
+ "crop_ratio": "free",
+ "crop_scale": 1
+}
+```
+
+## 2. 视频段 -> material_id 去重
+- 视频段总数: 433
+- 不同 material_id 数: 1
+  - `b9c2cf496c9243fba777b41726d85415` 被 433 个 segment 引用, 所属表=['videos']
+
+## 3. 视频段 -> extra_material_refs 表命中统计
+- extra_material_refs 长度分布: {1: 433}
+- 被引用的表: {'speeds': 433}
+
+## 4. 逐表引用计数（引用该材料的 segment 数）
+- `material_animations`: 条数=615 引用次数 min/median/max = 1/1/1, 零引用=0
+- `speeds`: 条数=433 引用次数 min/median/max = 1/1/1, 零引用=0
+- `texts`: 条数=615 引用次数 min/median/max = 1/1/1, 零引用=0
+- `videos`: 条数=1 引用次数 min/median/max = 433/433/433, 零引用=0
+
+## 5. 孤儿材料检查（在表里但无任何 segment 引用）
+
+## 6. 悬空引用检查（segment 引用了不存在的 id）
+- 无悬空引用
+
+## 7. keyframe_refs 分析
+- keyframe_refs 长度分布: {0: 1048}
+- 指向的表: {}
+- 顶层 keyframes 键: dict_keys(['adjusts', 'audios', 'effects', 'filters', 'handwrites', 'stickers', 'texts', 'videos'])
+- 顶层 keyframes 各数组长度: {'adjusts': 0, 'audios': 0, 'effects': 0, 'filters': 0, 'handwrites': 0, 'stickers': 0, 'texts': 0, 'videos': 0}
+
+## 8. speeds 表（前 3 条 + 值分布）
+```json
+{"id": "583eb42fc8624a779e2a89900990f9eb", "type": "speed", "speed": 1, "mode": 0, "curve_speed": null}
+```
+```json
+{"id": "ac9c97dacf7747f8b0b99aa2516d2b67", "type": "speed", "speed": 1, "mode": 0, "curve_speed": null}
+```
+```json
+{"id": "e5e6d2b5f75e4d08b28849f20a6f5add", "type": "speed", "speed": 1, "mode": 0, "curve_speed": null}
+```
+- speeds 表内 (去 id) 取值种类: {'{"curve_speed": null, "mode": 0, "speed": 1, "type": "speed"}': 433}
+- segment.speed 取值分布: {1: 433}
+
+## 9. texts 表（首条全量）
+```json
+{
+ "id": "3C7B42F7-7A91-47C4-8864-6E17E096F07E",
+ "type": "text",
+ "content": "{\"styles\":[{\"fill\":{\"alpha\":1,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1,\"color\":[1,1,1]}}},\"font\":{\"id\":\"\",\"path\":\"C:\\\\Users\\\\xinwang\\\\AppData\\\\Local\\\\JianyingPro\\\\Apps\\\\11.6.0.14552\\\\Resources\\\\Font\\\\SystemFont\\\\zh-hans.ttf\"},\"range\":[0,12],\"size\":5}],\"text\":\"你他妈哪学的这东西啊你？\"}",
+ "alignment": 1,
+ "typesetting": 0,
+ "letter_spacing": 0,
+ "line_spacing": 0.02,
+ "line_feed": 1,
+ "line_max_width": 0.82,
+ "force_apply_line_max_width": true,
+ "check_flag": 7,
+ "global_alpha": 1,
+ "font_size": 5,
+ "font_path": "C:\\Users\\xinwang\\AppData\\Local\\JianyingPro\\Apps\\11.6.0.14552\\Resources\\Font\\SystemFont\\zh-hans.ttf",
+ "font_title": "none",
+ "text_color": "#FFFFFF",
+ "text_alpha": 1,
+ "text_size": 30,
+ "layer_weight": 1,
+ "initial_scale": 1,
+ "inner_padding": -1,
+ "fixed_width": -1,
+ "fixed_height": -1,
+ "background_alpha": 1,
+ "background_height": 0.14,
+ "background_width": 0.14,
+ "border_alpha": 1,
+ "border_width": 0.08,
+ "multi_language_current": "none",
+ "combo_info": {
+  "text_templates": []
+ },
+ "words": {
+  "end_time": [],
+  "start_time": [],
+  "text": []
+ },
+ "current_words": {
+  "end_time": [],
+  "start_time": [],
+  "text": []
+ }
+}
+```
+
+## 10. material_animations 首条
+```json
+{
+ "id": "03580E40-FD18-49FA-B947-85AF7451ADEC",
+ "type": "sticker_animation",
+ "multi_language_current": "none",
+ "animations": []
+}
+```

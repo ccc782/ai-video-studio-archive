@@ -1,0 +1,6 @@
+{
+    "transition": { 
+            "defaultDura": 0.8,
+            "isOverlap": true
+        }
+}

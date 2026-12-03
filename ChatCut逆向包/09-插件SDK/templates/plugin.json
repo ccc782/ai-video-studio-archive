@@ -1,0 +1,8 @@
+{
+  "id": "my.workspace",
+  "name": "My workspace",
+  "description": "A custom project workspace.",
+  "version": "1.0.0",
+  "schema": "project-edit/v1",
+  "capabilities": ["ui.panel", "ui.commands"]
+}

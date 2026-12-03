@@ -1,0 +1,28 @@
+{
+  "provider": "mock",
+  "models": {
+    "ark": "doubao-seedance-1-0-pro-250528",
+    "dashscope": "wan2.5-t2v-preview",
+    "minimax": "video-01",
+    "kling": "kling-v1-6"
+  },
+  "keys": {
+    "ark": "",
+    "dashscope": "",
+    "minimax": "",
+    "minimax_group": "",
+    "kling_ak": "",
+    "kling_sk": ""
+  },
+  "tts": {
+    "voice": "",
+    "rate": 1,
+    "volume": 100
+  },
+  "render": {
+    "height": 1080,
+    "fps": 24,
+    "crf": 18,
+    "font": "Microsoft YaHei"
+  }
+}

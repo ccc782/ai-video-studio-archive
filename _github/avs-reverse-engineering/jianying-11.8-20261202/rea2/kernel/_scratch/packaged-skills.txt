@@ -1,0 +1,19 @@
+schemaVersion: 2  技能数: 3
+
+- skillId: jianying.hub.studio_edit_reference_recall_v2
+  name: 通用包装风格
+  version: 0.0.5-local.1  status: ready  source: packaged
+  aliases: studio.edit.reference_recall, studio.edit.reference_recall_v2, studio_edit_reference_recall, studio_edit_reference_recal
+  desc: 新增、调整或保留包装时读取；宽泛任务允许主动选择未排除组件，局部任务不扩项。
+
+- skillId: jianying.hub.studio_lyra_xml_timeline_builder_v2
+  name: XML 草稿编排
+  version: 0.0.11-local.1  status: ready  source: packaged
+  aliases: studio.lyra.xml_timeline_builder, studio.lyra.xml_timeline_builder_v2, studio_lyra_xml_timeline_builder, studio_lyra_xml
+  desc: 根据用户目标、普通工具结果和显式产物引用编写 Selection Expression（局部修改表达式），由 DraftEditing（草稿编辑工具）校验并应用；XML 字段以生成的基础协议文档为准。
+
+- skillId: studio.edit.speaker_cut
+  name: 智能剪口播
+  version: 3.1.7  status: ready  source: packaged
+  aliases: 
+  desc: 原声口播剪辑：Clean Cut 去水词、停顿、重复、卡词和失败重录并保持原顺序；主题 Cut 按主题选段、整理口播稿、提炼重点或调整结构，先清理再按原声编排。支持单条／多条原始视频；已有纯主轨草稿只支持 Clean Cut。成功落稿后默认必须追加红白双语字幕后处理；未指定发布平台时固定询问抖音 9:16、B站 16:9 或小红书 3:4，选择后自动使用对应画布。自由改写和生成旁白走通用链路。

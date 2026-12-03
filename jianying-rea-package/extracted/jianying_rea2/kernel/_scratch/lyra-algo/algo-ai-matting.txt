@@ -1,0 +1,57 @@
+﻿Run AI matting on a video or photo segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --feather TEXT      Matting edge feather, e.g. 10
+          --expansion TEXT    Matting edge expansion, e.g. 5
+          --reverse           Reverse the algorithm effect where supported
+          --wait              Wait for the submitted algorithm task to reach a terminal state;
+                              omit to return a task id immediately
+          --workspace TEXT    Matting output directory (alias of `path`); defaults to
+                              matting/<md5> next to the source video
+          --config-path TEXT  Override the algorithm config directory
+          --cancel            Cancel AI matting instead of starting a new task
+          --video-new-use-model TEXT 
+                              Use the newer ai_matting_gru model: true / false (must match the
+                              on-device AB switch)
+          --photo-new-use-model TEXT 
+                              Use the newer photo matting model: true / false
+          --use-algorithm-path TEXT 
+                              Use algorithm product path: true / false
+          --face-detect-interval <duration> 
+                              Video face-detection interval; explicit unit required (us, ms, s,
+                              min; default 1s)
+          --face-detect-limit TEXT 
+                              Video face-detection limit (default 60)
+          --face-threshold TEXT 
+                              Video face-detection threshold (default 0.5)
+          --commit-immediately TEXT 
+                              Commit the matting draft change immediately: true / false
+                              (default true)
+          --reuse-existing TEXT 
+                              Reuse an existing valid matting product: true / false
+          --reuse-from-segment-id TEXT 
+                              Prefer the matting product attached to this segment id
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Cut out the subject, softening and expanding the matte edge
+  $ lyra-cli draft algo ai-matting --seg-id <UUID> --feather 10 --expansion 5
+  # Invert the matte (keep background instead of subject)
+  $ lyra-cli draft algo ai-matting --seg-id <UUID> --reverse
+  # Cancel matting, or point at a custom workspace / config dir
+  $ lyra-cli draft algo ai-matting --seg-id <UUID> --cancel
+  $ lyra-cli draft algo ai-matting --seg-id <UUID> --workspace /tmp/matting --config-path /tmp/cfg

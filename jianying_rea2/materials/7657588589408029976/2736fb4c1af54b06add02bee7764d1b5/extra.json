@@ -1,0 +1,71 @@
+{
+    "setting": {
+        "effect_adjust_params": [
+            {
+                "effect_key": "effects_adjust_speed",
+                "default": 0.5,
+                "min": 0.0,
+                "max": 1.0
+            }
+        ],
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "效果进度",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "grainIntensity",
+                "effect_key_cn": "grainIntensity",
+                "type": "float",
+                "default": 0.15,
+                "min": 0,
+                "max": 0.3
+            },
+            {
+                "effect_key": "flickerProbability",
+                "effect_key_cn": "flickerProbability",
+                "type": "float",
+                "default": 0.02,
+                "min": 0,
+                "max": 0.1
+            },
+            {
+                "effect_key": "colorShiftAmount",
+                "effect_key_cn": "colorShiftAmount",
+                "type": "color",
+                "default": [
+                    0.002,
+                    0.001
+                ]
+            },
+            {
+                "effect_key": "vignetteIntensity",
+                "effect_key_cn": "vignetteIntensity",
+                "type": "float",
+                "default": 0.6,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "saturation",
+                "effect_key_cn": "saturation",
+                "type": "float",
+                "default": 0.6,
+                "min": 0.2,
+                "max": 1
+            },
+            {
+                "effect_key": "lightFlickerAmplitude",
+                "effect_key_cn": "lightFlickerAmplitude",
+                "type": "float",
+                "default": 0.05,
+                "min": 0,
+                "max": 0.15
+            }
+        ]
+    }
+}

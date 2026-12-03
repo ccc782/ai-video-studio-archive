@@ -1,0 +1,33 @@
+{
+	"ImageBusinessSlider" : 
+	{
+		"LV" : 
+		{
+			"blur" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 0.0
+			},
+			"filter" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 100.0
+			},
+			"horizontal_chromatic" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 75.0
+			},
+			"noise" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 100.0
+			},
+			"vertical_chromatic" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 75.0
+			}
+		}
+	}
+}

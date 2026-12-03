@@ -1,0 +1,43 @@
+{
+  "profile": "adudir.assistant-skills-manifest/1",
+  "build": "5a405ab259c700c6b7d20a788fdaf5dcfb87e20d",
+  "channel": "stable",
+  "sealed_at": "2026-11-17T17:29:22.834Z",
+  "skills": [
+    {
+      "name": "core",
+      "version": "0.3.23",
+      "sha256": "e12ec5f192a207540bf5c952e3a238f3474bc99074334c7cdf0d34dae745c0b1"
+    },
+    {
+      "name": "talking-head",
+      "version": "0.3.18",
+      "sha256": "dda49ecc1101f3af4d6f20f87d20637691e6c5c58c3b0a76965bc6b56a761beb"
+    },
+    {
+      "name": "knowledge-explainer",
+      "version": "0.2.3",
+      "sha256": "7f6e1cada4fae7f559bbc5ae60a0b547c12b74e6d3b9341c0ec420722d296547"
+    },
+    {
+      "name": "vlog",
+      "version": "0.2.4",
+      "sha256": "1018b995798cb745e12fc80e5490a4ece8c33d22999824d9f4274724754adc26"
+    },
+    {
+      "name": "product-promo",
+      "version": "0.2.3",
+      "sha256": "feaba56e22efa8256375c2837568575a41b35d0bbf9b88009ad6f4730ef4e878"
+    },
+    {
+      "name": "visual-creative",
+      "version": "0.2.2",
+      "sha256": "e42fbc73ea2a905ff4e7f88f509f1983f013210ff5842898edfa875dab10b121"
+    },
+    {
+      "name": "cover",
+      "version": "0.1.0",
+      "sha256": "a799241d96066c8970deeb1b798da9ac811b88d5f981f8a7370d66d8f801c373"
+    }
+  ]
+}

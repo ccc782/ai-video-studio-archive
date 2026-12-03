@@ -1,0 +1,39 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "lua",
+            "request": "launch",
+            "name": "LuaPanda",
+            "program": "",
+            "cwd": "${workspaceFolder}",
+            "luaFileExtension": "",
+            "connectionPort": 7005,
+            "pathCaseSensitivity": true,
+            "stopOnEntry": false,
+            "useCHook": true,
+            "autoPathMode": false,
+            "logLevel": 0,
+            "auto": true,
+            "docPathReplace":["/Users/bytedance/Downloads/2f74757f212019e24e88feca58c733a8/AmazingFeature","/Users/bytedance/Downloads/2f74757f212019e24e88feca58c733a8/AmazingFeature"]
+        },
+        {
+            "type": "lua",
+            "request": "launch",
+            "name": "LuaPanda-Attach"
+        },
+        {
+            "type": "lua",
+            "request": "launch",
+            "name": "LuaPanda-DebugFile",
+            "luaPath": "",
+            "packagePath": [],
+            "luaFileExtension": "",
+            "connectionPort": 7005,
+            "stopOnEntry": false,
+            "useCHook": true,
+            "logLevel": 0
+        }
+    ]
+}
+    

@@ -1,0 +1,82 @@
+%YAML 1.1
+--- !XShader &1
+name: !<str> curve_Sat_vs_Lum/xshader
+guid: {a: 3623559766133180502, b: 12751503220595176872}
+renderQueue: 2000
+passes:
+  - __class: Pass
+    name: !<str> ""
+    guid: {a: 10541497551048249999, b: 734211566979884682}
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 2}
+        - {localId: 3}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      position:
+        __class: VertexAttribType
+        value: POSITION
+      texcoord0:
+        __class: VertexAttribType
+        value: TEXCOORD0
+    clearColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: DONT
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      guid: {a: 5279879331585016340, b: 17759890674608910764}
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        guid: {a: 3983340184146275192, b: 1612790911741466555}
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    useGrabTexture: false
+    useGrabTextureMipmap: false
+    grabTextureName: !<str> ""
+    auslSourcePath: !<str> ""
+--- !Shader &2
+name: !<str> ""
+guid: {a: 13926690671683336007, b: 1428887437926324925}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> xshader/quad.vert
+--- !Shader &3
+name: !<str> ""
+guid: {a: 6360480761943003396, b: 8483747807001644168}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> xshader/bezier_curve.frag

@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- 强人 · 快节奏：系列标题。冷开场时逐字打出，粗黑体绿字、黑描边，后面跟一个白色块光标（打完后闪烁）；文字是 #title。 -->
+<style>
+  html, body { margin: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  body { --u: min(1vw, 1vh); font-family: "PingFang SC", "Source Han Sans SC", "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif; }
+  .row { position: absolute; left: 0; right: 0; top: 10.5vh; display: flex; justify-content: center; align-items: center; transform-origin: 50% 50%; }
+  .t { font-size: calc(var(--u) * 7.8); font-weight: 900; line-height: 1.1; color: #009600; letter-spacing: 0.01em; white-space: pre;
+       -webkit-text-stroke: calc(var(--u) * 1.4) #000; paint-order: stroke fill; }
+  .cursor { display: inline-block; width: calc(var(--u) * 3.4); height: calc(var(--u) * 8.2); margin-left: calc(var(--u) * 1.1); background: #fff; }
+</style>
+</head>
+<body>
+<!-- #title 本身就是画面上的字（片子的 override 直接写进来）；逐字打出靠按字边界露出，不另抄一份。
+     引擎先调 frame(t) 再套 override：分段渲染新开页面的第一帧，frame 读到的还是这里的默认字，所以画面上不能出现「抄出来」的字。 -->
+<div class="row" id="row"><span class="t" id="title">我的旅行Vlog</span><span class="cursor" id="cursor"></span></div>
+<script>
+const D = 2.6;        // on screen
+const TYPE = 1.1;     // the whole title typed in this long
+const LEAVE = 0.25;   // gone in this long at the end
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const $ = (id) => document.getElementById(id);
+/* the share of the title's width the first n characters take (a Range over its text, so wide and narrow glyphs are exact) */
+function shareOf(el, n) {
+  const whole = el.getBoundingClientRect().width;
+  if (!whole) return 1;
+  const range = document.createRange(), walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+  range.setStart(el, 0);
+  let left = n, node;
+  while ((node = walk.nextNode())) {
+    const chars = Array.from(node.data);
+    if (left <= chars.length) { range.setEnd(node, chars.slice(0, left).join('').length); return clamp(range.getBoundingClientRect().width / whole); }
+    left -= chars.length;
+  }
+  return 1;
+}
+let last = 0;
+window.film = {
+  duration: D,
+  frame(t) {
+    last = t;
+    const title = $('title'), cursor = $('cursor');
+    const chars = Array.from((title.textContent || '').trim());
+    if (!chars.length) { $('row').style.opacity = '0'; return; }
+    const n = Math.min(chars.length, Math.ceil(chars.length * clamp(t / TYPE)));
+    const share = n >= chars.length ? 1 : shareOf(title, n);
+    /* reveal the typed characters; the stroke reaches a little past the glyph box, so the other edges stay open */
+    title.style.clipPath = share >= 1 ? 'none' : `inset(-30% ${((1 - share) * 100).toFixed(3)}% -30% -10%)`;
+    /* the cursor sits right after the last typed character while typing, then blinks */
+    cursor.style.transform = share >= 1 ? 'none' : `translateX(${(-(1 - share) * title.offsetWidth).toFixed(2)}px)`;
+    const blink = t < TYPE || Math.floor((t - TYPE) / 0.35) % 2 === 0;
+    cursor.style.visibility = blink ? 'visible' : 'hidden';
+    /* a long title shrinks to fit the frame's width */
+    const room = window.innerWidth * 0.92;
+    const need = title.offsetWidth + cursor.offsetWidth * 1.4;
+    const fit = need > room ? room / need : 1;
+    const leave = clamp((t - (D - LEAVE)) / LEAVE);
+    $('row').style.opacity = String(1 - leave);
+    $('row').style.transform = `scale(${fit * (1 + 0.04 * leave)})`;
+  },
+};
+/* the film's words land in #title after frame(t) has drawn (overrides come second): draw this frame again with them, before it is shown */
+new MutationObserver(() => window.film.frame(last)).observe($('title'), { childList: true, characterData: true, subtree: true });
+if (!window.filmHost) { const t0 = performance.now(); const loop = () => { film.frame(((performance.now() - t0) / 1000) % D); requestAnimationFrame(loop); }; loop(); }
+</script>
+</body>
+</html>

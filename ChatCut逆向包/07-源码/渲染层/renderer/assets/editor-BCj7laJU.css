@@ -1,0 +1,3415 @@
+/* Resolve 21.2 dialog surfaces and one-pixel seams, applied to the editor's
+   export-type tabs and their original forms. Render controls are in the
+   Resolve 21.1 Reference Manual, p. 4098. */
+:root[data-chatcut-skin="davinci-resolve"] [data-export-settings-dialog] {
+  --divider: #090909;
+  --divider-strong: #42474e;
+  --ring: #fa3831;
+  --text-primary: #fff;
+  --text-secondary: #929292;
+  --text-tertiary: #929292;
+  width: min(749px, calc(100vw - 32px));
+  height: min(450px, calc(100dvh - 32px));
+  overflow: hidden;
+  border: 1px solid var(--resolve-field-border);
+  border-radius: 1px;
+  background: var(--resolve-dialog-face);
+  color: var(--text-primary);
+
+  & > [data-slot="dialog-header"] {
+    display: grid;
+    flex: none;
+    min-height: 29px;
+    place-items: center;
+    padding: 0 36px;
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-dialog-titlebar);
+  }
+
+  & [data-slot="dialog-title"] {
+    font-size: var(--ui-font-body);
+    font-weight: 600;
+    text-align: center;
+  }
+
+  & [data-slot="dialog-close"] {
+    top: 2px;
+    right: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 2px;
+    color: var(--text-secondary);
+  }
+
+  & [data-slot="tabs"] {
+    flex: 1;
+    min-height: 0;
+  }
+
+  & [role="tablist"] {
+    flex: none;
+    align-items: stretch;
+    margin: 0;
+    padding: 0 10px;
+    gap: 0;
+    border: 0;
+    border-bottom: 1px solid var(--divider);
+    border-radius: 0;
+    background: var(--resolve-dialog-titlebar);
+  }
+
+  & [role="tab"] {
+    min-width: 0;
+    height: auto;
+    min-height: 31px;
+    padding: 3px 5px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: var(--ui-font-body);
+    line-height: 1.2;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-shadow: none;
+  }
+
+  & [role="tab"][aria-selected="true"] {
+    border-bottom-color: var(--ring);
+    background: #1c1c20;
+    color: var(--text-primary);
+  }
+
+  & [role="tab"]:focus-visible,
+  & [data-slot="dialog-close"]:focus-visible {
+    outline: 1px solid var(--ring);
+    outline-offset: -1px;
+    box-shadow: none;
+  }
+
+  & .export-options {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+    flex-direction: column;
+    padding: 16px 19px 19px;
+    overflow: auto;
+  }
+
+  & [role="tabpanel"][data-state="active"],
+  & [role="tabpanel"][data-state="active"] > div {
+    display: flex;
+    flex: 1 0 auto;
+    flex-direction: column;
+  }
+
+  & .export-field {
+    grid-template-columns: minmax(80px, 30%) minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  & .export-field > span {
+    align-self: start;
+    color: var(--text-secondary);
+    text-align: end;
+    line-height: 24px;
+  }
+
+  & .export-field [role="radio"] {
+    height: auto;
+    min-height: 22px;
+    padding: 2px 4px;
+    white-space: normal;
+    line-height: 1.15;
+  }
+
+  & [data-pro-badge] {
+    position: static;
+    height: auto;
+    padding: 1px 3px;
+    translate: none;
+    border-color: var(--divider-strong);
+    background: var(--input);
+    color: var(--text-secondary);
+    font-size: 8px;
+    line-height: 1.15;
+  }
+
+  & .export-field [data-slot="select-trigger"],
+  & .export-field [data-slot="input"] {
+    min-height: 22px;
+    height: 24px;
+  }
+
+  & .export-field [data-slot="input"] {
+    border-radius: 2px;
+    background: var(--input);
+    box-shadow: none;
+  }
+
+  &
+    .export-field
+    [data-slot="input"]:not([aria-invalid="true"], :focus-visible) {
+    border-color: var(--resolve-field-border);
+  }
+
+  & .export-field [data-slot="input"]:not([aria-invalid="true"]):focus-visible {
+    border-color: var(--ring);
+  }
+
+  & .export-field > div > div:has(input[type="number"]) {
+    flex-wrap: wrap;
+  }
+
+  & .export-field > div > div:has(input[type="number"]) > [role="combobox"] {
+    min-width: 90px;
+  }
+
+  & [role="tabpanel"] > div > [data-slot="button"][data-ui-depth="raised"] {
+    align-self: flex-end;
+    width: auto;
+    max-width: 100%;
+    min-width: min(110px, 100%);
+    min-height: 24px;
+    height: auto;
+    margin-top: auto;
+    padding: 2px 12px;
+    border: 1px solid var(--divider-strong);
+    border-radius: 999px;
+    background: var(--resolve-dialog-face);
+    color: var(--text-secondary);
+    font-size: var(--ui-font-body);
+    line-height: 1.2;
+    white-space: normal;
+    box-shadow: none;
+  }
+
+  & [role="tabpanel"] > div > [data-ui-depth="raised"]:enabled {
+    border-color: var(--ring);
+    color: #ababab;
+  }
+
+  & [role="tabpanel"] > div > [data-ui-depth="raised"]:enabled:hover {
+    background: var(--surface-raised);
+    color: var(--text-primary);
+  }
+}
+
+@media (max-width: 560px) {
+  :root[data-chatcut-skin="davinci-resolve"] [data-export-settings-dialog] {
+    width: calc(100vw - 12px);
+    & [role="tablist"] {
+      padding-inline: 2px;
+    }
+    & [role="tab"] {
+      padding-inline: 2px;
+    }
+    & .export-options {
+      padding: 12px;
+    }
+    & .export-field {
+      grid-template-columns: minmax(72px, 27%) minmax(0, 1fr);
+    }
+  }
+}
+
+/* The Deliver job list and individual job frame (pp. 4101, 4130–31).
+   ChatCut supplies each job's title, type, live progress and file actions. */
+:root[data-chatcut-skin="davinci-resolve"] [data-export-queue-trigger] {
+  --export-queue-trigger-face: transparent;
+  border-radius: 2px;
+  color: var(--text-secondary);
+  &[aria-pressed="true"],
+  &:hover {
+    --export-queue-trigger-face: var(--surface-void);
+    color: var(--text-primary);
+  }
+  &[data-export-queue-trigger="error"] {
+    color: var(--destructive);
+  }
+}
+
+:root[data-chatcut-skin="davinci-resolve"] [data-export-queue] {
+  overflow: hidden;
+  border: 1px solid var(--divider);
+  border-radius: 2px;
+  background: #28292e;
+  box-shadow: none;
+
+  & .export-queue-scroll {
+    max-height: min(45vh, 330px);
+    padding: 8px;
+    gap: 7px;
+  }
+
+  & [data-export-job] {
+    padding: 0;
+    border: 1px solid var(--divider);
+    border-radius: 2px;
+    background: #2e3137;
+  }
+
+  & [data-export-job]:focus-within {
+    border-color: var(--text-secondary);
+  }
+
+  & [data-export-job-state] {
+    position: relative;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-rows: 27px auto;
+    align-items: center;
+    column-gap: 8px;
+    min-height: 65px;
+    padding: 0 8px 6px;
+  }
+
+  & [data-export-job-state]::before {
+    content: "";
+    position: absolute;
+    inset: 26px 0 auto;
+    height: 1px;
+    background: #030404;
+    pointer-events: none;
+  }
+
+  & .export-job-header {
+    display: contents;
+  }
+
+  & .export-job-title {
+    grid-area: 1 / 1 / 2 / 3;
+    font-size: var(--ui-font-body);
+    font-weight: 500;
+  }
+
+  & .export-job-status {
+    grid-area: 1 / 3;
+  }
+
+  & .export-job-kind {
+    grid-area: 2 / 1;
+    max-width: 78px;
+    padding: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: var(--ui-font-body);
+    line-height: 1.15;
+    font-weight: 500;
+    text-transform: none;
+    overflow-wrap: anywhere;
+  }
+
+  & [data-export-job-state] > :not(.export-job-header) {
+    grid-column: 2 / -1;
+    margin-top: 5px;
+  }
+
+  & .export-job-action {
+    color: var(--text-secondary);
+  }
+
+  & .export-job-action:is(:hover, :focus-visible) {
+    color: var(--text-primary);
+  }
+
+  & [data-export-job-state="canceled"] .text-destructive {
+    color: var(--text-tertiary);
+  }
+
+  & [role="progressbar"] {
+    height: 4px;
+    border-radius: 0;
+    background: var(--input);
+  }
+
+  & [role="progressbar"] > div {
+    border-radius: 0;
+    background: var(--text-secondary);
+  }
+}
+
+:root[data-chatcut-skin="davinci-resolve"] [data-export-notice] {
+  border: 1px solid var(--divider);
+  border-radius: 3px;
+  background: var(--resolve-dialog-face);
+  & [data-slot="button"] {
+    min-height: 26px;
+    border: 1px solid var(--divider-strong);
+    border-radius: 999px;
+    background: transparent;
+  }
+  & [data-slot="button"][data-ui-action="primary"]:enabled {
+    border-color: var(--ring);
+  }
+}
+
+:root[data-chatcut-skin="davinci-resolve"] [data-export-feedback] > div {
+  border: 1px solid var(--divider);
+  border-radius: 3px;
+  background: var(--resolve-dialog-face);
+  & [aria-pressed="true"] {
+    border: 1px solid var(--ring);
+    background: var(--input);
+    color: var(--text-primary);
+  }
+  & textarea {
+    border: 1px solid var(--divider);
+    border-radius: 2px;
+    background: var(--input);
+  }
+}
+.dv-scrollable {
+  position: relative;
+  overflow: hidden;
+}
+.dv-scrollable .dv-scrollbar {
+  position: absolute;
+  border-radius: 2px;
+  background-color: transparent;
+  /* GPU optimizations */
+  will-change: background-color, transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  transition-property: background-color;
+  transition-timing-function: ease-in-out;
+  transition-duration: 1s;
+  transition-delay: 0s;
+}
+.dv-scrollable .dv-scrollbar-horizontal {
+  bottom: 0px;
+  left: 0px;
+  height: 4px;
+}
+.dv-scrollable .dv-scrollbar-vertical {
+  right: 0px;
+  top: 0px;
+  width: 4px;
+}
+.dv-scrollable:hover .dv-scrollbar, .dv-scrollable.dv-scrollable-resizing .dv-scrollbar, .dv-scrollable.dv-scrollable-scrolling .dv-scrollbar {
+  background-color: var(--dv-scrollbar-background-color, rgba(255, 255, 255, 0.25));
+}
+.dv-svg {
+  display: inline-block;
+  fill: currentcolor;
+  line-height: 1;
+  stroke: currentcolor;
+  stroke-width: 0;
+}
+.dockview-theme-dark {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-group-view-background-color: #1e1e1e;
+  --dv-tabs-and-actions-container-background-color: #252526;
+  --dv-activegroup-visiblepanel-tab-background-color: #1e1e1e;
+  --dv-activegroup-hiddenpanel-tab-background-color: #2d2d2d;
+  --dv-inactivegroup-visiblepanel-tab-background-color: #1e1e1e;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: #2d2d2d;
+  --dv-tab-divider-color: #1e1e1e;
+  --dv-activegroup-visiblepanel-tab-color: white;
+  --dv-activegroup-hiddenpanel-tab-color: #969696;
+  --dv-inactivegroup-visiblepanel-tab-color: #8f8f8f;
+  --dv-inactivegroup-hiddenpanel-tab-color: #626262;
+  --dv-separator-border: rgb(68, 68, 68);
+  --dv-paneview-header-border-color: rgba(204, 204, 204, 0.2);
+}
+.dockview-theme-dark .dv-drop-target-container .dv-drop-target-anchor.dv-drop-target-anchor-container-changed {
+  opacity: 0;
+  transition: none;
+}
+
+.dockview-theme-light {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-group-view-background-color: white;
+  --dv-tabs-and-actions-container-background-color: #f3f3f3;
+  --dv-activegroup-visiblepanel-tab-background-color: white;
+  --dv-activegroup-hiddenpanel-tab-background-color: #ececec;
+  --dv-inactivegroup-visiblepanel-tab-background-color: white;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: #ececec;
+  --dv-tab-divider-color: white;
+  --dv-activegroup-visiblepanel-tab-color: rgb(51, 51, 51);
+  --dv-activegroup-hiddenpanel-tab-color: rgba(51, 51, 51, 0.7);
+  --dv-inactivegroup-visiblepanel-tab-color: rgba(51, 51, 51, 0.7);
+  --dv-inactivegroup-hiddenpanel-tab-color: rgba(51, 51, 51, 0.35);
+  --dv-separator-border: rgba(128, 128, 128, 0.35);
+  --dv-paneview-header-border-color: rgb(51, 51, 51);
+  --dv-scrollbar-background-color: rgba(0, 0, 0, 0.25);
+}
+.dockview-theme-light .dv-drop-target-container .dv-drop-target-anchor.dv-drop-target-anchor-container-changed {
+  opacity: 0;
+  transition: none;
+}
+
+.dockview-theme-vs {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-group-view-background-color: #1e1e1e;
+  --dv-tabs-and-actions-container-background-color: #252526;
+  --dv-activegroup-visiblepanel-tab-background-color: #1e1e1e;
+  --dv-activegroup-hiddenpanel-tab-background-color: #2d2d2d;
+  --dv-inactivegroup-visiblepanel-tab-background-color: #1e1e1e;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: #2d2d2d;
+  --dv-tab-divider-color: #1e1e1e;
+  --dv-activegroup-visiblepanel-tab-color: white;
+  --dv-activegroup-hiddenpanel-tab-color: #969696;
+  --dv-inactivegroup-visiblepanel-tab-color: #8f8f8f;
+  --dv-inactivegroup-hiddenpanel-tab-color: #626262;
+  --dv-separator-border: rgb(68, 68, 68);
+  --dv-paneview-header-border-color: rgba(204, 204, 204, 0.2);
+  --dv-tabs-and-actions-container-background-color: #2d2d30;
+  --dv-tabs-and-actions-container-height: 20px;
+  --dv-tabs-and-actions-container-font-size: 11px;
+  --dv-activegroup-visiblepanel-tab-background-color: #007acc;
+  --dv-inactivegroup-visiblepanel-tab-background-color: #3f3f46;
+  --dv-activegroup-visiblepanel-tab-color: white;
+  --dv-activegroup-hiddenpanel-tab-color: white;
+  --dv-inactivegroup-visiblepanel-tab-color: white;
+  --dv-inactivegroup-hiddenpanel-tab-color: white;
+}
+.dockview-theme-vs .dv-drop-target-container .dv-drop-target-anchor.dv-drop-target-anchor-container-changed {
+  opacity: 0;
+  transition: none;
+}
+.dockview-theme-vs .dv-groupview.dv-active-group > .dv-tabs-and-actions-container {
+  box-sizing: content-box;
+  border-bottom: 2px solid var(--dv-activegroup-visiblepanel-tab-background-color);
+}
+.dockview-theme-vs .dv-groupview.dv-active-group > .dv-tabs-and-actions-container .dv-tab.dv-active-tab {
+  border-top: 2px solid var(--dv-activegroup-visiblepanel-tab-background-color);
+}
+.dockview-theme-vs .dv-groupview.dv-active-group > .dv-tabs-and-actions-container .dv-tab.dv-inactive-tab {
+  border-top: 2px solid var(--dv-activegroup-hiddenpanel-tab-background-color);
+}
+.dockview-theme-vs .dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container {
+  box-sizing: content-box;
+  border-bottom: 2px solid var(--dv-inactivegroup-visiblepanel-tab-background-color);
+}
+.dockview-theme-vs .dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container .dv-tab.dv-active-tab {
+  border-top: 2px solid var(--dv-inactivegroup-visiblepanel-tab-background-color);
+}
+.dockview-theme-vs .dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container .dv-tab.dv-inactive-tab {
+  border-top: 2px solid var(--dv-inactivegroup-hiddenpanel-tab-background-color);
+}
+
+.dockview-theme-abyss {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-color-abyss-dark: #000c18;
+  --dv-color-abyss: #10192c;
+  --dv-color-abyss-light: #1c1c2a;
+  --dv-color-abyss-lighter: #2b2b4a;
+  --dv-color-abyss-accent: rgb(91, 30, 207);
+  --dv-color-abyss-primary-text: white;
+  --dv-color-abyss-secondary-text: rgb(148, 151, 169);
+  --dv-group-view-background-color: var(--dv-color-abyss-dark);
+  --dv-tabs-and-actions-container-background-color: var(
+      --dv-color-abyss-light
+  );
+  --dv-activegroup-visiblepanel-tab-background-color: var(
+      --dv-color-abyss-dark
+  );
+  --dv-activegroup-hiddenpanel-tab-background-color: var(--dv-color-abyss);
+  --dv-inactivegroup-visiblepanel-tab-background-color: var(
+      --dv-color-abyss-dark
+  );
+  --dv-inactivegroup-hiddenpanel-tab-background-color: var(--dv-color-abyss);
+  --dv-tab-divider-color: var(--dv-color-abyss-lighter);
+  --dv-activegroup-visiblepanel-tab-color: white;
+  --dv-activegroup-hiddenpanel-tab-color: rgba(255, 255, 255, 0.5);
+  --dv-inactivegroup-visiblepanel-tab-color: rgba(255, 255, 255, 0.5);
+  --dv-inactivegroup-hiddenpanel-tab-color: rgba(255, 255, 255, 0.25);
+  --dv-separator-border: var(--dv-color-abyss-lighter);
+  --dv-paneview-header-border-color: var(--dv-color-abyss-lighter);
+  --dv-paneview-active-outline-color: #596f99;
+}
+.dockview-theme-abyss .dv-drop-target-container .dv-drop-target-anchor.dv-drop-target-anchor-container-changed {
+  opacity: 0;
+  transition: none;
+}
+
+.dockview-theme-dracula {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-group-view-background-color: #282a36;
+  --dv-tabs-and-actions-container-background-color: #191a21;
+  --dv-activegroup-visiblepanel-tab-background-color: #282a36;
+  --dv-activegroup-hiddenpanel-tab-background-color: #21222c;
+  --dv-inactivegroup-visiblepanel-tab-background-color: #282a36;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: #21222c;
+  --dv-tab-divider-color: #191a21;
+  --dv-activegroup-visiblepanel-tab-color: rgb(248, 248, 242);
+  --dv-activegroup-hiddenpanel-tab-color: rgb(98, 114, 164);
+  --dv-inactivegroup-visiblepanel-tab-color: rgba(248, 248, 242, 0.5);
+  --dv-inactivegroup-hiddenpanel-tab-color: rgba(98, 114, 164, 0.5);
+  --dv-separator-border: #bd93f9;
+  --dv-paneview-header-border-color: #bd93f9;
+  --dv-paneview-active-outline-color: #6272a4;
+}
+.dockview-theme-dracula .dv-drop-target-container .dv-drop-target-anchor.dv-drop-target-anchor-container-changed {
+  opacity: 0;
+  transition: none;
+}
+.dockview-theme-dracula .dv-groupview.dv-active-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-active-tab {
+  position: relative;
+}
+.dockview-theme-dracula .dv-groupview.dv-active-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-active-tab::after {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  content: "";
+  width: 100%;
+  height: 1px;
+  background-color: #94527e;
+  z-index: 999;
+}
+.dockview-theme-dracula .dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-active-tab {
+  position: relative;
+}
+.dockview-theme-dracula .dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-active-tab::after {
+  position: absolute;
+  left: 0px;
+  bottom: 0px;
+  content: "";
+  width: 100%;
+  height: 1px;
+  background-color: #5e3d5a;
+  z-index: 999;
+}
+
+.dockview-theme-replit {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  box-sizing: border-box;
+  padding: 10px;
+  background-color: #ebeced;
+  --dv-group-view-background-color: #ebeced;
+  --dv-tabs-and-actions-container-background-color: #fcfcfc;
+  --dv-activegroup-visiblepanel-tab-background-color: #f0f1f2;
+  --dv-activegroup-hiddenpanel-tab-background-color: #fcfcfc;
+  --dv-inactivegroup-visiblepanel-tab-background-color: #f0f1f2;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: #fcfcfc;
+  --dv-tab-divider-color: transparent;
+  --dv-activegroup-visiblepanel-tab-color: rgb(51, 51, 51);
+  --dv-activegroup-hiddenpanel-tab-color: rgb(51, 51, 51);
+  --dv-inactivegroup-visiblepanel-tab-color: rgb(51, 51, 51);
+  --dv-inactivegroup-hiddenpanel-tab-color: rgb(51, 51, 51);
+  --dv-separator-border: transparent;
+  --dv-paneview-header-border-color: rgb(51, 51, 51);
+  --dv-sash-color: #cfd1d3;
+  --dv-active-sash-color: #babbbb;
+}
+.dockview-theme-replit .dv-drop-target-container .dv-drop-target-anchor.dv-drop-target-anchor-container-changed {
+  opacity: 0;
+  transition: none;
+}
+.dockview-theme-replit .dv-resize-container:has(> .dv-groupview) {
+  border-radius: 8px;
+}
+.dockview-theme-replit .dv-resize-container {
+  border-radius: 10px !important;
+  border: none;
+}
+.dockview-theme-replit .dv-groupview {
+  overflow: hidden;
+  border-radius: 10px;
+}
+.dockview-theme-replit .dv-groupview .dv-tabs-and-actions-container {
+  border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+}
+.dockview-theme-replit .dv-groupview .dv-tabs-and-actions-container .dv-tab {
+  margin: 4px;
+  border-radius: 8px;
+}
+.dockview-theme-replit .dv-groupview .dv-tabs-and-actions-container .dv-tab .dv-svg {
+  height: 8px;
+  width: 8px;
+}
+.dockview-theme-replit .dv-groupview .dv-tabs-and-actions-container .dv-tab:hover {
+  background-color: #e4e5e6 !important;
+}
+.dockview-theme-replit .dv-groupview .dv-content-container {
+  background-color: #fcfcfc;
+}
+.dockview-theme-replit .dv-groupview.dv-active-group {
+  border: 1px solid rgba(128, 128, 128, 0.35);
+}
+.dockview-theme-replit .dv-groupview.dv-inactive-group {
+  border: 1px solid transparent;
+}
+.dockview-theme-replit .dv-vertical > .dv-sash-container > .dv-sash {
+  background-color: transparent;
+}
+.dockview-theme-replit .dv-vertical > .dv-sash-container > .dv-sash:not(.disabled)::after {
+  content: "";
+  height: 4px;
+  width: 40px;
+  border-radius: 2px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--dv-sash-color);
+  position: absolute;
+}
+.dockview-theme-replit .dv-vertical > .dv-sash-container > .dv-sash:not(.disabled):hover, .dockview-theme-replit .dv-vertical > .dv-sash-container > .dv-sash:not(.disabled):active {
+  background-color: transparent;
+}
+.dockview-theme-replit .dv-vertical > .dv-sash-container > .dv-sash:not(.disabled):hover::after, .dockview-theme-replit .dv-vertical > .dv-sash-container > .dv-sash:not(.disabled):active::after {
+  background-color: var(--dv-active-sash-color);
+}
+.dockview-theme-replit .dv-horizontal > .dv-sash-container > .dv-sash {
+  background-color: transparent;
+}
+.dockview-theme-replit .dv-horizontal > .dv-sash-container > .dv-sash:not(.disabled)::after {
+  content: "";
+  height: 40px;
+  width: 4px;
+  border-radius: 2px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: var(--dv-sash-color);
+  position: absolute;
+}
+.dockview-theme-replit .dv-horizontal > .dv-sash-container > .dv-sash:not(.disabled):hover, .dockview-theme-replit .dv-horizontal > .dv-sash-container > .dv-sash:not(.disabled):active {
+  background-color: transparent;
+}
+.dockview-theme-replit .dv-horizontal > .dv-sash-container > .dv-sash:not(.disabled):hover::after, .dockview-theme-replit .dv-horizontal > .dv-sash-container > .dv-sash:not(.disabled):active::after {
+  background-color: var(--dv-active-sash-color);
+}
+
+.dockview-theme-abyss-spaced {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-tab-font-size: 12px;
+  --dv-border-radius: 20px;
+  --dv-tab-margin: 0.5rem 0.25rem;
+  --dv-tabs-and-actions-container-height: 44px;
+  --dv-border-radius: 20px;
+  box-sizing: border-box;
+  --dv-color-abyss-dark: rgb(11, 6, 17);
+  --dv-color-abyss: #16121f;
+  --dv-color-abyss-light: #201d2b;
+  --dv-color-abyss-lighter: #2a2837;
+  --dv-color-abyss-accent: rgb(91, 30, 207);
+  --dv-color-abyss-primary-text: white;
+  --dv-color-abyss-secondary-text: rgb(148, 151, 169);
+  --dv-drag-over-border: 2px solid var(--dv-color-abyss-accent);
+  --dv-drag-over-background-color: "";
+  --dv-group-view-background-color: var(--dv-color-abyss-dark);
+  --dv-tabs-and-actions-container-background-color: var(--dv-color-abyss);
+  --dv-activegroup-visiblepanel-tab-background-color: var(
+      --dv-color-abyss-lighter
+  );
+  --dv-activegroup-hiddenpanel-tab-background-color: var(
+      --dv-color-abyss-light
+  );
+  --dv-inactivegroup-visiblepanel-tab-background-color: var(
+      --dv-color-abyss-lighter
+  );
+  --dv-inactivegroup-hiddenpanel-tab-background-color: var(
+      --dv-color-abyss-light
+  );
+  --dv-tab-divider-color: transparent;
+  --dv-activegroup-visiblepanel-tab-color: var(--dv-color-abyss-primary-text);
+  --dv-activegroup-hiddenpanel-tab-color: var(
+      --dv-color-abyss-secondary-text
+  );
+  --dv-inactivegroup-visiblepanel-tab-color: var(
+      --dv-color-abyss-primary-text
+  );
+  --dv-inactivegroup-hiddenpanel-tab-color: var(
+      --dv-color-abyss-secondary-text
+  );
+  --dv-separator-border: transparent;
+  --dv-paneview-header-border-color: rgb(51, 51, 51);
+  --dv-active-sash-color: var(--dv-color-abyss-accent);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  background-color: var(--dv-color-abyss-dark);
+}
+.dockview-theme-abyss-spaced .dv-resize-container:has(> .dv-groupview) {
+  border-radius: 8px;
+}
+.dockview-theme-abyss-spaced .dv-sash {
+  border-radius: 4px;
+}
+.dockview-theme-abyss-spaced .dv-drop-target-anchor {
+  border-radius: calc(var(--dv-border-radius) / 4);
+}
+.dockview-theme-abyss-spaced .dv-drop-target-anchor.dv-drop-target-content {
+  border-radius: var(--dv-border-radius);
+}
+.dockview-theme-abyss-spaced .dv-resize-container {
+  border-radius: var(--dv-border-radius) !important;
+  border: none;
+}
+.dockview-theme-abyss-spaced .dv-tabs-overflow-container,
+.dockview-theme-abyss-spaced .dv-tabs-overflow-dropdown-default {
+  border-radius: 8px;
+  height: unset !important;
+}
+.dockview-theme-abyss-spaced .dv-tab {
+  border-radius: 8px;
+}
+.dockview-theme-abyss-spaced .dv-tab .dv-svg {
+  height: 8px;
+  width: 8px;
+}
+.dockview-theme-abyss-spaced .dv-groupview {
+  border-radius: var(--dv-border-radius);
+}
+.dockview-theme-abyss-spaced .dv-groupview .dv-tabs-and-actions-container {
+  padding: 0px calc(var(--dv-border-radius) / 2);
+}
+.dockview-theme-abyss-spaced .dv-groupview .dv-content-container {
+  background-color: var(--dv-tabs-and-actions-container-background-color);
+}
+.dockview-theme-abyss-spaced .dv-resize-container .dv-groupview {
+  border: 2px solid var(--dv-color-abyss-dark);
+}
+
+.dockview-theme-light-spaced {
+  --dv-paneview-active-outline-color: dodgerblue;
+  --dv-tabs-and-actions-container-font-size: 13px;
+  --dv-tabs-and-actions-container-height: 35px;
+  --dv-drag-over-background-color: rgba(83, 89, 93, 0.5);
+  --dv-drag-over-border-color: transparent;
+  --dv-tabs-container-scrollbar-color: #888;
+  --dv-icon-hover-background-color: rgba(90, 93, 94, 0.31);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(83, 89, 93, 0.5);
+  --dv-overlay-z-index: 999;
+  --dv-tab-font-size: inherit;
+  --dv-border-radius: 0px;
+  --dv-tab-margin: 0;
+  --dv-sash-color: transparent;
+  --dv-active-sash-color: transparent;
+  --dv-active-sash-transition-duration: 0.1s;
+  --dv-active-sash-transition-delay: 0.5s;
+  --dv-tab-font-size: 12px;
+  --dv-border-radius: 20px;
+  --dv-tab-margin: 0.5rem 0.25rem;
+  --dv-tabs-and-actions-container-height: 44px;
+  --dv-border-radius: 20px;
+  box-sizing: border-box;
+  --dv-drag-over-border: 2px solid rgb(91, 30, 207);
+  --dv-drag-over-background-color: "";
+  --dv-group-view-background-color: #f6f5f9;
+  --dv-tabs-and-actions-container-background-color: white;
+  --dv-activegroup-visiblepanel-tab-background-color: #ededf0;
+  --dv-activegroup-hiddenpanel-tab-background-color: #f9f9fa;
+  --dv-inactivegroup-visiblepanel-tab-background-color: #ededf0;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: #f9f9fa;
+  --dv-tab-divider-color: transparent;
+  --dv-activegroup-visiblepanel-tab-color: rgb(104, 107, 130);
+  --dv-activegroup-hiddenpanel-tab-color: rgb(148, 151, 169);
+  --dv-inactivegroup-visiblepanel-tab-color: rgb(104, 107, 130);
+  --dv-inactivegroup-hiddenpanel-tab-color: rgb(148, 151, 169);
+  --dv-separator-border: transparent;
+  --dv-paneview-header-border-color: rgb(51, 51, 51);
+  --dv-active-sash-color: rgb(91, 30, 207);
+  --dv-floating-box-shadow: 8px 8px 8px 0px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  background-color: #f6f5f9;
+  --dv-scrollbar-background-color: rgba(0, 0, 0, 0.25);
+}
+.dockview-theme-light-spaced .dv-resize-container:has(> .dv-groupview) {
+  border-radius: 8px;
+}
+.dockview-theme-light-spaced .dv-sash {
+  border-radius: 4px;
+}
+.dockview-theme-light-spaced .dv-drop-target-anchor {
+  border-radius: calc(var(--dv-border-radius) / 4);
+}
+.dockview-theme-light-spaced .dv-drop-target-anchor.dv-drop-target-content {
+  border-radius: var(--dv-border-radius);
+}
+.dockview-theme-light-spaced .dv-resize-container {
+  border-radius: var(--dv-border-radius) !important;
+  border: none;
+}
+.dockview-theme-light-spaced .dv-tabs-overflow-container,
+.dockview-theme-light-spaced .dv-tabs-overflow-dropdown-default {
+  border-radius: 8px;
+  height: unset !important;
+}
+.dockview-theme-light-spaced .dv-tab {
+  border-radius: 8px;
+}
+.dockview-theme-light-spaced .dv-tab .dv-svg {
+  height: 8px;
+  width: 8px;
+}
+.dockview-theme-light-spaced .dv-groupview {
+  border-radius: var(--dv-border-radius);
+}
+.dockview-theme-light-spaced .dv-groupview .dv-tabs-and-actions-container {
+  padding: 0px calc(var(--dv-border-radius) / 2);
+}
+.dockview-theme-light-spaced .dv-groupview .dv-content-container {
+  background-color: var(--dv-tabs-and-actions-container-background-color);
+}
+.dockview-theme-light-spaced .dv-resize-container .dv-groupview {
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+.dv-drop-target-container {
+  position: absolute;
+  z-index: 9999;
+  top: 0px;
+  left: 0px;
+  height: 100%;
+  width: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  --dv-transition-duration: 300ms;
+}
+.dv-drop-target-container .dv-drop-target-anchor {
+  position: relative;
+  border: var(--dv-drag-over-border);
+  background-color: var(--dv-drag-over-background-color);
+  opacity: 1;
+  /* GPU optimizations */
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  contain: layout paint;
+  transition: opacity var(--dv-transition-duration) ease-in, transform var(--dv-transition-duration) ease-out;
+}
+.dv-drop-target {
+  position: relative;
+  --dv-transition-duration: 70ms;
+}
+.dv-drop-target > .dv-drop-target-dropzone {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  height: 100%;
+  width: 100%;
+  z-index: 1000;
+  pointer-events: none;
+}
+.dv-drop-target > .dv-drop-target-dropzone > .dv-drop-target-selection {
+  position: relative;
+  box-sizing: border-box;
+  height: 100%;
+  width: 100%;
+  border: var(--dv-drag-over-border);
+  background-color: var(--dv-drag-over-background-color);
+  transition: top var(--dv-transition-duration) ease-out, left var(--dv-transition-duration) ease-out, width var(--dv-transition-duration) ease-out, height var(--dv-transition-duration) ease-out, opacity var(--dv-transition-duration) ease-out;
+  will-change: transform;
+  pointer-events: none;
+}
+.dv-drop-target > .dv-drop-target-dropzone > .dv-drop-target-selection.dv-drop-target-top.dv-drop-target-small-vertical {
+  border-top: 1px solid var(--dv-drag-over-border-color);
+}
+.dv-drop-target > .dv-drop-target-dropzone > .dv-drop-target-selection.dv-drop-target-bottom.dv-drop-target-small-vertical {
+  border-bottom: 1px solid var(--dv-drag-over-border-color);
+}
+.dv-drop-target > .dv-drop-target-dropzone > .dv-drop-target-selection.dv-drop-target-left.dv-drop-target-small-horizontal {
+  border-left: 1px solid var(--dv-drag-over-border-color);
+}
+.dv-drop-target > .dv-drop-target-dropzone > .dv-drop-target-selection.dv-drop-target-right.dv-drop-target-small-horizontal {
+  border-right: 1px solid var(--dv-drag-over-border-color);
+}
+.dv-dockview {
+  position: relative;
+  background-color: var(--dv-group-view-background-color);
+  contain: layout;
+}
+.dv-dockview .dv-watermark-container {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+.dv-dockview .dv-overlay-render-container {
+  position: relative;
+}
+
+.dv-groupview.dv-active-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-active-tab {
+  background-color: var(--dv-activegroup-visiblepanel-tab-background-color);
+  color: var(--dv-activegroup-visiblepanel-tab-color);
+}
+.dv-groupview.dv-active-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-inactive-tab {
+  background-color: var(--dv-activegroup-hiddenpanel-tab-background-color);
+  color: var(--dv-activegroup-hiddenpanel-tab-color);
+}
+.dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-active-tab {
+  background-color: var(--dv-inactivegroup-visiblepanel-tab-background-color);
+  color: var(--dv-inactivegroup-visiblepanel-tab-color);
+}
+.dv-groupview.dv-inactive-group > .dv-tabs-and-actions-container .dv-tabs-container > .dv-tab.dv-inactive-tab {
+  background-color: var(--dv-inactivegroup-hiddenpanel-tab-background-color);
+  color: var(--dv-inactivegroup-hiddenpanel-tab-color);
+}
+
+/**
+ * when a tab is dragged we lose the above stylings because they are conditional on parent elements
+ * therefore we also set some stylings for the dragging event
+ **/
+.dv-tab.dv-tab-dragging {
+  background-color: var(--dv-activegroup-visiblepanel-tab-background-color);
+  color: var(--dv-activegroup-visiblepanel-tab-color);
+}
+.dv-groupview {
+  display: flex;
+  height: 100%;
+  background-color: var(--dv-group-view-background-color);
+  overflow: hidden;
+  flex-direction: column;
+}
+.dv-groupview:focus {
+  outline: none;
+}
+.dv-groupview > .dv-content-container {
+  flex-grow: 1;
+  min-height: 0;
+  outline: none;
+}
+.dv-groupview.dv-groupview-header-bottom {
+  flex-direction: column-reverse;
+}
+.dv-groupview.dv-groupview-header-left {
+  flex-direction: row;
+}
+.dv-groupview.dv-groupview-header-right {
+  flex-direction: row-reverse;
+}
+.dv-root-wrapper {
+  height: 100%;
+  width: 100%;
+}
+.dv-grid-view,
+.dv-branch-node {
+  height: 100%;
+  width: 100%;
+}
+.dv-debug .dv-resize-container .dv-resize-handle-top {
+  background-color: red;
+}
+.dv-debug .dv-resize-container .dv-resize-handle-bottom {
+  background-color: green;
+}
+.dv-debug .dv-resize-container .dv-resize-handle-left {
+  background-color: yellow;
+}
+.dv-debug .dv-resize-container .dv-resize-handle-right {
+  background-color: blue;
+}
+.dv-debug .dv-resize-container .dv-resize-handle-topleft,
+.dv-debug .dv-resize-container .dv-resize-handle-topright,
+.dv-debug .dv-resize-container .dv-resize-handle-bottomleft,
+.dv-debug .dv-resize-container .dv-resize-handle-bottomright {
+  background-color: cyan;
+}
+
+.dv-resize-container {
+  --dv-overlay-z-index: var(--dv-overlay-z-index, 999);
+  position: absolute;
+  z-index: calc(var(--dv-overlay-z-index) - 2);
+  border: 1px solid var(--dv-tab-divider-color);
+  box-shadow: var(--dv-floating-box-shadow);
+  /* GPU optimizations for floating group movement */
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+}
+.dv-resize-container.dv-hidden {
+  display: none;
+}
+.dv-resize-container.dv-resize-container-dragging {
+  opacity: 0.5;
+  /* Enhanced GPU acceleration during drag */
+  will-change: transform, opacity;
+}
+.dv-resize-container .dv-resize-handle-top {
+  height: 4px;
+  width: calc(100% - 8px);
+  left: 4px;
+  top: -2px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: ns-resize;
+}
+.dv-resize-container .dv-resize-handle-bottom {
+  height: 4px;
+  width: calc(100% - 8px);
+  left: 4px;
+  bottom: -2px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: ns-resize;
+}
+.dv-resize-container .dv-resize-handle-left {
+  height: calc(100% - 8px);
+  width: 4px;
+  left: -2px;
+  top: 4px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: ew-resize;
+}
+.dv-resize-container .dv-resize-handle-right {
+  height: calc(100% - 8px);
+  width: 4px;
+  right: -2px;
+  top: 4px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: ew-resize;
+}
+.dv-resize-container .dv-resize-handle-topleft {
+  height: 4px;
+  width: 4px;
+  top: -2px;
+  left: -2px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: nw-resize;
+}
+.dv-resize-container .dv-resize-handle-topright {
+  height: 4px;
+  width: 4px;
+  right: -2px;
+  top: -2px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: ne-resize;
+}
+.dv-resize-container .dv-resize-handle-bottomleft {
+  height: 4px;
+  width: 4px;
+  left: -2px;
+  bottom: -2px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: sw-resize;
+}
+.dv-resize-container .dv-resize-handle-bottomright {
+  height: 4px;
+  width: 4px;
+  right: -2px;
+  bottom: -2px;
+  z-index: var(--dv-overlay-z-index);
+  position: absolute;
+  cursor: se-resize;
+}
+.dv-render-overlay {
+  --dv-overlay-z-index: var(--dv-overlay-z-index, 999);
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  contain: layout paint;
+  isolation: isolate;
+  /* GPU optimizations */
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+}
+.dv-render-overlay.dv-render-overlay-float {
+  z-index: calc(var(--dv-overlay-z-index) - 1);
+}
+
+.dv-debug .dv-render-overlay {
+  outline: 1px solid red;
+  outline-offset: -1;
+}
+.dv-pane-container {
+  height: 100%;
+  width: 100%;
+}
+.dv-pane-container.dv-animated .dv-view {
+  /* GPU optimizations for smooth pane animations */
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  transition: transform 0.15s ease-out;
+}
+.dv-pane-container .dv-view {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 0px !important;
+}
+.dv-pane-container .dv-view:not(:first-child)::before {
+  background-color: transparent !important;
+}
+.dv-pane-container .dv-view:not(:first-child) .dv-pane > .dv-pane-header {
+  border-top: 1px solid var(--dv-paneview-header-border-color);
+}
+.dv-pane-container .dv-view .dv-default-header {
+  background-color: var(--dv-group-view-background-color);
+  color: var(--dv-activegroup-visiblepanel-tab-color);
+  display: flex;
+  padding: 0px 8px;
+  cursor: pointer;
+}
+.dv-pane-container .dv-view .dv-default-header .dv-pane-header-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dv-pane-container .dv-view .dv-default-header > span {
+  padding-left: 8px;
+  flex-grow: 1;
+}
+.dv-pane-container:first-of-type > .dv-pane > .dv-pane-header {
+  border-top: none !important;
+}
+.dv-pane-container .dv-pane {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 100%;
+}
+.dv-pane-container .dv-pane .dv-pane-header {
+  box-sizing: border-box;
+  user-select: none;
+  position: relative;
+  outline: none;
+}
+.dv-pane-container .dv-pane .dv-pane-header.dv-pane-draggable {
+  cursor: pointer;
+}
+.dv-pane-container .dv-pane .dv-pane-header:focus:before, .dv-pane-container .dv-pane .dv-pane-header:focus-within:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  content: "";
+  pointer-events: none;
+  outline: 1px solid;
+  outline-width: -1px;
+  outline-style: solid;
+  outline-offset: -1px;
+  outline-color: var(--dv-paneview-active-outline-color);
+}
+.dv-pane-container .dv-pane .dv-pane-body {
+  overflow-y: auto;
+  overflow-x: hidden;
+  flex-grow: 1;
+  position: relative;
+  outline: none;
+}
+.dv-pane-container .dv-pane .dv-pane-body:focus:before, .dv-pane-container .dv-pane .dv-pane-body:focus-within:before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+  content: "";
+  pointer-events: none;
+  outline: 1px solid;
+  outline-width: -1px;
+  outline-style: solid;
+  outline-offset: -1px;
+  outline-color: var(--dv-paneview-active-outline-color);
+}
+.dv-debug .dv-split-view-container .dv-sash-container .dv-sash.dv-enabled {
+  background-color: black;
+}
+.dv-debug .dv-split-view-container .dv-sash-container .dv-sash.dv-disabled {
+  background-color: orange;
+}
+.dv-debug .dv-split-view-container .dv-sash-container .dv-sash.dv-maximum {
+  background-color: green;
+}
+.dv-debug .dv-split-view-container .dv-sash-container .dv-sash.dv-minimum {
+  background-color: red;
+}
+
+.dv-split-view-container {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  width: 100%;
+}
+.dv-split-view-container.dv-splitview-disabled > .dv-sash-container > .dv-sash {
+  pointer-events: none;
+}
+.dv-split-view-container.dv-animation .dv-view,
+.dv-split-view-container.dv-animation .dv-sash {
+  /* GPU optimizations for smooth animations */
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  transition: transform 0.15s ease-out;
+}
+.dv-split-view-container.dv-horizontal {
+  height: 100%;
+}
+.dv-split-view-container.dv-horizontal > .dv-sash-container > .dv-sash {
+  height: 100%;
+  width: 4px;
+}
+.dv-split-view-container.dv-horizontal > .dv-sash-container > .dv-sash.dv-enabled {
+  cursor: ew-resize;
+}
+.dv-split-view-container.dv-horizontal > .dv-sash-container > .dv-sash.dv-disabled {
+  cursor: default;
+}
+.dv-split-view-container.dv-horizontal > .dv-sash-container > .dv-sash.dv-maximum {
+  cursor: w-resize;
+}
+.dv-split-view-container.dv-horizontal > .dv-sash-container > .dv-sash.dv-minimum {
+  cursor: e-resize;
+}
+.dv-split-view-container.dv-horizontal > .dv-view-container > .dv-view:not(:first-child)::before {
+  height: 100%;
+  width: 1px;
+}
+.dv-split-view-container.dv-vertical {
+  width: 100%;
+}
+.dv-split-view-container.dv-vertical > .dv-sash-container > .dv-sash {
+  width: 100%;
+  height: 4px;
+}
+.dv-split-view-container.dv-vertical > .dv-sash-container > .dv-sash.dv-enabled {
+  cursor: ns-resize;
+}
+.dv-split-view-container.dv-vertical > .dv-sash-container > .dv-sash.dv-disabled {
+  cursor: default;
+}
+.dv-split-view-container.dv-vertical > .dv-sash-container > .dv-sash.dv-maximum {
+  cursor: n-resize;
+}
+.dv-split-view-container.dv-vertical > .dv-sash-container > .dv-sash.dv-minimum {
+  cursor: s-resize;
+}
+.dv-split-view-container.dv-vertical > .dv-view-container > .dv-view {
+  width: 100%;
+}
+.dv-split-view-container.dv-vertical > .dv-view-container > .dv-view:not(:first-child)::before {
+  height: 1px;
+  width: 100%;
+}
+.dv-split-view-container .dv-sash-container {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+}
+.dv-split-view-container .dv-sash-container .dv-sash {
+  position: absolute;
+  z-index: 99;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  touch-action: none;
+  background-color: var(--dv-sash-color, transparent);
+}
+.dv-split-view-container .dv-sash-container .dv-sash:not(.disabled):active, .dv-split-view-container .dv-sash-container .dv-sash:not(.disabled):hover {
+  background-color: var(--dv-active-sash-color, transparent);
+  transition-property: background-color;
+  transition-timing-function: ease-in-out;
+  transition-duration: var(--dv-active-sash-transition-duration, 0.1s);
+  transition-delay: var(--dv-active-sash-transition-delay, 0.5s);
+}
+.dv-split-view-container .dv-view-container {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+.dv-split-view-container .dv-view-container .dv-view {
+  height: 100%;
+  box-sizing: border-box;
+  overflow: auto;
+  position: absolute;
+}
+.dv-split-view-container.dv-separator-border .dv-view:not(:first-child)::before {
+  content: " ";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-color: var(--dv-separator-border);
+}
+.dv-dragged {
+  transform: translate3d(0px, 0px, 0px); /* forces tab to be drawn on a separate layer (see https://github.com/microsoft/vscode/issues/18733) */
+}
+
+.dv-tab {
+  flex-shrink: 0;
+}
+.dv-tab:focus-within, .dv-tab:focus {
+  position: relative;
+}
+.dv-tab:focus-within::after, .dv-tab:focus::after {
+  position: absolute;
+  content: "";
+  height: 100%;
+  width: 100%;
+  top: 0px;
+  left: 0px;
+  pointer-events: none;
+  outline: 1px solid var(--dv-tab-divider-color) !important;
+  outline-offset: -1px;
+  z-index: 5;
+}
+.dv-tab.dv-tab-dragging .dv-default-tab-action {
+  background-color: var(--dv-activegroup-visiblepanel-tab-color);
+}
+.dv-tab.dv-active-tab .dv-default-tab .dv-default-tab-action {
+  visibility: visible;
+}
+.dv-tab.dv-inactive-tab .dv-default-tab .dv-default-tab-action {
+  visibility: hidden;
+}
+.dv-tab.dv-inactive-tab .dv-default-tab:hover .dv-default-tab-action {
+  visibility: visible;
+}
+.dv-tab .dv-default-tab {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.dv-tab .dv-default-tab .dv-default-tab-content {
+  flex-grow: 1;
+  margin-right: 4px;
+}
+.dv-tab .dv-default-tab .dv-default-tab-action {
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+.dv-tab .dv-default-tab .dv-default-tab-action:hover {
+  border-radius: 2px;
+  background-color: var(--dv-icon-hover-background-color);
+}
+.dv-tabs-overflow-dropdown-default {
+  height: 100%;
+  color: var(--dv-activegroup-hiddenpanel-tab-color);
+  margin: var(--dv-tab-margin);
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+}
+.dv-tabs-overflow-dropdown-default > span {
+  padding-left: 0.25rem;
+}
+.dv-tabs-overflow-dropdown-default > svg {
+  transform: rotate(90deg);
+}
+.dv-tabs-container {
+  display: flex;
+  height: 100%;
+  overflow: auto;
+  scrollbar-width: thin;
+  /* GPU optimizations for smooth scrolling */
+  will-change: scroll-position;
+  transform: translate3d(0, 0, 0);
+  /* Track */
+  /* Handle */
+}
+.dv-tabs-container.dv-tabs-container-vertical {
+  width: 100%;
+  height: fit-content;
+  max-height: 100%;
+  writing-mode: vertical-rl;
+}
+.dv-tabs-container.dv-horizontal .dv-tab:not(:first-child)::before, .dv-tabs-container.dv-vertical .dv-tab:not(:first-child)::before {
+  content: " ";
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 5;
+  pointer-events: none;
+  background-color: var(--dv-tab-divider-color);
+}
+.dv-tabs-container.dv-horizontal .dv-tab:not(:first-child)::before {
+  width: 1px;
+  height: 100%;
+}
+.dv-tabs-container.dv-vertical .dv-tab:not(:first-child)::before {
+  width: 100%;
+  height: 1px;
+}
+.dv-tabs-container::-webkit-scrollbar {
+  height: 3px;
+}
+.dv-tabs-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dv-tabs-container::-webkit-scrollbar-thumb {
+  background: var(--dv-tabs-container-scrollbar-color);
+}
+
+.dv-scrollable > .dv-tabs-container {
+  overflow: hidden;
+}
+
+.dv-tab {
+  -webkit-user-drag: element;
+  outline: none;
+  padding: 0.25rem 0.5rem;
+  cursor: pointer;
+  position: relative;
+  box-sizing: border-box;
+  font-size: var(--dv-tab-font-size);
+  margin: var(--dv-tab-margin);
+}
+
+.dv-tabs-container-vertical .dv-tab {
+  padding: 0.5rem 0.25rem;
+}
+
+.dv-tabs-overflow-container {
+  flex-direction: column;
+  height: unset;
+  max-height: min(50vh, 400px);
+  overflow-y: auto;
+  border: 1px solid var(--dv-tab-divider-color);
+  background-color: var(--dv-group-view-background-color);
+  /* Scrollbar styling for webkit browsers */
+  /* Firefox scrollbar */
+  scrollbar-width: thin;
+}
+.dv-tabs-overflow-container::-webkit-scrollbar {
+  width: 6px;
+}
+.dv-tabs-overflow-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+.dv-tabs-overflow-container::-webkit-scrollbar-thumb {
+  background: var(--dv-tabs-container-scrollbar-color);
+  border-radius: 3px;
+}
+.dv-tabs-overflow-container .dv-tab:not(:last-child) {
+  border-bottom: 1px solid var(--dv-tab-divider-color);
+}
+.dv-tabs-overflow-container .dv-active-tab {
+  background-color: var(--dv-activegroup-visiblepanel-tab-background-color);
+  color: var(--dv-activegroup-visiblepanel-tab-color);
+}
+.dv-tabs-overflow-container .dv-inactive-tab {
+  background-color: var(--dv-activegroup-hiddenpanel-tab-background-color);
+  color: var(--dv-activegroup-hiddenpanel-tab-color);
+}
+.dv-tabs-and-actions-container {
+  display: flex;
+  background-color: var(--dv-tabs-and-actions-container-background-color);
+  flex-shrink: 0;
+  box-sizing: border-box;
+  height: var(--dv-tabs-and-actions-container-height);
+  font-size: var(--dv-tabs-and-actions-container-font-size);
+}
+.dv-tabs-and-actions-container.dv-single-tab.dv-full-width-single-tab .dv-scrollable {
+  flex-grow: 1;
+}
+.dv-tabs-and-actions-container.dv-single-tab.dv-full-width-single-tab .dv-tabs-container {
+  flex-grow: 1;
+}
+.dv-tabs-and-actions-container.dv-single-tab.dv-full-width-single-tab .dv-tabs-container .dv-tab {
+  flex-grow: 1;
+  padding: 0px;
+}
+.dv-tabs-and-actions-container.dv-single-tab.dv-full-width-single-tab .dv-void-container {
+  flex-grow: 0;
+}
+.dv-tabs-and-actions-container .dv-void-container {
+  display: flex;
+  flex-grow: 1;
+}
+.dv-tabs-and-actions-container .dv-void-container.dv-draggable {
+  cursor: grab;
+}
+.dv-tabs-and-actions-container .dv-right-actions-container {
+  display: flex;
+}
+.dv-tabs-and-actions-container .dv-right-actions-container.dv-right-actions-container-vertical {
+  flex-direction: column;
+}
+.dv-tabs-and-actions-container.dv-groupview-header-vertical {
+  flex-direction: column;
+  height: auto;
+  width: var(--dv-tabs-and-actions-container-height);
+}
+.dv-watermark {
+  display: flex;
+  height: 100%;
+}/*
+ * ChatCut dockview theme — default-tone panels with text tabs.
+ *
+ * Panels and tab bar use surface-default (#181818) as the ground tone.
+ * Active tabs use text contrast and weight to stay aligned with the Web shell.
+ */
+
+.dockview-theme-chatcut {
+  /* Panel content background — surface-default as ground tone */
+  --dv-background-color: var(--surface-default);
+  --dv-group-view-background-color: var(--surface-default);
+
+  /* ── Tab bar ── 28px header band, flush with panel content (same
+        surface-default) so it doesn't read as a separate strip on dark
+        skins where any ΔL between bar and content shows as a visible
+        block. Tabs themselves stay transparent — affordance comes from
+        text contrast + (Se7en lab) the LED dot. */
+  --dv-tabs-and-actions-container-background-color: var(--surface-default);
+  --dv-tabs-and-actions-container-height: 28px;
+  --dv-tabs-and-actions-container-font-size: var(--ui-font-body);
+  --dv-tab-font-size: var(--ui-font-body);
+  --dv-tabs-container-scrollbar-color: var(--muted-foreground);
+
+  /* ── Tab backgrounds — all transparent. Active state is communicated
+        purely by the LED dot (and a small text-weight shift), keeping
+        the visual language consistent with Braun's "color = function
+        signal, single source of truth" grammar. ── */
+  --dv-activegroup-visiblepanel-tab-background-color: transparent;
+  --dv-activegroup-hiddenpanel-tab-background-color: transparent;
+  --dv-activegroup-visiblepanel-tab-color: var(--foreground);
+  --dv-activegroup-hiddenpanel-tab-color: var(--text-secondary);
+
+  --dv-inactivegroup-visiblepanel-tab-background-color: transparent;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: transparent;
+  --dv-inactivegroup-visiblepanel-tab-color: var(--foreground);
+  --dv-inactivegroup-hiddenpanel-tab-color: var(--text-secondary);
+
+  /* ── Tab dividers ── hidden */
+  --dv-tab-divider-color: transparent;
+
+  /* ── Panel separator borders ── same weight as other UI dividers */
+  --dv-separator-border: var(--divider);
+  --dv-paneview-header-border-color: transparent;
+
+  /* ── Drop indicator ── primary accent */
+  --dv-drag-over-background-color: oklch(from var(--primary) l c h / 0.1);
+  --dv-drag-over-border-color: oklch(from var(--primary) l c h / 0.25);
+
+  /* ── Resize sash ── invisible until hover */
+  --dv-separator-handle-background-color: transparent;
+  --dv-separator-handle-hover-background-color: oklch(
+    from var(--primary) l c h / 0.15
+  );
+
+  /* ── Focus outline ── */
+  --dv-paneview-active-outline-color: transparent;
+
+  /* ── Icon hover ── */
+  --dv-icon-hover-background-color: var(--surface-tint);
+
+  /* ── Floating panels: flat, as every overlay is ── */
+  --dv-floating-box-shadow: none;
+
+  /* ── Sharp edges ── */
+  --dv-border-radius: 0px;
+  --dv-overlay-z-index: 900;
+}
+
+:root[data-chatcut-skin="adobe-premiere"] .dockview-theme-chatcut {
+  --dv-floating-box-shadow: none;
+  --dv-activegroup-visiblepanel-tab-color: var(--primary);
+}
+
+:root[data-chatcut-skin="adobe-premiere"]
+  .dockview-theme-chatcut
+  .dv-tabs-and-actions-container {
+  border-bottom: 1px solid var(--divider);
+}
+
+:root[data-chatcut-skin="adobe-premiere"] .dockview-theme-chatcut .dv-tab {
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+}
+
+:root[data-chatcut-skin="adobe-premiere"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab) {
+  border-bottom-color: var(--text-secondary);
+}
+
+:root[data-chatcut-skin="adobe-premiere"]
+  .dockview-theme-chatcut
+  .dv-active-group
+  .dv-tab:not(.dv-inactive-tab) {
+  border-bottom-color: var(--primary);
+  color: var(--primary);
+}
+
+:root[data-chatcut-skin="adobe-premiere"]
+  .dockview-theme-chatcut
+  .dv-tab
+  .dv-led-dot {
+  display: none;
+}
+
+:root[data-chatcut-skin="davinci-resolve"] .dockview-theme-chatcut {
+  --dv-floating-box-shadow: none;
+  --dv-tabs-and-actions-container-height: 30px;
+  --dv-tabs-and-actions-container-background-color: var(--surface-base);
+  --dv-activegroup-visiblepanel-tab-background-color: transparent;
+  --dv-inactivegroup-visiblepanel-tab-background-color: transparent;
+}
+
+:root[data-chatcut-skin="davinci-resolve"]
+  .dockview-theme-chatcut
+  .dv-tabs-and-actions-container {
+  border-bottom: 1px solid var(--divider);
+}
+
+:root[data-chatcut-skin="davinci-resolve"] .dockview-theme-chatcut .dv-tab {
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+}
+
+:root[data-chatcut-skin="davinci-resolve"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab, :only-child) {
+  border-bottom-color: var(--resolve-tab-indicator);
+  color: var(--text-primary);
+}
+
+:root[data-chatcut-skin="davinci-resolve"] .dockview-theme-chatcut .dv-led-dot {
+  display: none;
+}
+
+/* Classic Console: panel headers are a lighter strip under the darker app bar,
+   so each panel reads as its own unit. Every tab is a drawn folder, as in
+   Final Cut Pro 7: the views behind sit back in a darker face on the strip's
+   baseline, and the current one stands in front in the panel's face and opens
+   into it. The panel that has focus underlines its current tab in the orange
+   lamp; tabs keep no status dot or the room for one. */
+:root[data-chatcut-skin="classic-console"] .dockview-theme-chatcut {
+  --dv-floating-box-shadow: none;
+  --dv-tabs-and-actions-container-height: 28px;
+  --dv-tabs-and-actions-container-background-color: var(--console-header);
+  /* Drawn as a hairline on the splitter below. */
+  --dv-separator-border: transparent;
+}
+
+/* Every tab sits on one baseline that runs the strip's whole width; the
+   current tab's panel-colored face covers it where the folder opens. */
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tabs-and-actions-container {
+  border-bottom: 0;
+  box-shadow: inset 0 -0.5px var(--console-hairline);
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tabs-container {
+  align-items: flex-end;
+  gap: 0;
+  padding-left: 6px;
+}
+
+/* A folder behind: a step darker than the strip, outlined, standing on the
+   baseline. Hover doesn't tint it. */
+:root[data-chatcut-skin="classic-console"] .dockview-theme-chatcut .dv-tab {
+  position: relative;
+  height: 22px;
+  padding: 0 10px;
+  border-radius: 0 !important;
+  background: var(--console-tab-behind) !important;
+  box-shadow:
+    inset 0.5px 0.5px var(--console-hairline),
+    inset -0.5px -0.5px var(--console-hairline) !important;
+}
+
+/* Neighbors share one hairline: each folder overlaps the one before it, so
+   none hangs past either end of the strip (that would scroll it). */
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab
+  + .dv-tab {
+  margin-left: -0.5px;
+}
+
+/* The current folder stands in front in the panel's face, open at the foot. */
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab.dv-active-tab {
+  z-index: 1;
+  background: var(--surface-default) !important;
+  box-shadow:
+    inset 0.5px 0.5px var(--console-hairline),
+    inset -0.5px 0 var(--console-hairline) !important;
+}
+
+/* The Viewer's panel is its dark matte, not a page in the panel's face, so
+   its current folder stays closed: the strip's baseline runs under it. On
+   the focused panel the orange underline closes it instead. */
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab.dv-active-tab:has([data-panel-id="canvas"]) {
+  box-shadow:
+    inset 0.5px 0.5px var(--console-hairline),
+    inset -0.5px -0.5px var(--console-hairline) !important;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-groupview.dv-active-group
+  .dv-tab.dv-active-tab {
+  box-shadow:
+    inset 0 -2px var(--console-line-lit),
+    inset 0.5px 0.5px var(--console-hairline),
+    inset -0.5px 0 var(--console-hairline) !important;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id] {
+  display: grid !important;
+  gap: 0 !important;
+  align-items: center;
+  justify-content: start;
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  > span:not(.dv-led-dot) {
+  grid-area: 1 / 1;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab.dv-inactive-tab
+  [data-panel-id] {
+  color: var(--console-tab-behind-ink) !important;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id],
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id]
+  .dv-panel-tab-label-text {
+  color: var(--foreground);
+  font-weight: 400 !important;
+  text-shadow:
+    0.18px 0 0 currentColor,
+    -0.18px 0 0 currentColor;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  :is(.dv-panel-tab-label-reserve, .dv-panel-tab-label-text) {
+  font-weight: 400;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  [data-library-panel-content] {
+  padding-inline: 0.75rem;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  :is([data-assets-panel-toolbar], [data-assets-panel-content]) {
+  padding-left: 0.75rem;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  :is([data-assets-panel-grid], [data-assets-panel-list]) {
+  padding-inline: 0;
+  padding-top: 0;
+}
+
+/* Panel dividers: one device-pixel hairline; the splitter stays the grab
+   area, and lights up in the "on" color while dragged. */
+:root[data-chatcut-skin="classic-console"] .dockview-theme-chatcut .dv-sash {
+  background-color: transparent !important;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container
+  > .dv-sash-container
+  > .dv-sash::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  background: var(--console-hairline);
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container.dv-horizontal
+  > .dv-sash-container
+  > .dv-sash::after {
+  top: 0;
+  bottom: 0;
+  left: calc(50% - 0.25px);
+  width: 0.5px;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container.dv-vertical
+  > .dv-sash-container
+  > .dv-sash::after {
+  left: 0;
+  right: 0;
+  top: calc(50% - 0.25px);
+  height: 0.5px;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container
+  > .dv-sash-container
+  > .dv-sash:hover::after {
+  background: #5f6458;
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container
+  > .dv-sash-container
+  > .dv-sash:active::after {
+  background: var(--primary);
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container.dv-horizontal
+  > .dv-sash-container
+  > .dv-sash:active::after {
+  width: 2px;
+  left: calc(50% - 1px);
+}
+
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container.dv-vertical
+  > .dv-sash-container
+  > .dv-sash:active::after {
+  height: 2px;
+  top: calc(50% - 1px);
+}
+
+/* The divider is that hairline on the splitter, so the separator's opaque
+   backing below would only paint a pale pixel inside the next panel. */
+:root[data-chatcut-skin="classic-console"]
+  .dockview-theme-chatcut
+  .dv-split-view-container.dv-separator-border
+  > .dv-view-container
+  > .dv-view:not(:first-child)::before {
+  background: none;
+}
+
+/* Only groups isolate: branch isolation traps separators beneath Dockview's
+   panel overlays, which are portalled outside the split tree. */
+.dockview-theme-chatcut .dv-view > .dv-groupview {
+  isolation: isolate;
+}
+
+/* An opaque backing prevents translucent separators compounding at joins. */
+.dockview-theme-chatcut
+  .dv-split-view-container.dv-separator-border
+  > .dv-view-container
+  > .dv-view:not(:first-child)::before {
+  background: linear-gradient(
+      var(--dv-separator-border),
+      var(--dv-separator-border)
+    )
+    var(--surface-default);
+}
+
+/* ─────────────────────────────────────────────────────
+ * Panel render overlay — suppress browser focus ring.
+ * DockView gives .dv-render-overlay tabIndex=-1 and calls
+ * .focus() on it when activating a panel (e.g. Enter on a
+ * tab). This causes the browser's default white focus ring
+ * to appear on the inner content area.
+ * outline:none here does NOT affect inner elements because
+ * outline is not an inherited CSS property.
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-render-overlay {
+  outline: none;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Recessed panels — timeline & media groups use surface-base
+ * so AI and viewer panels feel more prominent.
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-groupview:has([data-panel-id="timeline"]) {
+  --dv-background-color: var(--surface-base);
+  --dv-group-view-background-color: var(--surface-base);
+  --dv-tabs-and-actions-container-background-color: var(--surface-base);
+}
+
+/* The timeline toolbar already identifies the panel, so a Timeline group with
+   no other tabs shows no tab bar. */
+.dockview-theme-chatcut
+  .dv-groupview:has(
+    .dv-tabs-container > .dv-tab:only-child [data-panel-id="timeline"]
+  )
+  .dv-tabs-and-actions-container {
+  height: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Tab bar — no divider line. The surface-base background (set on
+ * --dv-tabs-and-actions-container-background-color above) is one step
+ * darker than panel content (surface-default), and that tonal step alone
+ * is enough to read the bar as a separate strip.
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-tabs-and-actions-container {
+  border-bottom: none;
+}
+
+/* Every panel's first tab label starts on the panel inset (12px under
+   Se7en), the same line its toolbar, list, inspector rows and chat start on. */
+.dockview-theme-chatcut .dv-tabs-container {
+  padding-left: 8px;
+  padding-right: 6px;
+  gap: 0;
+  min-width: 0;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  overscroll-behavior-x: contain;
+  -ms-overflow-style: none;
+  scrollbar-color: transparent transparent;
+  scrollbar-width: none;
+  scroll-padding-inline: 6px;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 6px,
+    #000 calc(100% - 6px),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 6px,
+    #000 calc(100% - 6px),
+    transparent 100%
+  );
+}
+
+.dockview-theme-chatcut .dv-tabs-container::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* ─────────────────────────────────────────────────────
+ * All tabs — flat by default; hover gets a small rectangular tint. LED dot
+ * still does the active-state work, while the radius keeps hover chrome
+ * consistent with the rest of Se7en's controls.
+ * Each tab is exactly the height of the bar so vertical centering of
+ * dot+label is automatic via flex.
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-tab {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  margin: 0;
+  padding: 0 8px;
+  height: 100%;
+}
+
+.dockview-theme-chatcut .dv-tab:first-child {
+  margin-left: 0;
+}
+
+/* Se7en's Braun-like tab treatment is intentionally tighter than the
+   default dockview chrome: same typography, less air. Leonardo keeps the
+   default spacing it was tuned around. */
+:root[data-chatcut-skin="ableton-sunlit"] .dockview-theme-chatcut,
+:root[data-chatcut-skin="ableton-moonlit"] .dockview-theme-chatcut {
+  --dv-tabs-and-actions-container-height: 26px;
+  --se7en-panel-tab-active-shadow:
+    0.18px 0 0 currentColor, -0.18px 0 0 currentColor;
+  /* Sentence case at the panels' body step, over the Se7en lab's runtime
+     tab style (hence the !important below). */
+  --se7en-panel-tab-font-size: var(--ui-font-body);
+  --se7en-panel-tab-letter-spacing: 0;
+  --se7en-panel-tab-transform: none;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tabs-container,
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tabs-container {
+  padding-left: 6px;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"] .dockview-theme-chatcut .dv-tab,
+:root[data-chatcut-skin="ableton-moonlit"] .dockview-theme-chatcut .dv-tab {
+  padding-inline: 6px;
+}
+
+/* A panel's title starts on its content's edge: tool panels at 12, the AI
+   panel's reading column, where the chat and its composer start, at 16. */
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tabs-container:has([data-panel-id="ai"]),
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tabs-container:has([data-panel-id="ai"]) {
+  padding-left: calc(var(--ui-inset-reading) - 6px);
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id] {
+  gap: 0 !important;
+  font-size: var(--se7en-panel-tab-font-size) !important;
+  font-weight: 400 !important;
+  letter-spacing: var(--se7en-panel-tab-letter-spacing);
+  text-transform: var(--se7en-panel-tab-transform);
+  display: grid !important;
+  align-items: center;
+  justify-content: start;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-label-script="cjk"],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-label-script="cjk"] {
+  --se7en-panel-tab-active-shadow:
+    0.12px 0 0 currentColor, -0.12px 0 0 currentColor;
+  --se7en-panel-tab-font-size: var(--ui-font-body);
+  --se7en-panel-tab-letter-spacing: 0;
+  --se7en-panel-tab-transform: none;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  > span:not(.dv-led-dot),
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  > span:not(.dv-led-dot) {
+  grid-area: 1 / 1;
+}
+
+.dockview-theme-chatcut .dv-panel-tab-label {
+  display: grid;
+  align-items: center;
+}
+
+.dockview-theme-chatcut .dv-panel-tab-label > span {
+  grid-area: 1 / 1;
+}
+
+.dockview-theme-chatcut .dv-panel-tab-label-reserve {
+  visibility: hidden;
+  pointer-events: none;
+  font-weight: inherit;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-panel-tab-label-reserve,
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-panel-tab-label-reserve {
+  font-weight: 400;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  .dv-panel-tab-label-text,
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  .dv-panel-tab-label-text {
+  font-weight: 400;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id]
+  .dv-panel-tab-label-text,
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id]
+  .dv-panel-tab-label-text {
+  color: var(--foreground);
+  font-weight: 400;
+  text-shadow: var(--se7en-panel-tab-active-shadow);
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id] {
+  color: var(--foreground);
+  font-weight: 400 !important;
+  text-shadow: var(--se7en-panel-tab-active-shadow);
+}
+
+/* Se7en's first dock tab glyph starts at 6px gutter + 6px tab padding.
+   Panel content and toolbar chrome start on that same 12px panel inset. */
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  [data-library-panel-content],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  [data-library-panel-content] {
+  padding-inline: 0.75rem;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-toolbar],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-toolbar],
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-content],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-content] {
+  padding-left: 0.75rem;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-grid],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-grid],
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-list],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  [data-assets-panel-list] {
+  padding-inline: 0;
+  padding-top: 0;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  [data-transcript-panel-toolbar],
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  [data-transcript-panel-toolbar] {
+  margin-inline: 0.75rem;
+}
+
+:root[data-chatcut-skin^="codex-"] .dockview-theme-chatcut {
+  --dv-tabs-and-actions-container-height: 26px;
+  --codex-panel-tab-active-shadow:
+    0.18px 0 0 currentColor, -0.18px 0 0 currentColor;
+  --codex-panel-tab-font-size: 12px;
+  --codex-panel-tab-letter-spacing: 0.02em;
+  --codex-panel-tab-transform: uppercase;
+}
+
+:root[data-chatcut-skin^="codex-"] .dockview-theme-chatcut .dv-tabs-container {
+  padding-left: 6px;
+}
+
+:root[data-chatcut-skin^="codex-"] .dockview-theme-chatcut .dv-tab {
+  padding-inline: 6px;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id] {
+  gap: 0 !important;
+  font-size: var(--codex-panel-tab-font-size) !important;
+  font-weight: 400 !important;
+  letter-spacing: var(--codex-panel-tab-letter-spacing);
+  text-transform: var(--codex-panel-tab-transform);
+  display: grid !important;
+  align-items: center;
+  justify-content: start;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-label-script="cjk"] {
+  --codex-panel-tab-active-shadow:
+    0.12px 0 0 currentColor, -0.12px 0 0 currentColor;
+  --codex-panel-tab-font-size: 13px;
+  --codex-panel-tab-letter-spacing: 0;
+  --codex-panel-tab-transform: none;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  > span:not(.dv-led-dot) {
+  grid-area: 1 / 1;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-panel-tab-label-reserve {
+  font-weight: 400;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-tab
+  [data-panel-id]
+  .dv-panel-tab-label-text {
+  font-weight: 400;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id]
+  .dv-panel-tab-label-text {
+  color: var(--foreground);
+  font-weight: 400;
+  text-shadow: var(--codex-panel-tab-active-shadow);
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  .dv-tab:not(.dv-inactive-tab)
+  [data-panel-id] {
+  color: var(--foreground);
+  font-weight: 400 !important;
+  text-shadow: var(--codex-panel-tab-active-shadow);
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  [data-library-panel-content] {
+  padding-inline: 0.75rem;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  [data-assets-panel-toolbar],
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  [data-assets-panel-content] {
+  padding-left: 0.75rem;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  [data-assets-panel-grid],
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  [data-assets-panel-list] {
+  padding-inline: 0;
+  padding-top: 0;
+}
+
+:root[data-chatcut-skin^="codex-"]
+  .dockview-theme-chatcut
+  [data-transcript-panel-toolbar] {
+  margin-inline: 0.75rem;
+}
+
+/* ─────────────────────────────────────────────────────
+ * LED status dot — the only signal that a tab is active.
+ *
+ *   • Inactive tab → dim grey ring (text-tertiary at low alpha)
+ *   • Active tab   → primary accent fill with soft glow halo
+ *   • Single-tab group → dot is hidden (no information to convey)
+ *
+ * The "active" tab carries no dockview class — it's the absence of
+ * `dv-inactive-tab` that flags it, so the dim styles use that class
+ * and the lit styles are the bare-tab default.
+ * ───────────────────────────────────────────────────── */
+/* LED dot is hidden by default — only the Se7en color lab opts in via
+   tabStyle "led" or "led-uppercase". Other skins (and Se7en in its
+   default "uppercase" tab mode) keep tabs as plain typography. */
+.dockview-theme-chatcut .dv-led-dot {
+  display: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  background: var(--primary);
+  box-shadow: 0 0 6px oklch(from var(--primary) l c h / 0.45);
+  transition:
+    background-color 120ms ease,
+    box-shadow 120ms ease,
+    opacity 120ms ease;
+}
+
+.dockview-theme-chatcut .dv-tab.dv-inactive-tab .dv-led-dot {
+  background: var(--text-tertiary);
+  box-shadow: none;
+  opacity: 0.32;
+}
+
+/* A single-tab group needs no status light to distinguish its selected tab. */
+.dockview-theme-chatcut .dv-tabs-container > .dv-tab:only-child .dv-led-dot {
+  display: none;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Hide tab dividers
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-tabs-container .dv-tab::before {
+  display: none !important;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Inactive tab hover — no background, just lift the LED dot's opacity
+ * and the text color one notch so it's clear the row is interactive.
+ * Must exceed dockview base specificity (0,6,0).
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut
+  .dv-groupview.dv-active-group
+  > .dv-tabs-and-actions-container
+  .dv-tabs-container
+  > .dv-tab.dv-inactive-tab:hover,
+.dockview-theme-chatcut
+  .dv-groupview.dv-inactive-group
+  > .dv-tabs-and-actions-container
+  .dv-tabs-container
+  > .dv-tab.dv-inactive-tab:hover {
+  background-color: var(--surface-tint);
+  color: var(--foreground);
+  cursor: pointer;
+}
+
+.dockview-theme-chatcut .dv-tab.dv-inactive-tab:hover .dv-led-dot {
+  opacity: 0.55;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Tab close button: hidden until hover
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-default-tab-action {
+  opacity: 0;
+  transition: opacity 150ms ease;
+}
+
+.dockview-theme-chatcut .dv-tab:hover .dv-default-tab-action {
+  opacity: 0.5;
+}
+
+.dockview-theme-chatcut .dv-default-tab-action:hover {
+  opacity: 1;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Void container: fill remaining tab bar space for drops.
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-void-container {
+  flex: 1 0 0px;
+  overflow: hidden;
+}
+
+/* Replace default color-block drop overlay with a vertical line */
+.dockview-theme-chatcut .dv-void-container .dv-drop-target-selection {
+  background: transparent !important;
+  border: none !important;
+  border-left: 2px solid oklch(from var(--primary) l c h / 0.8) !important;
+  width: 2px !important;
+  margin: 4px 0;
+  border-radius: 1px;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Hide the overflow dropdown — dockview falsely detects
+ * overflow even when all tabs are visible. Tabs are still
+ * scrollable when they genuinely don't fit.
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-tabs-overflow-dropdown-default {
+  display: none;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Resize sash transition
+ * ───────────────────────────────────────────────────── */
+.dockview-theme-chatcut .dv-split-view-sash {
+  z-index: 1;
+  transition: background-color 150ms ease;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Glasspane: during tab/group drag, disable pointer-events
+ * on panel content so drag events reach dockview's drop
+ * targets instead of being captured by video/canvas/etc.
+ *
+ * Target .dv-view-content and dockview's render overlay (below
+ * dockview's drop-target overlay) so dockview's own drop zones stay
+ * interactive.
+ *
+ * EXCEPTION: Don't disable pointer-events on transcript panel
+ * because it needs to receive dragover events for CodeMirror's
+ * internal drag-and-drop (reordering paragraphs).
+ * ───────────────────────────────────────────────────── */
+body.dockview-dragging .dv-view-content:not(:has(.transcript-panel-wrapper)) {
+  pointer-events: none !important;
+}
+
+body.dockview-dragging .dv-render-overlay:not(:has(.transcript-panel-wrapper)) {
+  pointer-events: none !important;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Fix for CodeMirror drop indicator visibility
+ * ───────────────────────────────────────────────────── */
+
+/* Only allow overflow on the transcript panel chain so the
+   CodeMirror paragraph drop indicator (position: fixed portal)
+   remains visible. Keep other dockview containers untouched
+   so drop-zone clipping works correctly for tab drags. */
+.dockview-theme-chatcut .transcript-panel-wrapper {
+  overflow: visible !important;
+}
+
+/* Ensure drop indicator is visible */
+.drop-indicator-line {
+  background-color: var(--primary) !important;
+  pointer-events: none !important;
+}
+
+.drop-indicator-layer {
+  pointer-events: none !important;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Drop overlays — three distinct visual treatments
+ *
+ * A. Tab insertion (drag onto a specific tab)
+ *    → vertical line at insertion point, no color block
+ * B. Tab merge (drag to content center)
+ *    → full-group preview and a line at end of tab bar
+ * C. Panel split (drag to content left/right edge)
+ *    → filled preview covering full panel height
+ * ───────────────────────────────────────────────────── */
+
+/* A. Tab insertion — border line at the tab boundary.
+ *    The overlay is position: relative with left/width set via inline style
+ *    (left: 0 + width: 50% for "left", left: 50% + width: 50% for "right"),
+ *    so we use border-left/right to place the line at the correct edge. */
+.dockview-theme-chatcut .dv-tab .dv-drop-target-selection.dv-drop-target-left {
+  background: transparent !important;
+  border: none !important;
+  border-left: 2px solid oklch(from var(--primary) l c h / 0.8) !important;
+}
+
+.dockview-theme-chatcut .dv-tab .dv-drop-target-selection.dv-drop-target-right {
+  background: transparent !important;
+  border: none !important;
+  border-right: 2px solid oklch(from var(--primary) l c h / 0.8) !important;
+}
+
+/* B. Tab merge — keep the destination visible across the whole content area. */
+.dockview-theme-chatcut
+  .dv-content-container
+  .dv-drop-target-selection.dv-drop-target-center {
+  background: oklch(from var(--primary) l c h / 0.08) !important;
+  border: 1px solid oklch(from var(--primary) l c h / 0.4) !important;
+}
+
+.dockview-theme-chatcut
+  .dv-groupview:has(
+    .dv-content-container .dv-drop-target-selection.dv-drop-target-center
+  )
+  .dv-tabs-container::after {
+  content: "";
+  width: 2px;
+  align-self: stretch;
+  margin: 6px 1px;
+  background: oklch(from var(--primary) l c h / 0.8);
+  border-radius: 1px;
+  flex-shrink: 0;
+}
+
+/* The split preview must cover the header regardless of the active theme. */
+.dockview-theme-chatcut
+  .dv-content-container
+  .dv-drop-target-selection.dv-drop-target-left,
+.dockview-theme-chatcut
+  .dv-content-container
+  .dv-drop-target-selection.dv-drop-target-right {
+  top: calc(-1 * var(--dv-tabs-and-actions-container-height)) !important;
+  height: calc(100% + var(--dv-tabs-and-actions-container-height)) !important;
+  border: 1px solid oklch(from var(--primary) l c h / 0.25) !important;
+}
+
+/* ─────────────────────────────────────────────────────
+ * Se7en panel headers use text selection, matching the Web editor.
+ * ───────────────────────────────────────────────────── */
+:root[data-chatcut-skin="ableton-sunlit"] .dockview-theme-chatcut,
+:root[data-chatcut-skin="ableton-moonlit"] .dockview-theme-chatcut {
+  --dv-tabs-and-actions-container-height: 34px;
+  --dv-activegroup-visiblepanel-tab-background-color: transparent;
+  --dv-inactivegroup-visiblepanel-tab-background-color: transparent;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tabs-container,
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tabs-container {
+  align-items: center;
+  gap: 2px;
+  padding-left: 6px;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"] .dockview-theme-chatcut .dv-tab,
+:root[data-chatcut-skin="ableton-moonlit"] .dockview-theme-chatcut .dv-tab {
+  height: 26px;
+  padding-inline: 6px;
+  border-radius: 7px;
+  transition: background-color 120ms ease;
+}
+
+:root[data-chatcut-skin="ableton-sunlit"]
+  .dockview-theme-chatcut
+  .dv-tab.dv-inactive-tab:hover,
+:root[data-chatcut-skin="ableton-moonlit"]
+  .dockview-theme-chatcut
+  .dv-tab.dv-inactive-tab:hover {
+  background: var(--surface-tint);
+}
+
+/* Text contrast already identifies the active panel. */
+:root[data-chatcut-skin="ableton-sunlit"] .dockview-theme-chatcut .dv-led-dot,
+:root[data-chatcut-skin="ableton-moonlit"] .dockview-theme-chatcut .dv-led-dot {
+  display: none;
+}
+[data-slot="dialog-content"][data-plugin-media-picker="pinterest"] {
+  width: min(640px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  height: min(620px, 85dvh, calc(100dvh - 48px));
+  max-height: calc(100dvh - 48px);
+}
+
+[data-plugin-media-picker="pinterest"] > [data-slot="dialog-header"] {
+  padding: 24px 56px 20px 24px;
+  text-align: left;
+}
+
+[data-plugin-media-picker="pinterest"] > [data-slot="dialog-close"] {
+  top: 26px;
+  right: 24px;
+}
+
+.pinterest-reference-choice {
+  border: 1px solid var(--divider);
+  background: var(--surface-overlay);
+  padding: 3px;
+  transition:
+    border-color 120ms ease,
+    background-color 120ms ease;
+}
+
+.pinterest-reference-choice:hover {
+  border-color: var(--divider-strong);
+  background: var(--surface-tint);
+}
+
+.pinterest-reference-choice[aria-pressed="true"],
+.pinterest-reference-choice[aria-pressed="true"]:hover {
+  border-color: var(--primary);
+  background: color-mix(in oklch, var(--primary) 8%, var(--surface-overlay));
+}
+.voice-capsule {
+  /* Translucent white surface uses the editor's light neutral ink in either theme. */
+  --voice-ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --voice-ease-glide: cubic-bezier(0.22, 0.8, 0.24, 1);
+  color: oklch(0.4 0 0);
+  background: #fff;
+  border: 0;
+  border-radius: 9999px;
+  box-shadow: inset 0 0 0 0.5px #d8d5cf;
+  display: flex;
+  align-items: center;
+  height: 45px;
+  padding: 4.5px;
+  gap: 2px;
+}
+
+.voice-capsule-button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 36px;
+  flex-shrink: 0;
+  cursor: pointer;
+  border-radius: 50%;
+  transition:
+    opacity 160ms ease-out,
+    transform 220ms var(--voice-ease-settle);
+}
+.voice-capsule-button:hover > svg {
+  opacity: 0.72;
+}
+.voice-capsule-button:active {
+  transform: scale(0.94);
+}
+.voice-capsule-button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -3px;
+}
+.voice-capsule-button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.voice-capsule-button[aria-pressed="true"]:has(.voice-capsule-icon-selection) {
+  color: var(--primary);
+}
+.voice-capsule-button svg {
+  width: 18px;
+  height: 18px;
+  transition: opacity 140ms ease-out;
+}
+/* Match visible silhouettes, not just SVG boxes: selection needs the full
+   frame; the taller mic and wider handset need a smaller optical size.
+   Their stroke prop compensates for the smaller viewport. */
+.voice-capsule-button svg.voice-capsule-icon-compact {
+  width: 16px;
+  height: 16px;
+}
+.voice-compact-composer {
+  width: min(334px, calc(100vw - 100px));
+}
+.voice-compact-composer [data-composer-surface] {
+  background: rgb(255 255 255 / 98%);
+  backdrop-filter: blur(16px);
+  color: #292823;
+  border-radius: 9999px;
+  border: 0.5px solid #d9d7d1;
+}
+.voice-compact-composer [data-composer-row] {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) 32px;
+  gap: 6px;
+  align-items: center;
+  height: 44px;
+  min-height: 44px;
+  padding: 4px 7px;
+}
+.voice-compact-composer .voice-capsule-button {
+  width: 32px;
+}
+.voice-composer-action {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 36px;
+}
+.voice-compact-composer [data-ui="prompt-input-slot"] {
+  min-width: 0;
+  --voice-fade-start: 0px;
+  --voice-fade-end: 0px;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 var(--voice-fade-start),
+    #000 calc(100% - var(--voice-fade-end)),
+    transparent
+  );
+}
+.voice-compact-composer [data-overflow-start="true"] {
+  --voice-fade-start: 12px;
+}
+.voice-compact-composer [data-overflow-end="true"] {
+  --voice-fade-end: 12px;
+}
+.voice-compact-composer [data-testid="agent-composer-input"] {
+  padding: 6px 4px;
+  font-size: var(--ui-font-body);
+  line-height: 24px;
+  white-space: pre;
+  overflow-x: auto;
+  scrollbar-width: none;
+  color: #292823;
+}
+.voice-compact-composer [data-composer-toolbar] {
+  display: none;
+}
+.voice-compact-composer [data-composer-surface] [role="textbox"] + div {
+  top: 6px;
+  left: 4px;
+  font-size: var(--ui-font-body);
+  line-height: 24px;
+  color: #96948f;
+}
+
+/* The orb stays mounted through connection, input and docking changes. */
+.voice-capsule {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+  box-shadow: none;
+}
+.voice-capsule::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: rgb(255 255 255 / 94%);
+  backdrop-filter: blur(16px);
+  box-shadow: inset 0 0 0 0.5px #d8d5cf;
+  transition:
+    transform 360ms var(--voice-ease-settle),
+    opacity 200ms ease-out,
+    background 160ms ease-out;
+}
+.voice-capsule:hover::before {
+  background: #fff;
+}
+
+/* Reveal controls once the surface contains their full hit areas.
+   Tooltip also adds data-state to buttons; only the orb div may translate. */
+.voice-capsule > .voice-capsule-button {
+  transition:
+    opacity 180ms ease-out 280ms,
+    visibility 0s 280ms,
+    transform 220ms var(--voice-ease-settle);
+}
+.voice-capsule[data-connected="false"] > .voice-capsule-button,
+.voice-capsule[data-input-open="true"] > .voice-capsule-button {
+  transition-delay: 0s;
+}
+.voice-capsule > div[data-state] {
+  transition: transform 420ms var(--voice-ease-glide);
+}
+.voice-capsule[data-connected="false"]::before {
+  opacity: 0;
+  transform: scaleX(0.18);
+}
+.voice-capsule[data-connected="false"] > .voice-capsule-button {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.voice-capsule[data-connected="false"] > div[data-state] {
+  animation: voice-connect-breathe 1.65s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+.voice-capsule[data-input-open="true"]::before {
+  opacity: 0;
+}
+.voice-capsule[data-input-open="true"] > .voice-capsule-button {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.voice-capsule[data-input-open="true"] > div[data-state] {
+  transform: translateX(84px);
+}
+.voice-compact-composer {
+  animation: voice-input-reveal 420ms cubic-bezier(0.22, 0.8, 0.24, 1) both;
+}
+@keyframes voice-connect-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    filter: drop-shadow(0 2px 5px rgb(220 132 52 / 16%));
+  }
+  50% {
+    transform: scale(1.22);
+    filter: drop-shadow(0 3px 10px rgb(220 132 52 / 32%));
+  }
+}
+@keyframes voice-input-reveal {
+  from {
+    clip-path: inset(0 0 0 52% round 24px);
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    clip-path: inset(0 0 0 0 round 24px);
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voice-orb > * {
+    animation: none !important;
+  }
+  .voice-capsule::before,
+  .voice-capsule > * {
+    transition: none;
+    animation: none !important;
+  }
+  .voice-compact-composer {
+    animation: none;
+  }
+}
+
+.voice-connecting-cancel {
+  position: absolute;
+  inset: 0;
+  width: 45px;
+  margin-inline: auto;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.voice-connecting-cancel:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.voice-floating-entry {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  animation: voice-orb-arrive 520ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  transform-origin: bottom center;
+}
+.voice-floating-entry:has(.voice-capsule[data-connected="true"]) {
+  animation: none;
+}
+@keyframes voice-orb-arrive {
+  from {
+    transform: translateY(14px) scale(0.82);
+  }
+  to {
+    transform: translateY(0) scale(1);
+  }
+}
+.voice-progress {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  right: 0;
+  width: min(320px, calc(100vw - 56px));
+  padding: 12px 14px;
+  border-radius: var(--radius-card);
+  color: oklch(0.4 0 0);
+  background: rgb(255 255 255 / 94%);
+  border: 0.5px solid rgb(60 55 48 / 12%);
+  backdrop-filter: blur(16px);
+  transition: background 160ms ease-out;
+}
+
+.voice-attachments {
+  color: oklch(0.4 0 0);
+  -webkit-app-region: no-drag;
+}
+.voice-progress-content + .voice-attachments {
+  margin-top: 10px;
+}
+.voice-attachment-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.voice-attachment-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  min-width: 0;
+  max-width: calc(50% - 3px);
+  border-radius: var(--radius-control);
+  background: rgb(50 45 35 / 5%);
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+}
+.voice-attachment-chip:only-child {
+  max-width: 100%;
+}
+.voice-attachment-chips[data-batch="true"] .voice-attachment-chip {
+  max-width: calc(50% - 24px);
+}
+.voice-desktop-root:has(.voice-desktop-preview[data-collapsed="false"])
+  .voice-progress:has(.voice-attachments) {
+  max-height: max(120px, calc(100vh - 300px));
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #0002 transparent;
+}
+.voice-attachment-chip > span,
+.voice-attachment-row > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+.voice-attachment-chip > img,
+.voice-attachment-chip > video {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: var(--radius-control);
+  object-fit: cover;
+  background: #00000008;
+}
+.voice-attachment-chip > svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.voice-attachments button {
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+.voice-attachment-chip > button,
+.voice-attachment-row > button {
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: var(--radius-control);
+  opacity: 0.55;
+}
+.voice-attachment-chip > button:hover,
+.voice-attachment-row > button:hover {
+  background: #00000009;
+  opacity: 1;
+}
+.voice-attachment-count {
+  padding: 4px 7px;
+  font-size: var(--ui-font-caption);
+  line-height: var(--ui-leading-caption);
+  border-radius: var(--radius-control);
+  background: #00000006;
+}
+.voice-attachment-summary {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  color: #85817a;
+}
+.voice-attachment-summary button:hover {
+  color: #46433e;
+}
+.voice-attachment-list {
+  max-height: 132px;
+  overflow-y: auto;
+  margin-top: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: #0002 transparent;
+}
+.voice-attachment-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  min-height: 32px;
+}
+.voice-attachment-pending {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 6px;
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  color: #85817a;
+}
+.voice-progress[data-receiving="true"] {
+  border-color: #a39a8c;
+  border-style: dashed;
+  background: rgb(255 255 255 / 98%);
+  box-shadow: 0 0 0 5px rgb(255 255 255 / 24%);
+}
+.voice-drop-feedback {
+  position: absolute;
+  inset: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  color: #57524a;
+}
+.voice-progress[data-file-hint="true"],
+.voice-progress[data-receiving="true"] {
+  min-height: 78px;
+}
+.voice-progress[data-file-hint="true"] .voice-progress-body,
+.voice-progress[data-receiving="true"] .voice-progress-body {
+  visibility: hidden;
+  pointer-events: none;
+}
+[data-file-drag="true"],
+[data-file-drag="true"] * {
+  -webkit-app-region: no-drag !important;
+}
+.voice-progress[data-mode="status"] {
+  width: max-content;
+  min-width: 156px;
+  max-width: calc(100vw - 56px);
+}
+.voice-progress:hover {
+  background: #fff;
+}
+.voice-progress:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+.voice-progress-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.4;
+}
+.voice-progress-dot[data-working="true"] {
+  background: var(--primary);
+  opacity: 1;
+}
+@keyframes voice-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voice-floating-entry,
+  .voice-progress {
+    animation: none;
+    transition: none;
+  }
+}
+
+.voice-progress-content {
+  max-height: 80px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: auto;
+  scrollbar-color: auto;
+  margin-right: -10px;
+  padding-right: 10px;
+  font-size: var(--ui-font-body);
+  line-height: var(--ui-leading-body);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@keyframes voice-message-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voice-progress-content {
+    animation: none;
+  }
+}
+
+.voice-progress-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  color: var(--primary);
+}
+.voice-progress-status + .voice-progress-content:not(:empty) {
+  margin-top: 5px;
+}
+.voice-idle-hint {
+  color: oklch(0.58 0 0);
+  font-size: var(--ui-font-label);
+  line-height: var(--ui-leading-label);
+  font-weight: 400;
+}
+.voice-progress-led {
+  width: 5px;
+  height: 5px;
+  flex: 0 0 5px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: voice-progress-breathe 2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+@keyframes voice-progress-breathe {
+  0%,
+  100% {
+    opacity: 0.45;
+    box-shadow: 0 0 0 1px color-mix(in srgb, currentColor 5%, transparent);
+  }
+  50% {
+    opacity: 1;
+    box-shadow: 0 0 5px 1px color-mix(in srgb, currentColor 22%, transparent);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .voice-progress-led {
+    animation: none;
+  }
+}
+
+.voice-progress-status > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.voice-progress-content::-webkit-scrollbar {
+  width: 3px;
+}
+.voice-progress-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+.voice-progress-content::-webkit-scrollbar-thumb {
+  background: rgb(60 55 48 / 16%);
+  border-radius: 3px;
+}
+.voice-progress-content:hover::-webkit-scrollbar-thumb {
+  background: rgb(60 55 48 / 26%);
+}
+
+/* Match the exposed orb to the 45px input and preview controls. */
+.voice-capsule[data-input-open="true"] > div[data-state] canvas {
+  width: 60px;
+  height: 60px;
+}
+.voice-capsule[data-input-open="true"] > div[data-state] > div[aria-hidden] {
+  inset: -4.5px -3.5px !important;
+}
+
+.voice-orb-dismiss {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  z-index: 2;
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+.voice-orb-dismiss:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Activate the extra hit area only during a file drag, never over normal editing. */
+.voice-floating-entry[data-file-nearby="true"] {
+  isolation: isolate;
+}
+.voice-floating-entry[data-file-nearby="true"]::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  z-index: -1;
+  border-radius: 30px;
+  -webkit-app-region: no-drag;
+}
+.voice-progress[data-file-hint="true"] {
+  outline: 1px solid #a39a8c80;
+  outline-offset: 4px;
+  transition: outline-color 180ms ease;
+}
+.voice-progress[data-receiving="true"] {
+  outline-color: #a39a8c;
+}
+
+/* The docked and detached voice controls share the same renderer stylesheet. */
+:root[data-chatcut-skin="davinci-resolve"] {
+  .voice-capsule,
+  .voice-capsule-button,
+  .voice-desktop-preview,
+  .voice-desktop-preview-toggle {
+    border-radius: var(--radius-control);
+  }
+
+  .voice-capsule {
+    color: var(--text-secondary);
+  }
+
+  .voice-capsule::before,
+  .voice-capsule:hover::before,
+  .voice-desktop-preview-toggle,
+  .voice-compact-composer [data-composer-surface],
+  .voice-progress,
+  .voice-progress:hover {
+    border: 1px solid var(--divider-strong);
+    border-radius: var(--radius-control);
+    background: var(--surface-base);
+    color: var(--text-secondary);
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+
+  .voice-desktop-preview {
+    border: 1px solid var(--divider);
+    background: var(--surface-void);
+    box-shadow: none;
+  }
+
+  .voice-compact-composer [role="textbox"],
+  .voice-attachments,
+  .voice-drop-feedback {
+    color: var(--text-primary);
+  }
+
+  .voice-compact-composer [data-composer-surface] [role="textbox"] + div,
+  .voice-attachment-summary,
+  .voice-attachment-pending,
+  .voice-idle-hint {
+    color: var(--text-tertiary);
+  }
+
+  .voice-attachment-chip,
+  .voice-attachment-count {
+    background: var(--surface-raised);
+  }
+
+  .voice-progress:is([data-receiving="true"], [data-file-hint="true"]) {
+    border-color: var(--primary);
+  }
+}

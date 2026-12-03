@@ -1,0 +1,42 @@
+
+  subtitle-erase              Erase video subtitles or fixed text through Lyra CLI Service and
+                              AI MediaKit.
+  aigc                        AIGC asset generation (text/image to image/video) and async task
+                              result query.
+  transcode-image             Convert a local image to a web-safe JPEG/PNG file.
+  crop-image                  Crop a display-oriented pixel rectangle from a local image.
+  resize-image                Resize a local image, preserving aspect ratio when one dimension
+                              is omitted.
+  compress                    Compress a video file to a target resolution. Bitrate
+                              auto-derives from resolution and codec when not given.
+  trim-video                  Keep the source video interval [start,end), including
+                              synchronized audio.
+  trim-audio                  Keep the source audio interval [start,end).
+  change-video-speed          Change a whole local video's playback speed and create a new
+                              video.
+  change-audio-speed          Change a whole local audio file's playback speed and create a new
+                              file.
+  rotate                      Physically rotate the displayed input video by 0, 90, 180, or 270
+                              degrees and clear display rotation metadata.
+  extract-frames              Extract display-oriented JPEG/PNG frames at exact timestamps or a
+                              fixed interval.
+  extract-audio               Extract the audio track from a video file.
+  probe                       Probe a local audio, image, or video file and return stable
+                              technical metadata.
+  loudness                    Detect average and peak loudness of a local audio or video file.
+  measure-box                 Measure a sticker or picture-in-picture media layout box without
+                              creating a VE editor or Effect render instance.
+  beats                       Detect music beat positions in a local audio or video file. Video
+                              inputs are decoded to a temporary audio track in the runner.
+  object-matting, object-matting-trackGenerate a local video object-matting mask sequence without
+                              modifying any draft.
+  asr                         Recognize speech from a local audio or video file and return ASR
+                              sentences.
+  vad                         Detect voice-active segments in a local audio or video file
+                              (VAD).
+  feature                     Extract deterministic L2 visual features from local media or
+                              prepared image frames.
+  translate                   Translate sentence-level JSON produced by media asr without
+                              rerunning ASR.
+  understand                  Analyze a local media file and return material understanding
+                              metadata.

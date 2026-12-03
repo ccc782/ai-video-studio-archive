@@ -1,0 +1,34 @@
+﻿Manage draft projects (create / list / focus / ...).
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  create                      Create a new draft project
+  list                        List draft projects
+  focus                       Focus a draft project, so that the subsequent commands without
+                              `--ref` will use this project.
+  duplicate                   Duplicate a draft project
+  version                     Manage draft project version transitions
+  delete                      Delete a draft project
+  import                      Move an external draft project (created with `draft project
+                              create --dir`) back into the default Jianying/Capcut workspace.
+                              Auto-renames on name collision; PC only.
+
+EXAMPLES
+  $ lyra-cli draft project create --ref local://example
+  $ lyra-cli draft project create --ref local://example --dir ./outer
+
+LEARN MORE
+  Use `lyra-cli draft project <subcommand> --help` for more information.

@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "trae2api-web",
+    "target_origin":  "C:\\AI Video Studio工程参考\\_upstream\\trae2api-web",
+    "sandbox":  "C:\\AI Video Studio工程参考\\_iso\\runs\\trae2api-web",
+    "rea_argument":  "C:\\AIVIDE~1\\_iso\\runs\\TRAE2A~2\\src",
+    "mode":  "copy",
+    "isolated_at":  "2026-11-23T20:02:04.9992890+08:00",
+    "copy_seconds":  0.1,
+    "tree_sha256":  "24f5ca0ff5813352670c5620c0cd48bfd1b51ddfc78ed781a1fcbcc2139b119a",
+    "file_count":  42,
+    "total_bytes":  243182,
+    "rea_version":  "6.10.1",
+    "node_version":  "v24.22.3",
+    "source_paths":  "",
+    "analyze_ok":  true,
+    "analyze_seconds":  1.9,
+    "evidence_id":  "ev_77fb78e445682745ba5f5c0b28fbf7b12582aa5c7851a33ff24c60ebedab36e5",
+    "facts":  "out/rea-facts.json",
+    "digest":  "out/summary.md",
+    "stdout_log":  "out/rea.stdout.log",
+    "stderr_log":  "out/rea.stderr.log"
+}

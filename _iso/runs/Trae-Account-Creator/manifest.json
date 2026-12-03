@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "Trae-Account-Creator",
+    "target_origin":  "C:\\AI Video Studio工程参考\\_upstream\\Trae-Account-Creator",
+    "sandbox":  "C:\\AI Video Studio工程参考\\_iso\\runs\\Trae-Account-Creator",
+    "rea_argument":  "C:\\AIVIDE~1\\_iso\\runs\\TRAE-A~1\\src",
+    "mode":  "copy",
+    "isolated_at":  "2026-11-23T20:02:07.4152900+08:00",
+    "copy_seconds":  0.1,
+    "tree_sha256":  "0b820190e827bac00187ac7f9d76f8d8875bf1a13fed319825c322ff35e741a0",
+    "file_count":  27,
+    "total_bytes":  215499,
+    "rea_version":  "6.10.1",
+    "node_version":  "v24.22.3",
+    "source_paths":  "",
+    "analyze_ok":  true,
+    "analyze_seconds":  1.8,
+    "evidence_id":  "ev_0a48b033d935aaeb3d2c3e38848e513a25cb6a4689c8f3976b6e0d678728d30a",
+    "facts":  "out/rea-facts.json",
+    "digest":  "out/summary.md",
+    "stdout_log":  "out/rea.stdout.log",
+    "stderr_log":  "out/rea.stderr.log"
+}

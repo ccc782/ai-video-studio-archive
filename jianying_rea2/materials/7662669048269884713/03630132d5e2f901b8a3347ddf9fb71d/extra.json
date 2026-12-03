@@ -1,0 +1,59 @@
+{
+    "transition": {
+        "defaultDura": 2.0,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "\u6548\u679c\u8fdb\u5ea6",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "blurStrength",
+                "effect_key_cn": "\u6a21\u7cca\u5f3a\u5ea6",
+                "type": "float",
+                "default": 1.4,
+                "min": 0,
+                "max": 3
+            },
+            {
+                "effect_key": "panAmount",
+                "effect_key_cn": "\u5e73\u5e95\u9505\u6570\u91cf",
+                "type": "float",
+                "default": 0.38,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "panDirection",
+                "effect_key_cn": "\u5e73\u79fb\u65b9\u5411",
+                "type": "float",
+                "default": 1,
+                "min": -1,
+                "max": 1
+            },
+            {
+                "effect_key": "dividerTilt",
+                "effect_key_cn": "\u5206\u9694\u677f\u503e\u659c",
+                "type": "float",
+                "default": 0.12,
+                "min": -1,
+                "max": 1
+            },
+            {
+                "effect_key": "edgeSoftness",
+                "effect_key_cn": "\u8fb9\u7f18\u67d4\u8f6f\u5ea6",
+                "type": "float",
+                "default": 0.06,
+                "min": 0,
+                "max": 0.3
+            }
+        ]
+    }
+}

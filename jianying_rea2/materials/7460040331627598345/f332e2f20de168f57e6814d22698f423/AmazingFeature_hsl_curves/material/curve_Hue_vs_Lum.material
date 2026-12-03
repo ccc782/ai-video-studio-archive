@@ -1,0 +1,31 @@
+%YAML 1.1
+--- !Material &1
+name: !<str> ""
+guid: {a: 12631637005711383621, b: 13141981488271440542}
+xshader: {localId: 1, path: xshader/curve_Hue_vs_Lum.xshader}
+properties:
+  __class: PropertySheet
+  name: !<str> ""
+  guid: {a: 8594088477774837626, b: 2132089529336194967}
+  floatmap:
+    __class: Map
+  vec4map:
+    __class: Map
+  vec3map:
+    __class: Map
+  vec2map:
+    __class: Map
+  mat4map:
+    __class: Map
+  texmap:
+    __class: Map
+  intmap:
+    __class: Map
+renderQueue: 1
+enabledMacros:
+  __class: Map
+  AE_AreaLightNum: !<str> 0
+  AE_DirLightNum: !<str> 0
+  AE_PointLightNum: !<str> 0
+  AE_SpotLightNum: !<str> 0
+mshaderPath: !<str> ""

@@ -1,0 +1,62 @@
+﻿Generate or write back an AI transition between adjacent videos.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --after-seg-id TEXT Left video segment id; write the AI transition after this segment
+          --video-path TEXT   Existing AI transition product video. Omit to generate one
+          --effect-path TEXT  Local transition effect package path
+          --resource TEXT     Transition effect resource (vimo://<id> or local://<path>)
+          --duration <duration> 
+                              Transition duration; explicit unit required, e.g. 1.5s
+          --overlap TEXT      Overlap the two segments during the transition: true / false
+                              (default true)
+          --prompt TEXT       AI transition generation prompt; required when --video-path is
+                              omitted
+          --name TEXT         Transition effect display name
+          --effect-id TEXT    Transition effect id
+          --category-id TEXT  Transition effect category id
+          --category-name TEXT 
+                              Transition effect category name
+          --request-id TEXT   Upstream generation request id
+          --third-resource-id TEXT 
+                              Third-party resource id
+          --task-id TEXT      Local generation task id
+          --source-platform TEXT 
+                              Source platform code (int)
+          --skip-transtime-required TEXT 
+                              Skip the minimum transition-time requirement: true / false
+                              (default false)
+          --poll <seconds>    Maximum whole seconds to wait for AI transition generation;
+                              accepts 600 or 600s (default 600 when --video-path is omitted)
+          --video-resolution TEXT 
+                              Generated transition video resolution: 480p, 720p, or 1080p
+          --ratio TEXT        Generated transition video ratio, e.g. 16:9 or 9:16
+          --provider-params-json TEXT 
+                              Provider-specific generation parameters as a JSON object or @path
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Generate an AI transition from adjacent boundary frames, then write it back
+  $ lyra-cli draft algo ai-transition \
+      --prompt "cinematic dissolve with light streaks" \
+      --effect-path /tmp/transition_effect \
+      --duration 1.5s --poll 600s --after-seg-id <LEFT_UUID>
+  # Write an already generated AI transition product
+  $ lyra-cli draft algo ai-transition \
+      --video-path /tmp/ai_transition.mp4 --effect-path /tmp/transition_effect \
+      --duration 1.5s --after-seg-id <LEFT_UUID>
+  # Reference the transition effect by resource URI and overlap the two segments
+  $ lyra-cli draft algo ai-transition \
+      --video-path /tmp/ai_transition.mp4 --resource local:///tmp/transition_effect \
+      --overlap true --after-seg-id <LEFT_UUID>

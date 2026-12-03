@@ -1,0 +1,95 @@
+{
+  "purpose": "Synthetic structural contract fixture only; no media or quality certification",
+  "film_plan": {
+    "fps": 60,
+    "width": 1920,
+    "height": 1080,
+    "total_frames": 1800,
+    "package_lock": {
+      "engine_commit": "f1465a0cf55225bbd6fff05a4867976811b9b652",
+      "engine_version": "3.13.0-rc.2"
+    },
+    "groups": [
+      {
+        "id": "group-1",
+        "package_id": "classic-performance",
+        "package_version": "1.0.0",
+        "group_id": "claim-into-container",
+        "start_frame": 0,
+        "end_frame": 1800,
+        "source_cue_ids": [
+          "srt-1"
+        ],
+        "slots": {
+          "text-00": "新",
+          "text-01": "新",
+          "text-02": "新",
+          "text-03": "新",
+          "text-04": "新",
+          "text-05": "新",
+          "text-06": "新",
+          "text-07": "新",
+          "text-08": "新",
+          "text-09": "新",
+          "text-10": "新",
+          "text-11": "新",
+          "text-12": "新",
+          "text-13": "新",
+          "text-14": "新",
+          "text-15": "新",
+          "text-16": "新",
+          "text-17": "新"
+        },
+        "cues": [
+          {
+            "id": "container",
+            "output_frame": 60,
+            "source": "manual_verified"
+          },
+          {
+            "id": "proof",
+            "output_frame": 120,
+            "source": "manual_verified"
+          },
+          {
+            "id": "response",
+            "output_frame": 180,
+            "source": "manual_verified"
+          }
+        ]
+      }
+    ],
+    "continuity": [],
+    "audio_plan": {
+      "policy": "template_first",
+      "mixer_count": 1,
+      "narration": {
+        "asset_id": "master-1"
+      },
+      "events": []
+    }
+  },
+  "narration_master": {
+    "fps": 60,
+    "total_frames": 1800,
+    "source_asset_id": "master-1",
+    "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "cue_ids": [
+      "srt-1"
+    ],
+    "cue_ranges": [
+      {
+        "id": "srt-1",
+        "start_frame": 0,
+        "end_frame": 120
+      }
+    ],
+    "tracking": {
+      "sha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "timebase": "output_frames",
+      "coordinate_space": "normalized",
+      "subject_id": "presenter-1",
+      "total_frames": 1800
+    }
+  }
+}

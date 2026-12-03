@@ -1,0 +1,194 @@
+{
+  "retouch_all_info" : {
+    "category" : [
+      {
+        "default_value" : 0.8,
+        "items" : [
+          {
+            "category_id" : "skin_management",
+            "category_key" : "all",
+            "category_name" : "all",
+            "name" : "美白",
+            "resource_id" : "7408076966164778255",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "type" : "normal"
+          },
+          {
+            "category_id" : "skin_management",
+            "category_key" : "all",
+            "category_name" : "all",
+            "name" : "匀肤",
+            "resource_id" : "7408077497142693135",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "skin_management",
+            "category_key" : "all",
+            "category_name" : "all",
+            "name" : "丰盈",
+            "resource_id" : "7408076532146605312",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.5,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "skin_management",
+            "category_key" : "all",
+            "category_name" : "all",
+            "name" : "祛黑眼圈",
+            "resource_id" : "7408077132145937679",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.6,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "face_shape",
+            "category_key" : "all",
+            "category_name" : "all",
+            "name" : "小脸",
+            "resource_id" : "7406181120506678580",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "face_shape",
+            "category_key" : "all",
+            "category_name" : "all",
+            "name" : "下颌骨",
+            "resource_id" : "7408077346814627107",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "5913991",
+            "category_key" : "nose",
+            "category_name" : "五官精修",
+            "name" : "鼻大小",
+            "resource_id" : "7408077058544323874",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "5913991",
+            "category_key" : "nose",
+            "category_name" : "五官精修",
+            "name" : "山根",
+            "resource_id" : "7408077310651354402",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.16,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "5913990",
+            "category_key" : "eyes",
+            "category_name" : "五官精修",
+            "name" : "大眼",
+            "resource_id" : "7408077108586515746",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "auto_beauty",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "5913967",
+            "category_key" : "xiurong",
+            "category_name" : "美妆",
+            "name" : "自然",
+            "resource_id" : "7406181235799674127",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.5,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "exclusion_face",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "5913965",
+            "category_key" : "kouhong",
+            "category_name" : "美妆",
+            "name" : "自然裸色",
+            "resource_id" : "7408076994463780111",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.2,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "exclusion_face",
+            "type" : "normal"
+          },
+          {
+            "category_id" : "5913974",
+            "category_key" : "gaoguang",
+            "category_name" : "美妆",
+            "name" : "立体",
+            "resource_id" : "7406174224722824500",
+            "sliders" : [
+              {
+                "relative_max_value" : 0.7,
+                "relative_min_value" : 0
+              }
+            ],
+            "sub_type" : "exclusion_face",
+            "type" : "normal"
+          }
+        ],
+        "name" : "retouch",
+        "ui_type" : "normal"
+      }
+    ],
+    "max_face_count" : 5,
+    "version" : "0.0.3"
+  }
+}

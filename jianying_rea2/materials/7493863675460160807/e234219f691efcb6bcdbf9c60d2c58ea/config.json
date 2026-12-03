@@ -1,0 +1,29 @@
+{
+	"ae_tool": "AmazingEditor",
+	"bALG_BACH_CONFIG": true,
+	"effect": {
+		"Link": [
+			{
+				"path": "AmazingFeature_shadow/",
+				"type": "AmazingFeature",
+				"rtShare" : true,
+				"zorder": 8010
+			},
+			{
+				"path": "AmazingFeature/",
+				"type": "AmazingFeature",
+				"rtShare" : true,
+				"zorder": 8011
+			}
+		],
+		"model_names": {
+            "alg_model": [
+                "tt_face_extra",
+                "tt_fsnew_base_jianying",
+                "tt_freid"
+            ]
+        }
+	},
+	"name": "Editor_Sticker_Config_TAG_Mqw8dWDdpbvbnchdXdMblcGdLcCd",
+	"version": "19.2.0"
+}

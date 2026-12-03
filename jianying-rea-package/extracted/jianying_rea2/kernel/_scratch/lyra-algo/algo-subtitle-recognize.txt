@@ -1,0 +1,64 @@
+﻿Recognize subtitles or lyrics from the draft or a segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Optional target segment id (raw id, no seg_id= prefix)
+          --language TEXT     Recognition language (BCP-47 code), e.g. zh / en / ja-JP
+          --recognize-type TEXT 
+                              Subtitle recognize type: subtitle (default) / lyrics
+          --mode TEXT         Recognition scope: draft (whole draft) / segment (one target
+                              segment)
+          --wait              Wait for the submitted algorithm task to reach a terminal state;
+                              omit to return a task id immediately
+          --timeout <duration> 
+                              Execution timeout; explicit unit required, e.g. 5min or 300s
+          --poll-interval <duration> 
+                              Progress poll interval; explicit unit required, e.g. 2s
+          --clear-previous TEXT 
+                              Clear previously recognized results before writing: true / false
+                              (default true)
+          --translate-language-code TEXT 
+                              Bilingual subtitle target language, e.g. en-US
+          --only-request-subtitles TEXT:{true,false} 
+                              Return ASR sentences without writing subtitle tracks
+          --subtitle-source TEXT:{0,1,2,3} 
+                              Subtitle source enum: 0 auto, 1 video, 2 sound, 3 audio
+          --clear-talking-head TEXT:{true,false} 
+                              Clear talking-head subtitle state: true / false
+          --subtitle-template-resource TEXT 
+                              Subtitle template resource URI to apply after subtitle
+                              recognition, vimo://<id>
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Recognize Chinese subtitles across the whole draft (mode=draft is implied)
+  $ lyra-cli draft algo subtitle-recognize --language zh
+  # Recognize lyrics instead of subtitles, keeping previous results
+  $ lyra-cli draft algo subtitle-recognize --recognize-type lyrics --clear-previous false
+  # Recognize a single segment
+  $ lyra-cli draft algo subtitle-recognize --language ja-JP --mode segment --seg-id <UUID>
+  # Recognize Japanese speech and write original plus Chinese subtitle tracks
+  $ lyra-cli draft algo subtitle-recognize --language ja-JP --translate-language-code zh-CN
+  # Return bilingual ASR sentences without modifying the draft
+  $ lyra-cli draft algo subtitle-recognize --language ja-JP --translate-language-code zh-CN --only-request-subtitles true
+  # Recognize subtitles and apply a subtitle template resource
+  $ lyra-cli draft algo subtitle-recognize --language zh --subtitle-template-resource vimo://<RESOURCE_ID>
+  # Tune polling / timeout for long recognition jobs
+  $ lyra-cli draft algo subtitle-recognize --poll-interval 2s --timeout 5min
+
+NOTES
+  - `subtitle-recognize` supports omitting --seg-id in mode=draft.
+  - Use --seg-id when --mode segment.
+  - Write mode returns result.subtitle_recognize summary; read generated text from the draft.
+  - --only-request-subtitles true does not write and returns result.subtitle_recognize.asr.

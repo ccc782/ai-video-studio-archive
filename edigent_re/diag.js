@@ -1,0 +1,10 @@
+﻿const v8=require('node:v8'),vm=require('node:vm'),fs=require('node:fs'),crypto=require('node:crypto');
+v8.setFlagsFromString('--no-lazy'); v8.setFlagsFromString('--no-flush-bytecode');
+const raw=fs.readFileSync('C:/AI/engine/core.bin');
+const len=raw.readUInt32LE(4), iv=raw.subarray(8,24);
+const key=crypto.createHash('sha256').update('edigent-core|'+iv.toString('hex')+'|'+len).digest();
+const d=crypto.createDecipheriv('aes-256-ctr',key,iv);
+const code=Buffer.concat([d.update(raw.subarray(24,raw.length-64)),d.final()]);
+console.log('len=',len,'code=',code.length,'tail64=',code.subarray(-64).toString('hex'));
+const s=new vm.Script(' '.repeat(len),{cachedData:code,filename:'edigent'});
+console.log('cachedDataRejected =',s.cachedDataRejected);

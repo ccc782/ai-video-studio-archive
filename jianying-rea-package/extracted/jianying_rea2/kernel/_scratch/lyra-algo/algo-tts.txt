@@ -1,0 +1,61 @@
+﻿Synthesize speech for a text segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Target segment id (required; raw id, no seg_id= prefix)
+          --text TEXT         TTS text content (required)
+          --speed TEXT        Playback / synthesis speed, e.g. 1.0
+          --speaker TEXT      TTS voice speaker id recognized by the TTS service (e.g. SAMI
+                              voice_type BV001_fast_streaming), not a display name or resource
+                              id
+          --audio-path TEXT   Existing/generated tone audio path
+          --resource-id TEXT  Tone/voice material resource id
+          --network-mode TEXT Network adapter mode, e.g. real / mock / offline
+          --output-dir TEXT   Directory for generated audio output
+          --audio-format TEXT Generated audio format, e.g. wav / mp3
+          --write-to-draft TEXT 
+                              Write generated audio into the draft: true / false
+          --copy-to-draft TEXT 
+                              Copy generated audio into the draft workspace: true / false
+          --start-time <microseconds> 
+                              Target timeline start in whole microseconds; accepts 1500000 or
+                              1500000us
+          --duration <microseconds> 
+                              Target duration in whole microseconds; accepts 1500000 or
+                              1500000us
+          --source-start-time <microseconds> 
+                              Source audio start in whole microseconds; accepts 1500000 or
+                              1500000us
+          --source-duration <microseconds> 
+                              Source audio duration in whole microseconds; accepts 1500000 or
+                              1500000us
+          --target-track-index TEXT 
+                              Target audio track index
+          --replace TEXT      Replace existing text-reading audio bound to the target: true /
+                              false
+          --provider-params-json TEXT 
+                              Provider-specific parameters as a JSON object or @path
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Synthesize speech from text at normal speed
+  $ lyra-cli draft algo tts --text "Hello world" --speed 1.0 --seg-id <UUID>
+  # Pick a specific TTS voice speaker id
+  $ lyra-cli draft algo tts --text "Hello world" --speaker BV001_fast_streaming --seg-id <UUID>
+  # Use the curl network adapter with provider params for dev verification
+  $ LYRA_ALGO_NETWORK_ADAPTER=curl lyra-cli draft algo tts --text "Hello world" --provider-params-json '{"tone_type":"BV001","volume":1.0}' --seg-id <UUID>
+
+NOTES
+  - TTS auth and network access default to placeholder adapters.
+  - Set LYRA_TTS_COOKIE or LYRA_TTS_HEADERS_JSON for dev curl verification.

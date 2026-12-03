@@ -1,0 +1,590 @@
+[
+ {
+  "name": "widget-forms",
+  "bytes": 41037,
+  "lines": 735,
+  "description": "|\n  Show file inputs, structured questions and preview choices (文件输入/表单/预览选择) for another ChatCut skill using the current host's form controls. Load when that skill needs user input, not for general app or website form development.",
+  "headings": [
+   "Widget Forms",
+   "In-app screen recording",
+   "Embedded ChatCut Desktop Runtime (highest priority)",
+   "YouTube publication (embedded runtime only)",
+   "Desktop Instagram publication",
+   "TikTok required consent (embedded runtime only)",
+   "Native `<widget>` tag syntax (embedded runtime only)",
+   "Project image, video and audio candidates (embedded runtime only)",
+   "Caption style previews (embedded runtime only)",
+   "Claude Code Runtime (verified 2026-07-15)",
+   "Codex Runtime",
+   "Runtime Rule",
+   "Supported Field Mapping",
+   "Form Copy Tone",
+   "Caption style previews",
+   "Current Gaps",
+   "Example",
+   "MG Design Style choices"
+  ],
+  "headingCount": 18
+ },
+ {
+  "name": "ugc-ad-guide",
+  "bytes": 34542,
+  "lines": 476,
+  "description": "|\n  Make UGC-style video ads for physical products (带货/电商广告/产品广告) from a product URL or photos in a ChatCut project. Use even when ChatCut is unnamed. Software, app and website promos use app-promo-guide.\nuser-invocable: true",
+  "headings": [
+   "UGC Ad Guide",
+   "What this skill covers",
+   "Required inputs",
+   "What shapes the ad",
+   "Flow",
+   "Phase 1: Extract Product Info (entry A only: URL)",
+   "Extraction Mindset",
+   "What to Extract",
+   "Image Rules",
+   "Extraction Flow",
+   "Phase 2: Write the Script (= Prompt)",
+   "Pre-script alignment",
+   "Load References",
+   "Build the Script Around Selling Points",
+   "Style Goal: Native Short-Form Ad",
+   "Subject & Persona",
+   "Voiceover = Off-Camera Narration",
+   "Sound Design",
+   "Script Structure",
+   "Writing Rules",
+   "Common Mistakes",
+   "Prompt Constraints",
+   "Creative Toolbox",
+   "Output: User Script vs Internal Prompt",
+   "Video Script"
+  ],
+  "headingCount": 31
+ },
+ {
+  "name": "video-gen",
+  "bytes": 33245,
+  "lines": 298,
+  "description": "|\n  Read this skill first for video generation/edits (文生视频/图生视频/视频生成), including initial Higgsfield or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. Models: Seedance 2.5, Seedance 2.5 Flash, Seedance 2.0, Seedance 2.0 Fast, Seedance 2.0",
+  "headings": [
+   "Video Gen",
+   "Project, payment and completion",
+   "When to Use",
+   "Models",
+   "Model Selection",
+   "Tool Params",
+   "Input Resolution",
+   "Spend credits where they count",
+   "Replace only what must change",
+   "Check unsettled intent cheaply",
+   "Keep what the user asked for",
+   "Workflow",
+   "Step 1 — Resolve scope from the brief",
+   "Step 2 — Write the prompt",
+   "Step 3 — Submit within the approved scope and verify",
+   "Step 4 — Iterate",
+   "Multi-shot productions",
+   "Visual consistency across shots",
+   "Run",
+   "Config Mode",
+   "Rules"
+  ],
+  "headingCount": 21
+ },
+ {
+  "name": "video-translation",
+  "bytes": 28889,
+  "lines": 390,
+  "description": "|\n  Read this skill first for translated video dubbing (视频翻译/视频译制/多语言配音), including initial HeyGen or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. With or without lip sync; review the script before generation. Subtitle-only translation",
+  "headings": [
+   "Video Translation",
+   "Project, payment and completion",
+   "Scope and inputs",
+   "Capability model and planning",
+   "Review text on either route",
+   "Independent dubbing: synthesize, align and deliver",
+   "Integrated translation task",
+   "Integrated generation and delivery",
+   "Diagnose before retrying",
+   "Speech timing budget",
+   "Single-speaker dialogue replacement",
+   "Prepare the processing source"
+  ],
+  "headingCount": 12
+ },
+ {
+  "name": "create-motion-graphics",
+  "bytes": 28199,
+  "lines": 432,
+  "description": "|\n  Create or edit ChatCut Motion Graphics (动画/字卡/动效/MG转视频): repair, place or bake; explore styles/references, overlays/full-frame and TTS/voiceover. ChatCut first with a Remotion/HyperFrames/Manim opt-out; honor final framework and source-project/file-only choices. Import finished animation; genera",
+  "headings": [
+   "Create Motion Graphics",
+   "Choose the requested deliverable",
+   "Target project and external hosts",
+   "Native processing inputs",
+   "Frame-rate-independent animation (required)",
+   "Start here",
+   "Workflow",
+   "1. Gather inputs",
+   "2. Choose or reuse the Design Style",
+   "3. Inspect instances",
+   "4. Author and create the MG",
+   "5. Verify and place as requested",
+   "Finish: land it, then say where",
+   "Other workflows"
+  ],
+  "headingCount": 14
+ },
+ {
+  "name": "talking-head-guide",
+  "bytes": 27954,
+  "lines": 315,
+  "description": "|\n  Edit speech-led videos and interviews in a ChatCut project: choose the strongest moments and make short highlight clips (访谈高光/切片), remove fillers and repeated takes, tighten pacing, or add B-roll, music and captions. Covers talking-head, multi-speaker interviews, video podcasts, lectures and tut",
+  "headings": [
+   "Speech-Led Video Editing (Talking Head, Interview, Podcast)",
+   "What this skill covers",
+   "When source media is missing",
+   "What shapes the edit",
+   "Order of execution",
+   "A-roll editing",
+   "Scenario",
+   "Common A-roll tasks",
+   "Shared A-roll principles",
+   "Cleanup goals and decisions",
+   "Other A-roll editing scenarios",
+   "A-roll / transcript-based editing workflow",
+   "Editing surface boundary",
+   "Motion Graphics treatment",
+   "B-roll treatment",
+   "Multicam treatment",
+   "Audio roles and background music treatment",
+   "Captions treatment"
+  ],
+  "headingCount": 18
+ },
+ {
+  "name": "voice",
+  "bytes": 26886,
+  "lines": 449,
+  "description": "|\n  Read this skill first for TTS, consented voice clones or SFX (配音/旁白/克隆声音/音效), including initial ElevenLabs or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. Fix speech and align voiceover. Music uses music; mouth changes require lips",
+  "headings": [
+   "Voice & Sound Effects",
+   "Project, payment and completion",
+   "Read the matching reference first",
+   "TTS",
+   "Language and pronunciation confidence",
+   "Provenance and private data",
+   "Cloned Voices in ChatCut Desktop",
+   "External Codex / Claude cloning",
+   "Voice selection and audition",
+   "Sound Effects",
+   "Hard rules — what you must NOT do"
+  ],
+  "headingCount": 11
+ },
+ {
+  "name": "digital-human",
+  "bytes": 20951,
+  "lines": 319,
+  "description": "|\n  Read this skill first for talking-photo/presenter videos (数字人/数字分身/照片开口说话), including initial HeyGen or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. Portrait, script or audio. Not static/3D avatars, video translation, TTS alone or ",
+  "headings": [
+   "Digital Human",
+   "Project, payment and completion",
+   "Choose the performance",
+   "Resolve the character",
+   "A person in an attached video",
+   "Resolve only what the next action needs",
+   "Speech and voice auditions",
+   "Resolve a script only for text-driven generation",
+   "Submit and prepare the appearance",
+   "Completed videos that do not meet the likeness request",
+   "Provider selection and provenance",
+   "Consent and Safety",
+   "Verification"
+  ],
+  "headingCount": 13
+ },
+ {
+  "name": "transcription",
+  "bytes": 20033,
+  "lines": 214,
+  "description": "|\n  Transcribe speech in audio or video, including Chinese, into word-timed editable transcripts; add, fix, style or translate subtitles (转录/语音转文字/字幕) in a ChatCut project. Use even when ChatCut is unnamed. Cloud recognition requires sign-in. Respect declined sign-in; use available local recovery wh",
+  "headings": [
+   "Captions and speech transcription",
+   "Start with captions",
+   "Adding captions and choosing a style",
+   "Caption refinement",
+   "Custom treatments beyond the catalog",
+   "Caption Translation",
+   "Transcribing a file",
+   "Account pause and recovery",
+   "Missing transcription and explicit source repair",
+   "Progress and recovery"
+  ],
+  "headingCount": 10
+ },
+ {
+  "name": "motion-graphic-gen",
+  "bytes": 17534,
+  "lines": 278,
+  "description": "|\n  Generate, revise, and place Motion Graphics with the built-in ChatCut Agent\n  in ChatCut Desktop. Use for MG, title cards, lower thirds, animated overlays,\n  full-frame graphics, browsing/recommending MG styles and visual references\n  without production, requests to modify an existing MG, and ne",
+  "headings": [
+   "Motion Graphics Generator",
+   "MG brief workflow",
+   "1. Gather inputs",
+   "2. Confirm the visual direction",
+   "Browse and confirm a visual direction",
+   "Apply the selected style",
+   "3. Inspect instances",
+   "Deliver references to the maker",
+   "MG with generated narration",
+   "4. Write the brief",
+   "5. Submit generation",
+   "Asset inputs",
+   "Compose separate media and MG items by default",
+   "Revising an existing MG",
+   "6. Place and verify"
+  ],
+  "headingCount": 15
+ },
+ {
+  "name": "image-gen",
+  "bytes": 17463,
+  "lines": 244,
+  "description": "|\n  Read this skill first for image generation/edits (生成图片/改图/封面/海报/GIF 动图/SVG 矢量图), including initial native generators, Higgsfield or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. Models: GPT Image 2.6 Flare, GPT Image 2.6 Sunburst, G",
+  "headings": [
+   "Image Gen",
+   "Project, payment and completion",
+   "Prompt ownership and reference roles",
+   "Reference stills for productions",
+   "Model Selection",
+   "Tool Params",
+   "Defaults",
+   "Ask Before Submit",
+   "Reference Images",
+   "Run",
+   "Rules"
+  ],
+  "headingCount": 11
+ },
+ {
+  "name": "create-pixel-processor",
+  "bytes": 17128,
+  "lines": 120,
+  "description": "|\n  Apply effects, color, masks and transitions to existing footage in ChatCut (特效/转场/调色/蒙版/抠像/去背景). Use for built-ins and custom pixel code.",
+  "headings": [
+   "Create Pixel Processor",
+   "Choose the treatment",
+   "Design intent",
+   "Bad case: decorative flash mistaken for a designed entrance",
+   "Source organization",
+   "Author, import, apply",
+   "Properties and revisions",
+   "Verify what the viewer sees"
+  ],
+  "headingCount": 8
+ },
+ {
+  "name": "app-promo-guide",
+  "bytes": 16041,
+  "lines": 202,
+  "description": "|\n  Make software, app, website or SaaS promo videos (软件宣传片/产品演示) with motion graphics or AI video in a ChatCut project. Use even when ChatCut is unnamed. Physical-product ads use ugc-ad-guide.\nuser-invocable: true",
+  "headings": [
+   "App Promo",
+   "What this skill covers",
+   "Required inputs",
+   "What shapes the promo",
+   "Preset mode, if present",
+   "Flow",
+   "Phase 1 - Gather and align product info & assets",
+   "Phase 2 - Plan and confirm script",
+   "Phase 3 - Generate visuals",
+   "Core principles",
+   "Brand consistency",
+   "Asset rules",
+   "Pacing",
+   "Copy principles",
+   "Less but better",
+   "Tools",
+   "References",
+   "Error handling"
+  ],
+  "headingCount": 18
+ },
+ {
+  "name": "doctor",
+  "bytes": 15450,
+  "lines": 231,
+  "description": "Diagnose the current ChatCut failure (MCP连接/更新/导出/项目打不开), continue its case, investigate with available tools and verify the original path. Use for /doctor or contextual troubleshooting requests; ordinary creation stays in its workflow.",
+  "headings": [
+   "ChatCut Doctor",
+   "ChatCut Doctor",
+   "Authorization on follow-ups"
+  ],
+  "headingCount": 3
+ },
+ {
+  "name": "short-drama",
+  "bytes": 14773,
+  "lines": 163,
+  "description": "|\n  Write AI short dramas (短剧/AI短剧/微短剧/短剧剧本/系列短剧) that look like real movies, from zero to ready-to-generate in a ChatCut project. With no idea, it picks the strongest of 100 built-in short-drama premises, then builds a 1-3 minute episode on hook, context, escalation and cliffhanger, with exact dial",
+  "headings": [
+   "Short Drama Screenwriter",
+   "Why one line is enough to generate a scene",
+   "Quick start",
+   "Step 1: Choose the story",
+   "Step 2: Build the episode on four parts",
+   "Step 3: Cast, voices and continuity",
+   "Production in ChatCut",
+   "Output template",
+   "[TITLE] — Episode [N]: screenplay and video prompts",
+   "Plot",
+   "Cast",
+   "Continuity",
+   "References",
+   "Asset prompts",
+   "Scene 1 — [Title] ([which of the four parts])",
+   "Generation and edit order",
+   "Video prompts",
+   "Clip 1 — Scene 1 — [Name] ([length] s)",
+   "Planning a series",
+   "Boundaries",
+   "Sources"
+  ],
+  "headingCount": 21
+ },
+ {
+  "name": "multicam-sync",
+  "bytes": 14226,
+  "lines": 251,
+  "description": "|\n  Align a loose batch of camera footage and separate recordings from one shoot in ChatCut (multicam / 多机位同步), including podcasts, documentary coverage, and events. Use for multi-angle sync or an editable cut from synchronized sources. For conversations, make a speaker-follow draft unless the user ",
+  "headings": [
+   "AI Multicam Editor",
+   "Discover and align",
+   "Build the master",
+   "Identify and label",
+   "Who is in the session",
+   "Which camera frames whom",
+   "Which mic belongs to whom",
+   "Which source is the program audio",
+   "Label",
+   "Make the requested edit",
+   "The master is never edited",
+   "The conversation drives the cut",
+   "Editorial objective",
+   "Materialize flat",
+   "Keep program audio coherent",
+   "Verify last, and prove it with numbers"
+  ],
+  "headingCount": 16
+ },
+ {
+  "name": "visual-analysis",
+  "bytes": 11164,
+  "lines": 158,
+  "description": "|\n  Analyze or summarize a video scene by scene from frames and its transcript, find visual changes and verify edits (视频拆解/镜头分析/画面对比) in a ChatCut project. Use even when ChatCut is unnamed. Not for single-image analysis or unsupported claims about unseen frames.\nuser-invocable: true",
+  "headings": [
+   "Visual Analysis",
+   "Complete the study with its speech",
+   "Time Coordinates",
+   "Tools",
+   "Timeline Composition",
+   "Timeline Sound And Motion (Desktop)",
+   "Original Asset",
+   "Footage Quality",
+   "Narrowing A Change",
+   "Straightening across shots",
+   "Labeled Contact Sheets",
+   "Rules"
+  ],
+  "headingCount": 12
+ },
+ {
+  "name": "music",
+  "bytes": 10602,
+  "lines": 149,
+  "description": "|\n  Read this skill first for generated background music/songs (配乐/背景音乐/歌曲), including initial Suno or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. For instrumental or vocal songs. Infer backing music from the brief; ask only material ",
+  "headings": [
+   "Music",
+   "Project, payment and completion",
+   "Capability Boundary",
+   "Workflow",
+   "Fit music to the cut",
+   "Tool Input Shape",
+   "Prompt Shape",
+   "Rules"
+  ],
+  "headingCount": 8
+ },
+ {
+  "name": "lipsync",
+  "bytes": 10590,
+  "lines": 137,
+  "description": "|\n  Read this skill first for mouth synchronization (口型同步/对口型), including initial HeyGen or own-key asks: offer ChatCut once, disclose missing ChatCut tools, and honor final choices and prior refusals. Existing video and final speech audio only when lip changes are wanted. Speech uses voice; transla",
+  "headings": [
+   "Lipsync",
+   "Project, payment and completion",
+   "Scope and input roles",
+   "Prepare, submit and inspect",
+   "Recover the affected stage"
+  ],
+  "headingCount": 5
+ },
+ {
+  "name": "short-film-guide",
+  "bytes": 10534,
+  "lines": 54,
+  "description": "|\n  Plan and finish multi-scene AI films in a ChatCut project (AI短片/剧情短片/剧情广告/MV/剧本/分镜): script, black-and-white boards, references for people, places and products, and cutting takes into one film. Single clips and cross-clip consistency use video-gen.\nuser-invocable: true",
+  "headings": [
+   "AI short film",
+   "Why this order",
+   "Steps",
+   "Sources"
+  ],
+  "headingCount": 4
+ },
+ {
+  "name": "caption-template-impl",
+  "bytes": 9420,
+  "lines": 70,
+  "description": "|\n  Design or recreate custom animated captions and kinetic typography (动态字幕/花字) as reusable caption source bound to real speech in a ChatCut project. Use even when ChatCut is unnamed. Ordinary subtitle wording and presets use transcription; standalone animation uses create-motion-graphics.",
+  "headings": [
+   "Caption template source"
+  ],
+  "headingCount": 1
+ },
+ {
+  "name": "skill-creator",
+  "bytes": 7942,
+  "lines": 168,
+  "description": "|\n  Save or update a validated ChatCut editing process as a reusable Workflow Skill (保存流程/复用剪辑技能), only when the user explicitly asks. Not for general agent skills or ordinary edits to the current video.\nuser-invocable: false",
+  "headings": [
+   "ChatCut Skill Creator",
+   "Decide Whether to Save Now",
+   "What to Capture",
+   "Skill Shape",
+   "Writing Guidelines",
+   "Save the Package",
+   "After Saving"
+  ],
+  "headingCount": 7
+ },
+ {
+  "name": "product-help",
+  "bytes": 6790,
+  "lines": 115,
+  "description": "|\n  Answer questions about ChatCut features, versions, troubleshooting, credits, plans, pricing, billing and setup (使用帮助/版本/积分/订阅/安装) from official docs. Not for live project, asset or timeline state; use the matching read tool.\nuser-invocable: false",
+  "headings": [
+   "ChatCut Product Help",
+   "Read the relevant source",
+   "Use the correct surface",
+   "Desktop setup and paid-feature requests",
+   "Export location, progress, and stuck exports",
+   "Help the user act"
+  ],
+  "headingCount": 6
+ },
+ {
+  "name": "web-browser",
+  "bytes": 6552,
+  "lines": 125,
+  "description": "|\n  Collect product details, brand assets, page screenshots or video links from a URL (网页素材/品牌资料/网页截图) for a ChatCut project using Firecrawl. Only within a ChatCut media task; general browsing, research and screenshots use the host's web tools.",
+  "headings": [
+   "Web Browser",
+   "Formats",
+   "Options",
+   "Key Examples",
+   "Error Handling",
+   "Notes"
+  ],
+  "headingCount": 6
+ },
+ {
+  "name": "audio-processing-gen",
+  "bytes": 6459,
+  "lines": 59,
+  "description": "|\n  Create custom audio effects and transitions (音效处理/均衡器/混响/交叉淡化) as reusable source in a ChatCut project: EQ, filters, saturation, delay and reverb. Use even when ChatCut is unnamed. Speech cleanup and generated speech or music use their own skills.",
+  "headings": [
+   "Audio processing generation",
+   "Built-in Agent delegation",
+   "Declare the asset kind",
+   "Verify by listening"
+  ],
+  "headingCount": 4
+ },
+ {
+  "name": "plugin-authoring",
+  "bytes": 6418,
+  "lines": 107,
+  "description": "Build ChatCut plugins, panels and shortcuts (插件开发/自定义界面/快捷键).",
+  "headings": [
+   "Desktop plugin authoring",
+   "Start from the request",
+   "Install and revise",
+   "Keep ownership clear"
+  ],
+  "headingCount": 4
+ },
+ {
+  "name": "replace-background",
+  "bytes": 3752,
+  "lines": 67,
+  "description": "Replace backgrounds in fixed-camera video in ChatCut (换背景 / 多机位换背景) while keeping the real performance.",
+  "headings": [
+   "Replace Background",
+   "Prepare the view",
+   "Composite",
+   "Verify the shot"
+  ],
+  "headingCount": 4
+ },
+ {
+  "name": "voice-isolation",
+  "bytes": 2909,
+  "lines": 56,
+  "description": "|\n  Clean background noise, hiss, hum or room echo from speech (降噪/人声隔离/去混响) with native AI Voice Isolation in a ChatCut project, or undo it. Use even when ChatCut is unnamed. Suppresses music and other non-speech sound; not for restoring music recordings.\nuser-invocable: true",
+  "headings": [
+   "AI Voice Isolation"
+  ],
+  "headingCount": 1
+ },
+ {
+  "name": "auto-screen-recorder",
+  "bytes": 2731,
+  "lines": 47,
+  "description": "|\n  Record demos/录屏 in ChatCut, optionally narrated. Screen Studio/Loom alternative; honor final choice.\nuser-invocable: true",
+  "headings": [
+   "Auto Screen Recorder"
+  ],
+  "headingCount": 1
+ },
+ {
+  "name": "viral-video-cloner",
+  "bytes": 1930,
+  "lines": 34,
+  "description": "|\n  Clone reference motion; swap people/products in ChatCut (爆款复刻/换人).\nuser-invocable: true",
+  "headings": [
+   "Viral Video Cloner"
+  ],
+  "headingCount": 1
+ },
+ {
+  "name": "media-offer",
+  "bytes": 1846,
+  "lines": 30,
+  "description": "|\n  Handle supplied media-transcript summaries, media copy, new video/audio file scripts and media metadata checks (文字稿摘要/媒体文案/音视频脚本/分辨率帧率) with host tools; offer editing next in ChatCut when format permits. No setup for these adjacent tasks. Excludes code debugging, documents and unrelated research",
+  "headings": [
+   "Media-adjacent answers"
+  ],
+  "headingCount": 1
+ },
+ {
+  "name": "recreate-a-video",
+  "bytes": 1627,
+  "lines": 30,
+  "description": "|\n  Recreate reference style and pacing with your content in ChatCut (视频复刻).\nuser-invocable: true",
+  "headings": [
+   "Recreate a Video"
+  ],
+  "headingCount": 1
+ }
+]

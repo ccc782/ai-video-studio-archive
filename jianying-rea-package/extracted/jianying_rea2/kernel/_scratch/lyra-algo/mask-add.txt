@@ -1,0 +1,79 @@
+﻿Add a mask to a video segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id <SEG_ID[,SEG_ID...]> ... 
+                              Target segment id; repeat --seg-id or pass a comma-separated list
+          --seg-type <TYPE[,TYPE...]> 
+                              Target segment type; must match this typed shortcut
+          --target-track <INDEX[,INDEX...]> 
+                              Target track index(es)
+          --seg-index <INDEX[,INDEX...]> 
+                              Comma-separated segment indexes within one target track, e.g.
+                              0,2,-1
+          --time-window <START,END> 
+                              Select segments overlapping the half-open timeline window
+                              [start,end); start must be less than end
+          --resource TEXT REQUIRED 
+                              Mask MATERIAL resource (NOT the shape): vimo://<id> or
+                              local://<path>. Bare words are treated as a local path and will
+                              fail to download
+          --resource-type TEXT REQUIRED 
+                              Mask SHAPE: rectangle | circle | line | mirror | geometric_shape
+                              | heart | pentagram | custom | contour | text | freeform
+          --name TEXT         Mask name
+          --category TEXT     Mask category (default video)
+          --category-name TEXT 
+                              Mask category name
+          --category-id TEXT  Mask category id
+          --width TEXT        Mask width with normalized scalar or percent (e.g. 0.5 or 50%).
+                              Use a bare scalar or percent; the ratio suffix is invalid. Range
+                              after normalization: [0,1].
+          --height TEXT       Mask height with normalized scalar or percent (e.g. 0.5 or 50%).
+                              Use a bare scalar or percent; the ratio suffix is invalid. Range
+                              after normalization: [0,1].
+          --center-x TEXT     Mask center X with normalized scalar or percent (e.g. 0.5 or
+                              50%). Use a bare scalar or percent; the ratio suffix is invalid.
+                              Range after normalization: [-1,1].
+          --center-y TEXT     Mask center Y with normalized scalar or percent (e.g. 0.5 or
+                              50%). Use a bare scalar or percent; the ratio suffix is invalid.
+                              Range after normalization: [-1,1].
+          --rotation TEXT     Mask rotation in degrees (e.g. 45). Canonical unit: deg; the deg
+                              suffix is preferred and bare degree values remain accepted.
+          --feather TEXT      Edge feather with normalized scalar or percent (e.g. 0.1 or 10%).
+                              Use a bare scalar or percent; the ratio suffix is invalid. Range
+                              after normalization: [0,1].
+          --round-corner TEXT Round corner amount with normalized scalar or percent (e.g. 0.2
+                              or 20%). Use a bare scalar or percent; the ratio suffix is
+                              invalid. Range after normalization: [0,1].
+          --invert TEXT       Invert the masked region (true/false)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+NOTE
+  --resource is the mask MATERIAL (a real asset: vimo://<id> or
+  local://<path>); --resource-type is the mask SHAPE (rectangle,
+  circle, ...). Do NOT pass a shape name to --resource — e.g.
+  `--resource rectangle` is treated as a local file path and fails to
+  download.
+
+EXAMPLES
+  # Add a simple circle mask to a segment
+  $ lyra-cli draft video mask add --seg-id <UUID> --resource vimo://123 --resource-type circle
+  # Add a rectangle mask with size, center, rotation, feather and round corner
+  $ lyra-cli draft video mask add --seg-id <UUID> --resource vimo://123 --resource-type rectangle \
+      --width 60% --height 40% --center-x 50% --center-y 50% --rotation 15deg \
+      --feather 10% --round-corner 20%
+  # Add an inverted named mask under a specific category
+  $ lyra-cli draft video mask add --seg-id <UUID> --resource vimo://123 --resource-type heart \
+      --name my-mask --category video --category-name basic --category-id jichu --invert true

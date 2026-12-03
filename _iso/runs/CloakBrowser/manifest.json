@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "CloakBrowser",
+    "target_origin":  "C:\\AI Video Studio工程参考\\_upstream\\CloakBrowser",
+    "sandbox":  "C:\\AI Video Studio工程参考\\_iso\\runs\\CloakBrowser",
+    "rea_argument":  "C:\\AIVIDE~1\\_iso\\runs\\CLOAKB~1\\src",
+    "mode":  "copy",
+    "isolated_at":  "2026-11-23T20:18:26.7576355+08:00",
+    "copy_seconds":  0.2,
+    "tree_sha256":  "1f297e3088ec9bd1868937a0d45833d1f105bed551e337727347e1fbd874c42f",
+    "file_count":  249,
+    "total_bytes":  8178877,
+    "rea_version":  "6.10.1",
+    "node_version":  "v24.22.3",
+    "source_paths":  "",
+    "analyze_ok":  true,
+    "analyze_seconds":  35.1,
+    "evidence_id":  "ev_1f7584f42a4c964599320f1d3016946f20beb492e9a79caee40167f17d86f0a0",
+    "facts":  "out/rea-facts.json",
+    "digest":  "out/summary.md",
+    "stdout_log":  "out/rea.stdout.log",
+    "stderr_log":  "out/rea.stderr.log"
+}

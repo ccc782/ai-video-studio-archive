@@ -1,0 +1,122 @@
+## 1. draft.duration 与各轨 target 求和
+- draft.duration = 894633323 µs = 894.633323 s
+- video 轨: target.duration 求和 = 894633323 µs = 894.633323 s ; 段数=433 ; first.start=0 last.start=888933323
+- text 轨: target.duration 求和 = 852299990 µs = 852.299990 s ; 段数=615 ; first.start=0 last.start=888933333
+- video 轨求和 - draft.duration = 0 µs
+
+## 2. 主轨连续性 / 有无空隙、重叠
+| # | seg.id(前8) | start | end | duration | gap_vs_prev |
+|---:|---|---:|---:|---:|---:|
+| 0 | `1bb4c4ac` | 0 | 1733333 | 1733333 |  |
+| 1 | `40d0bd5b` | 1733333 | 4433333 | 2700000 | 0 |
+| 2 | `d23b26bd` | 4433333 | 4600000 | 166667 | 0 |
+| 3 | `435f0b4e` | 4600000 | 4833333 | 233333 | 0 |
+| 4 | `e64c1687` | 4833333 | 5433333 | 600000 | 0 |
+| 5 | `631cb8d0` | 5433333 | 7100000 | 1666667 | 0 |
+| 6 | `22daddd3` | 7100000 | 7500000 | 400000 | 0 |
+| 7 | `febfd210` | 7500000 | 7733333 | 233333 | 0 |
+| 8 | `594b3242` | 7733333 | 8500000 | 766667 | 0 |
+| 9 | `fddd3258` | 8500000 | 8633333 | 133333 | 0 |
+| 10 | `948ab84b` | 8633333 | 8800000 | 166667 | 0 |
+| 11 | `b0bb0cee` | 8800000 | 9533333 | 733333 | 0 |
+
+- 相邻段 start - 前段 end 的分布: {-9533333: 1, 0: 432}
+- 首段 start=0, 末段 end=894633323
+
+## 3. source_timerange <-> target_timerange 关系（speed=1 全量）
+- 违反 source.duration == target.duration * speed 的段数: 0 / 433
+- source.duration 求和 = 894633323 µs = 894.633323 s ; 素材总时长 = 1911240000 µs = 1911.240000 s
+- source 段是否首尾相接覆盖全素材（检查 start 递增、无重叠）:
+  - 重叠=63 空隙=349 覆盖终点=1666000000
+
+## 4. 文字轨时间结构
+| # | start | end | duration | source.start | source.duration | render_timerange |
+|---:|---:|---:|---:|---:|---:|---|
+- source_timerange 为 null 的文字段数: 615 / 615
+- source_timerange 为 null 的视频段数: 0 / 433
+| 0 | 0 | 1700000 | 1700000 | None | None | {"start": 0, "duration": 0} |
+| 1 | 1766667 | 3600000 | 1833333 | None | None | {"start": 0, "duration": 0} |
+| 2 | 3600000 | 4400000 | 800000 | None | None | {"start": 0, "duration": 0} |
+| 3 | 4433333 | 5400000 | 966667 | None | None | {"start": 0, "duration": 0} |
+| 4 | 5466667 | 7066667 | 1600000 | None | None | {"start": 0, "duration": 0} |
+| 5 | 7133333 | 7500000 | 366667 | None | None | {"start": 0, "duration": 0} |
+| 6 | 7500000 | 8633333 | 1133333 | None | None | {"start": 0, "duration": 0} |
+| 7 | 8633333 | 8800000 | 166667 | None | None | {"start": 0, "duration": 0} |
+
+- 文字轨 target.duration 求和 = 852299990 µs = 852.299990 s（轨道内片段可并存，不是串行时长）
+- 文字轨最大 end = 894600000 µs
+
+## 5. 文字段 source_timerange / speed 统计
+- source_timerange 取值种类: Counter({'null': 615})
+- speed 取值种类: Counter({1: 615})
+- render_timerange 非 null 数: 615
+
+## 6. clip / uniform_scale / transform 样本
+```json
+{"alpha": 1, "flip": {"horizontal": false, "vertical": false}, "rotation": 0, "scale": {"x": 1, "y": 1}, "transform": {"x": 0, "y": 0}}
+```
+```json
+{"on": true, "value": 1}
+```
+- video seg 有 `clip.alpha/scale/...`；text seg clip: 
+```json
+{"alpha": 1, "flip": {"horizontal": false, "vertical": false}, "rotation": 0, "scale": {"x": 1, "y": 1}, "transform": {"x": 0, "y": -0.8}}
+```
+- text seg source: "segmentsourcenormal"
+
+## 7. 完整首段 video segment
+```json
+{
+ "id": "1bb4c4ac983148428081466b1319d50d",
+ "material_id": "b9c2cf496c9243fba777b41726d85415",
+ "extra_material_refs": [
+  "583eb42fc8624a779e2a89900990f9eb"
+ ],
+ "source_timerange": {
+  "start": 1083933333,
+  "duration": 1733333
+ },
+ "target_timerange": {
+  "start": 0,
+  "duration": 1733333
+ },
+ "speed": 1,
+ "volume": 1,
+ "last_nonzero_volume": 1,
+ "visible": true,
+ "reverse": false,
+ "is_tone_modify": false,
+ "render_index": 0,
+ "track_render_index": 0,
+ "track_attribute": 0,
+ "common_keyframes": [],
+ "keyframe_refs": [],
+ "enable_adjust": true,
+ "enable_color_curves": true,
+ "enable_color_wheels": true,
+ "enable_lut": true,
+ "enable_color_correct_adjust": false,
+ "enable_color_match_adjust": false,
+ "enable_smart_color_adjust": false,
+ "clip": {
+  "alpha": 1,
+  "flip": {
+   "horizontal": false,
+   "vertical": false
+  },
+  "rotation": 0,
+  "scale": {
+   "x": 1,
+   "y": 1
+  },
+  "transform": {
+   "x": 0,
+   "y": 0
+  }
+ },
+ "uniform_scale": {
+  "on": true,
+  "value": 1
+ }
+}
+```

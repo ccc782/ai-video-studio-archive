@@ -1,0 +1,44 @@
+﻿Download an asset file by type and resource ID.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h, --help                            Print this help message and exit
+      --type TEXT REQUIRED              Material asset type key. Use `music` for music; use supported
+                                        visual/audio asset keys such as `sticker`, `effect`,
+                                        `transition`, `text_template`, or `sound` for other materials.
+      --resource-id TEXT REQUIRED       Material resource ID returned by `material search`, `material
+                                        topic`, or `material query`.
+      --resource-platform <vimo|heycan|loki|music> 
+                                        Material source. Use `vimo`, `heycan`, or `loki` for visual/audio
+                                        assets; use `music` for music. Numeric values `1`, `2`, `3` are
+                                        kept for compatibility.
+      --resource-dir TEXT               Target directory for the downloaded asset. Uses the platform
+                                        default material cache when omitted.
+      --channel <online|test|local_test[@ppe-ppe_<env>]> 
+                                        Material request channel. Use `online`, `test`, or `local_test`;
+                                        append `@ppe-ppe_<env>` to route one request to PPE.
+  -v, --version                         Show version information and exit.
+      --jq TEXT                         Pretty-print JSON output; with an optional selector like
+                                        .result.items[0].id, output the selected JSON value instead of
+                                        the full schema envelope.
+
+WHEN TO USE
+  - A downstream workflow needs a local file instead of a platform resource ID.
+  - Music downloads save the preview audio; visual/audio assets use their material package or file.
+
+INPUT
+  Use resource_id from material search, material topic, or material query.
+
+EXAMPLES
+  $ lyra-cli material download --type sticker --resource-id "7586591573920664856"
+  $ lyra-cli material download --type music --resource-id "6944678306690085633" --resource-platform music
+  $ lyra-cli material download --type transition --resource-id "7602154462643375402" --resource-dir /tmp/materials
+
+OUTPUT
+  Returns result.path with the downloaded local path.

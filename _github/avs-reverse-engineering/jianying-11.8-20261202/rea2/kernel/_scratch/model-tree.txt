@@ -1,0 +1,224 @@
+
+########## APP/Resources/models  C:\Users\xinwang\AppData\Local\JianyingPro\Apps\11.6.0.14552\Resources\models
+models/  [15 files, 25.4 MB]
+  eur_new_v1.0_size0.model  4.44 MB  2026-10-15
+  jy_compressShotDetectPredHead_v1.0_size0.bytenn  4.44 MB  2026-10-15
+  jy_compressShotDetectBackbone_v1.0_size0.bytenn  3.90 MB  2026-10-15
+  jy_compressShotDetectBackbone_new_v1.0_size0.bytenn  2.22 MB  2026-10-15
+  jypc_yunfuhua450m320_Dnew_v1.0_size0.model  1.87 MB  2026-10-15
+  skinunified_v1.0_size1.bytenn  1.86 MB  2026-10-15
+  ... +9 more
+  aec/  [2 files, 1.1 MB]
+    aec44k_v1.2.model  0.85 MB  2026-10-15
+    aec44k_resnet_echo_cancellation_v1.2.model  0.29 MB  2026-10-15
+  alg_scene_normal/  [1 files, 5.1 MB]
+    bingo_scene_normal_tt_v2.1_size0.model  5.14 MB  2026-10-15
+  audiomodel/  [6 files, 25.6 MB]
+    aed40_10m.model  9.33 MB  2026-10-15
+    sentence_score_v1.0.model  6.04 MB  2026-10-15
+    aed_pets_v3.0.model  4.76 MB  2026-10-15
+    sentence_score_v1.1.model  4.53 MB  2026-10-15
+    bt_streaming_espresso_v1.2.model  0.53 MB  2026-10-15
+    bt_espresso_mobile_offline_v1.4.model  0.38 MB  2026-10-15
+    music2vibes/  [2 files, 5.5 MB]
+      music2vibes_video_mobile_v1.0.model  4.84 MB  2026-10-15
+      music2vibes_match_mobile_v1.0.model  0.68 MB  2026-10-15
+  avatar3d/  [1 files, 10.0 MB]
+    tt_avatar3d_v4.0.model  10.04 MB  2026-10-15
+  avatar_drive/  [1 files, 0.6 MB]
+    tt_avatar_drive_v1.0.model  0.60 MB  2026-10-15
+  bingo_facegan_model/  [1 files, 5.1 MB]
+    female_gan_v3.0.model  5.10 MB  2026-10-15
+  colorcard/  [1 files, 0.2 MB]
+    lookup.png  0.16 MB  2026-10-15
+  deflicker/  [0 files, 0.0 MB]
+    deflicker.bundle/  [1 files, 0.1 MB]
+      deflicker.metallib  0.08 MB  2026-10-15
+  depthmodel/  [1 files, 1.2 MB]
+    tt_depth_estimation_v3.0.model  1.15 MB  2026-10-15
+  facebeautifymodel/  [1 files, 0.5 MB]
+    tt_facebeautify_v2.0.model  0.55 MB  2026-10-15
+  faceclustingmodel/  [2 files, 4.7 MB]
+    douyin_leader_v1.0.model  3.10 MB  2026-10-15
+    tt_bigbrother_v6.0.model  1.59 MB  2026-10-15
+  facefitting/  [2 files, 1.2 MB]
+    tt_facefitting1256_v2.0.model  0.63 MB  2026-10-15
+    tt_facefitting1220_v2.0.model  0.52 MB  2026-10-15
+  faceverifymodel/  [1 files, 4.1 MB]
+    tt_faceverify_v7.0.model  4.14 MB  2026-10-15
+  freidmodel/  [3 files, 23.6 MB]
+    tt_freid_v2.0.model  11.82 MB  2026-10-15
+    tt_freid_v1.0.model  5.91 MB  2026-10-15
+    qingyan_freid_v1.0.model  5.91 MB  2026-10-15
+  hairparser/  [1 files, 0.1 MB]
+    tt_hair_v11.0.model  0.08 MB  2026-10-15
+  handmodel/  [3 files, 0.6 MB]
+    tt_hand_kp_v6.0.model  0.33 MB  2026-10-15
+    tt_hand_gesture_v11.0.model  0.21 MB  2026-10-15
+    tt_hand_det_v11.0.model  0.06 MB  2026-10-15
+  headsegmodel/  [1 files, 0.0 MB]
+    tt_headseg_v6.0.model  0.04 MB  2026-10-15
+  humanparsingmodel/  [1 files, 0.7 MB]
+    tt_human_parsing_for_jianying_v1.0.model  0.73 MB  2026-10-15
+  idream/  [1 files, 0.9 MB]
+    tt_eyegrad_v1.0.model  0.93 MB  2026-10-15
+  interpolation/  [1 files, 10.0 MB]
+    lens_vfi_v1.0.model  10.05 MB  2026-10-15
+  invisible_watermark/  [11 files, 1.5 MB]
+    win_lens_wm_embed_model_c4_v2.bytenn  0.76 MB  2026-10-15
+    mac_lens_wm_embed_model_c4_v2.bytenn  0.76 MB  2026-10-15
+    matrix_multiply.cso  0.00 MB  2026-10-14
+    fast_dct_8x8.cso  0.00 MB  2026-10-14
+    resize_bilinear_align_subtract.cso  0.00 MB  2026-10-14
+    resize_bilinear_align_add.cso  0.00 MB  2026-10-14
+    ... +5 more
+  jianying_aigc_charge/  [1 files, 0.0 MB]
+    jianying_aigc_charge_v1.0_size0.model  0.00 MB  2026-10-15
+  mangamodel/  [1 files, 2.9 MB]
+    ap_manga_v1.0.model  2.92 MB  2026-10-15
+  mattingmodel/  [7 files, 20.0 MB]
+    saliency_matting_v1.0.model  6.74 MB  2026-10-15
+    tt_matting_video_v1.0.model  5.64 MB  2026-10-15
+    video_saliency_seg_bce_v1.0.model  3.79 MB  2026-10-15
+    tt_matting_video_gru_v1.0.model  3.44 MB  2026-10-15
+    tt_matting_v15.0.model  0.20 MB  2026-10-15
+    tt_matting_big_v15.0.model  0.20 MB  2026-10-15
+    ... +1 more
+  media_search/  [0 files, 0.0 MB]
+    asr/  [8 files, 31.6 MB]
+      ptl_2.dat  31.00 MB  2026-10-15
+      ptl_1.dat  0.56 MB  2026-10-15
+      ptl_2.idx  0.01 MB  2026-10-15
+      ptl_1.idx  0.01 MB  2026-10-15
+      ptl_3.idx  0.00 MB  2026-10-15
+      ptl.idx  0.00 MB  2026-10-15
+      ... +2 more
+  nh_nodehub_image/  [1 files, 0.4 MB]
+    nodehub_image_saliency_v1.0.model  0.44 MB  2026-10-15
+  nh_script/  [1 files, 0.0 MB]
+    saliencyseg_crop_script.model  0.03 MB  2026-10-15
+  noise_reduction/  [1 files, 0.2 MB]
+    nn_denoise.bytenn  0.24 MB  2026-10-15
+  object_tracking/  [1 files, 0.2 MB]
+    bingo_objectTracking_v1.0.dat  0.16 MB  2026-10-15
+  oilpaintbrush/  [1 files, 0.0 MB]
+    brush1.png  0.02 MB  2026-10-15
+  petfacemodel/  [1 files, 1.0 MB]
+    tt_petface_v5.2.model  1.03 MB  2026-10-15
+  saliency_seg_model/  [1 files, 3.7 MB]
+    bingo_saliency_seg_v1.0.model  3.65 MB  2026-10-15
+  scene_normal_model/  [1 files, 5.1 MB]
+    bingo_scene_normal_v2.0.model  5.14 MB  2026-10-15
+  SegmentJS/  [3 files, 0.7 MB]
+    main.js  0.73 MB  2026-10-15
+    package_info.json  0.00 MB  2026-10-15
+    version.json  0.00 MB  2026-10-15
+    template/  [1 files, 0.6 MB]
+      template.js  0.60 MB  2026-10-15
+  skeleton_model/  [1 files, 0.4 MB]
+    tt_skeleton_v7.0.model  0.38 MB  2026-10-15
+  skin_seg/  [2 files, 0.6 MB]
+    tt_skin_seg_video_seg_fp16_v1.0.model  0.39 MB  2026-10-15
+    tt_skin_seg_v5.0.model  0.25 MB  2026-10-15
+  tt_eyefitting/  [1 files, 0.1 MB]
+    tt_eyefitting_v1.0.model  0.10 MB  2026-10-15
+  tt_facefitting_3d/  [1 files, 2.0 MB]
+    tt_facefitting_3d_v6.1.model  2.00 MB  2026-10-15
+  tt_gendergan/  [1 files, 4.3 MB]
+    tt_gendergan_v4.2.model  4.34 MB  2026-10-15
+  tt_interactive_matting/  [1 files, 10.5 MB]
+    tt_interactive_matting_v1.0.model  10.53 MB  2026-10-15
+  tt_mobilevos/  [2 files, 22.3 MB]
+    mobilevos_packed_v1.1.model  11.19 MB  2026-10-15
+    mobilevos_v1.1.model  11.15 MB  2026-10-15
+  tt_salient_human/  [1 files, 1.4 MB]
+    tt_salient_human_v1.0.model  1.39 MB  2026-10-15
+  umvfi/  [0 files, 0.0 MB]
+    umvfi.bundle/  [1 files, 0.1 MB]
+      umvfi.metallib  0.09 MB  2026-10-15
+  v1-models/  [0 files, 0.0 MB]
+    h264_1080/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.28 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    h264_720/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.27 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    hevc_1080/  [2 files, 0.2 MB]
+      smartcodec_v1.nnet  0.23 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    hevc_720/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.27 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+  v2-models/  [0 files, 0.0 MB]
+    h264_1080/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.29 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    h264_720/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.29 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    hevc_1080_B/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.29 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    hevc_1080_nob/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.29 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    hevc_720_B/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.29 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+    hevc_720_nob/  [2 files, 0.3 MB]
+      smartcodec_v1.nnet  0.29 MB  2026-10-15
+      statics  0.00 MB  2026-10-15
+
+########## UD/SupplysStore  C:\Users\xinwang\AppData\Local\JianyingPro\User Data\SupplysStore
+SupplysStore/  [0 files, 0.0 MB]
+  local-asr-supplies/  [0 files, 0.0 MB]
+    948AFCDD-8EA5-4B81-94E4-2D80DAF17E58/  [9 files, 429.5 MB]
+      asr-punc.onnx  171.76 MB  2026-03-11
+      asr-model-encoder.onnx  154.61 MB  2026-03-11
+      asr-model-decoder.onnx  90.32 MB  2026-03-11
+      asr-model-classifier.onnx  10.07 MB  2026-03-11
+      asr-punc-token.txt  2.19 MB  2026-03-11
+      asr-itn-fst.fst  0.51 MB  2026-03-11
+      ... +3 more
+      asr-cur-model/  [5 files, 694.7 MB]
+        model  694.69 MB  2026-03-11
+        symbol.txt  0.01 MB  2026-03-11
+        label_map.txt  0.00 MB  2026-03-11
+        meta.json.bak  0.00 MB  2026-03-11
+        meta.json  0.00 MB  2026-03-11
+
+########## UD/Cache/effect/model  C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Cache\effect\model
+model/  [56 files, 140.7 MB]
+  nodehub_clip_d128_30M_pc_v1.0_size0_md56ee31b159128972e51d294713d7d66e7.model  26.97 MB  2026-07-12
+  tt_freid_v2.0_size0_md58a6f6a1c942d1241256e71eb3c56f154.model  11.82 MB  2026-07-12
+  aed40_10m_v1.0_size0_md52adca481f477a315f27b684f6a7140a6.model  9.33 MB  2026-07-11
+  tt_matting_video_gru_v1.0_size1_md5189a7adb1121316ab231ba6b7b3e0260.model  7.26 MB  2026-07-12
+  saliency_matting_v1.0_size0_md55882cbfb5e9c1f205cd599d3c5d0833a.model  6.74 MB  2026-07-12
+  tt_avatar3dsticker_v4.0_size0_md5ba801a9ac271473702fd16cda8e7268b.model  6.46 MB  2026-11-04
+  ... +50 more
+
+########## UD/Cache/DynamicDownloader  C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Cache\DynamicDownloader
+DynamicDownloader/  [0 files, 0.0 MB]
+  image/  [0 files, 0.0 MB]
+    FunctionPanel/  [1 files, 0.3 MB]
+      privacy_settings_microphone_windows.webp  0.26 MB  2026-10-22
+    HomeScene/  [7 files, 3.3 MB]
+      hot_area_grey.webp  0.57 MB  2026-11-01
+      hot_area.webp  0.55 MB  2026-11-01
+      article_image.webp  0.53 MB  2026-07-11
+      script_image.webp  0.49 MB  2026-07-11
+      smartcut_image.webp  0.48 MB  2026-07-11
+      homepage.webp  0.39 MB  2026-07-11
+      ... +1 more
+    MarketingVideo/  [1 files, 0.7 MB]
+      marketing_video_icon.webp  0.73 MB  2026-07-11
+    MaterialPanel/  [2 files, 1.1 MB]
+      scene_edit_cut.webp  0.85 MB  2026-10-15
+      motion_still.webp  0.27 MB  2026-10-14
+  model/  [1 files, 31.0 MB]
+    ptl_2.dat  31.00 MB  2026-07-11
+  video/  [0 files, 0.0 MB]
+    Guide/  [3 files, 2.3 MB]
+      color_match_lv.mp4  1.29 MB  2026-07-23
+      freeLevel.mp4  0.61 MB  2026-07-21
+      digital_human_rule_lv.mp4  0.44 MB  2026-07-12

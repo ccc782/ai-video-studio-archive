@@ -1,0 +1,32 @@
+﻿Fetch similar materials seeded by an existing resource ID. (WIP)
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h, --help                            Print this help message and exit
+      --type TEXT REQUIRED              Material asset type key, such as `music`, `sticker`, `effect`.
+      --by TEXT REQUIRED                Seed resource ID to search similar materials from.
+      --limit INT:POSITIVE [10]         Maximum number of items to return. Default is 10.
+      --channel <online|test|local_test[@ppe-ppe_<env>]> 
+                                        Material request channel. Use `online`, `test`, or `local_test`;
+                                        append `@ppe-ppe_<env>` to route one request to PPE.
+      --test                            Access local test material resources.
+  -v, --version                         Show version information and exit.
+      --jq TEXT                         Pretty-print JSON output; with an optional selector like
+                                        .result.items[0].id, output the selected JSON value instead of
+                                        the full schema envelope.
+
+STATUS
+  Not implemented yet. Invoking this command fails with kCommonNotImplemented.
+
+PLANNED USAGE
+  $ lyra-cli material similar --type music --by <resource_id>
+
+LEARN MORE
+  Reserved surface for future similar-material feeds. Until wired, use
+  `material topic --type music --list-source similar --seed-resource-id <id>` for music.

@@ -1,0 +1,3 @@
+{
+  "surfaces": ["builtin", "codex-acp", "claude-acp", "web"]
+}

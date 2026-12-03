@@ -1,0 +1,77 @@
+[
+ {
+  "attributes": {
+   "height": 300,
+   "width": 318
+  },
+  "id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "type": "draft"
+ },
+ {
+  "attributes": {
+   "flag": 0,
+   "hide": false,
+   "lock": false,
+   "mute": false,
+   "track_index": 0
+  },
+  "id": "D7194AF0-EBA1-469b-A9D4-B69F6518D819",
+  "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "type": "track"
+ },
+ {
+  "attributes": {
+   "flag": 2,
+   "hide": false,
+   "lock": false,
+   "mute": false,
+   "segments": [
+    "DF096F4A-3F25-4fab-9180-ECCBE88CEE13"
+   ],
+   "track_index": 1
+  },
+  "id": "F6F812CA-EB57-4eb8-B811-6ABADB002AD3",
+  "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "type": "track"
+ },
+ {
+  "attributes": {
+   "background.blur": 0.0,
+   "background.color": "",
+   "background.effect": "",
+   "background.image": "",
+   "blend_intensity": 1.0,
+   "blend_mode": "6758325895519277582",
+   "crop": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "duration.ms": 8833333,
+   "end.ms": 8833333,
+   "height": 300,
+   "meta_type": "video",
+   "source": "",
+   "speed": 1.0,
+   "start.ms": 0,
+   "volume": 1.0,
+   "width": 318
+  },
+  "id": "DF096F4A-3F25-4fab-9180-ECCBE88CEE13",
+  "layout": {
+   "position_x": -0.046224961479198745,
+   "position_y": 0.10457516339869277,
+   "rotation": 0.0,
+   "scale_x": 1.0,
+   "scale_y": 1.0
+  },
+  "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "timeline": {
+   "duration.ms": 8833,
+   "end.ms": 8833,
+   "start.ms": 0
+  },
+  "type": "video"
+ }
+]

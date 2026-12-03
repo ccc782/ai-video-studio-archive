@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- 旅行 Vlog · 片头：开场闪切之后的大标题。地点小字（📍#place）从上落下，标题（#title，得意黑）收字距进场，下面一笔橙色手写线画出来，
+     拍摄日期（#sub，摄像机数码字）带闪烁的录制点打出来；#kicker 是可选的一行小字（如「川西行 · 第 2 集」）。 -->
+<style>
+  @font-face { font-family: "Travel Title"; src: url("fonts/SmileySans-Oblique.ttf.woff2") format("woff2"); font-display: block; }
+  @font-face { font-family: "Travel Kai"; src: url("fonts/travel-kai.woff2") format("woff2"); font-display: block; }
+  @font-face { font-family: "Travel Digits"; src: url("fonts/DSEG7Classic-Bold.woff2") format("woff2"); font-display: block; }
+  :root { --paper: #FFF8EC; --ink: #1D2B33; --sun: #FFA040; --rec: #FF3B30; }
+  html, body { margin: 0; width: 100%; height: 100%; background: transparent; overflow: hidden; }
+  body { --u: min(1vw, 1vh); }
+  .wrap { position: absolute; left: 0; right: 0; top: 33vh; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .place { display: flex; align-items: center; gap: calc(var(--u) * 1.2); color: var(--paper); font: 500 calc(var(--u) * 4.2) / 1.2 "Travel Kai", "Kaiti SC", serif;
+           letter-spacing: 0.12em; text-shadow: 0 calc(var(--u) * 0.3) calc(var(--u) * 1.6) rgba(0, 0, 0, .55); margin-bottom: calc(var(--u) * 2.4); }
+  .place svg { width: calc(var(--u) * 3.6); height: calc(var(--u) * 3.6); filter: drop-shadow(0 calc(var(--u) * 0.3) calc(var(--u) * 0.8) rgba(0, 0, 0, .45)); }
+  .place:has(#place:empty) { display: none; }
+  .titlebox { position: relative; padding: 0 calc(var(--u) * 4); }
+  #title { display: inline-block; white-space: nowrap; color: #fff; font: 400 calc(var(--u) * 15) / 1.15 "Travel Title", "PingFang SC", sans-serif;
+           text-shadow: 0 calc(var(--u) * 0.5) calc(var(--u) * 2.4) rgba(0, 0, 0, .5); transform-origin: 50% 60%; }
+  .stroke { position: absolute; left: 50%; bottom: calc(var(--u) * -2.2); height: calc(var(--u) * 4.4); overflow: visible; }
+  .stroke path { fill: none; stroke: var(--sun); stroke-linecap: round; stroke-linejoin: round; }
+  .sub { margin-top: calc(var(--u) * 4.4); display: flex; align-items: center; gap: calc(var(--u) * 1.6);
+         padding: calc(var(--u) * 1.3) calc(var(--u) * 2.6); border-radius: calc(var(--u) * 4); background: rgba(24, 18, 14, .5); }
+  .sub:has(#sub:empty) { display: none; }
+  .rec { width: calc(var(--u) * 1.8); height: calc(var(--u) * 1.8); border-radius: 50%; background: var(--rec); box-shadow: 0 0 calc(var(--u) * 1.2) rgba(255, 59, 48, .7); }
+  #sub { color: var(--sun); font: 700 calc(var(--u) * 3.4) / 1 "Travel Digits", "Travel Kai", monospace; letter-spacing: 0.06em;
+         text-shadow: 0 0 calc(var(--u) * 1) rgba(0, 0, 0, .55); }
+  #kicker { margin-top: calc(var(--u) * 2.2); color: var(--paper); font: 500 calc(var(--u) * 3.2) / 1.2 "Travel Kai", serif; letter-spacing: .2em;
+            text-shadow: 0 calc(var(--u) * 0.3) calc(var(--u) * 1.4) rgba(0, 0, 0, .55); }
+  #kicker:empty { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap">
+  <div class="place" id="placeRow"><svg viewBox="0 0 24 24"><path d="M12 22s7-7.2 7-12.2A7 7 0 0 0 5 9.8C5 14.8 12 22 12 22z" fill="#FFA040"/><circle cx="12" cy="9.8" r="2.7" fill="#FFF8EC"/></svg><span id="place">理小路</span></div>
+  <div class="titlebox"><div id="title">我的旅行Vlog</div><svg class="stroke" id="stroke"><path id="line"/></svg></div>
+  <div class="sub" id="subRow"><div class="rec" id="rec"></div><div id="sub">2026.06.10 - 06.11</div></div>
+  <div id="kicker"></div>
+</div>
+<script>
+const D = 3.4;
+const $ = (id) => document.getElementById(id);
+const clamp = (x) => Math.min(1, Math.max(0, x));
+const out3 = (p) => 1 - (1 - clamp(p)) ** 3;
+const inOut = (p) => { p = clamp(p); return p < 0.5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2; };
+let last = 0;
+/* the hand-drawn line under the title: as wide as the title is drawn (a long title is shrunk to fit the frame first) */
+function layout() {
+  const title = $('title'), u = Math.min(innerWidth, innerHeight) / 100;
+  /* measured at its settled letter spacing (frame() animates it) */
+  const spacing = title.style.letterSpacing;
+  title.style.letterSpacing = '0.02em';
+  title.style.fontSize = '';
+  const room = innerWidth - u * 10;
+  let w = title.scrollWidth;
+  if (w > room) { title.style.fontSize = `${(15 * u * room) / w}px`; w = title.scrollWidth; }
+  title.style.letterSpacing = spacing;
+  const lw = Math.max(u * 12, Math.min(room, w * 0.92));
+  const h = u * 4.4, svg = $('stroke');
+  svg.setAttribute('width', lw); svg.setAttribute('height', h); svg.style.marginLeft = `${-lw / 2}px`;
+  svg.setAttribute('viewBox', `0 0 ${lw} ${h}`);
+  const p = $('line');
+  p.setAttribute('d', `M ${u} ${h * 0.62} C ${lw * 0.28} ${h * 0.18}, ${lw * 0.55} ${h * 0.95}, ${lw - u} ${h * 0.34}`);
+  p.setAttribute('stroke-width', u * 1.15);
+  const len = p.getTotalLength();
+  p.style.strokeDasharray = `${len}`;
+  p.dataset.len = String(len);
+}
+window.film = {
+  duration: D,
+  ready: Promise.all(['40px "Travel Title"', '40px "Travel Kai"', '40px "Travel Digits"'].map((f) => document.fonts.load(f, '旅行2026'))).then(layout),
+  frame(t) {
+    last = t;
+    const leave = inOut((t - (D - 0.45)) / 0.45);
+    const u = Math.min(innerWidth, innerHeight) / 100;
+    /* title: tracks in (wide letter spacing closing up), unblurs, settles */
+    const a = out3(t / 0.6);
+    const title = $('title');
+    title.style.letterSpacing = `${(1 - a) * 0.5 + 0.02}em`;
+    title.style.opacity = String(clamp(t / 0.25) * (1 - leave));
+    title.style.filter = `blur(${(1 - a) * u * 0.8 + leave * u * 0.6}px)`;
+    title.style.transform = `translateY(${(1 - a) * u * 2 - leave * u * 2.4}px) scale(${1.06 - 0.06 * a})`;
+    const p = $('line'), len = Number(p.dataset.len || 0);
+    p.style.strokeDashoffset = String(len * (1 - inOut((t - 0.35) / 0.55)));
+    $('stroke').style.opacity = String(1 - leave);
+    /* the place drops in above, the date types out below with a blinking REC dot */
+    const pl = out3((t - 0.12) / 0.45);
+    $('placeRow').style.opacity = String(pl * (1 - leave));
+    $('placeRow').style.transform = `translateY(${(pl - 1) * u * 2.4 - leave * u * 2.4}px)`;
+    const sub = clamp((t - 0.55) / 0.5);
+    $('sub').style.clipPath = `inset(-20% ${(1 - sub) * 100}% -20% 0)`;
+    $('subRow').style.opacity = String(clamp((t - 0.5) / 0.15) * (1 - leave));
+    $('subRow').style.transform = `translateY(${-leave * u * 2.4}px)`;
+    $('rec').style.opacity = String(t < 0.5 ? 0 : Math.floor((t - 0.5) / 0.5) % 2 === 0 ? 1 : 0.25);
+    const k = out3((t - 0.8) / 0.4);
+    $('kicker').style.opacity = String(k * (1 - leave));
+  },
+};
+/* the title's text arrives after frame() (the film sets its slots after each frame): lay out again and redraw this frame */
+new MutationObserver(() => { layout(); window.film.frame(last); }).observe($('title'), { childList: true, characterData: true, subtree: true });
+if (!window.filmHost) window.film.ready.then(() => { const t0 = performance.now(); const loop = () => { film.frame(((performance.now() - t0) / 1000) % D); requestAnimationFrame(loop); }; loop(); });
+</script>
+</body>
+</html>

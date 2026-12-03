@@ -1,0 +1,38 @@
+﻿Upscale target segment resolution.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Target segment id (required; raw id, no seg_id= prefix)
+          --mode TEXT         Target resolution tier: 1080p / 2k / 4k
+          --from TEXT         Source track hint, e.g. multi_track (default)
+          --input-path TEXT   Optional input media path override
+          --output-path TEXT  Optional output product path
+          --history-node-id TEXT 
+                              Existing upscale history node id
+          --task-id TEXT      Existing upscale task id
+          --is-complete TEXT  Mark an existing product complete: true / false
+          --skip-re-run TEXT  Reuse an existing product without rerunning: true / false
+          --wait              Wait for the submitted algorithm task to reach a terminal state;
+                              omit to return a task id immediately
+          --timeout <duration> 
+                              Execution timeout; explicit unit required, e.g. 5min or 300s
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Upscale to the 4K resolution tier for one segment
+  $ lyra-cli draft algo upscale-resolution --mode 4k --seg-id <UUID>
+  # Upscale to 2K asynchronously, with a custom task timeout
+  $ lyra-cli draft algo upscale-resolution --mode 2k --timeout 5min --seg-id <UUID>
+  # Reuse an existing upscale product
+  $ lyra-cli draft algo upscale-resolution --history-node-id <id> --skip-re-run true --seg-id <UUID>

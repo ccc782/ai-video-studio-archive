@@ -1,0 +1,490 @@
+{
+ "kind": "summary",
+ "view": {
+  "kind": "summary"
+ },
+ "parent_evidence_id": "ev_da424814630bfcf47aa8bc5df486b9e79e849780095c5b7d7cb5fc7dca30e1e3",
+ "parent_operation": "analyze_javascript_application",
+ "parent_digest": "da424814630bfcf47aa8bc5df486b9e79e849780095c5b7d7cb5fc7dca30e1e3",
+ "view_digest": "4f08860371025fca88d21e5aaf0108c791b1b5afdbe7da30e78400461132ab70",
+ "artifact": {
+  "path": "C:\\AI Video Studio工程参考\\chatcut_full\\_raw",
+  "sha256": "681837845d20e428734ea5a7514e9c9407bed8f3dd33dabb9a1f1c7f8626aa47"
+ },
+ "coverage": {
+  "status": "complete-within-view",
+  "examined": 7074,
+  "total": 7074,
+  "next_offset": null,
+  "exhausted": true
+ },
+ "limitations": [
+  "Alias selection expansion was conservatively bounded (maximum 512 additional selector states); selected paths remain unknown. Semantic alias-selections budget reached: semantic_precision.alias_selections=512 additional selector states (default 512). Increase semantic_precision.alias_selections on the next analysis call (analyze_javascript_application or analyze_web_bundle); no REA restart is required. Worker memory, transfer and graph-retention limits remain independent. Cyclic or unsupported evaluations remain unknown regardless of budget.",
+  "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+  "Caller-selected source analysis leaves 7916 inventoried files outside analysis scope. Inventory identity covers the complete artifact; relationships through unselected sources remain unknown.",
+  "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+  "CommonJS and ESM binding relationships were recovered from inert syntax and resolved only within the inventoried artifact container.",
+  "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+  "Dynamic IPC channel expressions remain unresolved and are never paired by textual similarity.",
+  "Electron API identity follows proven lexical module aliases and structurally verified module-namespace interop. Other reassignments, dynamic selections, and visibly overwritten namespace members are unresolved; missing findings do not establish absence. Arbitrary call side effects and runtime registration are not evaluated.",
+  "Electron boundary facts are partial: 3 Electron-loading source(s) were not fully examined or reported because syntax was recovered, semantics remained unresolved, analysis was interrupted, or a resource limit was reached. BrowserWindows, preloads, bridges, and IPC operations from those sources are unknown, not absent; analyze fewer sources, such as first-party main and preload files selected with source_paths.",
+  "Electron relationships are derived from inert syntax; runtime registration, reachability, defaults, and enforcement remain unproven.",
+  "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+  "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+  "Graph coverage is incomplete; unavailable facts remain explicit and must not be read as absence.",
+  "JavaScript and HTML were parsed as inert text; bundle bootstrap code was never executed.",
+  "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+  "Primitive string-byte budget exceeded (maximum 1048576 estimated JSON bytes). Semantic primitive-bytes budget reached: semantic_precision.primitive_bytes=1048576 estimated JSON bytes (default 1048576). Increase semantic_precision.primitive_bytes on the next analysis call (analyze_javascript_application or analyze_web_bundle); no REA restart is required. Worker memory, transfer and graph-retention limits remain independent. Cyclic or unsupported evaluations remain unknown regardless of budget.",
+  "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+  "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+  "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+  "Semantic node retention reached max_semantic_nodes_per_file is 20000 (default 20000; an integer from 1 to 1000000). Set max_semantic_nodes_per_file on the next analyze_javascript_application call; coverage.controls records it. The change applies to that next analysis and does not restart the worker or the REA server. Raising it does not raise max_semantic_unknowns, max_heap_mb, transfer ceilings, or the parent result budget. Coverage reports the same effective values as semantic_graph_node_ceiling and semantic_graph_file_node_ceiling.",
+  "Sender, frame, URL, and origin checks are observations only; REA does not claim that they enforce a complete authorization policy.",
+  "Some IPC transmissions have competing handlers or unresolved application ownership; ambiguous calls are not paired to any handler.",
+  "Static imports, entrypoints, workers, endpoints, and storage relationships do not prove runtime execution.",
+  "Static paths and relationships may remain unresolved when expressions are dynamic or obfuscated.",
+  "5 additional limitations omitted from this view; consult source parent Evidence ev_da424814630bfcf47aa8bc5df486b9e79e849780095c5b7d7cb5fc7dca30e1e3 for the complete list (the caller-supplied record, or its retaining session)."
+ ],
+ "unknowns": [
+  "100000 semantic graph unknowns remain in the parent Evidence.",
+  "7917 application graph unknowns remain in the parent Evidence.",
+  "Alias selection expansion was conservatively bounded (maximum 512 additional selector states); selected paths remain unknown. Semantic alias-selections budget reached: semantic_precision.alias_selections=512 additional selector states (default 512). Increase semantic_precision.alias_selections on the next analysis call (analyze_javascript_application or analyze_web_bundle); no REA restart is required. Worker memory, transfer and graph-retention limits remain independent. Cyclic or unsupported evaluations remain unknown regardless of budget.",
+  "Boundary extraction covers unshadowed JSON/global coercions plus parse and validation method candidates.",
+  "Caller-selected source analysis leaves 7916 inventoried files outside analysis scope. Inventory identity covers the complete artifact; relationships through unselected sources remain unknown.",
+  "Child-process extraction covers asynchronous node:child_process creation, literal argv/env/stdio options, exit/error listeners, and kill signals.",
+  "CommonJS and ESM binding relationships were recovered from inert syntax and resolved only within the inventoried artifact container.",
+  "Configuration extraction covers process.env, process.argv, node:fs reads, and direct logical defaults.",
+  "Dynamic IPC channel expressions remain unresolved and are never paired by textual similarity.",
+  "Electron API identity follows proven lexical module aliases and structurally verified module-namespace interop. Other reassignments, dynamic selections, and visibly overwritten namespace members are unresolved; missing findings do not establish absence. Arbitrary call side effects and runtime registration are not evaluated.",
+  "Electron boundary facts are partial: 3 Electron-loading source(s) were not fully examined or reported because syntax was recovered, semantics remained unresolved, analysis was interrupted, or a resource limit was reached. BrowserWindows, preloads, bridges, and IPC operations from those sources are unknown, not absent; analyze fewer sources, such as first-party main and preload files selected with source_paths.",
+  "Electron relationships are derived from inert syntax; runtime registration, reachability, defaults, and enforcement remain unproven.",
+  "Event extraction covers EventEmitter-style literal registrations, removals, and dispatch candidates; dynamic names remain unknown.",
+  "Function fingerprints are static candidates; equal digests can remain ambiguous and do not prove behavioral equivalence.",
+  "Graph coverage is incomplete; unavailable facts remain explicit and must not be read as absence.",
+  "JavaScript and HTML were parsed as inert text; bundle bootstrap code was never executed.",
+  "Local data flow does not claim control-flow-sensitive reaching definitions or arbitrary dynamic property resolution.",
+  "Primitive string-byte budget exceeded (maximum 1048576 estimated JSON bytes). Semantic primitive-bytes budget reached: semantic_precision.primitive_bytes=1048576 estimated JSON bytes (default 1048576). Increase semantic_precision.primitive_bytes on the next analysis call (analyze_javascript_application or analyze_web_bundle); no REA restart is required. Worker memory, transfer and graph-retention limits remain independent. Cyclic or unsupported evaluations remain unknown regardless of budget.",
+  "Promise ownership covers explicit unshadowed Promise construction, static factories, aggregation, chaining, and await syntax only.",
+  "Request extraction covers fetch, WebSocket, node:http/node:https construction, direct option fields, and exact local response consumers.",
+  "Resource extraction covers built-in filesystem/network acquisition and exact local close/destroy/end handles.",
+  "Semantic node retention reached max_semantic_nodes_per_file is 20000 (default 20000; an integer from 1 to 1000000). Set max_semantic_nodes_per_file on the next analyze_javascript_application call; coverage.controls records it. The change applies to that next analysis and does not restart the worker or the REA server. Raising it does not raise max_semantic_unknowns, max_heap_mb, transfer ceilings, or the parent result budget. Coverage reports the same effective values as semantic_graph_node_ceiling and semantic_graph_file_node_ceiling.",
+  "Sender, frame, URL, and origin checks are observations only; REA does not claim that they enforce a complete authorization policy.",
+  "Some IPC transmissions have competing handlers or unresolved application ownership; ambiguous calls are not paired to any handler.",
+  "graph.coverage.status is partial",
+  "semantic_graph.coverage.status is partial",
+  "7 additional unknowns omitted from this view; consult source parent Evidence ev_da424814630bfcf47aa8bc5df486b9e79e849780095c5b7d7cb5fc7dca30e1e3 for the complete list (the caller-supplied record, or its retaining session)."
+ ],
+ "summary": {
+  "input_path": "C:\\AI Video Studio工程参考\\chatcut_full\\_raw",
+  "format": "directory",
+  "root_artifact_sha256": "681837845d20e428734ea5a7514e9c9407bed8f3dd33dabb9a1f1c7f8626aa47",
+  "source_selection": {
+   "requested_paths": [
+    "out/main/index.js",
+    "out/main/application-Buoe_VPC.js",
+    "out/main/chunks/project-runtime-BCRzPl9n.js",
+    "out/main/chunks/file-ref-args-DuLev8h5.js",
+    "out/main/chunks/desktop-tool-prerequisites-CxeLAA5a.js",
+    "out/main/mcp/server.js",
+    "out/preload/index.mjs"
+   ],
+   "unselected_files": 7916
+  },
+  "statistics": {
+   "findings": 4084,
+   "invalid_utf8_files": 0,
+   "modules": 0,
+   "nested_asar_containers": 0,
+   "parse_failures": 0,
+   "parsed_javascript_files": 6,
+   "relevant_files": 7923,
+   "skipped_javascript_files": 1,
+   "text_bytes_read": 16562578,
+   "visited_ast_nodes": 822870
+  },
+  "electron": {
+   "browser_windows": 2,
+   "context_bridge_apis": 1,
+   "electron_semantics": "partial",
+   "explicit_web_preferences": 10,
+   "exposed_api_members": 0,
+   "ipc": {
+    "ambiguous_renderer_transmissions": 416,
+    "dynamic_channel_operations": 391,
+    "literal_channels": 263,
+    "main_handlers": 331,
+    "operations": 831,
+    "paired_renderer_transmissions": 0,
+    "renderer_listeners": 84,
+    "renderer_transmissions": 416,
+    "unpaired_literal_renderer_transmissions": 0
+   },
+   "native_addon_bindings": 0,
+   "preload_entrypoints": 0,
+   "protocol_registrations": 4,
+   "resolved_native_addon_bindings": 0,
+   "resolved_utility_entrypoints": 0,
+   "sender_validation_observations": 34,
+   "utility_processes": 1,
+   "v8_cached_data_compilations": 0
+  },
+  "coverage": {
+   "static_sources": {
+    "sources": 7339,
+    "unmeasured_sources": 0,
+    "syntax": {
+     "complete": 6,
+     "recovered": 0,
+     "failed": 0,
+     "not-examined": 7333
+    },
+    "semantics": {
+     "unknown_sources": 5,
+     "unexamined_sources": 7333
+    },
+    "examination": {
+     "complete": 2,
+     "limited": 4,
+     "not-examined": 7333
+    },
+    "electron_applicability": {
+     "observed": 4,
+     "unknown": 7335
+    }
+   },
+   "application": {
+    "limits": [
+     {
+      "name": "javascript_analysis_worker_heap_limit_bytes",
+      "unit": "bytes",
+      "value": 1098907648
+     },
+     {
+      "name": "javascript_analysis_worker_timeout_ms",
+      "unit": "milliseconds",
+      "value": 300000
+     },
+     {
+      "name": "javascript_semantic_alias_selections",
+      "unit": "items",
+      "value": 512
+     },
+     {
+      "name": "javascript_semantic_primitive_bytes",
+      "unit": "bytes",
+      "value": 1048576
+     }
+    ],
+    "omitted_count": null,
+    "status": "partial",
+    "truncated": false
+   },
+   "semantic": {
+    "controls": [
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 100000,
+      "effective_value": 100000,
+      "maximum": 1000000,
+      "minimum": 1,
+      "parameter": "max_semantic_unknowns",
+      "unit": "count"
+     },
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 20000,
+      "effective_value": 20000,
+      "maximum": 1000000,
+      "minimum": 1,
+      "parameter": "max_semantic_unknowns_per_file",
+      "unit": "count"
+     },
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 20000,
+      "effective_value": 20000,
+      "maximum": 1000000,
+      "minimum": 1,
+      "parameter": "max_semantic_nodes_per_file",
+      "unit": "count"
+     },
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 512,
+      "effective_value": 512,
+      "maximum": 9007199254740991,
+      "minimum": 1,
+      "parameter": "semantic_precision.alias_selections",
+      "unit": "count"
+     },
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 1048576,
+      "effective_value": 1048576,
+      "maximum": 9007199254740991,
+      "minimum": 1,
+      "parameter": "semantic_precision.primitive_bytes",
+      "unit": "bytes"
+     },
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 128,
+      "effective_value": 128,
+      "maximum": 9007199254740991,
+      "minimum": 1,
+      "parameter": "semantic_precision.wrapper_depth",
+      "unit": "count"
+     },
+     {
+      "applies_at": "next_call",
+      "control_kind": "parameter",
+      "default_value": 1000000,
+      "effective_value": 1000000,
+      "maximum": 9007199254740991,
+      "minimum": 1,
+      "parameter": "semantic_precision.wrapper_visits",
+      "unit": "count"
+     }
+    ],
+    "families": [
+     {
+      "family": "boundary",
+      "omitted_relations": null,
+      "retained_relations": 16,
+      "status": "partial",
+      "unknown_count": 1892
+     },
+     {
+      "family": "call-flow",
+      "omitted_relations": null,
+      "retained_relations": 8678,
+      "status": "partial",
+      "unknown_count": 6366
+     },
+     {
+      "family": "child-process",
+      "omitted_relations": null,
+      "retained_relations": 7,
+      "status": "partial",
+      "unknown_count": 1894
+     },
+     {
+      "family": "closure",
+      "omitted_relations": null,
+      "retained_relations": 22255,
+      "status": "partial",
+      "unknown_count": 1890
+     },
+     {
+      "family": "configuration",
+      "omitted_relations": null,
+      "retained_relations": 4,
+      "status": "partial",
+      "unknown_count": 1891
+     },
+     {
+      "family": "data-flow",
+      "omitted_relations": null,
+      "retained_relations": 15210,
+      "status": "partial",
+      "unknown_count": 40895
+     },
+     {
+      "family": "event",
+      "omitted_relations": null,
+      "retained_relations": 16,
+      "status": "partial",
+      "unknown_count": 1891
+     },
+     {
+      "family": "object-flow",
+      "omitted_relations": null,
+      "retained_relations": 386,
+      "status": "partial",
+      "unknown_count": 35645
+     },
+     {
+      "family": "promise-ownership",
+      "omitted_relations": null,
+      "retained_relations": 92,
+      "status": "partial",
+      "unknown_count": 1961
+     },
+     {
+      "family": "request",
+      "omitted_relations": null,
+      "retained_relations": 0,
+      "status": "partial",
+      "unknown_count": 1889
+     },
+     {
+      "family": "resource-lifecycle",
+      "omitted_relations": null,
+      "retained_relations": 1,
+      "status": "partial",
+      "unknown_count": 1890
+     },
+     {
+      "family": "timer",
+      "omitted_relations": null,
+      "retained_relations": 5,
+      "status": "partial",
+      "unknown_count": 1896
+     }
+    ],
+    "limits": [
+     {
+      "name": "javascript_analysis_worker_heap_limit_bytes",
+      "unit": "bytes",
+      "value": 1098907648
+     },
+     {
+      "name": "javascript_analysis_worker_timeout_ms",
+      "unit": "milliseconds",
+      "value": 300000
+     },
+     {
+      "name": "max_semantic_nodes",
+      "unit": "items",
+      "value": 100000
+     },
+     {
+      "name": "max_semantic_nodes_per_file",
+      "unit": "items",
+      "value": 20000
+     },
+     {
+      "name": "max_semantic_unknowns",
+      "unit": "items",
+      "value": 100000
+     },
+     {
+      "name": "max_semantic_unknowns_per_file",
+      "unit": "items",
+      "value": 20000
+     },
+     {
+      "name": "semantic_graph_file_node_ceiling",
+      "unit": "items",
+      "value": 20000
+     },
+     {
+      "name": "semantic_graph_file_unknown_ceiling",
+      "unit": "items",
+      "value": 20000
+     },
+     {
+      "name": "semantic_graph_node_ceiling",
+      "unit": "items",
+      "value": 100000
+     },
+     {
+      "name": "semantic_graph_unknown_ceiling",
+      "unit": "items",
+      "value": 100000
+     }
+    ],
+    "omitted_nodes": null,
+    "omitted_relations": null,
+    "omitted_unknown_occurrences": [
+     {
+      "family": "boundary",
+      "occurrences": 5443,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "call-flow",
+      "occurrences": 45987,
+      "reason": "dynamic-call"
+     },
+     {
+      "family": "call-flow",
+      "occurrences": 5443,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "child-process",
+      "occurrences": 5443,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "closure",
+      "occurrences": 5443,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "configuration",
+      "occurrences": 5443,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "data-flow",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "event",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "object-flow",
+      "occurrences": 47298,
+      "reason": "ambiguous-target"
+     },
+     {
+      "family": "object-flow",
+      "occurrences": 2595,
+      "reason": "dynamic-property"
+     },
+     {
+      "family": "object-flow",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "promise-ownership",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "request",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "resource-lifecycle",
+      "occurrences": 28,
+      "reason": "ambiguous-target"
+     },
+     {
+      "family": "resource-lifecycle",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     },
+     {
+      "family": "timer",
+      "occurrences": 48,
+      "reason": "ambiguous-target"
+     },
+     {
+      "family": "timer",
+      "occurrences": 5444,
+      "reason": "incomplete-module"
+     }
+    ],
+    "status": "partial",
+    "truncated": true
+   },
+   "application_unknowns": 7917,
+   "semantic_unknowns": 100000
+  },
+  "limitation_count": 29
+ }
+}

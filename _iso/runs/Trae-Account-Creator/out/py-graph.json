@@ -1,0 +1,2098 @@
+{
+ "root": "C:\\AIVIDE~1\\_iso\\runs\\TRAE-A~1\\src",
+ "aggregate": {
+  "files": 15,
+  "total_loc": 2669,
+  "classes": 16,
+  "functions": 101,
+  "third_party": {
+   "src": 16,
+   "tkinter": 4,
+   "playwright": 4,
+   "dotenv": 3,
+   "__future__": 3,
+   "register": 2,
+   "PIL": 1,
+   "ttkbootstrap": 1,
+   "httpx": 1
+  },
+  "urls": [
+   "https://api-sg-central.trae.ai/cloudide/api/v3/common/GetUserToken",
+   "https://ug-normal.trae.ai/cloudide/api/v3/trae/GetUserInfo",
+   "https://www.trae.ai/sign-up"
+  ],
+  "api_paths": [],
+  "env_keys": [
+   "BROWSER_LOCALE",
+   "BROWSER_TIMEZONE",
+   "CUSTOM_DOMAIN",
+   "EMAIL_PASS",
+   "EMAIL_USER",
+   "FORCE_COLOR",
+   "HEADLESS",
+   "IMAP_PORT",
+   "IMAP_SERVER",
+   "LOG_LEVEL",
+   "NO_COLOR",
+   "PLAYWRIGHT_BROWSERS_PATH",
+   "SIGNUP_URL",
+   "VERIFICATION_CODE_LENGTH"
+  ],
+  "secrets": [],
+  "net_calls": 2,
+  "proc_calls": 2,
+  "db_calls": 0,
+  "writes": 7,
+  "parse_failures": []
+ },
+ "routes": [],
+ "module_edges": [
+  {
+   "from": "gui.py",
+   "to": "register.py",
+   "line": 21
+  },
+  {
+   "from": "gui.py",
+   "to": "register.py",
+   "line": 570
+  },
+  {
+   "from": "register.py",
+   "to": "src/browser/context.py",
+   "line": 59
+  },
+  {
+   "from": "register.py",
+   "to": "src/browser/humanizer.py",
+   "line": 58
+  },
+  {
+   "from": "register.py",
+   "to": "src/config.py",
+   "line": 50
+  },
+  {
+   "from": "register.py",
+   "to": "src/logger.py",
+   "line": 51
+  },
+  {
+   "from": "register.py",
+   "to": "src/mail_client.py",
+   "line": 49
+  },
+  {
+   "from": "register.py",
+   "to": "src/storage.py",
+   "line": 52
+  },
+  {
+   "from": "src/__init__.py",
+   "to": "src/config.py",
+   "line": 6
+  },
+  {
+   "from": "src/__init__.py",
+   "to": "src/connection.py",
+   "line": 7
+  },
+  {
+   "from": "src/__init__.py",
+   "to": "src/exceptions.py",
+   "line": 8
+  },
+  {
+   "from": "src/__init__.py",
+   "to": "src/mail_client.py",
+   "line": 14
+  },
+  {
+   "from": "src/__init__.py",
+   "to": "src/parser.py",
+   "line": 15
+  },
+  {
+   "from": "src/config.py",
+   "to": "src/constants.py",
+   "line": 12
+  },
+  {
+   "from": "src/config.py",
+   "to": "src/exceptions.py",
+   "line": 20
+  },
+  {
+   "from": "src/connection.py",
+   "to": "src/config.py",
+   "line": 14
+  },
+  {
+   "from": "src/connection.py",
+   "to": "src/exceptions.py",
+   "line": 15
+  },
+  {
+   "from": "src/logger.py",
+   "to": "src/constants.py",
+   "line": 5
+  },
+  {
+   "from": "src/mail_client.py",
+   "to": "src/config.py",
+   "line": 14
+  },
+  {
+   "from": "src/mail_client.py",
+   "to": "src/connection.py",
+   "line": 15
+  },
+  {
+   "from": "src/mail_client.py",
+   "to": "src/constants.py",
+   "line": 16
+  },
+  {
+   "from": "src/mail_client.py",
+   "to": "src/logger.py",
+   "line": 17
+  },
+  {
+   "from": "src/mail_client.py",
+   "to": "src/parser.py",
+   "line": 18
+  },
+  {
+   "from": "src/parser.py",
+   "to": "src/constants.py",
+   "line": 11
+  }
+ ],
+ "modules": {
+  "gui.py": {
+   "module": "gui",
+   "loc": 579,
+   "doc": "",
+   "classes": [
+    [
+     "TextHandler",
+     24,
+     2
+    ],
+    [
+     "SettingsDialog",
+     65,
+     5
+    ],
+    [
+     "App",
+     193,
+     14
+    ]
+   ],
+   "functions": [
+    {
+     "name": "__init__",
+     "line": 25,
+     "end_line": 37,
+     "args": [
+      "self",
+      "widget",
+      "max_lines"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "emit",
+     "line": 39,
+     "end_line": 62,
+     "args": [
+      "self",
+      "record"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "emit.append",
+     "line": 42,
+     "end_line": 61,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "__init__",
+     "line": 66,
+     "end_line": 99,
+     "args": [
+      "self",
+      "parent"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_load_env",
+     "line": 101,
+     "end_line": 112,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_setup_ui",
+     "line": 114,
+     "end_line": 142,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_add_entry",
+     "line": 144,
+     "end_line": 154,
+     "args": [
+      "self",
+      "parent",
+      "key",
+      "label",
+      "show"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_save",
+     "line": 156,
+     "end_line": 190,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "__init__",
+     "line": 194,
+     "end_line": 207,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_apply_styles",
+     "line": 209,
+     "end_line": 235,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_set_icon",
+     "line": 237,
+     "end_line": 322,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_setup_ui",
+     "line": 323,
+     "end_line": 432,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_setup_logging",
+     "line": 434,
+     "end_line": 442,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_open_settings",
+     "line": 444,
+     "end_line": 452,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_set_running",
+     "line": 454,
+     "end_line": 470,
+     "args": [
+      "self",
+      "val"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_progress_update",
+     "line": 472,
+     "end_line": 481,
+     "args": [
+      "self",
+      "value",
+      "maximum"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_progress_update.upd",
+     "line": 473,
+     "end_line": 480,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "_apply_headless",
+     "line": 484,
+     "end_line": 488,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_run_thread",
+     "line": 490,
+     "end_line": 504,
+     "args": [
+      "self",
+      "target"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_run_thread.wrapper",
+     "line": 491,
+     "end_line": 502,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "_run_thread.wrapper.reset",
+     "line": 495,
+     "end_line": 501,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "_run_one",
+     "line": 506,
+     "end_line": 518,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_run_one.task",
+     "line": 511,
+     "end_line": 517,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "_run_one.task.cb",
+     "line": 513,
+     "end_line": 514,
+     "args": [
+      "done",
+      "total"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_run_batch",
+     "line": 520,
+     "end_line": 534,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_run_batch.task",
+     "line": 527,
+     "end_line": 533,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "_run_batch.task.cb",
+     "line": 529,
+     "end_line": 530,
+     "args": [
+      "done",
+      "total_"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_install_browsers",
+     "line": 536,
+     "end_line": 547,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_install_browsers.task",
+     "line": 540,
+     "end_line": 546,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "_install_browsers.task.pcb",
+     "line": 542,
+     "end_line": 543,
+     "args": [
+      "pct"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_merge_accounts",
+     "line": 549,
+     "end_line": 563,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_merge_accounts.task",
+     "line": 557,
+     "end_line": 562,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "main",
+     "line": 566,
+     "end_line": 574,
+     "args": [],
+     "doc": ""
+    }
+   ],
+   "imports": [
+    {
+     "name": "PIL",
+     "line": 11
+    },
+    {
+     "name": "asyncio",
+     "line": 2
+    },
+    {
+     "name": "dataclasses",
+     "line": 15
+    },
+    {
+     "name": "dotenv",
+     "line": 17
+    },
+    {
+     "name": "logging",
+     "line": 12
+    },
+    {
+     "name": "os",
+     "line": 3
+    },
+    {
+     "name": "pathlib",
+     "line": 14
+    },
+    {
+     "name": "re",
+     "line": 13
+    },
+    {
+     "name": "register",
+     "line": 21
+    },
+    {
+     "name": "register",
+     "line": 570
+    },
+    {
+     "name": "sys",
+     "line": 1
+    },
+    {
+     "name": "threading",
+     "line": 4
+    },
+    {
+     "name": "time",
+     "line": 5
+    },
+    {
+     "name": "tkinter",
+     "line": 6
+    },
+    {
+     "name": "tkinter",
+     "line": 7
+    },
+    {
+     "name": "tkinter",
+     "line": 9
+    },
+    {
+     "name": "tkinter",
+     "line": 10
+    },
+    {
+     "name": "ttkbootstrap",
+     "line": 8
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [
+    [
+     "HEADLESS",
+     487
+    ]
+   ],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [
+    {
+     "call": "open",
+     "mode": "w",
+     "line": 183
+    }
+   ],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "merge_accounts.py": {
+   "module": "merge_accounts",
+   "loc": 102,
+   "doc": "Merge all account JSON files from the accounts/ directory into a single list.\nCan be run directly or imported as a module.",
+   "classes": [],
+   "functions": [
+    {
+     "name": "merge_accounts",
+     "line": 13,
+     "end_line": 67,
+     "args": [
+      "accounts_dir",
+      "output_file"
+     ],
+     "doc": "Merge all JSON files from accounts directory into a single list.\n\nArgs:\n    accounts_dir: Directory containing account JSON files\n    output_file: Output file path for merged accounts\n    \nReturns:\n  "
+    },
+    {
+     "name": "main",
+     "line": 70,
+     "end_line": 97,
+     "args": [],
+     "doc": "CLI entry point"
+    }
+   ],
+   "imports": [
+    {
+     "name": "argparse",
+     "line": 72
+    },
+    {
+     "name": "json",
+     "line": 7
+    },
+    {
+     "name": "os",
+     "line": 8
+    },
+    {
+     "name": "pathlib",
+     "line": 9
+    },
+    {
+     "name": "typing",
+     "line": 10
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [
+    {
+     "call": "open",
+     "mode": "w",
+     "line": 61
+    },
+    {
+     "call": "json.dump",
+     "mode": "w",
+     "line": 62
+    }
+   ],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "register.py": {
+   "module": "register",
+   "loc": 667,
+   "doc": "",
+   "classes": [
+    [
+     "Settings",
+     67,
+     12
+    ],
+    [
+     "TraeRegistrar",
+     150,
+     10
+    ]
+   ],
+   "functions": [
+    {
+     "name": "_sanitize_output",
+     "line": 24,
+     "end_line": 28,
+     "args": [
+      "s"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_configure_playwright_browsers_path",
+     "line": 31,
+     "end_line": 43,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "load",
+     "line": 81,
+     "end_line": 106,
+     "args": [],
+     "doc": ""
+    },
+    {
+     "name": "generate_password",
+     "line": 109,
+     "end_line": 125,
+     "args": [
+      "length"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_safe_filename",
+     "line": 128,
+     "end_line": 129,
+     "args": [
+      "name"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "extract_token",
+     "line": 132,
+     "end_line": 144,
+     "args": [
+      "token_response_text"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "__init__",
+     "line": 151,
+     "end_line": 155,
+     "args": [
+      "self",
+      "settings",
+      "accounts_lock"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_handle_response",
+     "line": 157,
+     "end_line": 183,
+     "args": [
+      "self",
+      "response"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_wait_for_verification_code",
+     "line": 186,
+     "end_line": 210,
+     "args": [
+      "mail_client",
+      "timeout_s",
+      "poll_interval_s"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_sign_up",
+     "line": 213,
+     "end_line": 285,
+     "args": [
+      "self",
+      "page",
+      "mail_client",
+      "email",
+      "password"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_open_page",
+     "line": 287,
+     "end_line": 307,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_ensure_token_captured",
+     "line": 309,
+     "end_line": 331,
+     "args": [
+      "self",
+      "page"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_fetch_user_info_sync",
+     "line": 334,
+     "end_line": 356,
+     "args": [
+      "cookies_list",
+      "token_value"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_is_valid_user_info",
+     "line": 359,
+     "end_line": 365,
+     "args": [
+      "user_info"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_get_user_info_with_retry",
+     "line": 367,
+     "end_line": 384,
+     "args": [
+      "self",
+      "cookies_list",
+      "token_value",
+      "max_tries",
+      "delay_s"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "run_one",
+     "line": 386,
+     "end_line": 440,
+     "args": [
+      "self"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "run_batch",
+     "line": 443,
+     "end_line": 495,
+     "args": [
+      "total",
+      "concurrency",
+      "settings",
+      "progress_cb"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "run_batch.worker",
+     "line": 462,
+     "end_line": 486,
+     "args": [
+      "worker_id"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "install_playwright_browsers",
+     "line": 498,
+     "end_line": 555,
+     "args": [
+      "browser_name",
+      "progress_cb"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "merge_accounts_command",
+     "line": 558,
+     "end_line": 606,
+     "args": [
+      "accounts_dir",
+      "output_file"
+     ],
+     "doc": "Merge all account JSON files into a single list"
+    },
+    {
+     "name": "_parse_args",
+     "line": 609,
+     "end_line": 630,
+     "args": [
+      "argv"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "main",
+     "line": 633,
+     "end_line": 662,
+     "args": [
+      "argv"
+     ],
+     "doc": ""
+    }
+   ],
+   "imports": [
+    {
+     "name": "__future__",
+     "line": 1
+    },
+    {
+     "name": "argparse",
+     "line": 3
+    },
+    {
+     "name": "asyncio",
+     "line": 4
+    },
+    {
+     "name": "dataclasses",
+     "line": 12
+    },
+    {
+     "name": "datetime",
+     "line": 200
+    },
+    {
+     "name": "datetime",
+     "line": 621
+    },
+    {
+     "name": "dotenv",
+     "line": 17
+    },
+    {
+     "name": "httpx",
+     "line": 15
+    },
+    {
+     "name": "json",
+     "line": 5
+    },
+    {
+     "name": "os",
+     "line": 6
+    },
+    {
+     "name": "pathlib",
+     "line": 13
+    },
+    {
+     "name": "playwright.__main__",
+     "line": 640
+    },
+    {
+     "name": "playwright.async_api",
+     "line": 48
+    },
+    {
+     "name": "re",
+     "line": 7
+    },
+    {
+     "name": "secrets",
+     "line": 8
+    },
+    {
+     "name": "src.browser.context",
+     "line": 59
+    },
+    {
+     "name": "src.browser.humanizer",
+     "line": 58
+    },
+    {
+     "name": "src.config",
+     "line": 50
+    },
+    {
+     "name": "src.logger",
+     "line": 51
+    },
+    {
+     "name": "src.mail_client",
+     "line": 49
+    },
+    {
+     "name": "src.storage",
+     "line": 52
+    },
+    {
+     "name": "string",
+     "line": 9
+    },
+    {
+     "name": "subprocess",
+     "line": 10
+    },
+    {
+     "name": "sys",
+     "line": 11
+    },
+    {
+     "name": "typing",
+     "line": 14
+    }
+   ],
+   "urls": [
+    [
+     "https://api-sg-central.trae.ai/cloudide/api/v3/common/GetUserToken",
+     166
+    ],
+    [
+     "https://ug-normal.trae.ai/cloudide/api/v3/trae/GetUserInfo",
+     336
+    ],
+    [
+     "https://www.trae.ai/sign-up",
+     104
+    ]
+   ],
+   "api_paths": [],
+   "env_keys": [
+    [
+     "PLAYWRIGHT_BROWSERS_PATH",
+     38
+    ],
+    [
+     "PLAYWRIGHT_BROWSERS_PATH",
+     42
+    ],
+    [
+     "SIGNUP_URL",
+     104
+    ]
+   ],
+   "net_calls": [
+    {
+     "call": "httpx.Client",
+     "line": 344
+    },
+    {
+     "call": "client.post",
+     "line": 345
+    }
+   ],
+   "proc_calls": [
+    {
+     "call": "subprocess.Popen",
+     "line": 516
+    },
+    {
+     "call": "subprocess.run",
+     "line": 549
+    }
+   ],
+   "db_calls": [],
+   "writes": [
+    {
+     "call": "open",
+     "mode": "w",
+     "line": 596
+    },
+    {
+     "call": "json.dump",
+     "mode": "w",
+     "line": 597
+    }
+   ],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/__init__.py": {
+   "module": "src.__init__",
+   "loc": 30,
+   "doc": "Mail client package for temporary email addresses and verification code extraction.\n\nThis package provides a professional-grade async mail client with modular architecture.",
+   "classes": [],
+   "functions": [],
+   "imports": [
+    {
+     "name": "src.config",
+     "line": 6
+    },
+    {
+     "name": "src.connection",
+     "line": 7
+    },
+    {
+     "name": "src.exceptions",
+     "line": 8
+    },
+    {
+     "name": "src.mail_client",
+     "line": 14
+    },
+    {
+     "name": "src.parser",
+     "line": 15
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/browser/__init__.py": {
+   "module": "src.browser.__init__",
+   "loc": 2,
+   "doc": "",
+   "classes": [],
+   "functions": [],
+   "imports": [],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/browser/context.py": {
+   "module": "src.browser.context",
+   "loc": 38,
+   "doc": "",
+   "classes": [],
+   "functions": [
+    {
+     "name": "create_stealth_context",
+     "line": 6,
+     "end_line": 37,
+     "args": [
+      "browser"
+     ],
+     "doc": ""
+    }
+   ],
+   "imports": [
+    {
+     "name": "__future__",
+     "line": 1
+    },
+    {
+     "name": "os",
+     "line": 2
+    },
+    {
+     "name": "playwright.async_api",
+     "line": 4
+    },
+    {
+     "name": "random",
+     "line": 3
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [
+    [
+     "BROWSER_LOCALE",
+     15
+    ],
+    [
+     "BROWSER_TIMEZONE",
+     16
+    ]
+   ],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/browser/humanizer.py": {
+   "module": "src.browser.humanizer",
+   "loc": 57,
+   "doc": "",
+   "classes": [
+    [
+     "Humanizer",
+     8,
+     3
+    ]
+   ],
+   "functions": [
+    {
+     "name": "type_text",
+     "line": 9,
+     "end_line": 25,
+     "args": [
+      "self",
+      "page",
+      "locator",
+      "text",
+      "min_delay_ms",
+      "max_delay_ms",
+      "typo_chance"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "human_click",
+     "line": 27,
+     "end_line": 47,
+     "args": [
+      "self",
+      "page",
+      "locator"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "random_scroll",
+     "line": 49,
+     "end_line": 56,
+     "args": [
+      "self",
+      "page"
+     ],
+     "doc": ""
+    }
+   ],
+   "imports": [
+    {
+     "name": "__future__",
+     "line": 1
+    },
+    {
+     "name": "asyncio",
+     "line": 2
+    },
+    {
+     "name": "playwright.async_api",
+     "line": 6
+    },
+    {
+     "name": "random",
+     "line": 3
+    },
+    {
+     "name": "string",
+     "line": 4
+    },
+    {
+     "name": "typing",
+     "line": 5
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/config.py": {
+   "module": "src.config",
+   "loc": 208,
+   "doc": "Configuration management for the mail client.\n\nThis module handles loading and validating configuration from environment variables.",
+   "classes": [
+    [
+     "MailConfig",
+     24,
+     10
+    ]
+   ],
+   "functions": [
+    {
+     "name": "from_env",
+     "line": 49,
+     "end_line": 128,
+     "args": [
+      "cls"
+     ],
+     "doc": "Load configuration from environment variables.\n\nLoads configuration from .env file and environment variables.\nRequired variables: IMAP_SERVER, IMAP_PORT, EMAIL_USER, EMAIL_PASS, CUSTOM_DOMAIN.\n\nReturn"
+    },
+    {
+     "name": "validate",
+     "line": 130,
+     "end_line": 167,
+     "args": [
+      "self"
+     ],
+     "doc": "Validate configuration values.\n\nRaises:\n    ConfigurationError: When configuration is invalid."
+    },
+    {
+     "name": "env_bool",
+     "line": 170,
+     "end_line": 188,
+     "args": [
+      "name",
+      "default"
+     ],
+     "doc": "Parse boolean value from environment variable.\n\nArgs:\n    name: Environment variable name.\n    default: Default value if variable is not set.\n\nReturns:\n    Boolean value parsed from environment variab"
+    },
+    {
+     "name": "env_int",
+     "line": 191,
+     "end_line": 207,
+     "args": [
+      "name",
+      "default"
+     ],
+     "doc": "Parse integer value from environment variable.\n\nArgs:\n    name: Environment variable name.\n    default: Default value if variable is not set or invalid.\n\nReturns:\n    Integer value parsed from environ"
+    }
+   ],
+   "imports": [
+    {
+     "name": ".constants",
+     "line": 12
+    },
+    {
+     "name": ".exceptions",
+     "line": 20
+    },
+    {
+     "name": "dataclasses",
+     "line": 7
+    },
+    {
+     "name": "dotenv",
+     "line": 10
+    },
+    {
+     "name": "os",
+     "line": 6
+    },
+    {
+     "name": "typing",
+     "line": 8
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [
+    [
+     "CUSTOM_DOMAIN",
+     85
+    ],
+    [
+     "EMAIL_PASS",
+     84
+    ],
+    [
+     "EMAIL_USER",
+     83
+    ],
+    [
+     "IMAP_PORT",
+     82
+    ],
+    [
+     "IMAP_SERVER",
+     81
+    ],
+    [
+     "LOG_LEVEL",
+     122
+    ],
+    [
+     "VERIFICATION_CODE_LENGTH",
+     121
+    ]
+   ],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/connection.py": {
+   "module": "src.connection",
+   "loc": 198,
+   "doc": "IMAP connection management.\n\nThis module handles IMAP connection lifecycle, providing async wrappers\naround synchronous imaplib operations.",
+   "classes": [
+    [
+     "IMAPConnection",
+     18,
+     8
+    ]
+   ],
+   "functions": [
+    {
+     "name": "__init__",
+     "line": 32,
+     "end_line": 41,
+     "args": [
+      "self",
+      "config",
+      "logger"
+     ],
+     "doc": "Initialize IMAP connection manager.\n\nArgs:\n    config: Mail configuration.\n    logger: Logger instance (optional)."
+    },
+    {
+     "name": "connect",
+     "line": 43,
+     "end_line": 65,
+     "args": [
+      "self"
+     ],
+     "doc": "Establish IMAP connection.\n\nConnects to the IMAP server and authenticates using credentials\nfrom the configuration.\n\nRaises:\n    MailConnectionError: When connection or authentication fails."
+    },
+    {
+     "name": "search_emails",
+     "line": 67,
+     "end_line": 97,
+     "args": [
+      "self",
+      "criteria"
+     ],
+     "doc": "Search for emails matching criteria.\n\nArgs:\n    criteria: IMAP search criteria (e.g., '(TO \"user@example.com\")').\n    \nReturns:\n    List of email IDs.\n    \nRaises:\n    MailConnectionError: When search"
+    },
+    {
+     "name": "fetch_email",
+     "line": 99,
+     "end_line": 135,
+     "args": [
+      "self",
+      "email_id"
+     ],
+     "doc": "Fetch email content.\n\nArgs:\n    email_id: Email ID to fetch.\n    \nReturns:\n    Email message object.\n    \nRaises:\n    MailConnectionError: When fetch fails."
+    },
+    {
+     "name": "select_mailbox",
+     "line": 137,
+     "end_line": 162,
+     "args": [
+      "self",
+      "mailbox"
+     ],
+     "doc": "Select a mailbox.\n\nArgs:\n    mailbox: Mailbox name (default: \"inbox\").\n    \nRaises:\n    MailConnectionError: When selection fails."
+    },
+    {
+     "name": "close",
+     "line": 164,
+     "end_line": 177,
+     "args": [
+      "self"
+     ],
+     "doc": "Close IMAP connection.\n\nLogs out from the IMAP server and closes the connection.\nDoes not raise exceptions on failure, only logs errors."
+    },
+    {
+     "name": "_sync_connect",
+     "line": 179,
+     "end_line": 197,
+     "args": [
+      "self"
+     ],
+     "doc": "Synchronous connection implementation.\n\nThis method is called via asyncio.to_thread to avoid blocking.\n\nReturns:\n    Connected IMAP4_SSL instance.\n    \nRaises:\n    socket.error: On network errors.\n   "
+    }
+   ],
+   "imports": [
+    {
+     "name": ".config",
+     "line": 14
+    },
+    {
+     "name": ".exceptions",
+     "line": 15
+    },
+    {
+     "name": "asyncio",
+     "line": 7
+    },
+    {
+     "name": "email.message",
+     "line": 8
+    },
+    {
+     "name": "imaplib",
+     "line": 9
+    },
+    {
+     "name": "logging",
+     "line": 10
+    },
+    {
+     "name": "socket",
+     "line": 11
+    },
+    {
+     "name": "typing",
+     "line": 12
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/constants.py": {
+   "module": "src.constants",
+   "loc": 42,
+   "doc": "Constants for the mail client.\n\nThis module centralizes all magic numbers and configuration defaults,\nmaking them easy to adjust and maintain.",
+   "classes": [],
+   "functions": [],
+   "imports": [
+    {
+     "name": "string",
+     "line": 7
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/exceptions.py": {
+   "module": "src.exceptions",
+   "loc": 65,
+   "doc": "Custom exceptions for the mail client.\n\nThis module defines the exception hierarchy for the mail client,\nproviding structured error handling with contextual information.",
+   "classes": [
+    [
+     "MailClientError",
+     10,
+     2
+    ],
+    [
+     "ConfigurationError",
+     19,
+     2
+    ],
+    [
+     "ConnectionError",
+     39,
+     2
+    ],
+    [
+     "EmailParsingError",
+     59,
+     2
+    ]
+   ],
+   "functions": [
+    {
+     "name": "__init__",
+     "line": 28,
+     "end_line": 36,
+     "args": [
+      "self",
+      "message",
+      "missing_keys"
+     ],
+     "doc": "Initialize configuration error.\n\nArgs:\n    message: Error description.\n    missing_keys: List of missing configuration keys."
+    },
+    {
+     "name": "__init__",
+     "line": 48,
+     "end_line": 56,
+     "args": [
+      "self",
+      "message",
+      "original_error"
+     ],
+     "doc": "Initialize connection error.\n\nArgs:\n    message: Error description.\n    original_error: The original exception that caused this error."
+    }
+   ],
+   "imports": [
+    {
+     "name": "typing",
+     "line": 7
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/logger.py": {
+   "module": "src.logger",
+   "loc": 51,
+   "doc": "",
+   "classes": [
+    [
+     "ColorFormatter",
+     8,
+     4
+    ]
+   ],
+   "functions": [
+    {
+     "name": "__init__",
+     "line": 18,
+     "end_line": 20,
+     "args": [
+      "self",
+      "fmt",
+      "use_color"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "format",
+     "line": 22,
+     "end_line": 28,
+     "args": [
+      "self",
+      "record"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "setup_logger",
+     "line": 31,
+     "end_line": 50,
+     "args": [
+      "name",
+      "log_level",
+      "log_format"
+     ],
+     "doc": ""
+    }
+   ],
+   "imports": [
+    {
+     "name": ".constants",
+     "line": 5
+    },
+    {
+     "name": "logging",
+     "line": 1
+    },
+    {
+     "name": "os",
+     "line": 3
+    },
+    {
+     "name": "sys",
+     "line": 2
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [
+    [
+     "FORCE_COLOR",
+     43
+    ],
+    [
+     "NO_COLOR",
+     44
+    ]
+   ],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": [
+    {
+     "name": "RESET",
+     "value": "\u001b[0m",
+     "line": 16
+    }
+   ]
+  },
+  "src/mail_client.py": {
+   "module": "src.mail_client",
+   "loc": 325,
+   "doc": "Async IMAP mail client for temporary email addresses and verification code extraction.\n\nThis module provides a professional-grade async mail client with type safety,\ncomprehensive error handling, and structured logging.",
+   "classes": [
+    [
+     "AsyncMailClient",
+     21,
+     12
+    ]
+   ],
+   "functions": [
+    {
+     "name": "__init__",
+     "line": 38,
+     "end_line": 68,
+     "args": [
+      "self",
+      "config",
+      "connection",
+      "parser",
+      "logger"
+     ],
+     "doc": "Initialize mail client.\n\nArgs:\n    config: Configuration object, None to load from environment.\n    connection: IMAP connection, for dependency injection (testing).\n    parser: Verification code parse"
+    },
+    {
+     "name": "__aenter__",
+     "line": 70,
+     "end_line": 79,
+     "args": [
+      "self"
+     ],
+     "doc": "Async context manager entry.\n\nEstablishes IMAP connection.\n\nReturns:\n    Self for use in with statement."
+    },
+    {
+     "name": "__aexit__",
+     "line": 81,
+     "end_line": 91,
+     "args": [
+      "self",
+      "exc_type",
+      "exc_val",
+      "exc_tb"
+     ],
+     "doc": "Async context manager exit.\n\nCloses IMAP connection, even if an exception occurred.\n\nArgs:\n    exc_type: Exception type if an exception occurred.\n    exc_val: Exception value if an exception occurred."
+    },
+    {
+     "name": "get_email",
+     "line": 93,
+     "end_line": 119,
+     "args": [
+      "self"
+     ],
+     "doc": "Generate random temporary email address.\n\nGenerates a random username and combines it with a randomly\nselected domain from the configuration.\n\nReturns:\n    Generated email address.\n    \nExample:\n    e"
+    },
+    {
+     "name": "check_emails",
+     "line": 121,
+     "end_line": 153,
+     "args": [
+      "self"
+     ],
+     "doc": "Check for new emails sent to the generated address.\n\nSearches for emails matching the generated address and subject filter,\nthen processes them to extract verification codes.\n\nUpdates last_verificatio"
+    },
+    {
+     "name": "close",
+     "line": 155,
+     "end_line": 160,
+     "args": [
+      "self"
+     ],
+     "doc": "Close connection and clean up resources.\n\nCloses the IMAP connection. Does not raise exceptions on failure."
+    },
+    {
+     "name": "_setup_logger",
+     "line": 162,
+     "end_line": 171,
+     "args": [
+      "self"
+     ],
+     "doc": "Setup logger for the mail client.\n\nReturns:\n    Configured logger instance."
+    },
+    {
+     "name": "_process_email",
+     "line": 173,
+     "end_line": 215,
+     "args": [
+      "self",
+      "msg"
+     ],
+     "doc": "Process a single email message.\n\nVerifies the recipient, extracts the body, and parses verification code.\n\nArgs:\n    msg: Email message object."
+    },
+    {
+     "name": "_verify_recipient",
+     "line": 217,
+     "end_line": 248,
+     "args": [
+      "self",
+      "msg"
+     ],
+     "doc": "Verify email was sent to the generated address.\n\nChecks multiple headers to ensure the email was actually sent\nto our generated address.\n\nArgs:\n    msg: Email message object.\n    \nReturns:\n    True if"
+    },
+    {
+     "name": "_decode_subject",
+     "line": 250,
+     "end_line": 278,
+     "args": [
+      "self",
+      "msg"
+     ],
+     "doc": "Decode email subject.\n\nArgs:\n    msg: Email message object.\n    \nReturns:\n    Decoded subject string."
+    },
+    {
+     "name": "_extract_body",
+     "line": 280,
+     "end_line": 324,
+     "args": [
+      "self",
+      "msg"
+     ],
+     "doc": "Extract text body from email message.\n\nHandles both multipart and single-part messages, extracting\ntext/plain or text/html content.\n\nArgs:\n    msg: Email message object.\n    \nReturns:\n    Email body t"
+    }
+   ],
+   "imports": [
+    {
+     "name": "datetime",
+     "line": 10
+    },
+    {
+     "name": "email.header",
+     "line": 11
+    },
+    {
+     "name": "email.message",
+     "line": 7
+    },
+    {
+     "name": "email.utils",
+     "line": 198
+    },
+    {
+     "name": "logging",
+     "line": 8
+    },
+    {
+     "name": "random",
+     "line": 9
+    },
+    {
+     "name": "src.config",
+     "line": 14
+    },
+    {
+     "name": "src.connection",
+     "line": 15
+    },
+    {
+     "name": "src.constants",
+     "line": 16
+    },
+    {
+     "name": "src.logger",
+     "line": 17
+    },
+    {
+     "name": "src.parser",
+     "line": 18
+    },
+    {
+     "name": "typing",
+     "line": 12
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/parser.py": {
+   "module": "src.parser",
+   "loc": 215,
+   "doc": "Verification code parser for extracting codes from email content.\n\nThis module provides functionality to parse verification codes from email content,\nsupporting multiple formats and using heuristic rules to select the best candidate.",
+   "classes": [
+    [
+     "CodeCandidate",
+     20,
+     5
+    ],
+    [
+     "VerificationCodeParser",
+     37,
+     7
+    ]
+   ],
+   "functions": [
+    {
+     "name": "__init__",
+     "line": 55,
+     "end_line": 62,
+     "args": [
+      "self",
+      "code_length"
+     ],
+     "doc": "Initialize verification code parser.\n\nArgs:\n    code_length: Expected length of verification codes (default: 6)."
+    },
+    {
+     "name": "parse",
+     "line": 64,
+     "end_line": 86,
+     "args": [
+      "self",
+      "content"
+     ],
+     "doc": "Parse verification code from email content.\n\nCleans HTML tags, finds all candidates, and returns the one with\nthe highest confidence score.\n\nArgs:\n    content: Email content (may contain HTML).\n    \nR"
+    },
+    {
+     "name": "find_candidates",
+     "line": 88,
+     "end_line": 128,
+     "args": [
+      "self",
+      "content"
+     ],
+     "doc": "Find all candidate verification codes.\n\nArgs:\n    content: Cleaned text content.\n    \nReturns:\n    List of candidates sorted by confidence (highest first)."
+    },
+    {
+     "name": "_compile_patterns",
+     "line": 130,
+     "end_line": 151,
+     "args": [
+      "self"
+     ],
+     "doc": "Compile regex patterns for different code formats.\n\nReturns:\n    Dictionary of compiled regex patterns."
+    },
+    {
+     "name": "_clean_html",
+     "line": 153,
+     "end_line": 164,
+     "args": [
+      "self",
+      "content"
+     ],
+     "doc": "Remove HTML tags from content.\n\nArgs:\n    content: Raw email content (may contain HTML).\n    \nReturns:\n    Content with HTML tags removed."
+    },
+    {
+     "name": "_calculate_confidence",
+     "line": 166,
+     "end_line": 214,
+     "args": [
+      "self",
+      "code",
+      "pattern_type",
+      "context",
+      "position"
+     ],
+     "doc": "Calculate confidence score for a candidate code.\n\nHeuristic rules:\n- Continuous digits: base score 0.8\n- Spaced/dashed digits: base score 0.9 (more explicit formatting)\n- Near keywords (\"code\", \"verif"
+    }
+   ],
+   "imports": [
+    {
+     "name": ".constants",
+     "line": 11
+    },
+    {
+     "name": "dataclasses",
+     "line": 8
+    },
+    {
+     "name": "re",
+     "line": 7
+    },
+    {
+     "name": "typing",
+     "line": 9
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  },
+  "src/storage.py": {
+   "module": "src.storage",
+   "loc": 90,
+   "doc": "",
+   "classes": [],
+   "functions": [
+    {
+     "name": "cookies_to_header",
+     "line": 6,
+     "end_line": 14,
+     "args": [
+      "cookies"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_write_session_sync",
+     "line": 16,
+     "end_line": 23,
+     "args": [
+      "session_path",
+      "token_value",
+      "cookies"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "save_session",
+     "line": 25,
+     "end_line": 26,
+     "args": [
+      "session_path",
+      "token_value",
+      "cookies"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_append_account_sync",
+     "line": 28,
+     "end_line": 33,
+     "args": [
+      "accounts_file",
+      "email",
+      "password"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "save_account",
+     "line": 35,
+     "end_line": 37,
+     "args": [
+      "accounts_file",
+      "email",
+      "password",
+      "lock"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "_write_account_data_sync",
+     "line": 39,
+     "end_line": 78,
+     "args": [
+      "accounts_dir",
+      "email",
+      "token_value",
+      "cookies",
+      "user_info",
+      "plan_type"
+     ],
+     "doc": ""
+    },
+    {
+     "name": "save_account_data",
+     "line": 80,
+     "end_line": 88,
+     "args": [
+      "accounts_dir",
+      "email",
+      "token_value",
+      "cookies",
+      "user_info",
+      "plan_type"
+     ],
+     "doc": ""
+    }
+   ],
+   "imports": [
+    {
+     "name": "asyncio",
+     "line": 1
+    },
+    {
+     "name": "json",
+     "line": 2
+    },
+    {
+     "name": "pathlib",
+     "line": 3
+    },
+    {
+     "name": "typing",
+     "line": 4
+    },
+    {
+     "name": "uuid",
+     "line": 47
+    }
+   ],
+   "urls": [],
+   "api_paths": [],
+   "env_keys": [],
+   "net_calls": [],
+   "proc_calls": [],
+   "db_calls": [],
+   "writes": [
+    {
+     "call": "json.dump",
+     "mode": "w",
+     "line": 23
+    },
+    {
+     "call": "json.dump",
+     "mode": "w",
+     "line": 78
+    }
+   ],
+   "secrets": [],
+   "handlers": [],
+   "consts": []
+  }
+ }
+}

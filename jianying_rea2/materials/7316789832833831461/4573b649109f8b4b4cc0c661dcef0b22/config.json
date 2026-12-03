@@ -1,0 +1,15 @@
+{
+    "ae_tool": "AmazingEditor",
+    "bALG_BACH_CONFIG": true,
+    "effect": {
+        "Link": [
+            {
+                "path": "AmazingFeature/",
+                "type": "AmazingFeature",
+                "zorder": 8012
+            }
+        ]
+    },
+    "name": "79b91996a3cf11ee96377c10c9c055a5",
+    "version": "13.3.0"
+}

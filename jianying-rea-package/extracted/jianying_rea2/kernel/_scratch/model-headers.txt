@@ -1,0 +1,24 @@
+
+--- Resources\models\models\skinunified_v1.0_size1.bytenn: MISSING
+
+--- Resources\models\models\jy_compressShotDetectBackbone_v1.0_size0.bytenn: MISSING
+
+--- nn_denoise.bytenn  253294 B
+hex  : 424d00046edd030007000000f207000044000000f0d40300360800000800000026dd0300000000002edd030000000000
+ascii: BM..n...........D.......6.......&...............
+
+--- tt_matting_video_v1.0.model  5913922 B
+hex  : 16171d18121d1f01601be3e8eee3e1ff423d5a001900000074745f6d617474696e675f6770755f766964656f5f76312e
+ascii: ........`.......B=Z.....tt_matting_gpu_video_v1.
+
+--- tt_facebeautify_v2.0.model  572512 B
+hex  : 1107130113161f12652bedffedeae1ee60bc08000400000076322e30010000000c000000666163656265617574696679
+ascii: ........e+......`.......v2.0........facebeautify
+
+--- lens_vfi_v1.0.model  10535375 B
+hex  : cfc1a000030000000000000000000000000000000000000000000000000000000000000001000000a3c1a0007666695f
+ascii: ............................................vfi_
+
+--- bingo_objectTracking_v1.0.dat  163884 B
+hex  : 62696e676f5f6f626a656374547261636b696e675f7261770100000000000000001000000a000000040000005a64eb3e
+ascii: bingo_objectTracking_raw....................Zd.>

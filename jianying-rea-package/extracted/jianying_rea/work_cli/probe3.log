@@ -1,0 +1,46 @@
+﻿--- A1: Ԫ���ݲ�һ�� targetProjectId vs --project-id
+[mismatch proj] rc=2 0.03s
+   {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"draft_patch metadata mismatch: targetProjectId does not match --project-id","ok":false,"result":{},"runId":"local-run"}
+
+--- A2: runId ��һ�� (JY_AGENT_RUN_ID)
+[mismatch run] rc=2 0.02s
+   {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"draft_patch metadata mismatch: runId does not match JY_AGENT_RUN_ID","ok":false,"result":{},"runId":"run-zzz"}
+
+--- A3: �� lyra (cmd �ű�) ������ʵ argv
+[fake cmd] rc=0 0.05s
+   {"code":"OK","command":"draft apply-patch","message":"","ok":true,"result":{"applied":true,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://custom_agent_test","--params","scope=summary"],"exitCode":0,"stderr":"","stdout":"{\"ok\":true,\"type\":\"lyra_result\",\"applied\":true,\"note\":\"fake lyra\"}","subcommand":"edit"}],"lyraCli":"C:\\AI Video Studio���̲ο�\\jianying_rea\\work_cli\\fake-lyra.cmd","lyraCliSource":"environment","lyraDraftRef":"local://custom_agent_test","patchType":"draft_patch","projectId":"p1","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+   fakelog: ARGS: draft edit --ref local://custom_agent_test --params scope=summary
+CWD: C:\AI Video Studio���̲ο�\jianying_rea\work_cli
+ROOTWS:  PLAT:  TOKEN_SET: probe-token
+
+
+--- A4: �� lyra-cli.exe (������) ��Ϊ lyra ����ʱ
+[real lyra] rc=2 1.05s
+   {"code":"LYRA_CLI_FAILED","command":"draft apply-patch","message":"lyra-cli draft edit failed with exit code 1","ok":false,"result":{"applied":false,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://custom_agent_test","--params","scope=summary"],"exitCode":1,"stderr":"","stdout":"{\"err_category\":\"runtime\",\"err_code\":-100015,\"err_msg\":\"unauthorized host process\",\"recovery\":\"upgrade_or_switch_path\",\"result\":null,\"severity\":\"failed\"}","subcommand":"edit"}],"lyraCli":"C:\\Users\\xinwang\\AppData\\Local\\JianyingPro\\Apps\\11.6.0.14552\\lyra-cli.exe","lyraCliSource":"environment","lyraDraftRef":"local://custom_agent_test","patchType":"draft_patch","projectId":"p1","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+
+--- A5: �� lyra + REAL_LYRA_APPLY
+[real+real] rc=2 0.84s
+   {"code":"LYRA_CLI_FAILED","command":"draft apply-patch","message":"lyra-cli draft edit failed with exit code 1","ok":false,"result":{"applied":false,"baseRevision":0,"commands":[{"arguments":["draft","edit","--ref","local://custom_agent_test","--params","scope=summary"],"exitCode":1,"stderr":"","stdout":"{\"err_category\":\"runtime\",\"err_code\":-100015,\"err_msg\":\"unauthorized host process\",\"recovery\":\"upgrade_or_switch_path\",\"result\":null,\"severity\":\"failed\"}","subcommand":"edit"}],"lyraCli":"C:\\Users\\xinwang\\AppData\\Local\\JianyingPro\\Apps\\11.6.0.14552\\lyra-cli.exe","lyraCliSource":"environment","lyraDraftRef":"local://custom_agent_test","patchType":"draft_patch","projectId":"p1","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+
+--- A6: REAL_LYRA_APPLY ���� ALLOW��բ���Ⱥ�
+[real only] rc=2 0.02s
+   {"code":"PERMISSION_DENIED","command":"draft apply-patch","message":"apply-patch requires PC confirmation","ok":false,"result":{},"runId":"local-run"}
+
+--- A7: --output ����
+[output file] rc=2 0.03s
+   {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH","ok":false,"output":"C:\\AI Video Studio���̲ο�\\jianying_rea\\work_cli\\apply-out.json","result":{},"runId":"local-run"}
+   file exists=True content={
+    "code": "INVALID_ARGUMENT",
+    "command": "draft apply-patch",
+    "message": "apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH",
+    "ok": false,
+    "output": "C:\\AI Video Studio���̲ο�\\jianying_rea\\work_cli\\apply-out.json",
+    "result": {
+    },
+    "runId": "local-run"
+}
+
+
+--- A8: --output Ŀ¼������
+[output bad dir] rc=2 0.03s
+   {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH","ok":false,"output":"C:\\AI Video Studio���̲ο�\\jianying_rea\\work_cli\\nodir\\x.json","result":{},"runId":"local-run"}

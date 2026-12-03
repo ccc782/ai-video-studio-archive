@@ -1,0 +1,83 @@
+[project]
+name = "adudir-backend"
+version = "1.0.0"
+description = "ADu Director AI Video Production Backend"
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=13.0.0",  # 主线集成漏洞分类 11-16：JPEG 解码堆溢出等（用户导入的图片会走到）
+    "pydantic>=2.7.0",
+    "opencv-python-headless>=4.8.0",
+    # Native timeline export uses this bundled FFmpeg, including drawtext.
+    # Do not rely on a system build that may omit subtitle/font filters.
+    # Ordinary desktop TTS is initialized by AppHandler in the default API runtime.
+    # This small client belongs in shipped dependencies, not the development group.
+    "fastapi>=0.115.0,<0.137",  # 0.137 起 include_router 不再展平（app.routes 里是 _IncludedRouter），cli 和 MCP 的接口枚举会全空；starlette 1.x（漏洞修复）0.133 起就支持
+    "uvicorn[standard]>=0.30.0",
+    "python-multipart>=0.0.31",
+    "python-dotenv>=1.0.0",
+    "google-genai==2.19.0",
+    # google-genai/httpx honor inherited SOCKS proxy variables.  Without the
+    # tiny pure-Python transport extra, client construction crashes before a
+    # request can reach the configured relay.
+    "socksio>=1.0.0,<2",
+    # Pure-Python traditional↔simplified Chinese converter (~40 KB, no
+    # compiled deps). Defensive post-process on Gemini ASR output so the
+    # transcript is always zh-CN regardless of which variant the model
+    # slips into.
+    "zhconv>=1.4.3",
+    "requests>=2.31.0",
+    "yt-dlp==2026.8.19",
+    # Vendored Evil0ctal crawlers (services/video_ingest_service/vendored_evil0ctal/)
+    "rich>=13.0",
+    "qrcode>=7.4",
+    "gmssl>=3.2",
+    "tenacity>=9.0",
+    "browser-cookie3>=0.19",
+    "importlib-resources>=6.0",
+    # Shot-boundary detection. PSD F1 ≈ 0.6 用于 storyboard draft;
+    # PySceneDetect 用于参考视频翻拍 V3 的分镜切割。F1 ≈ 0.6,够短剧
+    # 硬切场景。早期版本配过 TransNetV2 (F1 0.85 SOTA),但 Apple Silicon
+    # 不能用 MPS 走 CPU 跑 4K 视频要 5 分钟,且首次需下载几百 MB 权重 —
+    # 综合体验差,2026-05 移除。需要更高精度时考虑加 ffmpeg scene filter
+    # 或重新评估 TransNetV2(待 transnetv2-pytorch 修 MPS 后).
+    "scenedetect>=0.6.4",
+    # AI 精剪 / 智能配乐：人声-伴奏分离。demucs-onnx = HT-Demucs 跑在
+    # onnxruntime + numpy 上，**不依赖 torch**。2026-06 从 audio-separator
+    # (bs_roformer，硬依赖 torch + ~2GB CUDA 栈)迁移过来——目标用户是普通
+    # 内容创作者(无 GPU)，移除 torch 让默认安装从 ~2GB 降到 ~50MB，分离仍
+    # 本地/免费/离线。模型权重(htdemucs ~316MB)首次使用按需从 HuggingFace
+    # 下载到 ``$ADUDIR_APP_DATA_DIR/cache/audio_separation_models``，不打包进 DMG。
+    # onnxruntime 由 demucs-onnx 传递依赖(macOS 自带 CoreML EP)。
+    "demucs-onnx>=0.3.4",
+    # v2.1 §A-6.5 — librosa 节拍对齐三件事（Q6=完整）：
+    #   ① 自动 BPM 检测（admin 上传 BGM 时自动填字段）
+    #   ② 时间线 ruler 节拍 lane（标 beat 时间点）
+    #   ③ "对齐到节拍"操作（cut ±100ms 微调）
+    # librosa 自带 numpy + scipy；总磁盘约 +30 MB。Mac arm64 / Linux /
+    # Win 三平台 wheel 完备（pip install 已无需编译）。
+    "librosa>=0.10.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0", "requests>=2.31", "httpx>=0.27"]
+dev = ["pyright>=1.1.380", "debugpy>=1.8"]
+# MCP server(cli/mcp_server.py):把 app 暴露给外部 agent(Claude Code/Cursor)。
+# 默认不装;需要时 uv sync --extra mcp(或临时 uv pip install mcp)。
+mcp = ["mcp>=1.30,<2"]  # 主线集成漏洞分类 11-16：1.28 有已知漏洞，1.30 修复；2.x 换了接口，先不跨
+
+# 🎵 VLOG 卡点高精度拍点(可选,madmom):渲染器 _beat_times 装了就优先用、否则
+# 回退核心依赖 librosa(功能不缺,只是 librosa onset-based 拍点会偏晚半拍)。
+# ⚠️ madmom 【不放进 uv 依赖】—— 它需 Cython 编译且 build-isolation 下在 py3.13
+# 会锁失败(poison uv.lock/uv run)。需要时手动带 Cython 装进当前 venv:
+#     uv pip install Cython && uv pip install --no-build-isolation madmom
+# 装不上也无所谓,自动回退 librosa。
+
+# 注：不设 [project.scripts] —— 本 backend 是 flat-layout 多顶层包(cli/services/handlers
+# /…)，从不作为 pip 包安装(靠 adudir_server.py + pythonpath=["."] 运行)。强行装包会
+# 触发 setuptools "multiple top-level packages" 报错并干扰 uv sync。`adudir` 命令用
+# bin/adudir 这个 shell shim 提供(等价 python -m cli)，见 docs/ADUDIR_CLI_ARCHITECTURE.md。
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = []

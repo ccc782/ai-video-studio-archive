@@ -1,0 +1,434 @@
+{
+  "retouch_all_info": {
+    "category": [
+      {
+        "default_value": 0.8,
+        "items": [
+          {
+            "category_id": "auto-beauty2",
+            "category_key": "all",
+            "category_name": "all",
+            "name": "丰盈",
+            "resource_id": "7408076532146605312",
+            "sliders": [
+              {
+                "relative_max_value": 0.5,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty2",
+            "category_key": "all",
+            "category_name": "all",
+            "name": "美白",
+            "resource_id": "7408076966164778255",
+            "sliders": [
+              {
+                "relative_max_value": 0.6,
+                "relative_min_value": 0.0
+              }
+            ],
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty2",
+            "category_key": "all",
+            "category_name": "all",
+            "name": "亮眼",
+            "resource_id": "7407779333319724340",
+            "sliders": [
+              {
+                "relative_max_value": 0.9,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty2",
+            "category_key": "all",
+            "category_name": "all",
+            "name": "白牙",
+            "resource_id": "7408077691880049960",
+            "sliders": [
+              {
+                "relative_max_value": 0.7,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "skinColor",
+            "category_key": "all",
+            "category_name": "all",
+            "name": "冷白",
+            "resource_id": "7408757645705776384",
+            "sliders": [
+              {
+                "key": "warmth",
+                "relative_max_value": 0.0,
+                "relative_min_value": 0.0
+              },
+              {
+                "key": "intensity",
+                "relative_max_value": 0.7019725483425415,
+                "relative_min_value": 0.0
+              }
+            ],
+            "type": "skin_tone"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "眉毛",
+            "category_name": "all",
+            "name": "流畅眉",
+            "resource_id": "7406174746829737231",
+            "sliders": [
+              {
+                "relative_max_value": 0.3,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "眉毛",
+            "category_name": "all",
+            "name": "柳叶眉",
+            "resource_id": "7406174757474848034",
+            "sliders": [
+              {
+                "relative_max_value": 0.25,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "面部",
+            "category_name": "all",
+            "name": "V脸",
+            "resource_id": "7406181003699440931",
+            "sliders": [
+              {
+                "relative_max_value": 0.4,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "面部",
+            "category_name": "all",
+            "name": "下颌线",
+            "resource_id": "7493863675460160807",
+            "sliders": [
+              {
+                "relative_max_value": 0.15,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "面部",
+            "category_name": "all",
+            "name": "小脸",
+            "resource_id": "7406181120506678580",
+            "sliders": [
+              {
+                "relative_max_value": 0.4,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "面部",
+            "category_name": "all",
+            "name": "下颌骨",
+            "resource_id": "7408077346814627107",
+            "sliders": [
+              {
+                "relative_max_value": 0.4,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "面部",
+            "category_name": "all",
+            "name": "瘦脸",
+            "resource_id": "7408078156944379136",
+            "sliders": [
+              {
+                "relative_max_value": 0.4,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "鼻子",
+            "category_name": "all",
+            "name": "瘦鼻",
+            "resource_id": "7408076752733359360",
+            "sliders": [
+              {
+                "relative_max_value": 0.4,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "眼部",
+            "category_name": "all",
+            "name": "大眼",
+            "resource_id": "7408077108586515746",
+            "sliders": [
+              {
+                "relative_max_value": 0.9,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "鼻子",
+            "category_name": "all",
+            "name": "鼻大小",
+            "resource_id": "7408077058544323874",
+            "sliders": [
+              {
+                "relative_max_value": 0.1,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "鼻子",
+            "category_name": "all",
+            "name": "立体鼻",
+            "resource_id": "7406179927055273250",
+            "sliders": [
+              {
+                "relative_max_value": 0.05,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "auto-beauty",
+            "category_key": "鼻子",
+            "category_name": "all",
+            "name": "小翘鼻",
+            "resource_id": "7406180734387359010",
+            "sliders": [
+              {
+                "relative_max_value": 0.1,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "auto_beauty",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "腮红",
+            "category_name": "all",
+            "name": "婴儿粉",
+            "resource_id": "7406180986888654120",
+            "sliders": [
+              {
+                "key": "face_adjust_blusher_yingerfen",
+                "relative_max_value": 1.0,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "口红",
+            "category_name": "all",
+            "name": "柔和粉",
+            "resource_id": "7408076694126365992",
+            "sliders": [
+              {
+                "key": "face_adjust_lip_yunranColorRHF",
+                "relative_max_value": 1.0,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "眉毛",
+            "category_name": "all",
+            "name": "绒绒眉",
+            "resource_id": "7406174643247123746",
+            "sliders": [
+              {
+                "key": "face_adjust_brow_rongrongmei",
+                "relative_max_value": 0.8,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "睫毛",
+            "category_name": "all",
+            "name": "妈生感II",
+            "resource_id": "7406175199361649920",
+            "sliders": [
+              {
+                "key": "face_adjust_eyelash_mashengganer",
+                "relative_max_value": 0.8,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "眼线",
+            "category_name": "all",
+            "name": "小野猫",
+            "resource_id": "7406174561663782159",
+            "sliders": [
+              {
+                "key": "face_adjust_eyeline_xiaoyemao",
+                "relative_max_value": 0.8,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "眼影",
+            "category_name": "all",
+            "name": "少女粉",
+            "resource_id": "7408077631049960744",
+            "sliders": [
+              {
+                "key": "face_adjust_eyeshadow_shaonvfen",
+                "relative_max_value": 1.0,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "美瞳",
+            "category_name": "all",
+            "name": "原生",
+            "resource_id": "7406181207551069440",
+            "sliders": [
+              {
+                "key": "face_adjust_pupil_yuansheng",
+                "relative_max_value": 1.0,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "高光",
+            "category_name": "all",
+            "name": "美式甜心",
+            "resource_id": "7406175318072888576",
+            "sliders": [
+              {
+                "key": "face_adjust_highlight_meishitianxin",
+                "relative_max_value": 0.8,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "雀斑",
+            "category_name": "all",
+            "name": "晒伤",
+            "resource_id": "7406174488410262784",
+            "sliders": [
+              {
+                "key": "face_adjust_mask_jipusaiqueban",
+                "relative_max_value": 0.3,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          },
+          {
+            "category_id": "makeup",
+            "category_key": "修容",
+            "category_name": "all",
+            "name": "混血",
+            "resource_id": "7406181489412427060",
+            "sliders": [
+              {
+                "key": "face_adjust_stereo_fajixian",
+                "relative_max_value": 0.8,
+                "relative_min_value": 0.0
+              }
+            ],
+            "sub_type": "exclusion_face",
+            "type": "normal"
+          }
+        ],
+        "name": "retouch",
+        "ui_type": "normal"
+      }
+    ],
+    "max_face_count": 5,
+    "version": "0.0.3"
+  }
+}

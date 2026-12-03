@@ -1,0 +1,101 @@
+0137f570  mov qword ptr [rsp + 0x18], rbx                   
+0137f575  push rbp                                          
+0137f576  push rsi                                          
+0137f577  push rdi                                          
+0137f578  sub rsp, 0xd0                                     
+0137f57f  mov rax, qword ptr [rip + 0x2ce4c62]              
+0137f586  xor rax, rsp                                      
+0137f589  mov qword ptr [rsp + 0xc8], rax                   
+0137f591  movsxd rdi, edx                                   
+0137f594  mov rbx, rcx                                      
+0137f597  mov qword ptr [rsp + 0x28], rcx                   
+0137f59c  xor esi, esi                                      
+0137f59e  mov dword ptr [rsp + 0x20], esi                   
+0137f5a2  lea rcx, [rsp + 0x30]                             
+0137f5a7  call 0x2e543f0                                    
+0137f5ac  nop                                               
+0137f5ad  lea rbp, [rip + 0x1e69fc4]                        
+0137f5b4  mov qword ptr [rsp + 0x30], rbp                   
+0137f5b9  xor edx, edx                                      
+0137f5bb  lea r8d, [rsi + 0x20]                             
+0137f5bf  lea rcx, [rsp + 0x30]                             
+0137f5c4  call 0x2e51df0                                    
+0137f5c9  nop                                               
+0137f5ca  mov rcx, rdi                                      
+0137f5cd  mov qword ptr [rbx + 8], 0xffffffffffffffff       
+0137f5d5  mov qword ptr [rbx + 0x10], rcx                   
+0137f5d9  test edi, edi                                     
+0137f5db  jne 0x137f5e2                                     
+0137f5dd  mov r8d, esi                                      
+0137f5e0  jmp 0x137f5ee                                     
+0137f5e2  call 0x2e2bd80                                    
+0137f5e7  mov rsi, rax                                      
+0137f5ea  mov r8, qword ptr [rbx + 0x10]                    
+0137f5ee  mov qword ptr [rbx + 0x18], rsi                   
+0137f5f2  mov dword ptr [rsp + 0x20], 1                     
+0137f5fa  mov rdx, rsi                                      
+0137f5fd  lea rcx, [rsp + 0x30]                             
+0137f602  call 0x2e29c90                                    
+0137f607  mov rdi, qword ptr [rbx + 0x18]                   
+0137f60b  mov rcx, qword ptr [rbx + 0x10]                   
+0137f60f  add rcx, rdi                                      
+0137f612  cmp rdi, rcx                                      
+0137f615  je 0x137f65b                                      
+0137f617  movabs r8, 0x8888888888888889                     
+0137f621  lea r9, [rip + 0x1e69ee8]                           ; "0123456789abcdefghijABCDEFGHIJ"
+0137f628  nop dword ptr [rax + rax]                         
+0137f630  movzx ecx, byte ptr [rdi]                         
+0137f633  mov rax, r8                                       
+0137f636  mul rcx                                           
+0137f639  shr rdx, 4                                        
+0137f63d  imul rax, rdx, 0x1e                               
+0137f641  sub rcx, rax                                      
+0137f644  movzx eax, byte ptr [rcx + r9]                    
+0137f649  mov byte ptr [rdi], al                            
+0137f64b  inc rdi                                           
+0137f64e  mov rax, qword ptr [rbx + 0x10]                   
+0137f652  add rax, qword ptr [rbx + 0x18]                   
+0137f656  cmp rdi, rax                                      
+0137f659  jne 0x137f630                                     
+0137f65b  mov qword ptr [rsp + 0x30], rbp                   
+0137f660  mov rcx, qword ptr [rsp + 0xb8]                   
+0137f668  test rcx, rcx                                     
+0137f66b  je 0x137f677                                      
+0137f66d  mov rax, qword ptr [rcx]                          
+0137f670  mov edx, 1                                        
+0137f675  call qword ptr [rax]                              
+0137f677  mov rcx, qword ptr [rsp + 0xa8]                   
+0137f67f  cmp qword ptr [rsp + 0xa0], rcx                   
+0137f687  cmovb rcx, qword ptr [rsp + 0xa0]                 
+0137f690  lea rax, [rsp + 0x70]                             
+0137f695  and eax, 0xf                                      
+0137f698  lea rdx, [rsp + 0x70]                             
+0137f69d  add rdx, rax                                      
+0137f6a0  mov rdi, qword ptr [rsp + 0xb0]                   
+0137f6a8  cmp rdi, rdx                                      
+0137f6ab  jne 0x137f6b1                                     
+0137f6ad  xor eax, eax                                      
+0137f6af  rep stosb byte ptr [rdi], al                      
+0137f6b1  lea rax, [rsp + 0x38]                             
+0137f6b6  and eax, 0xf                                      
+0137f6b9  lea rcx, [rsp + 0x38]                             
+0137f6be  add rcx, rax                                      
+0137f6c1  mov rdi, qword ptr [rsp + 0x68]                   
+0137f6c6  cmp rdi, rcx                                      
+0137f6c9  jne 0x137f6df                                     
+0137f6cb  mov rcx, qword ptr [rsp + 0x60]                   
+0137f6d0  cmp qword ptr [rsp + 0x58], rcx                   
+0137f6d5  cmovb rcx, qword ptr [rsp + 0x58]                 
+0137f6db  xor eax, eax                                      
+0137f6dd  rep stosb byte ptr [rdi], al                      
+0137f6df  mov rax, rbx                                      
+0137f6e2  mov rcx, qword ptr [rsp + 0xc8]                   
+0137f6ea  xor rcx, rsp                                      
+0137f6ed  call 0x2e92040                                    
+0137f6f2  mov rbx, qword ptr [rsp + 0x100]                  
+0137f6fa  add rsp, 0xd0                                     
+0137f701  pop rdi                                           
+0137f702  pop rsi                                           
+0137f703  pop rbp                                           
+0137f704  ret                                               
+0137f705  int3                                              

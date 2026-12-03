@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Fragment 样例：replaceChildrenXml 只接收“新子节点列表”，不要包 <main>/<multi> 自身。
+  用法：draft.select("main").replaceChildrenXml(<本文件内容>); draft.apply();
+  这里刻意只保留 video/image 子节点，符合 main 的子标签约束。
+-->
+<video id="v1" ref="video1" volume="100">
+  <time duration="5000" material_start="0"/>
+</video>
+<video id="v2" ref="video2" volume="100">
+  <time duration="4000" material_start="1000"/>
+</video>

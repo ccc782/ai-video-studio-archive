@@ -1,0 +1,15 @@
+{
+  "_comment": "试听 demo 版本戳（合成它的 TTS 模型 id）。后端 _voice_demo_exists 用它判断内置 demo 是否过期。Gemini 升级模型→重跑 gen_gemini_voice_demos.py。",
+  "Kore": "gemini-2.5-flash-preview-tts",
+  "Aoede": "gemini-2.5-flash-preview-tts",
+  "Leda": "gemini-2.5-flash-preview-tts",
+  "Callirrhoe": "gemini-2.5-flash-preview-tts",
+  "Sulafat": "gemini-2.5-flash-preview-tts",
+  "Despina": "gemini-2.5-flash-preview-tts",
+  "Puck": "gemini-2.5-flash-preview-tts",
+  "Charon": "gemini-2.5-flash-preview-tts",
+  "Orus": "gemini-2.5-flash-preview-tts",
+  "Fenrir": "gemini-2.5-flash-preview-tts",
+  "Iapetus": "gemini-2.5-flash-preview-tts",
+  "Algieba": "gemini-2.5-flash-preview-tts"
+}

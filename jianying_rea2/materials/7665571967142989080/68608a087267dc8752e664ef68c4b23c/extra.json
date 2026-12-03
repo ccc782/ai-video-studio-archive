@@ -1,0 +1,54 @@
+{
+    "setting": {
+        "effect_adjust_params": [
+            {
+                "effect_key": "effects_adjust_speed",
+                "default": 0.5,
+                "min": 0.0,
+                "max": 1.0
+            }
+        ],
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "效果进度",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "grainStrength",
+                "effect_key_cn": "grainStrength",
+                "type": "float",
+                "default": 0.6,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "vignetteStrength",
+                "effect_key_cn": "vignetteStrength",
+                "type": "float",
+                "default": 0.7,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "warmTintAmount",
+                "effect_key_cn": "warmTintAmount",
+                "type": "float",
+                "default": 0.5,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "scanLineIntensity",
+                "effect_key_cn": "scanLineIntensity",
+                "type": "float",
+                "default": 0.4,
+                "min": 0,
+                "max": 1
+            }
+        ]
+    }
+}

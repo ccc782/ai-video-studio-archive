@@ -1,0 +1,11 @@
+{
+    "effect": {
+        "Link": [{
+            "type": "AmazingFeature",
+            "zorder": 10000,
+            "path": "amazingfeature/"
+        }]
+    },
+    "name": "GESticker_Uoka_Blur_20191105_163850",
+    "version": "12.3.0"
+}

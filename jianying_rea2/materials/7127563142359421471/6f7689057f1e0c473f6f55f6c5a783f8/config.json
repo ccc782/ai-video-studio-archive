@@ -1,0 +1,15 @@
+{
+    "version": "13.3.0", 
+    "ae_tool": "AmazingEditor", 
+    "effect": {
+        "Link": [
+            {
+                "zorder": 10000, 
+                "path": "AmazingFeature/", 
+                "type": "AmazingFeature"
+            }
+        ]
+    }, 
+    "bALG_BACH_CONFIG": true, 
+    "name": "2023_02_22_16_28_09_d6ec0d57b28a11eda4beacde48001122"
+}

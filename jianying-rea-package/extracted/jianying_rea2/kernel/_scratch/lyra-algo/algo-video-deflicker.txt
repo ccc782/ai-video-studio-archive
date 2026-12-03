@@ -1,0 +1,39 @@
+﻿Remove fluorescent or time-lapse flicker from one video segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --mode TEXT:{fluorescent,time-lapse} 
+                              Flicker source: fluorescent or time-lapse (default fluorescent)
+          --level TEXT:{weak,recommended,strong} 
+                              Deflicker strength: weak, recommended, or strong (default
+                              recommended)
+          --timeout <duration> 
+                              Terminal wait timeout; explicit us/ms/s/min unit required
+                              (default 10min)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Remove fluorescent-light flicker with the recommended strength
+  $ lyra-cli draft algo video-deflicker --ref local://demo \
+      --seg-id <VIDEO_UUID> --mode fluorescent --level recommended
+  # Remove time-lapse flicker and wait up to ten minutes
+  $ lyra-cli draft algo video-deflicker --ref local://demo \
+      --seg-id <VIDEO_UUID> --mode time-lapse --level strong \
+      --timeout 10min
+
+NOTES
+  - The target must be exactly one video segment.
+  - This command waits for a terminal algorithm result and verifies the generated artifact before returning success.

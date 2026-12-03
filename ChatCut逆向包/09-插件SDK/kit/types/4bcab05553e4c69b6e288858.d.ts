@@ -1,0 +1,10 @@
+import type { MemoryPixelEffectItemModel } from "./effects.js";
+import type { TranscriptionStatus } from "./models.js";
+import type { Status } from "./primitives.js";
+export declare const TIMELINE_FRAME_RATE = 30;
+export declare const STORED_PROJECT_MODEL_SCHEMA_VERSION = 49;
+export declare const PIXEL_BLENDING_MODES: readonly ["normal", "multiply", "screen", "overlay", "darken", "lighten", "color-dodge", "color-burn", "hard-light", "soft-light", "difference", "exclusion", "hue", "saturation", "color", "luminosity"];
+export type PixelBlendingMode = (typeof PIXEL_BLENDING_MODES)[number];
+export declare function isStatus(value: unknown): value is Status;
+export declare function isTranscriptionStatus(value: unknown): value is TranscriptionStatus;
+export declare function pixelEffectTargetItemId(effect: Pick<MemoryPixelEffectItemModel, "target"> | null | undefined): string | null;

@@ -1,0 +1,43 @@
+﻿Stabilize one video segment and persist its motion matrix.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --wait              Wait for the submitted algorithm task to reach a terminal state;
+                              omit to return a task id immediately
+          --timeout <duration> 
+                              Execution timeout; explicit unit required, e.g. 5min or 300s
+          --level TEXT        Stabilization level: recommended (balanced stability/crop,
+                              default), minimum-crop (least crop), or most-stable (strongest
+                              stabilization)
+          --disable           Disable video stabilization on the target segment
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Apply the default recommended level: balanced stability and crop
+  $ lyra-cli draft algo video-stabilize --seg-id <VIDEO_UUID>
+  # Prefer less crop, with weaker stabilization
+  $ lyra-cli draft algo video-stabilize --level minimum-crop \
+      --seg-id <VIDEO_UUID>
+  # Prefer the strongest stabilization, which may crop more
+  $ lyra-cli draft algo video-stabilize --level most-stable \
+      --seg-id <VIDEO_UUID>
+  # Turn video stabilization off
+  $ lyra-cli draft algo video-stabilize --disable --seg-id <VIDEO_UUID>
+
+NOTES
+  - --level values align with the app UI: recommended, minimum-crop, most-stable.
+  - Omit --wait to return a task id immediately; use --wait for terminal completion.
+  - The target must be a video segment.

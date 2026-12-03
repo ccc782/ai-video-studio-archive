@@ -1,0 +1,789 @@
+<!doctype html>
+<html data-chatcut-presentation-pending lang="en" class="light"><head><base href="https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ui/"><script data-landing-upload-motion>(() => {
+  const parent = window.parent;
+  const native = Element.prototype.animate;
+  let take = 0;
+  let files = null;
+  const ease = "cubic-bezier(.22,1,.36,1)";
+  const px = (v) => parseFloat(v) || 0;
+  const rect = (k) => k && k.left != null ? { x: px(k.left), y: px(k.top), w: px(k.width), h: px(k.height) } : null;
+  const play = (el, kf, o) => native.call(el, kf, o);
+  const box = (el) => {
+    const tiles = el.closest(".rec-tiles");
+    const empty = tiles && tiles.querySelector(".rec-mode-empty");
+    return empty ? { el: empty, w: empty.offsetWidth, h: empty.offsetHeight } : null;
+  };
+  const classify = (el, kf, o) => {
+    const a = kf[0] || {}, b = kf[kf.length - 1] || {}, d = (o && o.duration) || 0;
+    if (el.parentElement && el.parentElement.classList.contains("rec-mode-empty")) return "emptyChild";
+    if (el.matches(".rec-name,.rec-dur,.rec-x")) return "tileMeta";
+    if (el.classList.contains("rec-mode-empty")) return String(a.transform || "").includes("scale") ? "emptyIn" : "emptyOut";
+    if (el.classList.contains("rec-tile") && a.left != null && d === 480) return "tileFromEmpty";
+    if (el.classList.contains("rec-el") && b.opacity === 0) return b.left != null ? "tileToEmpty" : "tileOut";
+    if (el.classList.contains("rec-el") && a.left != null) return "move";
+    if (el.classList.contains("rec-add") && String(a.transform || "").includes("translateX")) return "addIn";
+    if (el.classList.contains("rec-tile") && String(a.transform || "").includes("translateY")) return "tileIn";
+    if (!el.closest(".rec-tiles") && String(a.transform || "").startsWith("translateY")) return "below";
+    return null;
+  };
+  // Shared by every take: a moved tile glides by transform; its new size applies at once.
+  const move = (el, kf, dur) => {
+    const from = rect(kf[0]), to = rect(kf[kf.length - 1]);
+    return play(el, [{ transform: "translate(" + (from.x - to.x) + "px," + (from.y - to.y) + "px)" }, { transform: "none" }], { duration: dur, easing: ease });
+  };
+  const fade = (el, from, to, o) => play(el, [{ opacity: from }, { opacity: to }], Object.assign({ easing: "ease-out", fill: from > to ? "forwards" : "backwards" }, o));
+  const takes = {
+    // 1 Crossfade: the box fades, the tile sharpens in place. Nothing scales.
+    1: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 100 }),
+      emptyOut: (el) => fade(el, 1, 0, { duration: 180 }),
+      tileFromEmpty: (el) => play(el, [{ opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0)" }], { delay: 60, duration: 340, easing: ease, fill: "backwards" }),
+      tileMeta: (el) => fade(el, 0, 1, { delay: 200, duration: 200 }),
+      addIn: (el) => fade(el, 0, 1, { delay: 160, duration: 260 }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0)" }], { delay: o.delay || 0, duration: 300, easing: ease, fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 320),
+      tileOut: (el) => fade(el, 1, 0, { duration: 160 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 160 }),
+      emptyIn: (el) => fade(el, 0, 1, { delay: 80, duration: 220 }),
+      below: (el, kf) => play(el, kf, { duration: 340, easing: ease }),
+    },
+    // 2 Collapse: the dashed box closes onto the tile's slot (clip-path) and
+    // the tile is there underneath. Edges stay crisp, the picture never stretches.
+    2: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 90 }),
+      emptyOut: (el) => play(el, [{ opacity: 1, offset: 0 }, { opacity: 1, offset: 0.7 }, { opacity: 0 }], { duration: 440, easing: "linear", fill: "forwards" }),
+      // The box takes a light fill as it closes, so the shape reads on white.
+      tileFromEmpty: (el, kf) => {
+        const to = rect(kf[kf.length - 1]), b = box(el);
+        const shut = "inset(" + to.y + "px " + Math.max(0, b ? b.w - to.x - to.w : 0) + "px " + Math.max(0, b ? b.h - to.y - to.h : 0) + "px " + to.x + "px round 10px)";
+        if (b) play(b.el, [{ clipPath: "inset(0 0 0 0 round 10px)", backgroundColor: "rgb(43 31 17 / 0)" }, { clipPath: "inset(0 0 0 0 round 10px)", backgroundColor: "rgb(43 31 17 / .06)", offset: 0.18 }, { clipPath: shut, backgroundColor: "rgb(43 31 17 / .12)" }], { duration: 380, easing: ease, fill: "forwards" });
+        return play(el, [{ opacity: 0 }, { opacity: 1 }], { delay: 240, duration: 200, easing: "ease-out", fill: "backwards" });
+      },
+      tileMeta: (el) => fade(el, 0, 1, { delay: 320, duration: 180 }),
+      addIn: (el) => play(el, [{ opacity: 0, transform: "translateX(-6px)" }, { opacity: 1, transform: "none" }], { delay: 300, duration: 260, easing: ease, fill: "backwards" }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0 }, { opacity: 1 }], { delay: o.delay || 0, duration: 220, easing: "ease-out", fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 340),
+      tileOut: (el) => fade(el, 1, 0, { duration: 150 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 150 }),
+      emptyIn: (el) => play(el, [{ opacity: 0, clipPath: "inset(30% 30% 30% 30% round 10px)" }, { opacity: 1, clipPath: "inset(0 0 0 0 round 10px)" }], { delay: 60, duration: 320, easing: ease, fill: "backwards" }),
+      below: (el, kf) => play(el, kf, { duration: 360, easing: ease }),
+    },
+    // 3 Land and slide: the clip appears in the middle of the box, as if just
+    // dropped, then glides into its slot. Translate only.
+    3: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 100 }),
+      emptyOut: (el) => fade(el, 1, 0, { duration: 240 }),
+      tileFromEmpty: (el, kf) => {
+        const to = rect(kf[kf.length - 1]), b = box(el) || { w: to.w, h: to.h };
+        const at = "translate(" + ((b.w - to.w) / 2 - to.x) + "px," + ((b.h - to.h) / 2 - to.y) + "px)";
+        return play(el, [{ opacity: 0, transform: at, offset: 0 }, { opacity: 1, transform: at, offset: 0.28 }, { opacity: 1, transform: "none" }], { duration: 560, easing: ease });
+      },
+      tileMeta: (el) => fade(el, 0, 1, { delay: 420, duration: 200 }),
+      addIn: (el) => play(el, [{ opacity: 0, transform: "translateX(-8px)" }, { opacity: 1, transform: "none" }], { delay: 380, duration: 260, easing: ease, fill: "backwards" }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0, transform: "translateX(-8px)" }, { opacity: 1, transform: "none" }], { delay: o.delay || 0, duration: 300, easing: ease, fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 360),
+      tileOut: (el) => fade(el, 1, 0, { duration: 160 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 160 }),
+      emptyIn: (el) => fade(el, 0, 1, { delay: 80, duration: 240 }),
+      below: (el, kf) => play(el, kf, { duration: 420, easing: ease }),
+    },
+    // 4 Rise: the box lifts away, the row rises into place, a beat apart. The quickest.
+    4: {
+      emptyChild: (el) => play(el, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-6px)" }], { duration: 140, easing: "ease-in", fill: "forwards" }),
+      emptyOut: (el) => play(el, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-8px)" }], { duration: 180, easing: "ease-in", fill: "forwards" }),
+      tileFromEmpty: (el) => play(el, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { delay: 90, duration: 300, easing: ease, fill: "backwards" }),
+      tileMeta: (el) => fade(el, 0, 1, { delay: 220, duration: 180 }),
+      addIn: (el) => play(el, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { delay: 150, duration: 300, easing: ease, fill: "backwards" }),
+      tileIn: (el, kf, o) => play(el, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { delay: o.delay || 0, duration: 300, easing: ease, fill: "backwards" }),
+      move: (el, kf) => move(el, kf, 280),
+      tileOut: (el) => play(el, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(-6px)" }], { duration: 160, easing: "ease-in", fill: "forwards" }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 160 }),
+      emptyIn: (el) => play(el, [{ opacity: 0, transform: "translateY(8px)" }, { opacity: 1, transform: "none" }], { delay: 80, duration: 260, easing: ease, fill: "backwards" }),
+      below: (el, kf) => play(el, kf, { duration: 300, easing: ease }),
+    },
+    // 5 Upload: the tile is in its slot at once, its frame comes into focus
+    // while a thin bar runs along the bottom, then the name and length appear.
+    5: {
+      emptyChild: (el) => fade(el, 1, 0, { duration: 100 }),
+      emptyOut: (el) => fade(el, 1, 0, { duration: 160 }),
+      tileFromEmpty: (el) => {
+        const media = el.querySelector(".rec-media");
+        if (media) play(media, [{ filter: "blur(10px) saturate(.6)", opacity: 0.55 }, { filter: "blur(0) saturate(1)", opacity: 1 }], { duration: 760, easing: ease, fill: "backwards" });
+        const bar = document.createElement("i");
+        bar.style.cssText = "position:absolute;left:0;right:0;bottom:0;z-index:4;height:2px;background:#fff;transform-origin:left;pointer-events:none";
+        el.appendChild(bar);
+        play(bar, [{ transform: "scaleX(0)", opacity: 1, offset: 0 }, { transform: "scaleX(1)", opacity: 1, offset: 0.82 }, { transform: "scaleX(1)", opacity: 0 }], { duration: 820, easing: "cubic-bezier(.4,0,.2,1)", fill: "forwards" }).onfinish = () => bar.remove();
+        return fade(el, 0, 1, { duration: 160 });
+      },
+      tileMeta: (el) => fade(el, 0, 1, { delay: 700, duration: 220 }),
+      addIn: (el) => fade(el, 0, 1, { delay: 520, duration: 260 }),
+      tileIn: (el, kf, o) => fade(el, 0, 1, { delay: o.delay || 0, duration: 220 }),
+      move: (el, kf) => move(el, kf, 320),
+      tileOut: (el) => fade(el, 1, 0, { duration: 150 }),
+      tileToEmpty: (el) => fade(el, 1, 0, { duration: 150 }),
+      emptyIn: (el) => fade(el, 0, 1, { delay: 60, duration: 220 }),
+      below: (el, kf) => play(el, kf, { duration: 320, easing: ease }),
+    },
+  };
+  Element.prototype.animate = function (kf, o) {
+    if (!take || !Array.isArray(kf) || !(this.closest && (this.closest(".rec-field") || this.matches(".rec-field ~ *")))) return native.call(this, kf, o);
+    const kind = classify(this, kf, o || {});
+    const run = kind && takes[take] && takes[take][kind];
+    return (run && run(this, kf, o || {})) || native.call(this, kf, o);
+  };
+  const set = (n) => {
+    take = n >= 1 && n <= 5 ? n : 0;
+    if (take) document.documentElement.dataset.uploadMotion = String(take);
+    else delete document.documentElement.dataset.uploadMotion;
+  };
+  // Remember what the visitor picked, for the replay.
+  document.addEventListener("change", (e) => { const t = e.target; if (t instanceof HTMLInputElement && t.type === "file" && t.files && t.files.length) files = Array.from(t.files); }, true);
+  document.addEventListener("drop", (e) => { if (e.isTrusted && e.dataTransfer && e.dataTransfer.files.length) files = Array.from(e.dataTransfer.files); }, true);
+  const replay = () => {
+    const tiles = document.querySelector(".rec-tiles");
+    if (!tiles || !files) return;
+    tiles.querySelectorAll(".rec-x").forEach((x) => x.click());
+    setTimeout(() => {
+      const dt = new DataTransfer();
+      files.forEach((f) => dt.items.add(f));
+      tiles.dispatchEvent(new DragEvent("drop", { bubbles: true, cancelable: true, dataTransfer: dt }));
+    }, 700);
+  };
+  window.addEventListener("message", (e) => {
+    if (e.source !== parent || !e.data || e.data.type !== "landing:upload-motion") return;
+    if ("take" in e.data) set(Number(e.data.take));
+    if (e.data.replay) replay();
+  });
+  parent.postMessage({ type: "landing:upload-motion-ready" }, "*");
+})();</script><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/4a8bf8a1dfa650179056ca47a6bc1bf7/ 'sha256-p1d3uHFMBcN9EUxDAvOrMRsa1SthS7w53Bd/6BxqKFk='; style-src https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/4a8bf8a1dfa650179056ca47a6bc1bf7/ 'unsafe-inline'; img-src https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ https: data: blob:; font-src https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ https://d1097rpvemqjlg.cloudfront.net/_runtime/1/4a8bf8a1dfa650179056ca47a6bc1bf7/ data:; connect-src 'none'; media-src https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ https: blob:; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/4a8bf8a1dfa650179056ca47a6bc1bf7/style.css"><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/4a8bf8a1dfa650179056ca47a6bc1bf7/components.css"><script defer src="https://d1097rpvemqjlg.cloudfront.net/_runtime/1/4a8bf8a1dfa650179056ca47a6bc1bf7/components.js"></script><script data-chatcut-bridge>(() => {
+  "use strict";
+  if (window.chatcut) return;
+  let port;
+  let sequence = 0;
+  let closed = false;
+  let documentReady = document.readyState !== "loading";
+  let appearanceReady = false;
+  let connectedLanguage;
+  let presentation = null;
+  let hasHostPresentation = false;
+  const hasSharedHeader = () =>
+    document.querySelector('meta[name="chatcut-skill-shared-header"]')
+      ?.content === "true";
+  const initialVisibility = document.documentElement.style.visibility;
+  if (hasSharedHeader()) document.documentElement.style.visibility = "hidden";
+  const announceRendered = () => {
+    if (
+      documentReady &&
+      appearanceReady &&
+      (!presentation ||
+        !hasSharedHeader() ||
+        document
+          .querySelector("[data-skill-presentation-ready]")
+          ?.getAttribute("data-skill-presentation-ready") ===
+          JSON.stringify(presentation))
+    ) {
+      if (hasSharedHeader()) {
+        document.documentElement.style.visibility = initialVisibility;
+        document.documentElement.removeAttribute(
+          "data-chatcut-presentation-pending",
+        );
+      }
+      parent.postMessage(
+        {
+          needsLocalization: true,
+          protocolVersion: "1",
+          type: "chatcut:rendered",
+        },
+        "*",
+      );
+    }
+  };
+  if (!documentReady)
+    document.addEventListener(
+      "DOMContentLoaded",
+      () => {
+        documentReady = true;
+        applyPublishedPresentation(document.documentElement.lang);
+        announceRendered();
+      },
+      { once: true },
+    );
+  window.addEventListener("chatcut:presentation-rendered", announceRendered);
+
+  function applyPresentation(value, fromHost = false) {
+    if (
+      !value ||
+      typeof value.title !== "string" ||
+      typeof value.description !== "string" ||
+      typeof value.badgeLabel !== "string" ||
+      typeof value.billing?.requiresPro !== "boolean" ||
+      typeof value.billing?.badgeLabel !== "string" ||
+      typeof value.billing?.upgradeLabel !== "string"
+    )
+      return;
+    if (fromHost) hasHostPresentation = true;
+    if (JSON.stringify(presentation) === JSON.stringify(value)) return;
+    if (hasSharedHeader()) document.documentElement.style.visibility = "hidden";
+    presentation = value;
+    window.dispatchEvent(new Event("chatcut:presentation"));
+  }
+
+  function applyPublishedPresentation(language) {
+    if (hasHostPresentation) return;
+    const content = document.querySelector(
+      'meta[name="chatcut-skill-presentation"]',
+    )?.content;
+    if (!content) return;
+    try {
+      const entries = JSON.parse(content);
+      const locale = String(language || "en")
+        .trim()
+        .toLowerCase()
+        .replaceAll("_", "-");
+      const primary = locale.split("-")[0];
+      let selected = primary;
+      if (/^zh-hans(?:-|$)/.test(locale)) {
+        selected = "zh";
+      } else if (
+        /^zh-hant(?:-|$)/.test(locale) ||
+        /^zh(?:-[a-z]{4})?-(?:tw|hk|mo)(?:-|$)/.test(locale)
+      ) {
+        selected = "zh-hant";
+      }
+      applyPresentation(entries[selected] ?? entries[primary] ?? entries.en);
+    } catch {
+      // Legacy pages without valid presentation metadata retain their own header.
+    }
+  }
+  const pending = new Map();
+  const pickers = new Set();
+  const scrolling = new Map();
+  function showScrollbar(event) {
+    const target =
+      event.target === document ? document.documentElement : event.target;
+    if (!target?.setAttribute) return;
+    clearTimeout(scrolling.get(target));
+    target.setAttribute("data-skill-scrolling", "");
+    scrolling.set(
+      target,
+      setTimeout(() => {
+        target.removeAttribute("data-skill-scrolling");
+        scrolling.delete(target);
+      }, 900),
+    );
+  }
+  window.addEventListener("scroll", showScrollbar, {
+    capture: true,
+    passive: true,
+  });
+  let resolveReady;
+  let rejectReady;
+  const ready = new Promise((resolve, reject) => {
+    resolveReady = resolve;
+    rejectReady = reject;
+  });
+  // A page can render a useful form even when its host never connects.
+  ready.catch(() => {});
+  const announce = () =>
+    parent.postMessage({ protocolVersion: "1", type: "chatcut:ready" }, "*");
+  let handshake = setInterval(announce, 200);
+  function expire() {
+    closed = true;
+    clearInterval(handshake);
+    window.removeEventListener("message", connect);
+    rejectReady(new Error("ChatCut host did not connect"));
+  }
+  let timer = setTimeout(expire, 15000);
+  function bounded(value) {
+    const serialized = JSON.stringify(value);
+    if (!serialized || new TextEncoder().encode(serialized).byteLength > 65536)
+      throw new Error("Message exceeds size limit");
+  }
+  let appliedVariables = new Set();
+  function applyAppearance(theme, cssVariables) {
+    const root = document.documentElement;
+    root.classList.toggle("dark", theme === "dark");
+    const next = new Set();
+    if (
+      cssVariables &&
+      typeof cssVariables === "object" &&
+      !Array.isArray(cssVariables)
+    ) {
+      for (const [name, value] of Object.entries(cssVariables).slice(0, 32)) {
+        if (
+          /^--[a-z][a-z0-9-]*$/.test(name) &&
+          typeof value === "string" &&
+          value.length > 0 &&
+          value.length < 512 &&
+          !/[;{}]/.test(value) &&
+          !/url\s*\(/i.test(value)
+        ) {
+          root.style.setProperty(name, value);
+          next.add(name);
+        }
+      }
+    }
+    for (const name of appliedVariables)
+      if (!next.has(name)) root.style.removeProperty(name);
+    appliedVariables = next;
+  }
+  async function request(method, params) {
+    bounded(params);
+    await ready;
+    if (closed || pending.size >= 16)
+      throw new Error("ChatCut bridge is unavailable");
+    const id = String(++sequence);
+    return new Promise((resolve, reject) => {
+      const timeout = setTimeout(
+        () => {
+          pending.delete(id);
+          reject(new Error("ChatCut request timed out"));
+        },
+        method === "selectMedia" || method === "selectCatalogMedia"
+          ? 300000
+          : 120000,
+      );
+      pending.set(id, { reject, resolve, timeout });
+      port.postMessage({ id, method, params });
+    });
+  }
+  const validatedMedia = new Set();
+  const inspectedMedia = new Map();
+  const validations = new Set();
+  function inputValidation() {
+    const value = document.querySelector(
+      'meta[name="chatcut-skill-input-validation"]',
+    )?.content;
+    if (!value) return null;
+    const policy = JSON.parse(value);
+    return [
+      "editor",
+      "seedance",
+      "seedance-workflow",
+      "video-translation",
+    ].includes(policy.profile)
+      ? policy
+      : null;
+  }
+  function rememberMedia(media) {
+    for (const item of media || [])
+      if (typeof item?.id === "string") validatedMedia.add(item.id);
+    return media;
+  }
+  function inputError(kind, imageLimit = 4) {
+    const language = document.documentElement.lang || "en";
+    if (kind === "size")
+      return /^zh/i.test(language)
+        ? "参考文件不能为空；图片最大为 5 MiB，视频或音频最大为 50 MiB。"
+        : /^es/i.test(language)
+          ? "Usa archivos de referencia no vacíos de hasta 5 MiB para imágenes o 50 MiB para vídeo y audio."
+          : "Use non-empty reference files up to 5 MiB for images or 50 MiB for video/audio.";
+    if (kind === "duration")
+      return /^zh/i.test(language)
+        ? "参考视频或音频加起来超过了 30 秒，请缩短素材后再试。"
+        : /^es/i.test(language)
+          ? "Las referencias de vídeo o audio superan los 30 segundos en total. Acórtalas e inténtalo de nuevo."
+          : "The video or audio references add up to more than 30 seconds. Shorten them and try again.";
+    if (kind === "count")
+      return /^zh/i.test(language)
+        ? `最多使用 ${imageLimit} 张图片，请移除多余的图片后再试。`
+        : /^es/i.test(language)
+          ? `Usa hasta ${imageLimit} imágenes. Quita las que sobren e inténtalo de nuevo.`
+          : `Use up to ${imageLimit} images. Remove the extra images and try again.`;
+    return /^zh/i.test(language)
+      ? "请重新添加素材，我们需要检查一下是否可以使用。"
+      : /^es/i.test(language)
+        ? "Vuelve a añadir los archivos para que podamos comprobarlos."
+        : "Please add the files again so we can check they’re ready to use.";
+  }
+  function validCreditEstimate(value) {
+    return typeof value === "number" && Number.isFinite(value) && value >= 0;
+  }
+  async function checkCredits(options) {
+    if (!validCreditEstimate(options?.estimatedCredits))
+      throw Object.assign(new Error("Invalid credit estimate"), {
+        code: "INVALID_ESTIMATE",
+      });
+    const context = await ready;
+    if (!context.hostCapabilities?.includes("checkCredits"))
+      throw Object.assign(new Error("Credit checks are unavailable"), {
+        code: "UNSUPPORTED_CAPABILITY",
+      });
+    return request("checkCredits", {
+      ...options,
+      estimatedCredits: Math.ceil(options.estimatedCredits),
+    });
+  }
+  async function submit(values, options) {
+    const context = await ready;
+    if (context.desktopDownload) return request("submit", {});
+    const policy = inputValidation();
+    if (policy && policy.profile !== "editor") {
+      const images = Array.isArray(values?.productImages)
+        ? values.productImages
+        : [];
+      const recordings = Array.isArray(values?.recordings)
+        ? values.recordings
+        : [];
+      if (
+        policy.profile === "seedance-workflow" &&
+        new Set(images.map((item) => item.id)).size >
+          (policy.maxReferenceImages === 6 ? 6 : 4)
+      )
+        return Promise.reject(
+          new Error(
+            inputError("count", policy.maxReferenceImages === 6 ? 6 : 4),
+          ),
+        );
+      if (["seedance", "seedance-workflow"].includes(policy.profile)) {
+        for (const kind of ["video", "audio"]) {
+          const seconds = [
+            ...new Set(recordings.map((item) => item.id)),
+          ].reduce((total, id) => {
+            const metadata = inspectedMedia.get(id);
+            return (
+              total +
+              (metadata?.kind === kind ? metadata.durationSeconds || 0 : 0)
+            );
+          }, 0);
+          if (seconds > 30)
+            return Promise.reject(new Error(inputError("duration")));
+        }
+      }
+      if (
+        [...images, ...recordings].some(
+          (item) =>
+            !validatedMedia.has(item.id) &&
+            !(
+              context.hostCapabilities?.includes("resourceReferences") &&
+              /^(resource|catalog-ref|upload-ref):/.test(item.id)
+            ),
+        )
+      )
+        return Promise.reject(new Error(inputError("recheck")));
+    }
+    const estimateAttribute = document
+      .querySelector("[data-skill-estimated-credits]")
+      ?.getAttribute("data-skill-estimated-credits");
+    const estimatedCredits =
+      options?.estimatedCredits ??
+      (estimateAttribute == null ? undefined : Number(estimateAttribute));
+    if (estimatedCredits !== undefined) {
+      if (
+        !validCreditEstimate(estimatedCredits) ||
+        (options?.estimatedCredits === undefined && estimateAttribute === "")
+      )
+        throw Object.assign(new Error("Invalid credit estimate"), {
+          code: "INVALID_ESTIMATE",
+        });
+      if (context.hostCapabilities?.includes("checkCredits")) {
+        const result = await checkCredits({
+          estimatedCredits,
+          showPricing: true,
+        });
+        if (result?.sufficient === false)
+          throw Object.assign(
+            new Error(result.message || "Not enough credits"),
+            { code: "UPGRADE_REQUIRED" },
+          );
+        if (result?.sufficient !== true)
+          throw new Error("Invalid credit check response");
+      }
+    }
+    return request("submit", values);
+  }
+  function selectMedia(options) {
+    const { maxFiles, validateFiles, ...selection } = options || {};
+    const limit = maxFiles ?? 20;
+    const validateCount = (files) => {
+      if (!Number.isInteger(limit) || limit < 1 || limit > 20)
+        throw new Error("The file limit must be between 1 and 20.");
+      if (files.length > limit)
+        throw Object.assign(new Error(`You can select up to ${limit} files.`), {
+          code: "MEDIA_SELECTION_LIMIT",
+        });
+    };
+    const selectValidated = async (files) => {
+      validateCount(files);
+      const policy = inputValidation();
+      let inspections;
+      if (policy) {
+        const validate =
+          window.ChatCutSkillUI?.components?.validateSkillMediaFiles;
+        if (!validate) throw new Error(inputError("recheck"));
+        const controller = new AbortController();
+        validations.add(controller);
+        try {
+          inspections = await validate(files, {
+            ...policy,
+            accept: selection.accept,
+            language: document.documentElement.lang,
+            signal: controller.signal,
+          });
+        } finally {
+          validations.delete(controller);
+        }
+      }
+      if (validateFiles) await validateFiles(files);
+      let hostFiles = files;
+      if (
+        document.querySelector('meta[name="chatcut-skill-media-transfer"]')
+          ?.content === "memory"
+      ) {
+        if (
+          files.some(
+            (file) =>
+              !(file instanceof File) ||
+              !/^(image|video|audio)\//.test(file.type) ||
+              !file.size ||
+              file.size >
+                (file.type.startsWith("image/") ? 5 : 50) * 1024 * 1024,
+          ) ||
+          files.reduce((total, file) => total + file.size, 0) >
+            320 * 1024 * 1024
+        )
+          throw Object.assign(new Error(inputError("size")), {
+            code: "MEDIA_SELECTION_SIZE",
+          });
+        hostFiles = [];
+        for (const file of files) {
+          if (closed) throw new Error("Skill page closed");
+          // Disk-backed Files lose upload access across Electron renderer boundaries.
+          const bytes = await file.arrayBuffer();
+          if (closed) throw new Error("Skill page closed");
+          hostFiles.push(
+            new File([bytes], file.name, {
+              lastModified: file.lastModified,
+              type: file.type,
+            }),
+          );
+        }
+      }
+      const thumbnailer =
+        window.ChatCutSkillUI?.components?.createSkillVideoThumbnails;
+      const selected = rememberMedia(
+        await request("selectMedia", { ...selection, files: hostFiles }),
+      );
+      if (inspections)
+        selected.forEach((media, index) =>
+          inspectedMedia.set(media.id, inspections[index]),
+        );
+      if (!thumbnailer || selected.every((media) => media.thumbnailUrl))
+        return selected;
+      const thumbnails = await thumbnailer(files).catch(() => []);
+      return selected.map((media, index) =>
+        !media.thumbnailUrl && thumbnails[index]
+          ? { ...media, thumbnailUrl: thumbnails[index] }
+          : media,
+      );
+    };
+    if (selection.files !== undefined) {
+      return selectValidated(selection.files);
+    }
+    // Opening here preserves the iframe click's transient user activation.
+    return new Promise((resolve, reject) => {
+      if (closed) {
+        reject(new Error("Skill page closed"));
+        return;
+      }
+      const input = document.createElement("input");
+      input.type = "file";
+      input.accept =
+        typeof selection.accept === "string" ? selection.accept : "";
+      input.multiple = selection.multiple === true;
+      input.hidden = true;
+      const cleanup = () => {
+        input.remove();
+        pickers.delete(cancel);
+      };
+      const cancel = () => {
+        cleanup();
+        reject(new Error("Skill page closed"));
+      };
+      pickers.add(cancel);
+      input.addEventListener(
+        "cancel",
+        () => {
+          cleanup();
+          resolve([]);
+        },
+        { once: true },
+      );
+      input.addEventListener(
+        "change",
+        () => {
+          const files = Array.from(input.files || []);
+          cleanup();
+          if (!files.length) {
+            resolve([]);
+            return;
+          }
+          selectValidated(files).then(resolve, reject);
+        },
+        { once: true },
+      );
+      document.body.append(input);
+      input.click();
+    });
+  }
+  function connect(event) {
+    if (
+      closed ||
+      event.source !== parent ||
+      event.data?.protocolVersion !== "1"
+    )
+      return;
+    if (event.data.type === "chatcut:appearance") {
+      applyAppearance(event.data.theme, event.data.cssVariables);
+      applyPresentation(event.data.presentation, true);
+      return;
+    }
+    if (port) return;
+    if (event.data.type === "chatcut:preload") {
+      clearTimeout(timer);
+      clearInterval(handshake);
+      applyAppearance(event.data.theme, event.data.cssVariables);
+      document.documentElement.lang = event.data.language || "en";
+      applyPresentation(event.data.presentation, true);
+      applyPublishedPresentation(event.data.language);
+      appearanceReady = true;
+      parent.postMessage(
+        { protocolVersion: "1", type: "chatcut:preloaded" },
+        "*",
+      );
+      announceRendered();
+      return;
+    }
+    if (event.data.type === "chatcut:activate") {
+      clearTimeout(timer);
+      clearInterval(handshake);
+      timer = setTimeout(expire, 15000);
+      handshake = setInterval(announce, 200);
+      announce();
+      return;
+    }
+    if (event.data.type !== "chatcut:connect" || event.ports.length !== 1)
+      return;
+    const context = event.data.context;
+    try {
+      bounded(context);
+    } catch {
+      return;
+    }
+    port = event.ports[0];
+    clearTimeout(timer);
+    clearInterval(handshake);
+    port.onmessage = ({ data }) => {
+      if (!data || typeof data.id !== "string") return;
+      try {
+        bounded(data);
+      } catch {
+        return;
+      }
+      const task = pending.get(data.id);
+      if (!task) return;
+      pending.delete(data.id);
+      clearTimeout(task.timeout);
+      if (data.error)
+        task.reject(
+          Object.assign(
+            new Error(String(data.error.message || "ChatCut request failed")),
+            { code: data.error.code },
+          ),
+        );
+      else task.resolve(data.result);
+    };
+    port.start();
+    applyAppearance(context.theme, context.cssVariables);
+    connectedLanguage = context.language || "en";
+    document.documentElement.lang = connectedLanguage;
+    applyPresentation(context.presentation, true);
+    applyPublishedPresentation(context.language);
+    appearanceReady = true;
+    announceRendered();
+    performance.mark("chatcut:bridge-ready");
+    resolveReady(context);
+  }
+  window.chatcut = Object.freeze({
+    checkCredits,
+    getMediaCatalog: (options) => request("getMediaCatalog", options),
+    getNarratorVoices: () => request("getNarratorVoices", {}),
+    loadPreview: (options) => request("loadPreview", options),
+    openPricing: () => request("openPricing", {}),
+    // Called after the skill's localized React tree commits. The host keeps
+    // the English pre-render hidden until it receives this acknowledgement.
+    pageLocalized: (language) => {
+      if (closed || !port || language !== connectedLanguage) return;
+      parent.postMessage(
+        { language, protocolVersion: "1", type: "chatcut:localized" },
+        "*",
+      );
+    },
+    get presentation() {
+      return presentation;
+    },
+    ready,
+    saveDraft: (values) => request("saveDraft", values),
+    selectCatalogMedia: async (options) =>
+      rememberMedia(await request("selectCatalogMedia", options)),
+    selectMedia,
+    submit,
+  });
+  window.addEventListener("message", connect);
+  window.addEventListener(
+    "pagehide",
+    () => {
+      closed = true;
+      for (const controller of validations) controller.abort();
+      validations.clear();
+      clearTimeout(timer);
+      clearInterval(handshake);
+      window.removeEventListener("scroll", showScrollbar, true);
+      window.removeEventListener("message", connect);
+      window.removeEventListener(
+        "chatcut:presentation-rendered",
+        announceRendered,
+      );
+      for (const [target, timeout] of scrolling) {
+        clearTimeout(timeout);
+        target.removeAttribute("data-skill-scrolling");
+      }
+      scrolling.clear();
+      port?.close();
+      for (const cancel of pickers) cancel();
+      for (const task of pending.values()) {
+        clearTimeout(task.timeout);
+        task.reject(new Error("Skill page closed"));
+      }
+      pending.clear();
+    },
+    { once: true },
+  );
+  announce();
+})();
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="chatcut-skill-presentation" content="{&quot;en&quot;:{&quot;badgeLabel&quot;:&quot;Skill&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;Upgrade to ChatCut Pro&quot;},&quot;description&quot;:&quot;Replace the background behind you. People, voices, desk and mics stay as filmed.&quot;,&quot;title&quot;:&quot;Background Remover&quot;},&quot;zh&quot;:{&quot;badgeLabel&quot;:&quot;技能&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;升级到 ChatCut Pro&quot;},&quot;description&quot;:&quot;把身后的背景换成新场景，人、声音、桌子和话筒都原样保留。&quot;,&quot;title&quot;:&quot;去背景&quot;},&quot;es&quot;:{&quot;badgeLabel&quot;:&quot;Habilidad&quot;,&quot;billing&quot;:{&quot;badgeLabel&quot;:&quot;Pro&quot;,&quot;requiresPro&quot;:false,&quot;upgradeLabel&quot;:&quot;Mejorar a ChatCut Pro&quot;},&quot;description&quot;:&quot;Cambia el fondo detrás de ti; personas, voces, mesa y micrófonos se quedan como se grabaron.&quot;,&quot;title&quot;:&quot;Quitar fondo&quot;}}"><title>Background Remover</title><script src="https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ui/page.js" defer></script><link rel="stylesheet" href="https://d1097rpvemqjlg.cloudfront.net/31584c3b-f6f1-4978-b828-6a7168e6ca2c/8d70775d-6664-4908-ac54-8d30ce8ad748/ebde31e694b2814508447fd5ec99a25c/ui/page.css"><meta name="chatcut-skill-shared-header" content="true"><style>html[data-chatcut-presentation-pending]{visibility:hidden}</style><style data-landing-restyle>
+html, body { background: transparent !important; }
+.cc-skill-layout { display: flex !important; flex-direction: column !important; gap: 0 !important; height: 100dvh !important; min-height: 0 !important; padding: 0 !important; }
+.cc-skill-layout-heading, .cc-skill-layout-preview { display: none !important; }
+.cc-skill-layout-panel { display: flex !important; flex: 1 1 auto !important; min-height: 0 !important; height: 100% !important; overflow: hidden !important; padding: 18px 0 0 !important; border-radius: 20px !important; }
+.cc-skill-layout-fields { flex: 1 1 auto !important; min-height: 0 !important; overflow-y: auto !important; gap: 13px !important; padding: 0 22px 8px !important; }
+.cc-skill-layout-footer { padding: 8px 22px 18px !important; }
+.skill-file-grid[data-single] .skill-file-tile, .skill-file-grid[data-single] .skill-file-add { aspect-ratio: auto !important; height: 124px !important; }
+.rec-tiles:has(> .rec-mode-empty:only-of-type) { height: 128px !important; min-height: 0 !important; padding: 0 !important; aspect-ratio: auto !important; }
+.ref-source { grid-auto-rows: auto !important; grid-template-rows: none !important; align-content: start !important; }
+.ref-head, .shorts-source-head { height: 30px !important; min-height: 0 !important; max-height: 30px !important; }
+.skill-field-textarea { min-height: 52px !important; }
+.rec-tiles > .rec-mode-empty:only-of-type { inset: 0 !important; width: 100% !important; height: 100% !important; }
+/* A Desktop-only Skill's form (the host's desktopDownload mode, 2026-11-19): the
+   web app greys its fields out because they can't run there; on a landing page
+   every option works, so it shows in full colour. */
+.cc-skill-layout-panel:has(.cc-skill-desktop-download) { background: var(--surface-raised) !important; }
+.cc-skill-layout-panel:has(.cc-skill-desktop-download) > .cc-skill-layout-fields { filter: none !important; opacity: 1 !important; }
+/* Auto Screen Recorder: its backgrounds, the colourful choice, right under the
+   aspect ratio in the first screen; "More settings" (window shape, padding,
+   corners) at the end of the tab. */
+.sde-panel { gap: 12px !important; }
+.sde-panel > .sde-more { order: 1; margin-top: 0 !important; }
+
+html[data-upload-motion] .rec-tiles > .rec-mode-empty { left: 0 !important; top: 0 !important; width: 100% !important; height: 128px !important; }
+</style></head><body data-page="skill"><div id="skill-root"><link rel="preload" as="image" href="https://d1097rpvemqjlg.cloudfront.net/media/admin/639ca880-466e-46c5-b412-5e2c07e316c7-replace-video-background-v8-poster.webp"/><form autoComplete="off"><div class="cc-skill-layout"><header class="cc-skill-layout-heading"><div class="cc-skill-layout-title-row"><h1>Background Remover</h1></div><p>Replace the background behind you. People, voices, desk and mics stay as filmed.</p></header><div class="cc-skill-layout-preview"><figure class="cc-skill-layout-example" data-skill-preview-mode="off" style="--cc-skill-example-ratio:1.7777777777777777;--cc-skill-transport-height:44px"><div aria-busy="true" class="cc-video-frame"><div class="cc-video-media" style="aspect-ratio:1920 / 1080"></div><div aria-label="Loading…" class="cc-skill-preview-skeleton" role="status"><img alt="" class="cc-skill-preview-poster" decoding="async" src="https://d1097rpvemqjlg.cloudfront.net/media/admin/639ca880-466e-46c5-b412-5e2c07e316c7-replace-video-background-v8-poster.webp"/></div></div><div aria-hidden="true" class="cc-video-transport"></div></figure></div><div class="cc-skill-layout-panel"><div class="cc-skill-layout-fields"><div class="p0-stack"><fieldset aria-describedby="recordings-description" aria-required="true" class="skill-field" disabled=""><legend class="skill-field-label" id="recordings-label">Your video<span aria-hidden="true" class="skill-field-required">*</span></legend><p class="skill-field-description" id="recordings-description">Fixed camera. For several angles, add one clip per camera.</p><div class="skill-file-grid" id="recordings"><button aria-describedby="recordings-description" class="skill-file-add" disabled="" type="button"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg><span>Upload or drop files</span></button></div></fieldset><div dir="ltr" data-orientation="horizontal" class="flex flex-col gap-2 cc-skill-tabs" data-slot="tabs"><div role="tablist" aria-orientation="horizontal" class="text-muted-foreground inline-flex h-9 w-fit items-center justify-center gap-2" data-slot="tabs-list" aria-label="New background" tabindex="-1" data-orientation="horizontal" style="outline:none"><button type="button" role="tab" aria-selected="true" aria-controls="radix-_R_17_-content-describe" data-state="active" id="radix-_R_17_-trigger-describe" class="inline-flex items-center justify-center gap-1.5 rounded-md px-6 py-1 text-sm font-medium whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground data-[state=active]:bg-muted data-[state=active]:text-foreground focus-visible:ring-ring focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4" data-slot="tabs-trigger" tabindex="-1" data-orientation="horizontal" data-radix-collection-item="">Describe</button><button type="button" role="tab" aria-selected="false" aria-controls="radix-_R_17_-content-upload" data-state="inactive" id="radix-_R_17_-trigger-upload" class="inline-flex items-center justify-center gap-1.5 rounded-md px-6 py-1 text-sm font-medium whitespace-nowrap transition-colors text-muted-foreground hover:text-foreground data-[state=active]:bg-muted data-[state=active]:text-foreground focus-visible:ring-ring focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4" data-slot="tabs-trigger" tabindex="-1" data-orientation="horizontal" data-radix-collection-item="">Upload image</button></div><div data-state="active" data-orientation="horizontal" role="tabpanel" aria-labelledby="radix-_R_17_-trigger-describe" id="radix-_R_17_-content-describe" tabindex="0" class="flex-1 outline-none" data-slot="tabs-content" style="animation-duration:0s"><div class="skill-field"><label class="skill-field-label" for="scene" id="scene-label">New background<span aria-hidden="true" class="skill-field-required">*</span></label><textarea class="border-input placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 flex field-sizing-content min-h-16 w-full rounded-md border bg-transparent px-3 py-2 text-base transition-[color,box-shadow] outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50 md:text-sm skill-field-input skill-field-textarea" data-slot="textarea" id="scene" maxLength="400" placeholder="A bright studio with bookshelves and a city view" required="" rows="2"></textarea></div></div><div data-state="inactive" data-orientation="horizontal" role="tabpanel" aria-labelledby="radix-_R_17_-trigger-upload" hidden="" id="radix-_R_17_-content-upload" tabindex="0" class="flex-1 outline-none" data-slot="tabs-content"></div></div><div class="skill-field"><label class="skill-field-label" for="prompt" id="prompt-label">Additional direction</label><textarea class="border-input placeholder:text-muted-foreground focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive dark:bg-input/30 flex field-sizing-content min-h-16 w-full rounded-md border bg-transparent px-3 py-2 text-base transition-[color,box-shadow] outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-50 md:text-sm skill-field-input skill-field-textarea" data-slot="textarea" id="prompt" maxLength="3200" placeholder="Anything else to keep in mind? (optional)" rows="2"></textarea></div></div></div><footer class="cc-skill-layout-footer"><button class="focus-visible:border-ring focus-visible:ring-ring/50 aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive inline-flex shrink-0 items-center justify-center gap-2 rounded-sm text-ui-control font-medium whitespace-nowrap transition-all duration-150 outline-none focus-visible:ring-[3px] active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 [&amp;_svg:not([class*=&#x27;size-&#x27;])]:size-4 h-(--ui-control-default) px-4 py-2 has-[&gt;svg]:px-3 bg-primary text-primary-foreground hover:bg-primary/90 cc-skill-button main-action full-action" data-size="default" data-slot="button" data-ui-action=primary data-variant="default" disabled="" type="submit"><span>Start editing</span></button></footer></div></div></form></div></body></html>

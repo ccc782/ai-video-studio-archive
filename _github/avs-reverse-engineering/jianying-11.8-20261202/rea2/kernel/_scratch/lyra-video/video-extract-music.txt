@@ -1,0 +1,37 @@
+﻿Extract music/audio from a local resource or a segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id <SEG_ID[,SEG_ID...]> ... 
+                              Target segment id; repeat --seg-id or pass a comma-separated list
+          --seg-type <TYPE[,TYPE...]> 
+                              Target segment type; must match this typed shortcut
+          --target-track <INDEX[,INDEX...]> 
+                              Target track index(es)
+          --seg-index <INDEX[,INDEX...]> 
+                              Comma-separated segment indexes within one target track, e.g.
+                              0,2,-1
+          --time-window <START,END> 
+                              Select segments overlapping the half-open timeline window
+                              [start,end); start must be less than end
+          --resource TEXT     Local audio resource: local:///<path> (no --seg-id mode)
+          --start <duration>  Start time, e.g. 0s (required in resource mode). Explicit unit
+                              required: us, ms, s, or min; bare numbers and m are invalid.
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Extract music from a local audio file starting at 0s (resource mode)
+  $ lyra-cli draft video extract-music --resource local:///x/y.mp3 --start 0s
+  # Extract music from an existing segment (segment mode, no --resource)
+  $ lyra-cli draft video extract-music --seg-id <UUID>

@@ -1,0 +1,20 @@
+阿杜导演 Windows 版内置的 Git（MinGit）
+
+用途：版本记录（「记录当前版本」「对比与恢复」）在本机保存工程的各个版本。
+位置：安装目录 resources\resources\motion-toolchain\win32-x64\git
+
+组件：MinGit 2.56.1 (64-bit)，Git for Windows 项目的官方发行包，未作任何修改
+下载地址：https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.1/MinGit-2.56.1-64-bit.zip
+SHA-256：4a92850b6e917da4fd010669b614b55dccf5b0ec333a534cc4be4700dfefdafd
+
+许可：Git 以 GNU General Public License version 2 发布，全文见同一目录下的 mingit-gpl2.txt；
+MinGit 内附带的其他组件各自的许可证，在 git\ucrt64\share\licenses 和 git\usr\share\licenses 下。
+
+对应源代码：
+  Git for Windows：https://github.com/git-for-windows/git/tree/v2.56.1.windows.1
+  构建脚本与其余组件：https://github.com/git-for-windows/build-extra
+
+Bundled Git (MinGit) in ADu Director for Windows: MinGit 2.56.1 64-bit, the unmodified official Git for Windows
+release (URL and SHA-256 above), used for the local version history. Git is licensed under the GNU GPL version 2
+(see mingit-gpl2.txt); corresponding source: https://github.com/git-for-windows/git/tree/v2.56.1.windows.1 and
+https://github.com/git-for-windows/build-extra.

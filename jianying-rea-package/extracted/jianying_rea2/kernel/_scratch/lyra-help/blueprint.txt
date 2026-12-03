@@ -1,0 +1,63 @@
+﻿Manage declarative draft blueprints.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  schema                      Query XMLDraft protocol rules without changing a draft.
+  init                        Create an empty blueprint workspace skeleton.
+  plan                        Show the cmd_list a future apply would execute (dry-run).
+  apply                       Apply the blueprint workspace onto a real draft.
+                              If --ref does not exist a blank draft is created;
+                              if it exists the workspace is treated as a diff edit.
+  selection                   Edit the workspace target using Selection. Full candidate
+                              validation precedes atomic target write; terminal apply() then
+                              applies the target. --ref is always required. Apply failure
+                              retains the pending target.
+  cancel                      Request cancellation of the active blueprint apply for this
+                              client session.
+  commerce                    Extract XML-only atomic capability keys for commerce precheck.
+                              This command plans only; it does not execute draft edits or
+                              charge.
+  patch                       Apply a Node Patch to the latest synchronized Draft XML and write
+                              the result to target_draft.xml. Use --dry-run to validate without
+                              writing.
+  sync                        Reverse-sync a real draft back into blueprint XML.
+                              When --workspace is provided, target_draft.xml,
+                              current_draft.xml, and id_map.json are updated.
+                              Without --workspace, XML is returned in the output envelope
+                              and no files are written.
+  resource                    Process declarative material operations (--search), including
+                              resource search, video-frame derivation, music-beat analysis,
+                              standalone ASR, TTS generation, then import
+                              a local media file (--import). Search-only processing can also
+                              return JSON without a workspace.
+
+EXAMPLES
+  $ lyra-cli draft blueprint init  --workspace ./bp_ws --protocol xmldraft
+  $ lyra-cli draft blueprint plan  --workspace ./bp_ws
+  $ lyra-cli draft blueprint selection --workspace ./bp_ws --ref local://example --selection-file ./edit.selection
+  $ lyra-cli draft blueprint cancel
+  $ lyra-cli draft blueprint commerce --workspace ./bp_ws --selection-file ./edit.selection
+  $ lyra-cli draft blueprint patch --workspace ./bp_ws --patch-file ./patch.xml
+  $ lyra-cli draft blueprint sync  --workspace ./bp_ws --ref local://example
+  $ lyra-cli draft blueprint sync  --ref local://example
+  $ lyra-cli draft blueprint schema query base text video
+
+XML TIME LITERALS
+  XMLDraft time values are unitless milliseconds.
+  Unit suffixes such as us, ms, s, min, or m are rejected.
+
+LEARN MORE
+  Use `lyra-cli draft blueprint <subcommand> --help` for more information.

@@ -1,0 +1,48 @@
+﻿Normalize one audio or video segment to a target loudness.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --target-loudness TEXT 
+                              Target integrated loudness in LUFS (default -14)
+          --average-loudness TEXT 
+                              Pre-measured integrated loudness in LUFS; must be used with
+                              --peak-loudness
+          --peak-loudness TEXT 
+                              Pre-measured SDK loudness-detector peak; must be used with
+                              --average-loudness
+          --true-peak-ceiling TEXT 
+                              Optional output true-peak ceiling in dBTP; measured from source
+                              audio and enforced by reducing the target
+          --enable TEXT       Enable or disable loudness normalization: true / false (default
+                              true)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Detect the selected source window and normalize it to -14 LUFS
+  $ lyra-cli draft algo loudness-normalize --seg-id <UUID> --target-loudness -14
+  # Keep the measured output True Peak at or below -1 dBTP
+  $ lyra-cli draft algo loudness-normalize --seg-id <UUID> --target-loudness -14 --true-peak-ceiling -1
+  # Reuse pre-measured values instead of running detection
+  $ lyra-cli draft algo loudness-normalize --average-loudness -20.3 \
+      --peak-loudness -1.2 --target-loudness -14 --seg-id <UUID>
+  # Disable loudness normalization on the selected segment
+  $ lyra-cli draft algo loudness-normalize --seg-id <UUID> --enable false
+
+NOTES
+  - --average-loudness and --peak-loudness must be passed together.
+  - --true-peak-ceiling measures source True Peak (dBTP) and lowers the effective target when necessary.
+  - Ceiling mode still measures True Peak even with explicit --average-loudness/--peak-loudness.
+  - Without explicit measurements, the command analyzes the segment's source time range.

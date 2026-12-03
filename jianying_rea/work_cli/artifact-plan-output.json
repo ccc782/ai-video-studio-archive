@@ -1,0 +1,19 @@
+{
+ "baseRevision": 0,
+ "lyraCommands": [
+  {
+   "args": [
+    "--params",
+    "scope=summary"
+   ],
+   "subcommand": "extract"
+  }
+ ],
+ "lyraDraftRef": "local://cli_probe_a",
+ "operations": [],
+ "runId": "local-run",
+ "schemaVersion": 1,
+ "summary": "planned draft patch; apply requires PC confirmation and a real lyra-cli runtime",
+ "targetProjectId": "cli_probe_a",
+ "type": "draft_patch"
+}

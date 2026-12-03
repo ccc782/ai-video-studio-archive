@@ -1,0 +1,274 @@
+{
+  "id": "hustle",
+  "version": 2,
+  "name": "强人 · 快节奏",
+  "for": "第一人称挑战、街头社交、跟拍对话：靠密集的对话推进，停顿全部剪掉；冷开场三连闪 + 打字机系列标题，本人绿 / 对方粉的短句字幕",
+  "aspects": [
+    "9:16"
+  ],
+  "rhythm": {
+    "pad": {
+      "inMs": 40,
+      "outMs": 60
+    },
+    "audibleRoles": [
+      "A_camera",
+      "reaction",
+      "insert"
+    ],
+    "tighten": {
+      "roles": [
+        "A_camera"
+      ],
+      "maxPauseMs": 350,
+      "keepMs": 120,
+      "edgeMs": 300,
+      "minPieceMs": 400
+    },
+    "maxBrollSeconds": 1.6
+  },
+  "coldOpen": {
+    "flashes": 3,
+    "seconds": 0.8,
+    "title": "series",
+    "mood": "energetic"
+  },
+  "edges": {
+    "in": 0,
+    "out": 0.6
+  },
+  "transitions": {
+    "default": "cut"
+  },
+  "grade": {
+    "default": ""
+  },
+  "music": {
+    "moods": [
+      "fun",
+      "energetic",
+      "chill"
+    ],
+    "keywords": {
+      "comedy": [
+        "fun",
+        "energetic"
+      ],
+      "喜剧": [
+        "fun",
+        "energetic"
+      ],
+      "轻快": [
+        "fun",
+        "chill"
+      ],
+      "uplifting": [
+        "energetic",
+        "fun"
+      ],
+      "accelerating": [
+        "energetic"
+      ],
+      "tension": [
+        "energetic"
+      ],
+      "warm": [
+        "chill",
+        "fun"
+      ],
+      "reflective": [
+        "chill"
+      ],
+      "closing": [
+        "chill"
+      ]
+    },
+    "attack": 0.08,
+    "release": 0.4,
+    "fade": [
+      0.3,
+      1.0
+    ],
+    "crossfade": 1.0,
+    "minSegment": 20,
+    "avoid": [
+      "tense",
+      "dramatic",
+      "mysterious",
+      "intimate"
+    ]
+  },
+  "sfx": {
+    "flash": {
+      "categories": [
+        "whoosh"
+      ],
+      "gain": 0.9
+    },
+    "punch": {
+      "categories": [
+        "impact"
+      ],
+      "gain": 0.8
+    }
+  },
+  "components": {
+    "series": {
+      "page": "pages/series.html",
+      "length": 2.6,
+      "slots": {
+        "title": "#title"
+      }
+    },
+    "punch": {
+      "page": "pages/punch.html",
+      "length": 1.4,
+      "slots": {
+        "text": "#text"
+      }
+    },
+    "notice": {
+      "page": "pages/notice.html",
+      "span": "film",
+      "length": 0,
+      "slots": {
+        "top": "#top",
+        "bottom": "#bottom"
+      }
+    }
+  },
+  "notice": {
+    "on": false,
+    "top": "封闭路段固定机位拍摄 请勿模仿",
+    "bottom": "出镜人员 均已征得同意"
+  },
+  "overlays": {
+    "title_main": "punch",
+    "callout": "punch"
+  },
+  "cut": {
+    "maxCells": 8,
+    "pauseMs": 300
+  },
+  "captions": {
+    "on": true,
+    "pos": {
+      "x": 0.5,
+      "y": 0.77
+    },
+    "maxWidthPct": 90,
+    "align": "center",
+    "font": {
+      "family": "PingFang SC",
+      "sizePct": 5.0,
+      "weight": 800,
+      "italic": false,
+      "letterSpacingEm": 0.02,
+      "lineHeight": 1.25,
+      "upper": false
+    },
+    "fill": "#009600",
+    "stroke": {
+      "widthEm": 0.14,
+      "color": "#000000"
+    },
+    "shadow": null,
+    "box": null,
+    "karaoke": null,
+    "voices": {
+      "本人": "#009600",
+      "*": "#FA5A8D"
+    },
+    "selfBy": "auto",
+    "language": "zh",
+    "bilingual": false
+  },
+  "audio": {
+    "dialogueLufs": -15,
+    "ambientLufs": -30,
+    "ambient": true,
+    "musicLufs": -27,
+    "duckDb": -9,
+    "strikeDb": -14,
+    "sfxLufs": -22,
+    "peakDbtp": -1.5,
+    "maxBoostDb": 18
+  },
+  "score": {
+    "sections": {
+      "hook": {
+        "music": "opener",
+        "cut": "beat",
+        "beats": [
+          2,
+          2
+        ],
+        "level": "front"
+      },
+      "story": {
+        "cut": "speech",
+        "level": "bed"
+      },
+      "rally": {
+        "music": "high",
+        "cut": "beat",
+        "beats": [
+          2,
+          4
+        ],
+        "level": "front"
+      },
+      "ending": {
+        "music": "high",
+        "cut": "speech",
+        "level": "front"
+      }
+    },
+    "story": {
+      "music": [
+        "opener",
+        "groove",
+        "groove2"
+      ],
+      "chapterSeconds": 50
+    },
+    "snap": {
+      "maxMoveBeats": 0.5,
+      "downbeatBonus": 0.4,
+      "beatBonus": 0.3,
+      "half": true
+    },
+    "levels": {
+      "front": -17,
+      "bed": -25
+    },
+    "duckDb": {
+      "front": -5,
+      "bed": -3
+    },
+    "targets": {
+      "speechRatio": [
+        0.75,
+        0.98
+      ],
+      "maxPauseSec": 0.8,
+      "sceneCutOnBeat": 0.45,
+      "sceneCutOnHalfBeat": 0.65,
+      "beatCutOnBeat": 0.9,
+      "hookSec": [
+        2.5,
+        9
+      ],
+      "punchPerMin": [
+        0.5,
+        4
+      ],
+      "musicCoverage": 0.9,
+      "shotMedianSec": [
+        0.8,
+        4.5
+      ]
+    },
+    "targetsNote": "参考片实测(驴驴 11-07):对白段换镜头 52–66% 落拍、66–82% 落半拍;目标取实测下限附近"
+  }
+}

@@ -1,0 +1,39 @@
+﻿Add, inspect, and replace draft template packages in a draft.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  add                         Add a draft template package as a template segment.
+  publish                     Publish the current designer draft as a standard local template
+                              package.
+  render                      Compile template_config.json through Blueprint XML, apply it, and
+                              export MP4.
+  slots                       List replaceable slots inside an added template segment.
+  replace                     Replace one slot inside an added template segment.
+
+WORKFLOW
+  1. Find and download a template package through material.
+     material search   --type template --prompt "travel vlog"
+     material query    --type template --resource-id <template_id>
+     material download --type template --resource-id <template_id> --resource-dir /tmp/templates
+
+  2. Add the downloaded template package to a draft.
+     draft template add --ref local://demo --resource local:///tmp/templates/<template_id>.zip
+     draft template add --ref local://demo --resource template://<template_id>
+
+  3. Inspect replaceable slots, then replace them.
+     draft template slots   --ref local://demo --template-seg-id <template_segment_id>
+     draft template replace --ref local://demo --template-seg-id <template_segment_id> --slot <slot_id> --resource local:///abs/video.mp4
+

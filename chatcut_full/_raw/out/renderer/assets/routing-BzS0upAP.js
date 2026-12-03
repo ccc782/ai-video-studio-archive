@@ -1,0 +1,14 @@
+import { f as createLucideIcon, su as localizePath } from "./index-B3mT3MQl.js";
+const __iconNode = [
+  ["path", { d: "m12 19-7-7 7-7", key: "1l729n" }],
+  ["path", { d: "M19 12H5", key: "x3x0zl" }]
+];
+const ArrowLeft = createLucideIcon("arrow-left", __iconNode);
+function localizeExternalUrl(baseUrl, pathname, locale) {
+  const normalizedBase = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
+  return new URL(localizePath(pathname, locale), normalizedBase).toString();
+}
+export {
+  ArrowLeft as A,
+  localizeExternalUrl as l
+};

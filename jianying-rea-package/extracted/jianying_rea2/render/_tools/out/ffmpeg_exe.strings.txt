@@ -1,0 +1,2984 @@
+!This program cannot be run in DOS mode.
+Richo)B
+.text
+`.rdata
+@.data
+.pdata
+@.idata
+@.00cfg
+@.reloc
+L$0E3
+~(fff
+L$ SVWH
+gfffffff
+L$pH3
+D;@H|
+H+D$0
+H+D$@
+H+D$8
+T$(fI
+D;@(|
+@USVWATAUH
+unD9-y?
+D9-&?
+D;H(|
+L$HH+
+L$`L;
+A]A\_^[]
+@SVWH
+D;CH|
+|$xff
+D;H(|
+L$ E3
+L$ SVWH
+L$ SVWH
+@WAVH
+L$@E3
+D95&)
+T$pH+
+T$0fH
+D$ L+
+L$0E3
+t89h0t3H
+\uyf9S
+x5HcC
+SUVWATAUAWH
+D8"u?H
+L$0E3
+@A_A]A\_^][
+|$ AVH
+\uZfD9C
+|$ AVH
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+(|$ H
+t$ WH
+t$ AVH
+D;CH|
+UVWATAUAVAWH
+0A_A^A]A\_^]
+ATAUAVH
+, <^w
+`A^A]A\
+)t$PH
+(t$PH
+WAVAWH
+@A_A^_
+VWATAVAWH
+0A_A^A\_^
+VWATAVAWH
+t+<-u
+ A_A^A\_^
+@VATAUAVAWH
+@A_A^A]A\^
+T$0A+
+@A_A^A]A\^
+L$ SVWH
+WATAUH
+A]A\_
+A]A\_
+D$@M9e
+L$@E3
+L$0E3
+L$HA;m,
+A]A\_
+E9e,v
+D$8Ic
+E;e,r
+l$ VWAVH
+L$ SUVWH
+8_^][
+SUWATAWH
+PA_A\_][
+E;GH|
+PA_A\_][
+@UAVH
+|$ E3
+WAVAWH
+@A_A^_
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+@SUVWAWH
+@A__^][
+@A__^][
+\$ WH
+@SVWH
+L$@H3
+|$ AVH
+u0HcA$HcI Hi
+L$`H3
+L$`H3
+@USAVAWH
+HcA0E3
+A_A^[]
+,L$XL
+|$ AVH
+D$(L9w8L
+M9q8I
+EI8H+
+{D0t[H
+D$t@B
+D$|@B
+@USVWATAVAWH
+L$PE3
+{D0t[H
+D$<@B
+D$D@B
+D;~,r
+}(D9%
+t5D9%
+McA A
+M9y8I
+EA8H+
+A_A^A\_^[]
+|$ ATAVAWH
+0A_A^A\
+333?H
+WATAUAVAWH
+333?L
+A_A^A]A\_
+,D$0L
+tp@89tk
+@SAVAWH
+|$PL95
+|$PE9
+ A_A^[
+\$ UVWATAUAVAWH
+D$D@B
+D$D@B
+L$hI;
+A_A^A]A\_^]
+VAVAWH
+0A_A^^
+t$ WH
+D$@Hc
+T$DLc
+D9Y(~(A
+Z@E;H(|
+YPA;P
+|$ AVH
+/HcS8E3
+@USVATAUAVH
+HA^A]A\^[]
+CPu<H
+a@;V(|
+HA^A]A\^[]
+@SUVWATAVAWH
+A_A^A\_^][
+@SUWAVH
+A^_][
+@UVWATAUAVAWH
+vxE9|$
+D$`E3
+E9<$}`H
+\$(E3
+D$`E3
+t$`E9|$
+\$(E3
+D$hE3
+v3E9|$
+tdE9|$
+D$hE3
+A_A^A]A\_^]
+@USVWATAUAVAWH
+\$(E3
+D$X;D$\r
+D$8E3
+|$8E3
+Ic^(E3
+D$@E3
+A_A^A]A\_^[]
+UVWATAUAVAWH
+t$ E3
+D$0E3
+D$\9D$Xs
+D$0E3
+D$HE3
+A_A^A]A\_^]
+UVWAVAWH
+9^,vRE3
+PA_A^_^]
+UVWAUAVH
+~hD95
+FxL9vp
+PA^A]_^]
+@VAUH
+|$ 9n
+d$09n(~[H
+SUVWATAUAVAWH
+HcOpH
+H;l$0
+HcK8H
+4HcS8E3
+HA_A^A]A\_^][
+@SVWATAUAVAWH
+u2LcC8I
+HcS8I
+FPA9oTu
+n(A9l$
+A_A^A]A\_^[
+(t$@H
+tVHcO
+t?HcO(
+L$@H3
+L$@H3
+@USVWAVAWH
+A_A^_^[]
+t$ UAVAWH
+IcN(A
+E9~PtOI
+9px|`H
+L9D$@H
+HcCHH
+L9{Pt6L
+D$hD8<
+L9|$@t
+A;^(r
+A_A^]
+|$ UATAUAVAWH
+L$PH9H
+L$HH9H
+\$`H9
+L$HH;H
+L$PH;H
+A_A^A]A\]
+@SUATAWH
+(A_A\][
+D$d@B
+@UAVAWH
+uU9N(uPH
+@A_A^]
+@A_A^]
+WAVAWH
+D$PE3
+0A_A^_
+WATAUAVAWH
+ A_A^A]A\_
+UVWATAWH
+PA_A\_^]
+@SUVWAWH
+A__^][
+@SUVATAWH
+D$pE3
+H9*upHcA
+F @8,
+L$pH3
+A_A\^][
+F D8$(u
+ LcRHI
+@SUVATAVAWH
+AtA9@xu'A
+AtA9@xu7A
+AhA9@|u-A
+A_A^A\^][
+\$ UH
+IcB8L
+L$`H3
+SWATAUAWH
+A_A]A\_[
+t$pLc
+IcB8H
+A_A]A\_[
+WATAUAVAWH
+)\$0H
+(|$pL
+A_A^A]A\_
+t$ WH
+UVWATAUAVAWH
+?=uJH
+a<@u.H
+?<,uzH
+@A_A^A]A\_^]
+<%th<ptG<tup
+|$ AVH
+UVWATAUAVAWH
+D$hE3
+D$`D8 t
+D8 uBA
+<%tj<ptH<tus
+A_A^A]A\_^]
+@SUVWH
+UWATAVAWH
+D80tRL
+A_A^A\_]
+t$ WH
+@SVATH
+pA\^[
+ATAVH
+|$ E3
+8A^A\
+L$pH3
+L$pH3
+WATAUAVAWH
+0A_A^A]A\_
+WATAUAVAWH
+@A_A^A]A\_
+WATAUAVAWH
+@A_A^A]A\_
+WATAUAVAWH
+@A_A^A]A\_
+@VAVH
+\$Xud
+\$ WH
+WATAUAVAWH
+0A_A^A]A\_
+@SVWH
+@UAWH
+D9} v
+WAVAWH
+0A_A^_
+t$ WH
+D$$Hi
+|$ AVH
+UATAUAWH
+D$@L;
+(D$@f
+L$PH3
+xA_A]A\]
+UVWATAUAVAWH
+G@H9G8v
+PA_A^A]A\_^]
+@UAVAWH
+H9O8v
+PA_A^]
+~rHcE,
+t$ WH
+9_0vuL
+F0;F r2H
+;G rU
+9_ v"f
+t$ WH
+C8H;C@v
+D$8HcH H
+l$ WH
+VWATAVAWH
+ A_A^A\_^
+WAVAWH
+ A_A^_
+VWATAVAWH
+ A_A^A\_^
+UVATAVAWH
+ A_A^A\^]
+WAVAWH
+ A_A^_
+;Q r2H
+gfffffffH
+t$ AWH
+CxA;@0
+;S`syH
+;C`r2H
+;CPr2H
+;C s[H
+;CPr2H
+;C`r2H
+;CPr2H
+;QPr2H
+(D$@f
+L$PH3
+UATAWH
+;QPr2H
+PA_A\]
+@SATAWH
+l$hLi
+t$`E3
+D$@L;
+(D$@f
+L$PH3
+A_A\[
+;Q`r2H
+T$HHi
+;Q`r2H
+d$XE3
+H9O8v
+\$0Hi
+@UVAVH
+|$`Hi
+0A^^]
+0A^^]
+0A^^]
+YxD;C
+QxD;B0r2H
+AUAVH
+l$`E9~PvL
+A;~Pr
+E9~`v?
+A;~`r
+E9~pv0
+A;~pr
+t$hE9
+8A^A]
+;Q r2H
+;Q r2H
+8;Q r2H
+;Q r2H
+AVAWH
+;Q r2H
+9] vMfff
+8A_A^
+t$ WH
+;Q r2H
+xf;wPr2H
+@SUAWH
+;Qpr2H
+A;j`r2H
+0A_][
+9s v<
+9s`v1ff
+9sPv$
+\$ UATAWH
+ A_A\]
+D9cPv8fff
+D9c`v4
+D;K r
+ A_A\]
+|$ AVH
+F 9F0
+@SUAWH
+@A_][
+VAVAWH
+~|HcF,
+0A_A^^
+0A_A^^
+0A_A^^
+0A_A^^
+0A_A^^
+UVWAUAVH
+ HcB,3
+9Z(ve
+A;o(r
+A9^ v7
+A;v r
+ A^A]_^]
+\$ UWAUAVAWH
+D$\@B
+C8H;C@v
+D$XHcH H
+ A_A^A]_]
+VWATAVAWH
+vnfff
+_HD9{
+_XD9{
+FxD;w 
+WxE9z
+0A_A^A\_^
+|$ AVH
+9]0v`A
+D$4Hi
+F0;F r2H
+9OHt0H
+|$pE3
+t$ WH
+|$ AV
+|$(A^
+|$ AVH
+|$ ATAVAWH
+HcFpH
+0A_A^A\
+UVWATAUAVAWH
+@A_A^A]A\_^]
+D$@H9X@
+D$@H9XH
+L$0H3
+@SUVWATAVAWH
+L$`H3
+pA_A^A\_^][
+D$pE3
+D$ dec
+L$0H3
+|$ UATAUAVAWH
+H9{0u
+A_A^A]A\]
+t_H;s
+VWATAVAWH
+0A_A^A\_^
+Xp9Zt
+@SUWATAVH
+HcGpH
+L$pH3
+A^A\_][
+@SUVWH
+D$4@B
+tTH;n
+9|$0u
+|$ E3
+@UWAVH
+9Hhtf9HdtaH
+T$@Hc
+t$PH+
+ A^_]
+ A^_]
+ A^_]
+@UVWH
+N89Qhtd9Qdt_
+T$pHc
+WATAUAVAWH
+9Y(~qH
+ A_A^A]A\_
+L$`H3
+s WATAUAVAWH
+unknown
+D$P9s(
+L$hD;S(
+L$(fI
+A_A^A]A\_
+VWAVH
+0A^_^
+USVWAUAVI
+A^A]_^[]
+@SUVWATAUAVAWH
+D$0E3
+I9T$8H
+Et$8H;
+uQI9Q
+D$4@B
+D$8H;
+D$4@B
+D$4@B
+A_A^A]A\_^][
+t$ WH
+9l$0tY
+L$XH3
+~0fff
+L$`H3
+VWATAVAWH
+L9a8D
+u@M9`
+D$T@B
+D$T@B
+D$T@B
+ A_A^A\_^
+@SUVAUAVH
+x,uVH
+D9C(~e
+L$`H3
+pA^A]^][
+L$`H3
+HcE H
+L$pH3
+L$@H3
+@SUVWAVH
+L$pH3
+A^_^][
+HcF H
+\$ UVWATAUAVAWH
+D$TD9
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+d$X9Y0
+A_A^A]A\_^]
+UVWAVAWH
+A_A^_^]
+\$ VATAWH
+0A_A\^
+@SVWAWH
+L$pH3
+A__^[
+@SUVWAVH
+L$pH3
+A^_^][
+t$ WH
+@SAUH
+\$ UVWATAUAVAWH
+H9D$XtOL
+t?HcOpL
+t&HcGPH
+L$0E3
+D$0E3
+D$0E3
+D$0E3
+D$(E3
+A;Z,r
+T$0E3
+T$0H;
+A;wH|
+L$@E3
+D$@E3
+A_A^A]A\_^]
+@USVWAVAWH
+HcJ$H
+HcC H
+D$t@B
+A_A^_^[]
+@UVWH
+H0IcP$H
+LcF$I
+t3D9=
+\$ UVWATAUAVAWH
+L$PE3
+D89tDD
+A_A^A]A\_^]
+l$ VWAVH
+IXiFx
+D$D@B
+D$D@B
+T$HHc
+D$D@B
+ A^_^
+UVWATAUH
+HcO`H
+u49o@~
+9nH~HL
+Q(A9*u
+S A;BLA
+D;NH|
+S 9K$
+t(L9F8H
+EN89-Ko
+L9F8t
+ A]A\_^]
+x"HcKpH
+t$ WH
+@UVATAUAWH
+ A_A]A\^]
+@UVWH
+D$`LcJ$H
+L$`H3
+t$ WH
+L$@H3
+VWATAVAWH
+D$d@B
+D$d@B
+gfffffffI+
+D$d@B
+D$d@B
+D$d@B
+D$d@B
+D$d@B
+0A_A^A\_^
+D$4@B
+USVWAVAWI
+c HcJ$H
+D$|@B
+D$|@B
+D$|@B
+D$|@B
+A_A^_^[]
+SVATAUAWH
+IcYHH
+z 0teH
+APICt
+APICu
+APICt
+@A_A]A\^[
+@A_A]A\^[
+ATAUAVAWH
+McXHM
+x 0t=L
+8A_A^A]A\
+8A_A^A]A\
+WATAUAVAWH
+ 0tGH
+t9D9{
+0A_A^A]A\_
+|$ AVH
+{ 0t4H
+\uyf9S
+|$ AVH
+@SUVWATAUAVAWH
+A_A^A]A\_^][
+UWAVH
+0A^_]
+0A^_]
+SUVWATAUAVAWH
+H9V8H
+<(I+N0L
+8A_A^A]A\_^][
+SUVWAUAVAWH
+9yHuG
+pA_A^A]_^][
+I9W8H
+EO8I+L$0M
+H+T$HH
+H+D$HL;
+L$@;nH
+M9w0t
+pA_A^A]_^][
+UVWATAUAVAWH
+ctT<g
+<ptH<st
+ctk<g
+<pt_<st
+9],vHL
+suV9w,vcH
+@A_A^A]A\_^]
+UVWATAUAVAWH
+0A_A^A]A\_^]
+@SUAVH
+L$pH3
+@USVWATAUAVAWH
+A_A^A]A\_^[]
+\uZfD9C
+@SUVATAUAVAWH
+A_A^A]A\^][
+t$ WH
+VWATAUAWH
+y 0u#E
+0A_A]A\_^
+|$ AVH
+\$ UVWATAUAVAWH
+SxE8&H
+SXE8&H
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+A_A^A]A\_^]
+\$ UVWATAUAVAWH
+D9l$x
+uSL9l$Xu
+E9l$l|
+E8,$u
+E8,$H
+E9l$Xt
+uRE9l$XuKH
+A_A^A]A\_^]
+UVWATAUAVAWH
+A_A^A]A\_^]
+t$ WATAUAVAWH
+ A_A^A]A\_
+UVWATAUAVAWH
+d$pE3
+ct3<gtG<pt+<s
+ A_A^A]A\_^]
+t$ WATAUAVAWH
+L$`E3
+L$`E3
+0A_A^A]A\_
+|$0fff
+@USVATAVAWH
+9{(~6H
+A_A^A\^[]
+@USVWATAVAWH
+L$0E3
+9D$8u$
+L$@E3
+T$HE3
+T$HE3
+9xHv3f
+A_A^A\_^[]
+USWATAUAWH
+8A_A]A\_[]
+8A_A]A\_[]
+USVATAUAWH
+hA_A]A\^[]
+@USVWATAUAVAWH
+D$XE3
+E,9E(spH
+t3<#t/
+D$PD9hP
+|$Pff
+xJD9}
+l$hE3
+|$ E3
+~sD9}
+D9|$pu
+|$Pff
+D89tFH
+|$Pfff
+t$`E3
+A_A^A]A\_^[]
+@SUVWATAUAVAWH
+d$Pff
+A_A^A]A\_^][
+SUVWATAUH
+D$L@B
+D$0A;
+hA]A\_^][
+WAVAWH
+0A_A^_
+<ptz<st
+t8<:t L
+@SUWAVAWH
+L$pH3
+A_A^_][
+UVWATAUAVAWH
+L$PA9M(
+HcD$P
+t9fff
+t$(E3
+T$XA;M(
+A_A^A]A\_^]
+@USATAVH
+L$`E3
+HcD$TI
+|$pH9
+A;z,r
+|%F9d
+A;J,r
+A^A\[]
+WATAUAVAWH
+A9w,vv3
+A;w,r
+A9w,vgE3
+A;w,r
+0A_A^A]A\_
+@SUVWAUAVAWH
+@A_A^A]_^][
+M9E8I
+D9x(~_E3
+D;x(|
+@A_A^A]_^][
+t$ WAVAWH
+tH<\u
+ A_A^_
+@SUVWH
+D$`9n(~k
+L$`E3
+L$pE3
+L$xE3
+8_^][
+8_^][
+WAVAWH
+@A_A^_
+D$4@B
+@VWAUH
+D$D@B
+)D$(A
+D$0Hc
+D$T@B
+@SVWATH
+D$4@B
+M(;H(~
+A\_^[
+y"=XPM
+UVWATAUAVAWH
+)|$`H
+D$DKc
+(|$`H
+pA_A^A]A\_^]H
+L$@H3
+@USVWATAUAVAWH
+IcEpH
+D$ E3
+HcG L
+A_A^A]A\_^[]
+|$ UAVAWH
+A_A^]
+)|$PH
+D$@fI
+(|$PL
+t$ WAVAWH
+)|$PH;
+D$@fI
+A_A^_
+t$ AVH
+|$ ATAVAWH
+)t$@H
+)|$0I
+\$(fI
+d$ fI
+(t$@L
+(|$0I
+A_A^A\
+|$ AVH
+|$ ATAVAWH
+ A_A^A\
+|$ AVH
+H9{$u<L
+L$pH3
+D$LIc
+HcJ@H
+t$ WH
+Kp){@+
+T$@Hc
+UVWATAUAVAWH
+D$0D96u
+D$<@B
+A_A^A]A\_^]
+Q(fff
+9_0vT
+t&HcG
+@SWATAVAWH
+D;g0r2H
+Hcn@H
+D9~$t
+T$@E3
+T$@;jpu
+T$@D9?u
+D9~$t
+A_A^A\_[
+@SVWAUH
+Hco@H
+T$@E3
+T$@;jpu
+A]_^[
+l$ WAVAWH
+T$xE3
+t$p9jp~hI
+T$xE3
+D$0E3
+L$x;qp}
+sp9kp
+A_A^_
+;Q0r2H
+@SAVH
+|$ 9k0vzH
+;Q0r2H
+@SAVAWH
+;Q0r2H
+D$0Hchp
+L$`H3
+A_A^[
+HcN@H
+9_0vT
+t&HcG
+D$H9D$ s"
+\$ WH
+@SVWH
+LcA<A
+HcA<H
+M H1E
+ H3E H3E
+\$ UH
+M H1E
+ H3E H3E
+ED$`H
+u0HcH<H
+ntelA
+GenuD
+ffmpeg
+debug proxy
+pid_%u_pause_proxy
+pid_%u_exit_proxy
+sigterm handler
+Received > 3 system signals, hard exiting
+Received windows signal %ld
+Received unknown windows signal %ld
+bench: maxrss=%iKiB
+Error closing vstats file, loss of information possible: %s
+Exiting normally, received signal %d.
+Conversion failed!
+Option %s not found.
+bench: %8llu user %8llu sys %8llu real %s 
+q=%2.1f 
+stream_%d_%d_q=%.1f
+frame=%5lld fps=%3.*f q=%3.1f 
+frame=%lld
+fps=%.2f
+size=N/A time=
+size=%8.0fKiB time=
+%s%02lld:%02d:%02d.%02d 
+bitrate=N/A
+bitrate=N/A
+bitrate=%6.1fkbits/s
+bitrate=%6.1fkbits/s
+total_size=N/A
+total_size=%lld
+out_time_us=N/A
+out_time_ms=N/A
+out_time=N/A
+out_time_us=%lld
+out_time_ms=%lld
+out_time=%s%02lld:%02d:%02d.%06d
+ dup=%lld drop=%lld
+dup_frames=%lld
+drop_frames=%lld
+ speed=N/A
+speed=N/A
+ speed=%4.3gx
+speed=%4.3gx
+%s    %c
+continue
+progress=%s
+Error closing progress log, loss of information possible: %s
+Stream mapping:
+  Stream #%d:%d (%s) -> %s
+ (graph %d)
+  File %s -> Stream #%d:%d
+ -> Stream #%d:%d (%s)
+  Stream #%d:%d -> #%d:%d
+native
+ (%s (%s) -> %s (%s))
+ (copy)
+[q] command received. Exiting.
+Enter command: <target>|all <time>|-1 <command>[ <argument>]
+%63[^ ] %lf %255[^ ] %255[^
+Processing command target:%s time:%f command:%s arg:%s
+Parse error, at least 3 arguments were expected, only %d given in string '%s'
+key    function
+?      show this help
++      increase verbosity
+-      decrease verbosity
+c      Send command to first matching filter supporting it
+C      Send/Queue command to all matching filters
+h      dump packets/hex press to cycle through the 3 states
+q      quit
+s      Show QP histogram
+Press [q] to stop, [?] for help
+Use -h to get full help or, even better, run 'man %s'
+At least one output file must be specified
+bench: utime=%0.3fs stime=%0.3fs rtime=%0.3fs
+?fffff
+AVOption passthrough
+global
+Expected number for %s but found: %s
+The value for %s was %s which is not within %f - %f
+Expected int64 for %s but found %s
+Expected int for %s but found %s
+[:<stream_spec>]
+[:<spec>]
+ <%s>
+-%-17s  %s
+Requested to load an argument from file for a bool option '%s'
+Error reading the value for option '%s' from file: %s
+Invalid duration for option %s: %s
+C:/76728/ffmpeg-desktop/fftools/cmdutils.c
+po->type == OPT_TYPE_FUNC && po->u.func_arg
+Assertion %s failed at %s:%d
+Failed to set value '%s' for option '%s': %s
+Unrecognized option '%s'
+Missing argument for option '%s'
+Parsing a group of options: %s %s.
+Option %s (%s) cannot be applied to %s %s -- you are trying to apply an input option to an output file or vice versa. Move this option before the file it belongs to.
+Applying option %s (%s) with argument %s.
+Successfully parsed a group of options.
+\x%02x
+po->flags & ((1 << 11) | (1 << 12) | (1 << 15))
+!(po->flags & ((1 << 8) | (1 << 9)))
+(po->type == OPT_TYPE_FUNC) || !(po->flags & (1 << 0))
+loglevel
+report
+FFREPORT
+Command line:
+hide_banner
+debug
+fdebug
+Routing option %s to both codec and muxer layer
+src_format
+dst_format
+Directly using swscale dimensions/format options is not supported, please use the -s or -pix_fmt options
+Splitting the commandline.
+Reading option '%s' ...
+ matched as %s.
+Missing argument for option '%s'.
+ matched as %s with argument '%s'.
+ matched as option '%s' (%s) with argument '%s'.
+ matched as AVOption '%s' with argument '%s'.
+Error parsing option '%s' with argument '%s'.
+ matched as option '%s' (%s) with argument 0.
+Unrecognized option '%s'.
+Trailing option(s) found in the command: may be ignored.
+Finished splitting the commandline.
+FFMPEG_DATADIR
+../../build/ffmpeg-x64/share/ffmpeg
+/ffpresets
+/.ffmpeg
+%s%s/%s.ffpreset
+%s%s/%s-%s.ffpreset
+Invalid stream specifier: %s.
+Array too big.
+Odd rotation angle.
+If you want to help, upload a sample of this file to https://streams.videolan.org/upload/ and contact the ffmpeg-devel mailing list. (ffmpeg-devel@ffmpeg.org)
+Error opening file %s.
+vsync
+abort_on
+flags
+empty_output
+empty_output_stream
+metadata
+30000/1001
+24000/1001
+pix_fmt
+acodec
+vcodec
+scodec
+dcodec
+qscale
+profile
+output url
+input url
+loopback decoder
+ch_layout
+aframes
+vframes
+dframes
+show license
+show help
+topic
+-help
+version
+show version
+buildconf
+show build configuration
+formats
+show available formats
+muxers
+show available muxers
+demuxers
+show available demuxers
+devices
+show available devices
+codecs
+show available codecs
+decoders
+show available decoders
+encoders
+show available encoders
+show available bit stream filters
+protocols
+show available protocols
+filters
+show available filters
+pix_fmts
+show available pixel formats
+layouts
+show standard channel layouts
+sample_fmts
+show available audio sample formats
+dispositions
+show available stream dispositions
+colors
+show available color names
+set logging level
+generate a report
+max_alloc
+set maximum size of a single allocated block
+bytes
+cpuflags
+force specific cpu flags
+cpucount
+force specific cpu count
+count
+do not show program banner
+sources
+list sources of the input device
+device
+sinks
+list sinks of the output device
+force container format (auto-detected otherwise)
+overwrite output files
+never overwrite output files
+ignore_unknown
+Ignore unknown stream types
+copy_unknown
+Copy unknown stream types
+recast_media
+allow recasting stream type in order to force a decoder of different media type
+select encoder/decoder ('copy' to copy stream without reencoding)
+codec
+alias for -c (select encoder/decoder)
+preset name
+preset
+set input stream mapping
+[-]input_file_id[:stream_specifier][,sync_file_id[:stream_specifier]]
+map_metadata
+set metadata information of outfile from infile
+outfile[,metadata]:infile[,metadata]
+map_chapters
+set chapters mapping
+input_file_index
+stop transcoding after specified duration
+duration
+stop transcoding after specified time is reached
+time_stop
+set the limit file size in bytes
+limit_size
+start transcoding at specified time
+time_off
+sseof
+set the start time offset relative to EOF
+seek_timestamp
+enable/disable seeking by timestamp with -ss
+accurate_seek
+enable/disable accurate seeking with -ss
+isync
+Indicate the input index for sync reference
+sync ref
+itsoffset
+set the input ts offset
+itsscale
+set the input ts scale
+scale
+timestamp
+set the recording timestamp ('now' to set the current time)
+add metadata
+key=value
+program
+add program with specified streams
+title=string:st=number...
+stream_group
+add stream group with specified streams and group type-specific arguments
+id=number:st=number...
+set the number of data frames to output
+number
+frames
+benchmark
+add timings for benchmarking
+benchmark_all
+add timings for each task
+progress
+write program-readable progress information
+stdin
+enable or disable interaction on standard input
+timelimit
+set max runtime in seconds in CPU user time
+limit
+dump each input packet
+when dumping packets, also dump the payload
+read input at native frame rate; equivalent to -readrate 1
+readrate
+read input at specified rate
+speed
+readrate_initial_burst
+The initial amount of input to burst read before imposing any readrate
+seconds
+target
+specify target file type ("vcd", "svcd", "dvd", "dv" or "dv50" with optional prefixes "pal-", "ntsc-" or "film-")
+frame_drop_threshold
+frame drop threshold
+copyts
+copy timestamps
+start_at_zero
+shift input timestamps to start at 0 when using copyts
+copytb
+copy input stream time base when stream copying
+shortest
+finish encoding within shortest input
+shortest_buf_duration
+maximum buffering duration (in seconds) for the -shortest option
+bitexact
+bitexact mode
+audio pad
+dts_delta_threshold
+timestamp discontinuity delta threshold
+threshold
+dts_error_threshold
+timestamp error delta threshold
+xerror
+exit on error
+error
+abort on the specified condition flags
+copyinkf
+copy initial non-keyframes
+copypriorss
+copy or discard frames before start time
+set the number of frames to output
+force codec tag/fourcc
+fourcc/tag
+use fixed quality scale (VBR)
+set profile
+filter
+apply specified filters to audio/video
+filter_graph
+filter_threads
+number of non-complex filter threads
+filter_script
+deprecated, use -/filter
+filename
+reinit_filter
+reinit filtergraph on input parameter changes
+filter_complex
+create a complex filtergraph
+graph_description
+filter_complex_threads
+number of threads for -filter_complex
+lavfi
+filter_complex_script
+deprecated, use -/filter_complex instead
+auto_conversion_filters
+enable automatic conversion filters globally
+stats
+print progress report during encoding
+stats_period
+set the period at which ffmpeg updates stats and -progress output
+attach
+add an attachment to the output file
+dump_attachment
+extract an attachment into a file
+stream_loop
+set number of times input stream shall be looped
+loop count
+debug_ts
+print timestamp debugging info
+max_error_rate
+ratio of decoding errors (0.0: no errors, 1.0: 100% errors) above which ffmpeg returns an error instead of success.
+maximum error rate
+discard
+disposition
+thread_queue_size
+set the maximum number of queued packets from the demuxer
+find_stream_info
+read and decode the streams to fill missing information with heuristics
+bits_per_raw_sample
+set the number of bits per raw sample
+stats_enc_pre
+write encoding stats before encoding
+stats_enc_post
+write encoding stats after encoding
+stats_mux_pre
+write packets stats before muxing
+stats_enc_pre_fmt
+format of the stats written with -stats_enc_pre
+stats_enc_post_fmt
+format of the stats written with -stats_enc_post
+stats_mux_pre_fmt
+format of the stats written with -stats_mux_pre
+set the number of video frames to output
+override input framerate/convert to given output framerate (Hz value, fraction or abbreviation)
+fpsmax
+set max frame rate (Hz value, fraction or abbreviation)
+set frame size (WxH or abbreviation)
+aspect
+set aspect ratio (4:3, 16:9 or 1.3333, 1.7777)
+set pixel format
+format
+display_rotation
+set pure counter-clockwise rotation in degrees for stream(s)
+angle
+display_hflip
+set display horizontal flip for stream(s) (overrides any display rotation if it is not set)
+display_vflip
+set display vertical flip for stream(s) (overrides any display rotation if it is not set)
+disable video
+rc_override
+rate control override for specific intervals
+override
+alias for -c:v (select encoder/decoder for video streams)
+timecode
+set initial TimeCode value.
+hh:mm:ss[:;.]ff
+select the pass number (1 to 3)
+passlogfile
+select two pass log file name prefix
+prefix
+vstats
+dump video coding statistics to file
+vstats_file
+vstats_version
+Version of the vstats format to use.
+alias for -filter:v (apply filters to video streams)
+intra_matrix
+specify intra matrix coeffs
+matrix
+inter_matrix
+specify inter matrix coeffs
+chroma_intra_matrix
+force video tag/fourcc
+fps_mode
+set framerate mode for matching video streams; overrides vsync
+force_fps
+force the selected framerate, disable the best supported framerate selection
+streamid
+set the value of an outfile streamid
+streamIndex:value
+force_key_frames
+force key frames at specified timestamps
+timestamps
+video bitrate (please use -b:v)
+bitrate
+hwaccel
+use HW accelerated decoding
+hwaccel name
+hwaccel_device
+select a device for HW acceleration
+devicename
+hwaccel_output_format
+select output format used with HW accelerated decoding
+hwaccels
+show available HW acceleration methods
+autorotate
+automatically insert correct rotate filters
+autoscale
+automatically insert a scale filter at the end of the filter graph
+fix_sub_duration_heartbeat
+set this video output stream to be a heartbeat stream for fix_sub_duration, according to which subtitles should be split at random access points
+set the number of audio frames to output
+set audio quality (codec-specific)
+quality
+set audio sampling rate (in Hz)
+set number of audio channels
+channels
+disable audio
+alias for -c:a (select encoder/decoder for audio streams)
+alias for -b:a (select bitrate for audio streams)
+force audio tag/fourcc
+sample_fmt
+set sample format
+channel_layout
+set channel layout
+layout
+alias for -filter:a (apply filters to audio streams)
+guess_layout_max
+set the maximum number of channels to try to guess the channel layout
+disable subtitle
+alias for -c:s (select encoder/decoder for subtitle streams)
+force subtitle tag/fourcc
+fix_sub_duration
+fix subtitles duration
+canvas_size
+set canvas size (WxH or abbreviation)
+muxdelay
+set the maximum demux-decode delay
+muxpreload
+set the initial demux-decode delay
+sdp_file
+specify a file in which to print sdp information
+time_base
+set the desired time base hint for output stream (1:24, 1:48000 or 0.04166, 2.0833e-5)
+ratio
+enc_time_base
+set the desired time base for the encoder (1:24, 1:48000 or 0.04166, 2.0833e-5). two special values are defined - 0 = use frame rate (video) or sample rate (audio),-1 = match source time base
+A comma-separated list of bitstream filters
+bitstream_filters
+set the audio options to the indicated preset
+set the video options to the indicated preset
+set the subtitle options to the indicated preset
+set options from indicated preset file
+max_muxing_queue_size
+maximum number of packets that can be buffered while waiting for all streams to initialize
+packets
+muxing_queue_data_threshold
+set the threshold after which max_muxing_queue_size is taken into account
+alias for -c:d (select encoder/decoder for data streams)
+disable data
+qsv_device
+set QSV hardware device (DirectX adapter index, DRM path or X11 display name)
+init_hw_device
+initialise hardware device
+filter_hw_device
+set hardware device used when filtering
+proxy
+vesdk media proxy usage
+dbg_proxy
+debug vesdk media proxy
+enable_movie_timescale
+enable set movie timescale for proxy
+de_hdr_banding
+vesdk nvenc hdr de banding usage
+encryptor_step
+vesdk media encrptor step usage
+encryptor_length
+vesdk media encrptor lenght usage
+encryptor_key
+vesdk media encrptor key usage
+decryptor_step
+vesdk media decrptor step usage
+decryptor_length
+vesdk media decrptor lenght usage
+decryptor_key
+vesdk media decrptor key usage
+adrift_threshold
+deprecated, does nothing
+deprecated, use the setfield video filter
+qphist
+set video sync method globally; deprecated, use -fps_mode
+Hardware acceleration methods:
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_opt.c
+!sol->nb_opt || sol->type == OPT_TYPE_STRING
+passthrough
+-vsync/fps_mode drop is deprecated
+Invalid value %s specified for fps_mode of #%d:%d.
+Passing a number to -vsync is deprecated, use a string argument as described in the manual.
+Correcting start time of Input #%d by %lld us.
+-isync for input %d references non-existent input %d.
+Use of -isync requires that start_at_zero be set if copyts is set.
+-isync for input %d references a resynced input %d. Sync not set.
+Adjusted ts offset for Input #%d by %lld us to sync with Input #%d.
+Unable to identify start times for Inputs #%d and %d both. No sync adjustment made.
+stats_period %s must be positive.
+ffmpeg stats and -progress period set to %s.
+codec:a
+codec:v
+codec:s
+codec:d
+Invalid output link label: %s.
+Invalid input file index: %d.
+Stream map '%s' matches no streams; ignoring.
+Stream map '%s' matches disabled streams.
+To ignore this, add a trailing '?' to the map.
+Stream map '%s' matches no streams.
+To ignore this, add a trailing '?' to the map.
+qsv=__qsv_device:hw_any,child_device=
+Supported hardware device types:
+Only one filter device can be used.
+Invalid filter device %s.
+creation_time=%Y-%m-%dT%H:%M:%S%z
+%s is deprecated, set the 'creation_time' metadata tag instead.
+encoder
+decoder
+Matched %s '%s' for codec '%s'.
+Unknown %s '%s'
+Invalid %s type '%s'
+Error, both -y and -n supplied. Exiting.
+File '%s' already exists. Overwrite? [y/N] 
+Not overwriting - exiting
+File '%s' already exists. Exiting.
+Output %s same as Input #%d - exiting
+FFmpeg cannot edit existing files in-place.
+Invalid value '%s' for option '%s', required syntax is 'index:value'
+ntsc-
+film-
+Assuming %s for target.
+Could not determine norm (PAL/NTSC/NTSC-Film) for target.
+Please prefix target with "pal-", "ntsc-" or "film-",
+or set a framerate with "-r xxx".
+mpeg1video
+352x288
+352x240
+1150000
+maxrate:v
+minrate:v
+327680
+bufsize:v
+224000
+44100
+packetsize
+1411200
+muxrate
+mpeg2video
+480x576
+480x480
+yuv420p
+2040000
+2516000
+1835008
+scan_offset
+720x576
+720x480
+6000000
+9000000
+10080000
+448000
+48000
+yuv422p
+yuv411p
+Unknown target: %s
+Unable to get current time: %s
+vstats_%02d%02d%02d.log
+frames:v
+frames:a
+frames:d
+libx264-lossless
+Please use -preset <speed> -qp 0
+File for preset '%s' not found
+%s: Invalid syntax: '%s'
+ffpreset[%s]: set '%s' = '%s'
+%s: Invalid option or argument: '%s', parsed as '%s' = '%s'
+%s:%c
+Please use -b:a or -b:v, -b is ambiguous
+Please use -q:a or -q:v, -qscale is ambiguous
+Please use -profile:a or -profile:v, -profile is ambiguous
+profile:v
+filter:v
+filter:a
+-vsync is deprecated. Use -fps_mode
+timecode=%s
+metadata:g
+gop_timecode
+-%s is deprecated, use -/filter_complex %s instead
+Unknown help option '%s'.
+Getting help:
+    -h      -- print basic options
+    -h long -- print more options
+    -h full -- print all options (including all format and codec specific options, very long)
+    -h type=name -- print all options for the named decoder/encoder/demuxer/muxer/filter/bsf/protocol
+    See man %s for detailed description of the options.
+Per-stream options can be followed by :<stream_spec> to apply that option to specific streams only. <stream_spec> can be a stream index, or v/a/s for video/audio/subtitle (see manual for full syntax).
+Print help / information / capabilities:
+Advanced information / capabilities:
+Global options (affect whole program instead of just one file):
+Advanced global options:
+Per-file options (input and output):
+Advanced per-file options (input and output):
+Per-file options (input-only):
+Advanced per-file options (input-only):
+Per-file options (output-only):
+Advanced per-file options (output-only):
+Per-stream options:
+Advanced per-stream options:
+Video options:
+Advanced Video options:
+Audio options:
+Advanced Audio options:
+Subtitle options:
+Advanced Subtitle options:
+Data stream options:
+Universal media converter
+usage: %s [options] [[infile options] -i infile]... {[outfile options] outfile}...
+Error parsing options for %s file %s.
+Opening an %s file: %s.
+Error opening %s file %s.
+Successfully opened the file.
+splitting the argument list
+parsing global options
+input
+opening input files
+output
+opening output files
+creating loopback decoders
+binding filtergraph inputs/outputs
+Error %s: %s
+pipe:
+Failed to open progress URL "%s": %s
+-%s not implemented on this OS
+Option -%s is deprecated and has no effect
+FilterGraph
+NOPTS
+sub2video: non-bitmap subtitle
+sub2video: rectangle (%d %d %d %d) overflowing %d %d
+Error while add the frame to buffer source(%s).
+Impossible to get a blank canvas.
+sample_fmts=
+sample_rates=
+channel_layouts=
+Cannot open file '%s': %s
+Cannot obtain size of file %s
+Error reading file %s
+Error applying option '%s' to filter '%s': %s
+Error loading value for option '%s' from file '%s'
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_filter.c
+p->filter
+%s:%s
+!ifp->bound
+Tried to connect %s stream to %s filtergraph input
+sub2video: using %dx%d canvas
+Tried to connect %s decoder to %s filtergraph input
+!ofilter->ost
+mjpeg
+strict
+fc#%d
+Only video and audio filters supported currently.
+A filtergraph has zero outputs, this is not supported
+%cf#%d:%d
+Simple filtergraph '%s' was expected to have exactly 1 input and 1 output. However, it had %d input(s) and %d output(s). Please adjust, or use a complex filtergraph (-filter_complex) instead.
+Invalid decoder index %d in filtergraph description %s
+Error binding a decoder to filtergraph input %s
+Invalid file index %d in filtergraph description %s.
+Stream specifier '%s' in filtergraph description %s matches no streams.
+Binding input with label '%s' to input stream %d:%d
+Cannot find a matching stream for unlabeled input pad %s
+Binding unlabeled input %d to input stream %d:%d
+Error binding an input stream to complex filtergraph input %s.
+Filter %s has an unconnected output
+atrim
+%s filter not present, cannot limit recording time.
+durationi
+starti
+Error configuring the %s filter
+out_%d_%d
+buffersink
+%d:%d
+:%s=%s
+scaler_out_%d_%d
+trim_out_%d_%d
+abuffersink
+all_channel_counts
+format_out_%d_%d
+aformat
+-apad is forwarded to lavfi similarly to -af apad=%s.
+trim for output stream %d:%d
+buffer
+video_size=%dx%d:pix_fmt=%d:time_base=%d/%d:pixel_aspect=%d/%d:colorspace=%d:range=%d
+:frame_rate=%d/%d
+graph %d input from stream %s
+cclock_flip
+clock
+transpose
+hflip
+vflip
+clock_flip
+cclock
+%f*PI/180
+rotate
+trim_in_%s
+abuffer
+time_base=%d/%d:sample_rate=%d:sample_fmt=%s
+:channel_layout=
+:channels=%d
+graph_%d_in_%s
+trim for input stream %s
+threads
+aresample_swr_opts
+Command reply for stream %d: ret:%d res:
+Queuing commands only on filters supporting the specific command is unsupported
+Queuing command failed with error %s
+best_input >= 0
+Demuxing timebase not available - cannot use it for encoding
+No information about the input framerate is available. Falling back to a default value of 25fps. Use the -r option if you want a different framerate.
+filter -> pts:%s pts_time:%s exact:%f time_base:%d/%d
+Past duration %f too large
+Clipping frame in rate conversion by %f
+Not duplicating %d initial frames
+*** dropping frame %lld at ts %lld
+%lld frame duplication too large, skipping
+*** %lld dup!
+More than %llu frames duplicated
+!frame->buf[0]
+No filtered frames for output stream, trying to initialize anyway.
+Error in retrieving a frame from the filtergraph: %s
+filter_raw -> pts:%s pts_time:%s time_base:%d/%d
+Could not choose an output time base
+Filtergraph returned EOF, finishing
+Error requesting a frame from the filtergraph: %s
+Error initializing filters!
+Cannot determine format of input %s after EOF
+unknown
+audio parameters changed to %d Hz, 
+, %s, 
+video parameters changed to %s(%s, %s), %dx%d, 
+display matrix changed, 
+hwaccel changed, 
+ because 
+Reconfiguring filter graph%s%s
+Error reinitializing filters!
+Error while filtering: %s
+Error configuring filter graph: %s
+Filtering thread received EOF
+input_idx == fg->nb_inputs
+input_status >= 0
+o == FRAME_OPAQUE_SEND_COMMAND && fgt.frame->buf[0]
+Input %u no longer accepts new data
+All consumers returned EOF
+Error sending frames to consumers: %s
+333333
+A333333
+unknown device type
+named device already exists
+failed to parse options
+invalid source device name
+parse error
+Invalid device specification "%s": %s
+Device creation failed: %d.
+There are %d hardware devices. device %s of type %s is picked for filters by default. Set hardware device explicitly with the filter_hw_device option if device %s is not usable for filters.
+vesdk_find_codec_by_name
+vesdk_create_de_hdr_banding_instance
+%s is free software; you can redistribute it and/or
+modify it under the terms of the GNU Lesser General Public
+License as published by the Free Software Foundation; either
+version 2.1 of the License, or (at your option) any later version.
+%s is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+Lesser General Public License for more details.
+You should have received a copy of the GNU Lesser General Public
+License along with %s; if not, write to the Free Software
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
+%s version 21.7.0-9c087b133d
+ Copyright (c) %d-%d the FFmpeg developers
+Microsoft (R) C/C++ Optimizing Compiler Version 19.29.30138 for x64.
+%sbuilt with %s
+%sconfiguration: --toolchain=msvc --target-os=win64 --arch=x86_64 --stdc=c11 --enable-shared --disable-ffmpeg --disable-ffplay --disable-ffprobe --enable-w32threads --enable-amf --enable-libmfx --enable-dxva2 --enable-libdav1d --disable-stripping --enable-decoder=h264 --enable-decoder=h264_qsv --enable-decoder=prores --enable-decoder=mjpeg_qsv --enable-cuvid --enable-nvenc --enable-filter=scale_d3d11 --disable-postproc --disable-filter=scale_cuda --enable-encoder=gif --enable-encoder=mjpeg_qsv --enable-libspeex --enable-libjxl --enable-optimizations --prefix=../../build/ffmpeg-x64 --extra-cflags='-I../../build/amf/include -I../../build/thirdparty/include/ -I../../build/mfx/include/ -I../../build/ffnvcodec/include/ -I../../build/speex/include/ -I../../build/jxl/include/ -MD' --extra-ldflags='-LIBPATH:../../build/thirdparty/lib-x64/ -LIBPATH:../../build/mfx/lib/x64/ -LIBPATH:../../build/speex/lib/x64/ -LIBPATH:../../build/jxl/lib/'
+--toolchain=msvc --target-os=win64 --arch=x86_64 --stdc=c11 --enable-shared --disable-ffmpeg --disable-ffplay --disable-ffprobe --enable-w32threads --enable-amf --enable-libmfx --enable-dxva2 --enable-libdav1d --disable-stripping --enable-decoder=h264 --enable-decoder=h264_qsv --enable-decoder=prores --enable-decoder=mjpeg_qsv --enable-cuvid --enable-nvenc --enable-filter=scale_d3d11 --disable-postproc --disable-filter=scale_cuda --enable-encoder=gif --enable-encoder=mjpeg_qsv --enable-libspeex --enable-libjxl --enable-optimizations --prefix=../../build/ffmpeg-x64 --extra-cflags='-I../../build/amf/include -I../../build/thirdparty/include/ -I../../build/mfx/include/ -I../../build/ffnvcodec/include/ -I../../build/speex/include/ -I../../build/jxl/include/ -MD' --extra-ldflags='-LIBPATH:../../build/thirdparty/lib-x64/ -LIBPATH:../../build/mfx/lib/x64/ -LIBPATH:../../build/speex/lib/x64/ -LIBPATH:../../build/jxl/lib/'
+pkg-config~
+%sconfiguration:
+%s%s%s
+Encoder
+Decoder
+%s %s [%s]:
+    General capabilities: 
+horizband 
+delay 
+small 
+chconf 
+paramchange 
+variable 
+threads 
+avoidprobe 
+hardware 
+hybrid 
+    Threading capabilities: 
+frame and slice
+frame
+slice
+other
+    Supported hardware devices: 
+    Supported framerates:
+ %d/%d
+    Supported pixel formats:
+    Supported sample rates:
+    Supported sample formats:
+    Supported channel layouts:
+No codec name specified.
+Codec '%s' is known to FFmpeg, but no %s for it are available. FFmpeg might need to be recompiled with additional external libraries.
+Codec '%s' is not recognized by FFmpeg.
+Unknown format '%s'.
+Demuxer %s [%s]:
+    Common extensions: %s.
+No protocol name specified.
+Unknown protocol '%s'.
+Muxer %s [%s]:
+    Mime type: %s.
+    Default video codec: %s.
+    Default audio codec: %s.
+    Default subtitle codec: %s.
+No filter name specified.
+Unknown filter '%s'.
+Filter %s
+    slice threading supported
+    Inputs:
+       #%d: %s (%s)
+        dynamic (depending on the options)
+        none (source filter)
+    Outputs:
+        none (sink filter)
+This filter has support for timeline through the 'enable' option.
+No bitstream filter name specified.
+Unknown bit stream filter '%s'.
+Bit stream filter %s
+    Supported codecs:
+demuxer
+muxer
+protocol
+ (%s:
+C:/76728/ffmpeg-desktop/fftools/opt_common.c
+i == nb_codecs
+Codecs:
+ D..... = Decoding supported
+ .E.... = Encoding supported
+ ..V... = Video codec
+ ..A... = Audio codec
+ ..S... = Subtitle codec
+ ..D... = Data codec
+ ..T... = Attachment codec
+ ...I.. = Intra frame-only codec
+ ....L. = Lossy compression
+ .....S = Lossless compression
+ -------
+_deprecated
+ %c%c%c%c%c%c
+ %-20s %s
+Encoders
+Decoders
+ V..... = Video
+ A..... = Audio
+ S..... = Subtitle
+ .F.... = Frame-level multithreading
+ ..S... = Slice-level multithreading
+ ...X.. = Codec is experimental
+ ....B. = Supports draw_horiz_band
+ .....D = Supports direct rendering method 1
+ ------
+ (codec %s)
+Bitstream filters:
+Filters:
+  T.. = Timeline support
+  .S. = Slice threading
+  ..C = Command support
+  A = Audio input/output
+  V = Video input/output
+  N = Dynamic number and/or type of input/output
+  | = Source or sink filter
+ %c%c%c %-17s %-10s %s
+ ..d = Is a device
+Devices
+Formats
+ D.%s = Demuxing supported
+ .E%s = Muxing supported
+%s ---
+ %c%c%s %-15s %s
+Supported file protocols:
+Input:
+Output:
+%-32s #RRGGBB
+%-32s #%02x%02x%02x
+Pixel formats:
+I.... = Supported Input  format for conversion
+.O... = Supported Output format for conversion
+..H.. = Hardware accelerated format
+...P. = Paletted format
+....B = Bitstream format
+FLAGS NAME            NB_COMPONENTS BITS_PER_PIXEL BIT_DEPTHS
+-----
+%c%c%c%c%c %-16s       %d            %3d      %d
+Individual channels:
+NAME           DESCRIPTION
+%-14s %s
+Standard channel layouts:
+NAME           DECOMPOSITION
+%-14s 
+%04d%02d%02d-%02d%02d%02d
+Failed to parse FFREPORT environment variable: %s
+level
+Invalid report file level
+Unknown key '%s' in FFREPORT
+%p-%t.log
+Out of memory building report file name
+Failed to open report "%s": %s
+%s started on %04d-%02d-%02d at %02d:%02d:%02d
+Report written to "%s"
+Log level: %d
+Invalid max_alloc "%s".
+quiet
+panic
+fatal
+warning
+verbose
+trace
+repeat
+Invalid loglevel "%s". Possible levels are numbers or:
+%c %s [%s] (
+Auto-detected sources for %s:
+Cannot list sources: %s
+Auto-detected sinks for %s:
+Cannot list sinks: %s
+dev && opts
+Device name is not provided.
+You can pass devicename[,opt1=val1[,opt2=val2...]] as an argument.
+Scheduler
+SchMux
+SchDemux
+SchDec
+SchEnc
+SchFilterGraph
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_sched.c
+queue_size == 8
+Starting thread...
+!task->thread_running
+pthread_create() failed: %s
+mux_idx < sch->nb_mux
+demux_idx < sch->nb_demux
+sq_idx < sch->nb_sq_enc
+enc_idx < sch->nb_enc
+src.idx < sch->nb_demux && src.idx_stream < sch->demux[src.idx].nb_streams
+dst.idx < sch->nb_dec
+!dec->src.type
+dst.idx < sch->nb_mux && dst.idx_stream < sch->mux[dst.idx].nb_streams
+!ms->src.type
+src.idx < sch->nb_dec
+dst.idx < sch->nb_filters && dst.idx_stream < sch->filters[dst.idx].nb_inputs
+!fi->src.type
+dst.idx < sch->nb_enc
+!enc->src.type
+src.idx < sch->nb_filters && src.idx_stream < sch->filters[src.idx].nb_outputs
+dst.type == SCH_NODE_TYPE_ENC && dst.idx < sch->nb_enc
+!fo->dst.type && !enc->src.type
+src.idx < sch->nb_enc
+Error writing the SDP.
+stream_idx < mux->nb_streams
+mux->nb_streams_ready < mux->nb_streams
+dec_idx < sch->nb_dec
+src.type == SCH_NODE_TYPE_FILTER_OUT
+fi->src_sched.type == SCH_NODE_TYPE_FILTER_OUT
+nb_filters_stack < sch->nb_filters
+Transcoding graph has a cycle
+Demuxer stream %u not connected to any sink
+Decoder not connected to a source
+Decoder not connected to any sink
+Encoder not connected to a source
+Encoder not connected to any sink
+ms->src_sched.type == SCH_NODE_TYPE_DEMUX
+ms->src_sched.type == SCH_NODE_TYPE_FILTER_OUT
+Muxer stream #%u not connected to a source
+Filtergraph input %u not connected to a source
+fi->src.type == SCH_NODE_TYPE_DEC
+Filtergraph %u output %u not connected to a sink
+sch->state == SCH_STATE_UNINIT
+enc->sq_idx[0] >= 0
+Too many packets buffered for output stream.
+!pkt->buf && !pkt->data && !pkt->side_data_elems
+pkt->stream_index < d->nb_streams
+sch->nb_mux_done < sch->nb_mux
+dummy <= 0
+fg_idx < sch->nb_filters
+*in_idx <= fg->nb_inputs
+in_idx < fg->nb_inputs
+out_idx < fg->nb_outputs
+Task finished with error code: %d (%s)
+success
+Terminating thread with return code %d (%s)
+ret == 0
+Audio timestamps cannot be represented exactly after sample rate change: %d -> %d
+Failed to transfer data to output frame: %d.
+-top is deprecated, use the setfield filter instead
+decoder -> pts:%s pts_time:%s pkt_dts:%s pkt_dts_time:%s duration:%s duration_time:%s keyframe:%d frame_type:%d time_base:%d/%d
+, dropping it
+Subtitle duration reduced from %d to %d%s
+Error decoding subtitles: %s
+A decoder returned an unexpected error code. This is a bug, please report it.
+packet
+Error submitting %s to decoder: %s
+decode_%s %s
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_dec.c
+Decoding error: %s
+corrupt decoded frame
+Error while processing the decoded data
+Cannot find a decoder for codec ID '%s'
+dec%d
+flush
+Decoder thread received %s packet
+Cannot initialize a standalone decoder
+resetting
+finishing
+Decoder returned EOF, %s
+Error processing packet in decoder: %s
+Error signalling EOF timestamp: %s
+Decode error rate %g exceeds maximum %g
+Decode error rate %g
+Invalid hwaccel device specified for decoder: device %s of type %s is not usable with hwaccel %s.
+__qsv_device
+Using auto hwaccel type %s with existing device %s.
+Using auto hwaccel type %s with new device created from %s.
+Using auto hwaccel type %s with new default device.
+Auto hwaccel disabled: no device found.
+No device available for decoder: device type %s needed for codec %s.
+dec:%s
+Error initializing the decoder context.
++copy_opaque
+Hardware device setup failed for decoder: %s
+Error while opening decoder: %s
+Invalid output file index '%d' in %s
+Invalid output stream index '%d' in %s
+Output stream %s has no encoder
+No such decoder: %s
+demux
+decode
+encode
+total:%gms
+%s-%s:
+ %gms/%d%%
+muxer <- pts:%s pts_time:%s dts:%s dts_time:%s duration:%s duration_time:%s size:%d latency(%s)
+Invalid DTS: %lld PTS: %lld, replacing by guess
+Non-monotonic DTS; previous: %lld, current: %lld; 
+changing to %lld. This may result in incorrect timestamps in the output file.
+Error submitting a packet to the muxer: %s
+submitting a packet for bitstream filtering
+Error applying bitstream filters to a packet: %s
+submitting a packet to the muxer
+mux%d:%s
+All streams finished
+Muxer returned EOF
+Error muxing a packet
+No output streams in the SDP.
+Failed to open sdp file '%s'
+Could not write header (incorrect codec parameters ?): %s
+Error initializing bitstream filter: %s
+Empty output stream
+(check -ss / -t / -frames parameters if used)
+Output file is empty, nothing was encoded%s
+Output file #%d (%s):
+  Output stream #%d:%d (%s): 
+%llu frames encoded
+ (%llu samples)
+%llu packets muxed (%llu bytes); 
+  Total: %llu packets (%llu bytes) muxed
+video:%1.0fKiB audio:%1.0fKiB subtitle:%1.0fKiB other streams:%1.0fKiB global headers:%1.0fKiB muxing overhead: %s
+Nothing was written into output file, because at least one of its streams received no packets.
+Error writing trailer: %s
+Error closing file: %s
+Error closing logfile, loss of information possible: %s
+InputStream
+InputFile
+New %s stream with index %d at pos:%lld and DTS:%ss
+timestamp discontinuity (stream id=%d): %lld, new offset= %lld
+DTS %lld, next:%lld st:%d invalid dropping
+PTS %lld, next:%lld invalid dropping st:%d
+Inter stream timestamp discontinuity %lld, new offset= %lld
+%s -> ist_index:%d:%d type:%s pkt_pts:%s pkt_pts_time:%s pkt_dts:%s pkt_dts_time:%s duration:%s duration_time:%s
+demuxer+tsfixup
+demuxer+ffmpeg -> ist_index:%d:%d type:%s pkt_pts:%s pkt_pts_time:%s pkt_dts:%s pkt_dts_time:%s duration:%s duration_time:%s off:%s off_time:%s
+All consumers of this stream are done
+All consumers are done
+Unable to send %s packet to consumers: %s
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_demux.c
+ds->bsf || pkt
+heartbeat
+Error submitting a packet for filtering: %s
+Error applying bitstream filters to a packet: %s
+filtered
+demuxed
+Error flushing BSFs: %s
+dmx%d:%s
+EOF while reading input
+Error during demuxing: %s
+corrupt input packet in stream %d
+Input file #%d (%s):
+  Input stream #%d:%d (%s): 
+%llu packets read (%llu bytes); 
+%llu frames decoded; %llu decode errors
+  Total: %llu packets (%llu bytes) demuxed
+streamcopy
+Cannot %s a disabled input stream
+Decoding requested, but no decoder found for: %s
+compute_edt
+Warning using DVB subtitles for filtering and output at the same time is not fully supported, also see -compute_edt [0|1]
+Multiple %s options specified for stream %d, only the last option '-%s%s%s %s' will be used.
+Selecting decoder '%s' because of requested hwaccel method %s
+Guessed Channel Layout: %s
+Multiple %s options specified for stream %d, only the last option '-%s%s%s %lf' will be used.
+Multiple %s options specified for stream %d, only the last option '-%s%s%s %i' will be used.
+Failed to generate a display matrix!
+%cist#%d:%d/%s
+cuvid
+WARNING: defaulting hwaccel_output_format to cuda for compatibility with old commandlines. This behaviour is DEPRECATED and will be removed in the future. Please explicitly set "-hwaccel_output_format cuda".
+WARNING: defaulting hwaccel_output_format to qsv for compatibility with old commandlines. This behaviour is DEPRECATED and will be removed in the future. Please explicitly set "-hwaccel_output_format qsv".
+mediacodec
+Unrecognised hwaccel output format: %s
+nvdec
+Unrecognized hwaccel: %s.
+Supported hwaccels: 
+Error parsing discard %s.
++bitexact
+-frame
+thread_type
+Error parsing framerate %s.
+Invalid canvas size: %s.
+Error exporting stream parameters.
+Error parsing bitstream filter sequence '%s': %s
+Error initializing bitstream filters: %s
+No extradata to dump.
+No filename specified and no 'filename' tag
+Could not open file %s for writing.
+Wrote attachment (%d bytes) to '%s'
+in#%d
+-t and -to cannot be used together; using -t.
+-to value smaller than -ss; aborting.
+Unknown input format: '%s'
+/dev/stdin
+sample_rate
+framerate
+video_size
+pixel_format
+scan_all_pmts
+Error opening input: %s
+Did you mean file:%s?
+could not find codec parameters
+Cannot use -ss and -sseof both, using -ss
+-sseof value must be negative; aborting
+-sseof value seeks to before start of file; ignored
+Cannot use -sseof, file duration not known
+could not seek to position %0.3f
+Option -readrate is %0.3f; it must be non-negative.
+Both -readrate and -re set. Using -readrate %0.3f.
+Option -readrate_initial_burst is %0.3f; it must be non-negative.
+Option -readrate_initial_burst ignored since neither -readrate nor -re were given
+Codec AVOption %s (%s) is not a decoding option.
+Codec AVOption %s (%s) has not been used for any stream. The most likely reason is either wrong type (e.g. a video option with no video streams) or that it is a private option of some decoder which was not actually used for any stream.
+OutputStream
+n_forced
+prev_forced_n
+prev_forced_t
+OutputFile
+C:\76728\ffmpeg-desktop\libavutil/iamf.h
+idx < par->nb_subblocks
+Encoder '%s' specified, but only '-codec copy' supported for %s streams
+Automatic encoder selection failed Default encoder for format %s (codec %s) is probably disabled. Please choose an encoder manually.
+AVCONV_DATADIR
+/.avconv
+%s%s/%s-%s.avpreset
+%s%s/%s.avpreset
+Error opening stats file '%s': %s
+Empty formatting directive in: %s
+Missing closing brace in: %s
+Format directive '%s' may only be used %s-encoding
+Format directive '%s' is unavailable, because this output stream has no associated input stream
+Invalid format directive: %s
+%cost#%d:%d
+Filtergraph
+Filtergraph script
+%s '%s' was specified, but codec copy was selected. Filtering and streamcopy cannot be used together.
+%s '%s' was specified for a stream fed from a complex filtergraph. Simple and complex filtering cannot be used together for the same stream.
+Both -filter and -filter_script set
+anull
+Syntax error in matrix "%s" at coeff %d
+Incompatible pixel format '%s' for codec '%s', auto-selecting format '%s'
+Unknown pixel format requested: %s.
+%s%ce
+Mapping pixel format %s->%s
+Invalid framerate value: %s
+Invalid maximum framerate value: %s
+Only one of -fpsmax and -r can be set for a stream.
+Invalid aspect ratio: %s
+Invalid frame size: %s.
+%d,%d,%d
+error parsing rc_override
+Could not (re)allocate memory for rc_override.
++pass1
++pass2
+ffmpeg2pass
+%s-%d.log
+libx264
+Error reading log file '%s' for pass-2 encoding
+Cannot write log file '%s' for pass-1 encoding: %s
+One of -r/-fpsmax was specified together a non-CFR -vsync/-fps_mode. This is contradictory.
+Unknown channel layout: %s
+Invalid sample format '%s'
+Subtitle encoding currently only possible from text to text or bitmap to bitmap
+Error setting up codec context options.
+Error getting reference codec parameters.
+Overriding aspect ratio with stream copy may produce invalid files
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_mux_init.c
+ret == mux->nb_sch_stream_idx - 1
+Invalid stream id: %s
+Error selecting an encoder
+Streamcopy requested for output stream fed from a complex filtergraph. Filtering and streamcopy cannot be used together.
+/copy
+Created %s stream from 
+input stream %d:%d
+complex filtergraph %d:[%s]
+attached file
+Invalid line found in the preset file.
+Preset %s specified, but could not be opened.
+{fidx} {sidx} {n} {t}
+Invalid time base: %s
+-enc_time_base -1 is deprecated, use -enc_timebase demux
+Multiple %s options specified for stream %d, only the last option '-%s%s%s %lld' will be used.
+Applying unspecific -frames to non video streams, maybe you meant -vframes ?
+output_sample_bits
+Error initializing a simple filtergraph
+Error binding an input stream
+movie_timescale
+Output with label '%s' does not exist in any defined filter graph, or was already used elsewhere.
+Creating output stream from an explicitly mapped complex filtergraph %d, output [%s]
+Stream #%d:%d is disabled and cannot be mapped.
+Cannot map stream #%d:%d - unsupported type.
+If you want unsupported types ignored instead of failing, please use the -ignore_unknown option
+If you want them copied, please use -copy_unknown
+Could not open attachment file %s.
+Could not get size of the attachment %s.
+Attachment %s too large.
+Error reading attachment file %s: %s
+Could not read all %lld bytes for attachment file %s
+Creating attachment stream from file %s
+Creating output stream from unlabeled output of complex filtergraph %d.
+ This overrides automatic %s mapping.
+No explicit maps, mapping streams automatically...
+Adding streams from explicit maps...
+Output file does not contain any stream
+layer=
+demixing=
+recon_gain=
+Error parsing audio element specification %s
+Error adding layer to stream group %d
+Unknown layer key %s.
+No layer in audio element specification
+submix=
+No submix in mix presentation specification "%s"
+Error adding submix to stream group %d
+element=
+layout=
+Error parsing submix specification "%s"
+Invalid or missing stream group index in submix element specification "%s"
+Error adding element to submix
+Error adding layout to submix
+Unknown submix key %s.
+No audio elements in submix specification "%s"
+Set group type
+iamf_audio_element
+iamf_mix_presentation
+StreamGroupType
+Error parsing group specification %s
+No type specified for Stream Group in "%s"
+Invalid group type "%s"
+Invalid stream index %lld
+Invalid stream group index %lld
+Unknown group type %d.
+Unknown group key %s.
+Error parsing program specification %s
+program_num
+title
+Unknown program key %s.
+Invalid metadata specifier %s.
+Invalid metadata type %c.
+No '=' character in metadata string %s.
+Invalid chapter index %d in metadata specifier.
+Invalid program index %d in metadata specifier.
+chapter
+Invalid %s index %d while processing metadata maps.
+Stream specifier %s does not match  any streams.
+Invalid input file index %d while processing metadata maps
+Invalid input file index %d in chapter mapping.
+creation_time
+company_name
+product_name
+product_version
+chapters
+Invalid chapter time offset: %s
+Invalid keyframe time: %s
+index == size
+expr:
+Invalid force_key_frames expression '%s'
+source
+source_no_drop
+The 'source_no_drop' value for -force_key_frames is deprecated, use just 'source'
+Codec AVOption %s (%s) is not an encoding option.
+Codec AVOption %s (%s) has not been used for any stream. The most likely reason is either wrong type (e.g. a video option with no video streams) or that it is a private option of some encoder which was not actually used for any stream.
+out#%d
+Error initializing the muxer for %s: %s
+fflags
+Output filename '%s' does not contain a numeric pattern like '%%d', which is required by output format '%s'.
+Error opening output %s: %s
+image2
+preload
+Error setting output stream dispositions
+Error processing forced keyframes
+Error setting up output sync queues
+Using input frames context (format %s) with %s encoder.
+Using device %s (type %s) with %s encoder.
+Lavc61.3.100 
+Lavc 
+C:/76728/ffmpeg-desktop/fftools/ffmpeg_enc.c
+frame || (enc->type != AVMEDIA_TYPE_VIDEO && enc->type != AVMEDIA_TYPE_AUDIO)
+frame->opaque_ref
+frame->format != AV_SAMPLE_FMT_NONE && frame->sample_rate > 0 && frame->ch_layout.nb_channels > 0
+frame->format != AV_PIX_FMT_NONE && frame->width > 0 && frame->height > 0
+failed to configure video encoder: %s!
+-enc_time_base not supported for subtitles, ignoring
++frame_duration
+Encoding hardware device setup failed: %s
+Error while opening encoder - maybe incorrect parameters such as bit_rate, rate, width or height.
+The bitrate parameter is set too low. It takes bits/s as argument, not kbits/s
+Error initializing the output stream codec context.
+Subtitle packets must have a pts
+Subtitle encoding failed
+%d/%d
+fopen
+frame= %5lld q= %2.1f 
+out= %2d st= %2d frame= %5lld q= %2.1f 
+PSNR= %6.2f 
+f_size= %6d 
+s_size= %8.0fKiB time= %0.3f br= %7.1fkbits/s avg_br= %7.1fkbits/s 
+type= %c
+encoder <- type:%s frame_pts:%s frame_pts_time:%s time_base:%d/%d
+Error submitting %s frame to the encoder
+%s_%s %d.%d
+%s encoding failed
+encoder -> type:%s pkt_pts:%s pkt_pts_time:%s pkt_dts:%s pkt_dts_time:%s duration:%s duration_time:%s
+force_key_frame: n:%f n_forced:%f prev_forced_n:%f t:%f prev_forced_t:%f -> res:%f
+Forced keyframe at time %f
+Audio channel count changed and encoder does not support parameter changes
+enc%d:%d:%s
+Encoder thread received EOF
+Could not open encoder before EOF
+Error receiving a frame for encoding: %s
+Encoder returned EOF, finishing
+Error encoding a frame: %s
+Error flushing encoder: %s
+C:/76728/ffmpeg-desktop/fftools/thread_queue.c
+stream_idx < tq->nb_streams
+ret >= 0
+C:/76728/ffmpeg-desktop/fftools/sync_queue.c
+tb.num > 0 && tb.den > 0
+!av_fifo_can_read(st->fifo)
+sq: finish %u; head ts %s
+sq: finish secondary %u; head ts %s
+sq: finish queue
+sq->have_limiting
+first_limiting < 0xffffffff
+sq: %u overflow heardbeat %s -> %s
+stream_idx < sq->nb_streams
+sq: %u EOF
+dst.f->sample_rate > 0
+sq: send %u ts %s
+sq: %u frames_max %llu reached
+bps > 0
+nb_samples < f->nb_samples
+frame->nb_samples > 0
+sq->align_mask
+st->samples_queued >= nb_samples
+st->samples_queued >= frame_samples(sq, frame)
+sq: receive %u ts %s queue head %d ts %s
+sq->type == SYNC_QUEUE_FRAMES
+RSDS.
+C:\76728\ffmpeg-desktop\fftools\ffmpeg.pdb
+MessageBoxA
+USER32.dll
+GetStdHandle
+CloseHandle
+PeekNamedPipe
+CreateEventA
+Sleep
+WaitForMultipleObjects
+GetProcessTimes
+GetCurrentProcess
+GetCurrentProcessId
+CreateThread
+GetConsoleMode
+SetConsoleCtrlHandler
+K32GetProcessMemoryInfo
+GetCommandLineW
+GetFullPathNameW
+GetModuleFileNameW
+LocalFree
+SetDllDirectoryA
+MultiByteToWideChar
+WideCharToMultiByte
+FreeLibrary
+GetProcAddress
+LoadLibraryW
+GetLastError
+InitializeSRWLock
+ReleaseSRWLockExclusive
+AcquireSRWLockExclusive
+InitializeConditionVariable
+WakeConditionVariable
+SleepConditionVariableSRW
+WaitForSingleObjectEx
+WakeAllConditionVariable
+KERNEL32.dll
+avio_write
+avio_flush
+avio_closep
+avformat_network_init
+avformat_network_deinit
+avio_open
+avio_read_to_bprint
+avformat_get_class
+avformat_match_stream_specifier
+avio_find_protocol_name
+avio_check
+avio_open2
+avio_size
+avio_read
+avio_close
+avio_enum_protocols
+avio_protocol_get_class
+av_disposition_to_string
+av_muxer_iterate
+av_demuxer_iterate
+av_find_input_format
+av_guess_format
+avio_seek
+avio_print_string_array
+avformat_free_context
+avformat_write_header
+av_interleaved_write_frame
+av_write_trailer
+av_dump_format
+av_sdp_create
+av_stream_get_parser
+avformat_alloc_context
+avformat_open_input
+avformat_find_stream_info
+av_read_frame
+avformat_seek_file
+avformat_close_input
+av_pkt_dump_log2
+av_guess_frame_rate
+avio_r8
+avformat_stream_group_create
+avformat_new_stream
+avformat_stream_group_add_stream
+av_new_program
+avformat_alloc_output_context2
+av_program_add_stream_index
+av_guess_codec
+av_codec_get_id
+av_codec_get_tag2
+av_filename_number_test
+avformat_query_codec
+avformat_transfer_internal_stream_timing_info
+av_stream_get_codec_timebase
+avio_w8
+avio_printf
+avformat-61.dll
+av_log
+av_log_get_level
+av_log_set_level
+av_log_set_flags
+av_bprint_init
+av_bprintf
+av_bprint_finalize
+av_dict_get
+av_dict_iterate
+av_dict_set
+av_buffer_create
+av_buffer_unref
+av_buffer_is_writable
+av_strerror
+av_mallocz
+av_free
+av_freep
+av_gettime_relative
+av_usleep
+av_malloc_array
+av_calloc
+av_realloc_array
+av_strdup
+av_dynarray_add_nofree
+av_dict_free
+av_strstart
+av_strlcpy
+av_strlcat
+av_strlcatf
+av_display_rotation_get
+av_parse_time
+av_strtod
+av_opt_child_class_iterate
+av_opt_find
+av_opt_show2
+av_default_item_name
+av_rescale_q
+av_dict_copy
+av_hwdevice_get_type_name
+av_hwdevice_iterate_types
+av_asprintf
+av_get_token
+av_strtok
+av_strcasecmp
+av_opt_eval_flags
+av_get_sample_fmt_name
+av_get_media_type_string
+av_malloc
+av_log2
+av_reduce
+av_find_nearest_q_idx
+av_rescale_q_rnd
+av_buffer_ref
+av_buffer_replace
+av_channel_layout_default
+av_channel_layout_uninit
+av_channel_layout_copy
+av_channel_layout_describe_bprint
+av_channel_layout_check
+av_channel_layout_compare
+av_dict_count
+av_dict_get_string
+av_frame_alloc
+av_frame_free
+av_frame_ref
+av_frame_unref
+av_frame_move_ref
+av_frame_get_buffer
+av_frame_get_side_data
+av_fifo_alloc2
+av_fifo_write
+av_fifo_read
+av_fifo_freep2
+av_bprint_chars
+av_opt_set
+av_opt_set_int
+av_opt_set_bin
+av_opt_eval_int
+av_pix_fmt_desc_get
+av_color_range_name
+av_color_space_name
+av_get_pix_fmt_name
+av_ts_make_time_string2
+av_reallocp_array
+av_strndup
+av_dict_parse_string
+av_hwdevice_find_type_by_name
+av_hwdevice_ctx_create
+av_hwdevice_ctx_create_derived
+av_get_sample_fmt_string
+av_max_alloc
+av_log_set_callback
+av_log_default_callback
+av_log_format_line
+av_log_get_flags
+av_channel_name
+av_channel_description
+av_channel_layout_standard
+av_channel_layout_describe
+av_channel_layout_index_from_channel
+av_match_name
+av_get_cpu_flags
+av_force_cpu_flags
+av_parse_cpu_caps
+av_cpu_force_count
+av_get_known_color_name
+av_get_bits_per_pixel
+av_pix_fmt_desc_next
+av_pix_fmt_desc_get_id
+av_opt_get_key_value
+av_compare_ts
+av_frame_copy_props
+av_fifo_can_read
+av_fifo_can_write
+av_fifo_grow2
+av_gettime
+av_thread_message_queue_alloc
+av_thread_message_queue_free
+av_thread_message_queue_send
+av_thread_message_queue_recv
+av_thread_message_queue_set_err_recv
+av_memdup
+av_mul_q
+av_gcd
+av_rescale
+av_rescale_delta
+av_hwframe_transfer_data
+av_expr_free
+av_dict_set_int
+av_display_rotation_set
+av_display_matrix_flip
+av_parse_video_size
+av_parse_video_rate
+av_get_pix_fmt
+av_get_sample_fmt
+av_realloc_f
+av_add_q
+av_channel_layout_from_string
+av_expr_parse
+av_bprint_clear
+av_iamf_param_definition_alloc
+av_iamf_audio_element_add_layer
+av_iamf_mix_presentation_add_submix
+av_iamf_submix_add_element
+av_iamf_submix_add_layout
+av_opt_set_dict
+av_opt_set_dict2
+av_parse_ratio
+av_find_best_pix_fmt_of_2
+av_get_bytes_per_sample
+av_get_picture_type_char
+av_frame_side_data_free
+av_frame_side_data_clone
+av_expr_eval
+av_cpu_max_align
+av_fifo_peek
+av_fifo_drain2
+av_sample_fmt_is_planar
+av_samples_copy
+avutil-59.dll
+avcodec_parameters_alloc
+avcodec_parameters_free
+avcodec_parameters_copy
+avcodec_descriptor_get
+avcodec_find_decoder
+avcodec_find_encoder
+avcodec_get_class
+avcodec_find_decoder_by_name
+avcodec_descriptor_get_by_name
+av_bsf_get_class
+avcodec_find_encoder_by_name
+av_codec_iterate
+av_codec_is_encoder
+av_codec_is_decoder
+avcodec_get_hw_config
+avcodec_descriptor_next
+av_bsf_get_by_name
+av_bsf_iterate
+av_packet_alloc
+av_packet_free
+av_packet_ref
+av_packet_unref
+av_packet_move_ref
+av_packet_copy_props
+avcodec_alloc_context3
+avcodec_free_context
+avcodec_parameters_to_context
+avcodec_open2
+avsubtitle_free
+avcodec_decode_subtitle2
+avcodec_send_packet
+avcodec_receive_frame
+avcodec_flush_buffers
+av_packet_rescale_ts
+av_get_audio_frame_duration2
+av_bsf_init
+av_bsf_send_packet
+av_bsf_receive_packet
+av_bsf_free
+avcodec_get_name
+av_packet_side_data_new
+av_bsf_flush
+av_bsf_list_parse_str
+av_get_exact_bits_per_sample
+avcodec_parameters_from_context
+av_new_packet
+av_shrink_packet
+av_packet_get_side_data
+avcodec_send_frame
+avcodec_receive_packet
+avcodec_encode_subtitle
+avcodec-61.dll
+avfilter_get_class
+avfilter_pad_get_name
+avfilter_pad_get_type
+avfilter_filter_pad_count
+avfilter_link
+avfilter_get_by_name
+avfilter_init_str
+avfilter_graph_alloc
+avfilter_graph_alloc_filter
+avfilter_graph_create_filter
+avfilter_graph_set_auto_convert
+avfilter_graph_config
+avfilter_graph_free
+avfilter_inout_free
+avfilter_graph_segment_parse
+avfilter_graph_segment_create_filters
+avfilter_graph_segment_apply
+avfilter_graph_segment_free
+avfilter_graph_send_command
+avfilter_graph_queue_command
+avfilter_graph_request_oldest
+av_buffersink_get_frame_flags
+av_buffersink_get_time_base
+av_buffersink_get_format
+av_buffersink_get_frame_rate
+av_buffersink_get_w
+av_buffersink_get_h
+av_buffersink_get_sample_aspect_ratio
+av_buffersink_get_ch_layout
+av_buffersink_get_sample_rate
+av_buffersrc_get_nb_failed_requests
+av_buffersrc_parameters_alloc
+av_buffersrc_parameters_set
+av_buffersrc_add_frame
+av_buffersrc_add_frame_flags
+av_buffersrc_close
+av_filter_iterate
+avfilter-10.dll
+swr_get_class
+swresample-5.dll
+avdevice_register_all
+av_input_audio_device_next
+av_input_video_device_next
+av_output_audio_device_next
+av_output_video_device_next
+avdevice_free_list_devices
+avdevice_list_input_sources
+avdevice_list_output_sinks
+avdevice-61.dll
+sws_get_class
+sws_isSupportedInput
+sws_isSupportedOutput
+swscale-8.dll
+writeBdveTag
+destoryIOCryptor
+createIODeCrptorContext
+clearFormatContext
+destroyIODecryptor
+createIOEnCrptorContext
+libvecrptor.dll
+CommandLineToArgvW
+SHELL32.dll
+memset
+strchr
+strrchr
+memcmp
+memmove
+strstr
+memcpy
+__C_specific_handler
+__std_type_info_destroy_list
+__current_exception
+__current_exception_context
+VCRUNTIME140.dll
+_errno
+malloc
+__acrt_iob_func
+fclose
+fflush
+setvbuf
+__stdio_common_vfprintf
+__stdio_common_vsprintf
+__stdio_common_vsscanf
+signal
+strncat
+_wgetenv
+abort
+round
+_wfopen
+fopen
+fputc
+fputs
+getchar
+floor
+strcmp
+fgets
+strtol
+strcspn
+strerror
+strncmp
+_gmtime64
+_localtime64
+strftime
+_time64
+llrint
+llrintf
+lrintf
+qsort
+strtok
+_beginthreadex
+strspn
+strtoll
+perror
+log10
+_seh_filter_exe
+_set_app_type
+__setusermatherr
+_configure_narrow_argv
+_initialize_narrow_environment
+_get_initial_narrow_environment
+_initterm
+_initterm_e
+_exit
+_set_fmode
+__p___argc
+__p___argv
+_cexit
+_c_exit
+_register_thread_local_exe_atexit_callback
+_configthreadlocale
+_set_new_mode
+__p__commode
+_seh_filter_dll
+_initialize_onexit_table
+_register_onexit_function
+_execute_onexit_table
+_crt_atexit
+_crt_at_quick_exit
+terminate
+_read
+_write
+_getch
+_kbhit
+api-ms-win-crt-runtime-l1-1-0.dll
+api-ms-win-crt-heap-l1-1-0.dll
+api-ms-win-crt-stdio-l1-1-0.dll
+api-ms-win-crt-string-l1-1-0.dll
+api-ms-win-crt-environment-l1-1-0.dll
+api-ms-win-crt-math-l1-1-0.dll
+api-ms-win-crt-convert-l1-1-0.dll
+api-ms-win-crt-time-l1-1-0.dll
+api-ms-win-crt-utility-l1-1-0.dll
+api-ms-win-crt-locale-l1-1-0.dll
+api-ms-win-crt-conio-l1-1-0.dll
+RtlCaptureContext
+RtlLookupFunctionEntry
+RtlVirtualUnwind
+UnhandledExceptionFilter
+SetUnhandledExceptionFilter
+TerminateProcess
+IsProcessorFeaturePresent
+QueryPerformanceCounter
+GetCurrentThreadId
+GetSystemTimeAsFileTime
+InitializeSListHead
+IsDebuggerPresent
+GetStartupInfoW
+GetModuleHandleW
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+130801120000Z
+380115120000Z0b1
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+]J<0"0i3
+v=Y]Bv
+|Lu?c
+6I]Dc
+Y9"SD
+Pz}b!
+PAq=?Mp#
+L?n(Zy&
+DigiCert Inc1
+www.digicert.com1!0
+DigiCert Trusted Root G40
+210429000000Z
+360428235959Z0i1
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+>Mp$d
+6*f(_
+[K]taM?
+J>@G_
+SA|X=G
+k0i0$
+http://ocsp.digicert.com0A
+5http://cacerts.digicert.com/DigiCertTrustedRootG4.crt0C
+<0:08
+2http://crl3.digicert.com/DigiCertTrustedRootG4.crl0
+jj@0HK4
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA10
+231018000000Z
+261020235959Z0
+Private Organization1
+9144030008867405X21
+ryCdGr
+'->)Z
+j\(}/e
+c)Es0=
+60402
+http://www.digicert.com/CPS0
+Mhttp://crl3.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0S
+Mhttp://crl4.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crl0
+http://ocsp.digicert.com0\
+Phttp://cacerts.digicert.com/DigiCertTrustedG4CodeSigningRSA4096SHA3842021CA1.crt0
+~~(wy
+:Rs?o
+498T#
+Mj(7j
+0}0i1
+DigiCert, Inc.1A0?
+8DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+=+.B(,3
+P3X*m
+8w"T#
+S5FD>
+)Q@QE
+.zIyM:
+LAmYX
+*oM^r
+OE?2V
+20261008122303Z
+Greater London1
+Sectigo Limited100.
+'Sectigo Public Time Stamping Signer R37
+Sectigo Limited1,0*
+#Sectigo Public Time Stamping CA R410
+260325000000Z
+370624235959Z0r1
+Greater London1
+Sectigo Limited100.
+'Sectigo Public Time Stamping Signer R370
+I%`n6
+zl1J*
+\TWc\=u
+C ]I:D
+*@-w=B
+o1:q?
+https://sectigo.com/CPS0J
+C0A0?
+9http://crl.sectigo.com/SectigoPublicTimeStampingCAR41.crl0z
+n0l0E
+9http://crt.sectigo.com/SectigoPublicTimeStampingCAR41.crt0#
+http://ocsp.sectigo.com0
+Sectigo Limited1.0,
+%Sectigo Public Time Stamping Root R460
+260325000000Z
+410324235959Z0U1
+Sectigo Limited1,0*
+#Sectigo Public Time Stamping CA R410
+XD(v10
+Ly<j}bx^H
+DGYbN
+z.3hh\#
+__dQv5
+mhg+^
+ N`!Ov
+E0C0A
+;http://crl.sectigo.com/SectigoPublicTimeStampingRootR46.crl0|
+p0n0G
+;http://crt.sectigo.com/SectigoPublicTimeStampingRootR46.p7c0#
+http://ocsp.sectigo.com0
+66V4qw'
+New Jersey1
+Jersey City1
+The USERTRUST Network1.0,
+%USERTrust RSA Certification Authority0
+210322000000Z
+380118235959Z0W1
+Sectigo Limited1.0,
+%Sectigo Public Time Stamping Root R460
+8hm)(od
+@Eu&u
+I0G0E
+?http://crl.usertrust.com/USERTrustRSACertificationAuthority.crl05
+)0'0%
+http://ocsp.usertrust.com0
+avI&Q_
+.TPfo:
+az"/>
+0j0U1
+Sectigo Limited1,0*
+#Sectigo Public Time Stamping CA R41
+261008122303Z0?
+oy'+-e
+A+YU?;
+(io}NP,
+O0p0[
+Sectigo Limited1.0,
+%Sectigo Public Time Stamping Root R46
+New Jersey1
+Jersey City1
+The USERTRUST Network1.0,
+%USERTrust RSA Certification Authority
+__~YmsH
+Vu#6H
+2J"q" 
+g~Him

@@ -1,0 +1,10 @@
+{
+  "schema": "lyra.mg-render.v1",
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "frame_count": 144,
+  "params": {"title": "灵感，开始流动", "accent": "#6ee7b7"},
+  "inputs": {},
+  "seed": 9217
+}

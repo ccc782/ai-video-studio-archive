@@ -1,0 +1,1 @@
+import{g as o,a as n}from"./app-auth-BnQlqhwx.js";function c(e){if(!o())return;const t={feature_name:e.feature_name,endpoint:e.endpoint??"",tokens_used:e.tokens_used??0,model_name:e.model_name??"",project_type:e.project_type??"",success:e.success??!0};n("/usage-logs",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(t)}).catch(()=>{})}export{c as l};

@@ -1,0 +1,177 @@
+==========================================================================================
+## lyra extract --scope summary : 54 节点
+==========================================================================================
+- 节点类型分布: {'draft': 1, 'track': 3, 'video': 3, 'audio': 4, 'text': 43}
+- 顶层键分布:
+  {'attributes': 4, 'id': 54, 'type': 54, 'parent_id': 53, 'timeline': 50}
+
+==========================================================================================
+## lyra extract --scope full : 63 节点
+==========================================================================================
+- 节点类型分布: {'draft': 1, 'track': 3, 'video': 3, 'effect': 9, 'audio': 4, 'text': 43}
+- 顶层键分布:
+  {'attributes': 63, 'id': 63, 'type': 63, 'parent_id': 62, 'layout': 46, 'timeline': 50}
+
+==========================================================================================
+## lyra extract --scope timeline : 54 节点
+==========================================================================================
+- 节点类型分布: {'draft': 1, 'track': 3, 'video': 3, 'audio': 4, 'text': 43}
+- 顶层键分布:
+  {'attributes': 4, 'id': 54, 'type': 54, 'parent_id': 53, 'timeline': 50}
+
+==========================================================================================
+## full 投影：draft 根节点
+==========================================================================================
+```json
+{
+ "attributes": {
+  "height": 1080,
+  "width": 1920
+ },
+ "id": "FF1D1C34-CD52-4090-88D6-3E54EA42C8B8",
+ "type": "draft"
+}
+```
+
+## full 投影：全部 track 节点
+- id=b3b4a82f55b746dea4de0ae45d6ee7e7 parent=FF1D1C34-CD52-4090-88D6-3E54EA42C8B8 attributes={"flag": 0, "hide": false, "lock": false, "mute": false, "segments": ["A7716AA8-542C-4a1d-BD2E-4CE50846DB4D", "D0230D98-7124-4a54-BBB7-07632B63E7FA", "6D2E339A-4423-40cf-9B69-207669E24F11"], "track_index": 0}
+- id=97e0c5aa930e41aa96b01c4d1e5aa5a3 parent=FF1D1C34-CD52-4090-88D6-3E54EA42C8B8 attributes={"flag": 0, "hide": false, "lock": false, "mute": false, "segments": ["8496B751-713A-4a21-A331-03522BE68DFB", "437BA994-118A-4057-80F3-63E7BF4E86AD", "70385414-8916-40cf-AFED-D613177715E8", "ACE7908A-52AD-453d-B1BF-46679DF8ABD3"], "track_index": 1}
+- id=E1E83316-0FAA-4404-9DD3-A63E45D07DB2 parent=FF1D1C34-CD52-4090-88D6-3E54EA42C8B8 attributes={"flag": 0, "hide": false, "lock": false, "mute": false, "segments": ["8A85FD49-04F2-4ED2-86EF-EB3F83C8FDDD", "2F778808-DF2D-4682-AF65-2C73678C19FA", "EACA701A-C18C-4288-AC1B-47A72AB266F3", "9104A6F0-16B3-4945-99FA-59DE23B9936E", "C9CB6E70-F7EA-4BA1-8F91-F16CAA2D4430", "ACD5CCB2-7F1A-4F2C-AC53-F7F6E0C2E6C7", "D9BFAF7E-C6F3-475F-B60F-EDB042792593", "794485C2-D1E6-44FE-AA11-A38A0C409D15", "510CA9EA-01E5-487A-B3BA-935EC8F2D737", "00769918-5CF9-4020-B9B5-167B35CB5768", "39C98BE4-63A7-4E30-8E1F-CFB05B0AE580", "3B3A67F9-70FC-4F26-899A-F483D1E9B294", "ACADCAF9-5685-4214-B6D6-50CF08044E33", "A0F538D7-FB83-4963-B639-BC9CB9F91097", "0F71861E-7C62-495D-A801-5FAE847A3FAF", "93D8E27D-C006-4A4E-BA4D-EC90D09090AF", "6EF6C8C5-32C1-44A3-87D7-5590233E989D", "216BC697-8F40-46C2-AD86-C89EF15DFCBA", "95C84634-F031-4F79-B145-F435A943BED8", "420449FC-894D-4CBF-92F4-3046C19D04DB", "FCAF66B8-B253-421C-AB5F-37CF611DEE95", "4CDF495B-CCA3-4ED2-938A-8C64044DEC62", "102321B7-781A-4F6F-86BA-29B93D9B6192", "56D0FF51-6FCC-46E4-9F77-A9083CA693EC", "5126F4FB-8F8E-41A5-8FE8-9EF5FAC1F936", "BABA3D78-D786-4553-8F49-32AA4FD88D84", "73C1BC41-B0A7-46DE-A624-8135140F7B36", "6F5165E9-964D-43F8-923D-D456C6D44ABD", "6DE5FD30-B772-4198-AD91-A98B963D1194", "34FBF968-B5D1-4996-A87B-5EF4296774BA", "65F3DB34-6906-42EB-9B1F-53B162EF75B9", "CCE88202-6A12-442F-941E-1AB575762056", "A206B04C-4670-4D7E-BF0D-A62ED2DA0431", "4BDD2607-F310-4740-9A42-853298741AA5", "1D05FC1F-3DDA-422E-B59F-383FF69D9C8D", "F404BB79-3BC4-4158-8B0F-3AAC644BB59D", "FF431EBF-C824-481E-94EF-390966CBFF9E", "A2B74BB0-B65F-4D34-ADC4-F981C0ED4EF8", "A5A8B705-1262-4AA1-A040-0F73C922F49D", "02C423C2-EB2E-47C8-9C84-6BF4F0034283", "8E888DB4-20D3-40C0-8BD1-5E5294472241", "AB317EE7-884E-485D-963A-956DCC522703", "EC3A2B33-672E-4013-B410-18EC95A334F1"], "track_index": 2}
+
+## full 投影：track_index / flag 对照（track 节点 vs draft_info.tracks）
+- #0 lyra: track_index=0 flag=0 id=b3b4a82f55b746dea4de0ae45d6ee7e7 | draft_info: flag=0 attribute=0 type=video segs=25
+   - lyra segments(3) 首3=['A7716AA8-542C-4a1d-BD2E-4CE50846DB4D', 'D0230D98-7124-4a54-BBB7-07632B63E7FA', '6D2E339A-4423-40cf-9B69-207669E24F11']
+   - draft_info segs 首3=['3eb236980aca4f5aa83f765e46171f3a', '9bc8c0bbcebd4386ad8f0c1b44d31723', '38086b168fed451aa2dfceb7f533a605']
+- #1 lyra: track_index=1 flag=0 id=97e0c5aa930e41aa96b01c4d1e5aa5a3 | draft_info: flag=0 attribute=0 type=audio segs=4
+   - lyra segments(4) 首3=['8496B751-713A-4a21-A331-03522BE68DFB', '437BA994-118A-4057-80F3-63E7BF4E86AD', '70385414-8916-40cf-AFED-D613177715E8']
+   - draft_info segs 首3=['5d66ea0d54dd4862935d8b8d9987bf63', '9822f2777de74995adb2e4a29d0a059c', 'ab4e292d65ca446ca8187139beb5639e']
+- #2 lyra: track_index=2 flag=0 id=E1E83316-0FAA-4404-9DD3-A63E45D07DB2 | draft_info: flag=0 attribute=0 type=audio segs=6
+   - lyra segments(43) 首3=['8A85FD49-04F2-4ED2-86EF-EB3F83C8FDDD', '2F778808-DF2D-4682-AF65-2C73678C19FA', 'EACA701A-C18C-4288-AC1B-47A72AB266F3']
+   - draft_info segs 首3=['e25d9639f4e1421593b17e18783eaf1c', 'dab629c0ecff435cbf973a9fce73879d', 'f23705ec0d764735bfc5539265805185']
+
+## full 投影：段节点 与 属性子节点 的关系
+- seg `A7716AA8` type=video timeline={"duration.ms": 1233, "end.ms": 1233, "start.ms": 0} attrs={"background.blur": 0.0, "background.color": "", "background.effect": "", "background.image": "", "blend_intensity": 1.0, "crop": [0.0, 0.0, 1.0, 1.0], "duration.ms": 1233333, "end.ms": 1233333, "height": 1080, "meta_typ
+  - layout={"position_x": 0.0, "position_y": 0.0, "rotation": 0.0, "scale_x": 1.0, "scale_y": 1.0}
+  - 子节点(3): [('effect', 'F5A8AE41'), ('effect', '3983D896'), ('effect', '84BD5230')]
+
+### 所有段节点的子节点类型汇总
+- segtype=video 子节点: Counter({'effect': 3})
+- segtype=video 子节点: Counter({'effect': 3})
+- segtype=video 子节点: Counter({'effect': 3})
+
+## 一个 video 段及其所有属性子节点全量
+```json
+{
+ "attributes": {
+  "background.blur": 0.0,
+  "background.color": "",
+  "background.effect": "",
+  "background.image": "",
+  "blend_intensity": 1.0,
+  "crop": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "duration.ms": 1233333,
+  "end.ms": 1233333,
+  "height": 1080,
+  "meta_type": "video",
+  "source": "",
+  "speed": 1.0,
+  "start.ms": 0,
+  "volume": 1.0,
+  "width": 1920
+ },
+ "id": "A7716AA8-542C-4a1d-BD2E-4CE50846DB4D",
+ "layout": {
+  "position_x": 0.0,
+  "position_y": 0.0,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0
+ },
+ "parent_id": "FF1D1C34-CD52-4090-88D6-3E54EA42C8B8",
+ "timeline": {
+  "duration.ms": 1233,
+  "end.ms": 1233,
+  "start.ms": 0
+ },
+ "type": "video"
+}
+```
+```json
+{
+ "attributes": {
+  "source": "7687561012337495358"
+ },
+ "id": "F5A8AE41-65E2-48d1-AB72-2C2CAC0E8C04",
+ "parent_id": "A7716AA8-542C-4a1d-BD2E-4CE50846DB4D",
+ "type": "effect"
+}
+```
+```json
+{
+ "attributes": {
+  "source": "7399497357248843043"
+ },
+ "id": "3983D896-0A25-4a58-A218-C05913CC7FD2",
+ "parent_id": "A7716AA8-542C-4a1d-BD2E-4CE50846DB4D",
+ "type": "effect"
+}
+```
+```json
+{
+ "attributes": {
+  "source": "7399494077831466280"
+ },
+ "id": "84BD5230-7D99-4263-A84A-CA06C98076BB",
+ "parent_id": "A7716AA8-542C-4a1d-BD2E-4CE50846DB4D",
+ "type": "effect"
+}
+```
+## 一个 text 段及子节点
+```json
+{
+ "attributes": {
+  "alignment": 1,
+  "background_color": "#000000",
+  "border_color": "#000000",
+  "border_width": 0.08,
+  "caption_template": "",
+  "content": "{\"styles\":[{\"fill\":{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[1.0,1.0,1.0]}}},\"font\":{\"id\":\"\",\"path\":\"C:\\\\Users\\\\xinwang\\\\AppData\\\\Local\\\\JianyingPro\\\\Apps\\\\11.6.0.14552\\\\Resources\\\\Font\\\\SystemFont\\\\zh-hans.ttf\"},\"range\":[0,14],\"size\":5,\"strokes\":[{\"alpha\":1.0,\"content\":{\"render_type\":\"solid\",\"solid\":{\"alpha\":1.0,\"color\":[0.0,0.0,0.0]}},\"width\":0.07999999821186066}],\"useLetterColor\":true}],\"text\":\"你们坤⑧这群明星吃饱了是吧？\"}",
+  "font": "",
+  "font_color": "#ffffff",
+  "font_size": 5.0,
+  "is_lyric_effect": false,
+  "letter_spacing": 0.0,
+  "line_spacing": 0.02,
+  "lyrics_template": "",
+  "meta_type": "text",
+  "shadow_alpha": 0.8,
+  "shadow_angle": 0.0,
+  "shadow_color": "",
+  "shadow_distance": 0.0,
+  "shadow_smoothing": 0.0,
+  "text_alpha": 1.0,
+  "type_setting": 0
+ },
+ "id": "8A85FD49-04F2-4ED2-86EF-EB3F83C8FDDD",
+ "layout": {
+  "layer": 14042,
+  "position_x": 0.0,
+  "position_y": -0.8,
+  "rotation": 0.0,
+  "scale_x": 1.0,
+  "scale_y": 1.0
+ },
+ "parent_id": "FF1D1C34-CD52-4090-88D6-3E54EA42C8B8",
+ "timeline": {
+  "duration.ms": 2600,
+  "end.ms": 2600,
+  "start.ms": 0
+ },
+ "type": "text"
+}
+```

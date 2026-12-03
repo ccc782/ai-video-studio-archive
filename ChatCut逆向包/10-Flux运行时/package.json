@@ -1,0 +1,16 @@
+{
+  "name": "@chatcut/flux-win32-x64",
+  "version": "2.0.6",
+  "description": "ChatCut Flux runtime for win32-x64",
+  "license": "UNLICENSED",
+  "files": [
+    "bin",
+    "flux.manifest.json"
+  ],
+  "os": [
+    "win32"
+  ],
+  "cpu": [
+    "x64"
+  ]
+}

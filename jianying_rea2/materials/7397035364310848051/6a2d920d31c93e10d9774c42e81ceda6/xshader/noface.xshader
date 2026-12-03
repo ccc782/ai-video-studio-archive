@@ -1,0 +1,2520 @@
+%YAML 1.1
+--- !XShader &1
+name: !<str> Glow
+renderQueue: 3090
+passes:
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 2}
+        - {localId: 3}
+      metal:
+        - {localId: 4}
+        - {localId: 5}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_1.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 6}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 7}
+        - {localId: 8}
+      metal:
+        - {localId: 9}
+        - {localId: 10}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 11}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 12}
+        - {localId: 13}
+      metal:
+        - {localId: 14}
+        - {localId: 15}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_2.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 16}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 17}
+        - {localId: 18}
+      metal:
+        - {localId: 19}
+        - {localId: 20}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 21}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 22}
+        - {localId: 23}
+      metal:
+        - {localId: 24}
+        - {localId: 25}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_3.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 26}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 27}
+        - {localId: 28}
+      metal:
+        - {localId: 29}
+        - {localId: 30}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 31}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 32}
+        - {localId: 33}
+      metal:
+        - {localId: 34}
+        - {localId: 35}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_4.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 36}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 37}
+        - {localId: 38}
+      metal:
+        - {localId: 39}
+        - {localId: 40}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 41}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 42}
+        - {localId: 43}
+      metal:
+        - {localId: 44}
+        - {localId: 45}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_5.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 46}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 47}
+        - {localId: 48}
+      metal:
+        - {localId: 49}
+        - {localId: 50}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 51}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 52}
+        - {localId: 53}
+      metal:
+        - {localId: 54}
+        - {localId: 55}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_6.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 56}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 57}
+        - {localId: 58}
+      metal:
+        - {localId: 59}
+        - {localId: 60}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 61}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 62}
+        - {localId: 63}
+      metal:
+        - {localId: 64}
+        - {localId: 65}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_7.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 66}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 67}
+        - {localId: 68}
+      metal:
+        - {localId: 69}
+        - {localId: 70}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 71}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 72}
+        - {localId: 73}
+      metal:
+        - {localId: 74}
+        - {localId: 75}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_8.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 76}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 77}
+        - {localId: 78}
+      metal:
+        - {localId: 79}
+        - {localId: 80}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_0.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 81}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 82}
+        - {localId: 83}
+      metal:
+        - {localId: 84}
+        - {localId: 85}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    renderTexture: {localId: 1, path: rt/BlurRT_9.rt}
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 86}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+  - __class: Pass
+    name: !<str> ""
+    shaders:
+      __class: Map
+      gles2:
+        - {localId: 87}
+        - {localId: 88}
+      metal:
+        - {localId: 89}
+        - {localId: 90}
+    angleBinaryPrograms:
+      __class: Map
+    semantics:
+      __class: Map
+      a_position:
+        __class: VertexAttribType
+        value: POSITION
+      a_texcoord0:
+        __class: VertexAttribType
+        value: USER_DEFINE1
+      a_color:
+        __class: VertexAttribType
+        value: COLOR
+      a_bloomPara:
+        __class: VertexAttribType
+        value: COLOR1
+      a_bloomPara2:
+        __class: VertexAttribType
+        value: COLOR2
+    clearColor: {r: 0, g: 0, b: 0, a: 0}
+    clearDepth: 1
+    clearType:
+      __class: CameraClearType
+      value: COLOR
+    renderState:
+      __class: RenderState
+      name: !<str> ""
+      depthstencil:
+        __class: DepthStencilState
+        name: !<str> ""
+        depthTestEnable: false
+        depthTestEnableName: !<str> ""
+        depthCompareOp:
+          __class: CompareOp
+          value: LESS
+        depthCompareOpName: !<str> ""
+        depthWriteEnable: false
+        stencilTestEnable: false
+        stencilTestEnableName: !<str> ""
+      colorBlend:
+        __class: ColorBlendState
+        name: !<str> ""
+        blendConstants: {x: 0, y: 0, z: 0, w: 0}
+        blendEnableName: !<str> ""
+        blendFactorName: !<str> ""
+        blendOpName: !<str> ""
+        attachments:
+          - __class: ColorBlendAttachmentState
+            name: !<str> ""
+            blendEnable: true
+            srcColorBlendFactor:
+              __class: BlendFactor
+              value: ONE
+            dstColorBlendFactor:
+              __class: BlendFactor
+              value: ONE_MINUS_SRC_ALPHA
+            srcAlphaBlendFactor:
+              __class: BlendFactor
+              value: ONE
+            dstAlphaBlendFactor:
+              __class: BlendFactor
+              value: ONE_MINUS_SRC_ALPHA
+            colorWriteMask: 15
+            ColorBlendOp:
+              __class: BlendOp
+              value: ADD
+            AlphaBlendOp:
+              __class: BlendOp
+              value: ADD
+    useFBOTexture: false
+    useCameraRT: false
+    useFBOFetch: false
+    enableFBOFetch: false
+    isFullScreenShading: false
+    macrosMap:
+      __class: Map
+    preprocess: false
+    passType:
+      __class: PassType
+      value: NORMAL
+    keywordProgram: {localId: 91}
+    lightMode:
+      __class: LightMode
+      value: NONE
+    clearMoment:
+      __class: PassClearMoment
+      value: CLEAR_BEFORE_RENDERING
+    instanceCount: 0
+    auslSourcePath: !<str> ""
+
+
+--- !Shader &2
+name: !<str> ""
+guid: {a: 8157970843485369066, b: 3032259360074832032}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderGLES/b885dd1988e06473ca41dd9aa9062ab9.vert
+--- !Shader &3
+name: !<str> ""
+guid: {a: 9909380758127852102, b: 6932592432175902164}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderGLES/b885dd1988e06473ca41dd9aa9062ab9.frag
+--- !Shader &4
+name: !<str> ""
+guid: {a: 6557484965999822279, b: 9755949772033706234}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderMetal/b885dd1988e06473ca41dd9aa9062ab9.vert
+--- !Shader &5
+name: !<str> ""
+guid: {a: 1696259684936477415, b: 6227721651417277358}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderMetal/b885dd1988e06473ca41dd9aa9062ab9.frag
+--- !KeywordProgramProfile &6
+name: !<str> ""
+guid: {a: 8757886369149349370, b: 6175696258596787789}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 4926625279816581279, b: 1208062121217461807}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderGLES/b885dd1988e06473ca41dd9aa9062ab9.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1056845940369775151, b: 1275646435783724196}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderGLES/b885dd1988e06473ca41dd9aa9062ab9.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7971548790544715772, b: 3100763852250334788}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderMetal/b885dd1988e06473ca41dd9aa9062ab9.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3004266845132850062, b: 5981247643233430016}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f5022ab69319e1023181db2fe8ffbea8/shaderMetal/b885dd1988e06473ca41dd9aa9062ab9.frag
+--- !Shader &7
+name: !<str> ""
+guid: {a: 3675640616121658004, b: 5006844419020611519}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderGLES/f395feb04bef7af01a66e42e261833ab.vert
+--- !Shader &8
+name: !<str> ""
+guid: {a: 2667179449458883362, b: 7484655483866199288}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderGLES/f395feb04bef7af01a66e42e261833ab.frag
+--- !Shader &9
+name: !<str> ""
+guid: {a: 2703597742123505711, b: 6095083446622169458}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderMetal/f395feb04bef7af01a66e42e261833ab.vert
+--- !Shader &10
+name: !<str> ""
+guid: {a: 4611601265987079037, b: 3764449458661203001}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderMetal/f395feb04bef7af01a66e42e261833ab.frag
+--- !KeywordProgramProfile &11
+name: !<str> ""
+guid: {a: 8589036770284819495, b: 3945415046826006360}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7387171900582452810, b: 3351477847466739961}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderGLES/f395feb04bef7af01a66e42e261833ab.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1493130538866475862, b: 4776928913540309394}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderGLES/f395feb04bef7af01a66e42e261833ab.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3767726675278338289, b: 3774166567964911190}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderMetal/f395feb04bef7af01a66e42e261833ab.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2268343671352677823, b: 6822695921347074087}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/18b1df55fe3332855e58a1829a243c1a/shaderMetal/f395feb04bef7af01a66e42e261833ab.frag
+--- !Shader &12
+name: !<str> ""
+guid: {a: 1375600835610561356, b: 7893434663896329277}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderGLES/538e680139b484e034c094641fd1706f.vert
+--- !Shader &13
+name: !<str> ""
+guid: {a: 6695333917511154937, b: 1918636558244546764}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderGLES/538e680139b484e034c094641fd1706f.frag
+--- !Shader &14
+name: !<str> ""
+guid: {a: 4350265010868853610, b: 9410200038715422165}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderMetal/538e680139b484e034c094641fd1706f.vert
+--- !Shader &15
+name: !<str> ""
+guid: {a: 4199923047618755643, b: 7176455423724012655}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderMetal/538e680139b484e034c094641fd1706f.frag
+--- !KeywordProgramProfile &16
+name: !<str> ""
+guid: {a: 4858812238534887895, b: 8987252311214052305}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5427460023626074988, b: 6975055112949662241}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderGLES/538e680139b484e034c094641fd1706f.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2515075183989706867, b: 5189431428361543035}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderGLES/538e680139b484e034c094641fd1706f.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 9354586667999843500, b: 1245559936762191543}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderMetal/538e680139b484e034c094641fd1706f.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 8177749293400424311, b: 9557683262117217392}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b8167b3e5e38902ccefb70719ee11246/shaderMetal/538e680139b484e034c094641fd1706f.frag
+--- !Shader &17
+name: !<str> ""
+guid: {a: 9050889544695209321, b: 7950927677807275597}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderGLES/fa657de8f3d7a62db49537070b0e963a.vert
+--- !Shader &18
+name: !<str> ""
+guid: {a: 9140174764745639683, b: 2579167600875668155}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderGLES/fa657de8f3d7a62db49537070b0e963a.frag
+--- !Shader &19
+name: !<str> ""
+guid: {a: 2383765439025306503, b: 2468131229456894835}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderMetal/fa657de8f3d7a62db49537070b0e963a.vert
+--- !Shader &20
+name: !<str> ""
+guid: {a: 2452793082797604205, b: 7159036654173049866}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderMetal/fa657de8f3d7a62db49537070b0e963a.frag
+--- !KeywordProgramProfile &21
+name: !<str> ""
+guid: {a: 7734570796504273304, b: 9636442016699280645}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 8367948103672317118, b: 2259995779632663801}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderGLES/fa657de8f3d7a62db49537070b0e963a.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2319885214640420875, b: 2716616980126542646}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderGLES/fa657de8f3d7a62db49537070b0e963a.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7557726471728561535, b: 8256900740764389372}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderMetal/fa657de8f3d7a62db49537070b0e963a.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 8397406082909295566, b: 4830310778318454384}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/122dca71fcaf4a16a9517944cf29e27a/shaderMetal/fa657de8f3d7a62db49537070b0e963a.frag
+--- !Shader &22
+name: !<str> ""
+guid: {a: 9818892760697573001, b: 2826086363409338533}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderGLES/d5b1a98f43b8908f26b936aff9e362cf.vert
+--- !Shader &23
+name: !<str> ""
+guid: {a: 3190478888179464502, b: 8867323499024795357}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderGLES/d5b1a98f43b8908f26b936aff9e362cf.frag
+--- !Shader &24
+name: !<str> ""
+guid: {a: 7410124593186063823, b: 4883149181222601341}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderMetal/d5b1a98f43b8908f26b936aff9e362cf.vert
+--- !Shader &25
+name: !<str> ""
+guid: {a: 3680605079290114665, b: 5312231087367875745}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderMetal/d5b1a98f43b8908f26b936aff9e362cf.frag
+--- !KeywordProgramProfile &26
+name: !<str> ""
+guid: {a: 7478655505302105718, b: 3497389869621322707}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3745289379409549746, b: 4783395883173137982}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderGLES/d5b1a98f43b8908f26b936aff9e362cf.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3494812820237713845, b: 9718663819116327704}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderGLES/d5b1a98f43b8908f26b936aff9e362cf.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 8353126970924820583, b: 6023014198572830350}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderMetal/d5b1a98f43b8908f26b936aff9e362cf.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1413988846793124660, b: 5396442576188625195}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/f4b8b3d52eb827a83b26aad20bdbeda8/shaderMetal/d5b1a98f43b8908f26b936aff9e362cf.frag
+--- !Shader &27
+name: !<str> ""
+guid: {a: 1949045790795006466, b: 8047382337232090845}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderGLES/f7a671b4d1eb6919769f3e8399f38b5f.vert
+--- !Shader &28
+name: !<str> ""
+guid: {a: 1623746966312124152, b: 1280750291063490687}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderGLES/f7a671b4d1eb6919769f3e8399f38b5f.frag
+--- !Shader &29
+name: !<str> ""
+guid: {a: 4721587456038581658, b: 2341475252132237676}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderMetal/f7a671b4d1eb6919769f3e8399f38b5f.vert
+--- !Shader &30
+name: !<str> ""
+guid: {a: 3400591848018935025, b: 1409782188100371938}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderMetal/f7a671b4d1eb6919769f3e8399f38b5f.frag
+--- !KeywordProgramProfile &31
+name: !<str> ""
+guid: {a: 9422988199953572341, b: 5133617337680489788}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 6895729926620310883, b: 9018704721291761260}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderGLES/f7a671b4d1eb6919769f3e8399f38b5f.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7089564961444955295, b: 7306968393266936700}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderGLES/f7a671b4d1eb6919769f3e8399f38b5f.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7400439949267970540, b: 2809674424352372862}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderMetal/f7a671b4d1eb6919769f3e8399f38b5f.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5019762082034114695, b: 6735735603061896068}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/61b3ba560b26c1e7f34289ca90c907f4/shaderMetal/f7a671b4d1eb6919769f3e8399f38b5f.frag
+--- !Shader &32
+name: !<str> ""
+guid: {a: 3778874993203579887, b: 2711738601906434564}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderGLES/c3b591feffb2192a36d84f26134433b1.vert
+--- !Shader &33
+name: !<str> ""
+guid: {a: 8005988866212927549, b: 8945735085835576677}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderGLES/c3b591feffb2192a36d84f26134433b1.frag
+--- !Shader &34
+name: !<str> ""
+guid: {a: 8718497527523655168, b: 5470582852679978644}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderMetal/c3b591feffb2192a36d84f26134433b1.vert
+--- !Shader &35
+name: !<str> ""
+guid: {a: 9769019050286839774, b: 8320635695874187206}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderMetal/c3b591feffb2192a36d84f26134433b1.frag
+--- !KeywordProgramProfile &36
+name: !<str> ""
+guid: {a: 4507992428359171727, b: 3347699705394131161}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7681839143063328982, b: 3428693566755882751}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderGLES/c3b591feffb2192a36d84f26134433b1.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3080471804849914738, b: 3019122079493229735}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderGLES/c3b591feffb2192a36d84f26134433b1.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5509121168366378434, b: 6090885813077042082}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderMetal/c3b591feffb2192a36d84f26134433b1.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2795248010424009117, b: 7355726682452943711}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/60ecd376287e37b2f9aa06c8879ac2ba/shaderMetal/c3b591feffb2192a36d84f26134433b1.frag
+--- !Shader &37
+name: !<str> ""
+guid: {a: 5334559994530900249, b: 8076805185641875002}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderGLES/71147d9667118b8ceb91c8fefa0a04cf.vert
+--- !Shader &38
+name: !<str> ""
+guid: {a: 3004144187269724208, b: 7786701377301077206}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderGLES/71147d9667118b8ceb91c8fefa0a04cf.frag
+--- !Shader &39
+name: !<str> ""
+guid: {a: 9689232660352869522, b: 9542511807841783364}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderMetal/71147d9667118b8ceb91c8fefa0a04cf.vert
+--- !Shader &40
+name: !<str> ""
+guid: {a: 6039497385324419664, b: 3724289512244563893}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderMetal/71147d9667118b8ceb91c8fefa0a04cf.frag
+--- !KeywordProgramProfile &41
+name: !<str> ""
+guid: {a: 7046002749070195306, b: 1460659915045721893}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7674990148770119291, b: 2895321319672510452}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderGLES/71147d9667118b8ceb91c8fefa0a04cf.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2104693425769875674, b: 9229837849407194338}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderGLES/71147d9667118b8ceb91c8fefa0a04cf.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3981503460760091853, b: 7313435970503020123}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderMetal/71147d9667118b8ceb91c8fefa0a04cf.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 4835649107860570731, b: 9406924824444762506}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/b12b700215fcddd111a78bb59e926990/shaderMetal/71147d9667118b8ceb91c8fefa0a04cf.frag
+--- !Shader &42
+name: !<str> ""
+guid: {a: 2388606064596022545, b: 4116384111117845265}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderGLES/f12a7b475584ee8df625fedfc7ef4e92.vert
+--- !Shader &43
+name: !<str> ""
+guid: {a: 1782323470344628841, b: 4184177038066459462}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderGLES/f12a7b475584ee8df625fedfc7ef4e92.frag
+--- !Shader &44
+name: !<str> ""
+guid: {a: 8983748365710767829, b: 8843778995771754309}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderMetal/f12a7b475584ee8df625fedfc7ef4e92.vert
+--- !Shader &45
+name: !<str> ""
+guid: {a: 2794977900289959525, b: 7204464580076835844}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderMetal/f12a7b475584ee8df625fedfc7ef4e92.frag
+--- !KeywordProgramProfile &46
+name: !<str> ""
+guid: {a: 7041063453763907862, b: 1529561365852770068}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1934479582449584644, b: 2943136429046322903}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderGLES/f12a7b475584ee8df625fedfc7ef4e92.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 8906249123948500603, b: 7189625170260757184}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderGLES/f12a7b475584ee8df625fedfc7ef4e92.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5055745654449161003, b: 8677965862474813990}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderMetal/f12a7b475584ee8df625fedfc7ef4e92.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5301198659849822015, b: 5796038121678092095}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c3c7283ed9a5215f608d0f26257938c2/shaderMetal/f12a7b475584ee8df625fedfc7ef4e92.frag
+--- !Shader &47
+name: !<str> ""
+guid: {a: 4549106772143374831, b: 6528137818442624194}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderGLES/ffe950cdc14411b5fe13b0dbbcbd2fab.vert
+--- !Shader &48
+name: !<str> ""
+guid: {a: 1525156229912851057, b: 2217954205012055716}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderGLES/ffe950cdc14411b5fe13b0dbbcbd2fab.frag
+--- !Shader &49
+name: !<str> ""
+guid: {a: 9954417719435958537, b: 3731204122589563295}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderMetal/ffe950cdc14411b5fe13b0dbbcbd2fab.vert
+--- !Shader &50
+name: !<str> ""
+guid: {a: 6205409420454314600, b: 4811282834977741161}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderMetal/ffe950cdc14411b5fe13b0dbbcbd2fab.frag
+--- !KeywordProgramProfile &51
+name: !<str> ""
+guid: {a: 2041586609250098540, b: 2538102901945979851}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7293053447570071007, b: 5827545851267569805}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderGLES/ffe950cdc14411b5fe13b0dbbcbd2fab.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 4319803870001349677, b: 7782369598644440763}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderGLES/ffe950cdc14411b5fe13b0dbbcbd2fab.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7377795742341559499, b: 8481878292534623791}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderMetal/ffe950cdc14411b5fe13b0dbbcbd2fab.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3835355885221953043, b: 7335959013585647886}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e56f6c3eaebb4fc60a393edefee4184c/shaderMetal/ffe950cdc14411b5fe13b0dbbcbd2fab.frag
+--- !Shader &52
+name: !<str> ""
+guid: {a: 3617054206449059980, b: 3407336774136667782}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderGLES/e2b497b0a91e6df9da7485f937684ee6.vert
+--- !Shader &53
+name: !<str> ""
+guid: {a: 5059727617605826858, b: 8311240707344447437}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderGLES/e2b497b0a91e6df9da7485f937684ee6.frag
+--- !Shader &54
+name: !<str> ""
+guid: {a: 2176232770631371403, b: 8533005444295757272}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderMetal/e2b497b0a91e6df9da7485f937684ee6.vert
+--- !Shader &55
+name: !<str> ""
+guid: {a: 4727963872473079590, b: 8445670271835419839}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderMetal/e2b497b0a91e6df9da7485f937684ee6.frag
+--- !KeywordProgramProfile &56
+name: !<str> ""
+guid: {a: 7922190318925519906, b: 6761389038037955606}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1033362298719319435, b: 4113489719186193263}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderGLES/e2b497b0a91e6df9da7485f937684ee6.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 4235208841302326306, b: 9927154993216745866}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderGLES/e2b497b0a91e6df9da7485f937684ee6.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7389815294311337288, b: 2267645629813271896}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderMetal/e2b497b0a91e6df9da7485f937684ee6.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3522531622115967617, b: 7859988618032143335}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c39ced8efe88bb1e162e08bbb75eaf1e/shaderMetal/e2b497b0a91e6df9da7485f937684ee6.frag
+--- !Shader &57
+name: !<str> ""
+guid: {a: 9183195850982869789, b: 4494572665169701413}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderGLES/00912d5ec38bf81fa317d65908583d41.vert
+--- !Shader &58
+name: !<str> ""
+guid: {a: 6963287796721451604, b: 5253344601394638398}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderGLES/00912d5ec38bf81fa317d65908583d41.frag
+--- !Shader &59
+name: !<str> ""
+guid: {a: 1654739774849231187, b: 2081920995522818458}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderMetal/00912d5ec38bf81fa317d65908583d41.vert
+--- !Shader &60
+name: !<str> ""
+guid: {a: 1921586499498908631, b: 6266030189349070278}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderMetal/00912d5ec38bf81fa317d65908583d41.frag
+--- !KeywordProgramProfile &61
+name: !<str> ""
+guid: {a: 2118600345245633793, b: 3424863901475561061}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 9833741592728362514, b: 7728111507466815749}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderGLES/00912d5ec38bf81fa317d65908583d41.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 8486153367189886002, b: 7518509732230611568}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderGLES/00912d5ec38bf81fa317d65908583d41.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3364896693882512653, b: 9801439837761244497}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderMetal/00912d5ec38bf81fa317d65908583d41.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 4229819319853017896, b: 7571234384452121869}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/68fc9da4eefb0c8a380fafeee2228e47/shaderMetal/00912d5ec38bf81fa317d65908583d41.frag
+--- !Shader &62
+name: !<str> ""
+guid: {a: 1932666589010682977, b: 7404204556738146323}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderGLES/ffc3b93906fc14f49705c417f0b1a57a.vert
+--- !Shader &63
+name: !<str> ""
+guid: {a: 5825927657411516822, b: 8707645474060231146}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderGLES/ffc3b93906fc14f49705c417f0b1a57a.frag
+--- !Shader &64
+name: !<str> ""
+guid: {a: 5877782765716247649, b: 9308317780905670779}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderMetal/ffc3b93906fc14f49705c417f0b1a57a.vert
+--- !Shader &65
+name: !<str> ""
+guid: {a: 8503260641232945716, b: 9395086398404244506}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderMetal/ffc3b93906fc14f49705c417f0b1a57a.frag
+--- !KeywordProgramProfile &66
+name: !<str> ""
+guid: {a: 1050471304463426812, b: 7791886400447985437}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5616525845238321374, b: 8829244421671241251}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderGLES/ffc3b93906fc14f49705c417f0b1a57a.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1363598757417073756, b: 1268431487180590614}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderGLES/ffc3b93906fc14f49705c417f0b1a57a.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2078584361290370412, b: 1750759493111809575}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderMetal/ffc3b93906fc14f49705c417f0b1a57a.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7841626620836198185, b: 9281561446035830233}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/3c55fcca21a72898310d7878f2e0dec7/shaderMetal/ffc3b93906fc14f49705c417f0b1a57a.frag
+--- !Shader &67
+name: !<str> ""
+guid: {a: 3012053557684944888, b: 4883247417316107448}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderGLES/009f384eae235d2b95f383ac98e88f08.vert
+--- !Shader &68
+name: !<str> ""
+guid: {a: 7760816604551345835, b: 5027229749341924237}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderGLES/009f384eae235d2b95f383ac98e88f08.frag
+--- !Shader &69
+name: !<str> ""
+guid: {a: 2177683739517795376, b: 7001869859193272960}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderMetal/009f384eae235d2b95f383ac98e88f08.vert
+--- !Shader &70
+name: !<str> ""
+guid: {a: 3254501313380880624, b: 5940361716035911032}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderMetal/009f384eae235d2b95f383ac98e88f08.frag
+--- !KeywordProgramProfile &71
+name: !<str> ""
+guid: {a: 3053931106071495411, b: 7529476224320758773}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2389754617861067048, b: 6374515833648116725}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderGLES/009f384eae235d2b95f383ac98e88f08.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3049522692198188284, b: 8043369628394381262}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderGLES/009f384eae235d2b95f383ac98e88f08.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5724829892634203308, b: 8483141602382884612}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderMetal/009f384eae235d2b95f383ac98e88f08.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 1562493190374692340, b: 8950262008370313828}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/2f13e1b09b310fba626aee5b87ce73ac/shaderMetal/009f384eae235d2b95f383ac98e88f08.frag
+--- !Shader &72
+name: !<str> ""
+guid: {a: 4936552938287628430, b: 7811916712727987756}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderGLES/03c71b7fd43af9d912a872ccb0453a63.vert
+--- !Shader &73
+name: !<str> ""
+guid: {a: 6975967691355093204, b: 8803887857761536094}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderGLES/03c71b7fd43af9d912a872ccb0453a63.frag
+--- !Shader &74
+name: !<str> ""
+guid: {a: 5236193242300526392, b: 6592764420359232911}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderMetal/03c71b7fd43af9d912a872ccb0453a63.vert
+--- !Shader &75
+name: !<str> ""
+guid: {a: 2660645748244752236, b: 4317353265117165479}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderMetal/03c71b7fd43af9d912a872ccb0453a63.frag
+--- !KeywordProgramProfile &76
+name: !<str> ""
+guid: {a: 2448065857382203054, b: 1219034330511982457}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7415269046778200064, b: 6883606292576693117}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderGLES/03c71b7fd43af9d912a872ccb0453a63.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3959172590458004060, b: 1835128039347713546}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderGLES/03c71b7fd43af9d912a872ccb0453a63.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 4838002312172808684, b: 7370521567476779004}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderMetal/03c71b7fd43af9d912a872ccb0453a63.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7232914288362022224, b: 2249682609381368759}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/e325f88a24b4671a33fd043a0091d364/shaderMetal/03c71b7fd43af9d912a872ccb0453a63.frag
+--- !Shader &77
+name: !<str> ""
+guid: {a: 8003098316573993563, b: 8510988199512537453}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderGLES/9bcf8f00c99b990980019ecba262f416.vert
+--- !Shader &78
+name: !<str> ""
+guid: {a: 1810836184407423649, b: 6985512110113090108}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderGLES/9bcf8f00c99b990980019ecba262f416.frag
+--- !Shader &79
+name: !<str> ""
+guid: {a: 7800552050809526693, b: 3501151693094389733}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderMetal/9bcf8f00c99b990980019ecba262f416.vert
+--- !Shader &80
+name: !<str> ""
+guid: {a: 5237715738323360485, b: 9254302403526391914}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderMetal/9bcf8f00c99b990980019ecba262f416.frag
+--- !KeywordProgramProfile &81
+name: !<str> ""
+guid: {a: 7594294225282040635, b: 8036744114296871829}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 6022034289176235453, b: 8409199041934184637}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderGLES/9bcf8f00c99b990980019ecba262f416.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 5163285659465058759, b: 4586084415336405047}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderGLES/9bcf8f00c99b990980019ecba262f416.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2065206593840431551, b: 8927151111976160780}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderMetal/9bcf8f00c99b990980019ecba262f416.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2562572486735301010, b: 7097934423628271808}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/793941130cf9d0ceb1b10afa0e084212/shaderMetal/9bcf8f00c99b990980019ecba262f416.frag
+--- !Shader &82
+name: !<str> ""
+guid: {a: 7109254823505223938, b: 5299203224192523770}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderGLES/f0262c9753ca6165bfd79065352e6b3e.vert
+--- !Shader &83
+name: !<str> ""
+guid: {a: 3832167209787639260, b: 7249867264046967478}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderGLES/f0262c9753ca6165bfd79065352e6b3e.frag
+--- !Shader &84
+name: !<str> ""
+guid: {a: 3422944909355276145, b: 5264463175407378692}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderMetal/f0262c9753ca6165bfd79065352e6b3e.vert
+--- !Shader &85
+name: !<str> ""
+guid: {a: 1457494822008017042, b: 1087584278051178709}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderMetal/f0262c9753ca6165bfd79065352e6b3e.frag
+--- !KeywordProgramProfile &86
+name: !<str> ""
+guid: {a: 6872333679462673698, b: 1261614871218454651}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 2213889751952188229, b: 2264709959934348075}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderGLES/f0262c9753ca6165bfd79065352e6b3e.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 6600768507176976749, b: 3648594256986457659}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderGLES/f0262c9753ca6165bfd79065352e6b3e.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3871904011836583969, b: 9769402676441431715}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderMetal/f0262c9753ca6165bfd79065352e6b3e.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 9740168452317552667, b: 1910001175615875378}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/c2611787527220826372d0ab5cf2fe67/shaderMetal/f0262c9753ca6165bfd79065352e6b3e.frag
+--- !Shader &87
+name: !<str> ""
+guid: {a: 5075447089244067545, b: 8964677704894788886}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderGLES/815c60ec298e45c87669c2271188c34d.vert
+--- !Shader &88
+name: !<str> ""
+guid: {a: 7133481127888483295, b: 1720875995954847388}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderGLES/815c60ec298e45c87669c2271188c34d.frag
+--- !Shader &89
+name: !<str> ""
+guid: {a: 7935296360840720451, b: 9269431131191737927}
+type:
+  __class: ShaderType
+  value: VERTEX
+sourcePath: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderMetal/815c60ec298e45c87669c2271188c34d.vert
+--- !Shader &90
+name: !<str> ""
+guid: {a: 8080618407870382763, b: 1489539470107572710}
+type:
+  __class: ShaderType
+  value: FRAGMENT
+sourcePath: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderMetal/815c60ec298e45c87669c2271188c34d.frag
+--- !KeywordProgramProfile &91
+name: !<str> ""
+guid: {a: 2586041901402482955, b: 3283071459503980956}
+keywordSets:
+  -
+    - !<str> ""
+targetApis:
+  -
+    - !<str> glsl20
+    - !<str> glsl30
+    - !<str> glsl31
+    - !<str> glsl32
+  -
+    - !<str> metal
+stagets:
+  - __class: ShaderType
+    value: VERTEX
+  - __class: ShaderType
+    value: FRAGMENT
+shaderSnippets:
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 3692436380816953279, b: 2455255551160223053}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderGLES/815c60ec298e45c87669c2271188c34d.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 9206419772264736699, b: 2634855600105154469}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderGLES/815c60ec298e45c87669c2271188c34d.frag
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7865905459006304543, b: 4545124944056887764}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderMetal/815c60ec298e45c87669c2271188c34d.vert
+  - __class: ShaderSnippet
+    name: !<str> ""
+    guid: {a: 7087399187718299107, b: 6437431114287378633}
+    source: !<str> ""
+    location: !<str> Library/ShaderData/583c5868a55ddba6d9dc594600ef60a0/shaderMetal/815c60ec298e45c87669c2271188c34d.frag

@@ -1,0 +1,257 @@
+/* Resolve 21.2 Preferences uses a 946 × 800 window with 31px category rows.
+   Its neutral surfaces and compact controls apply to ChatCut's existing pages. */
+:root[data-chatcut-skin="davinci-resolve"]
+  [data-ui="settings"][data-settings-section] {
+  --divider: #090909;
+  --divider-strong: #42474e;
+  --ring: #fa3831;
+  --text-primary: #fff;
+  --text-secondary: #929292;
+  --text-tertiary: #929292;
+  width: min(946px, calc(100vw - 32px));
+  height: min(800px, calc(100dvh - 32px));
+  border: 1px solid var(--resolve-field-border);
+  border-radius: 1px;
+  background: var(--resolve-dialog-face);
+  color: var(--text-primary);
+
+  & .settings-rail {
+    width: 23.65%;
+    border-color: var(--divider);
+    background: var(--resolve-dialog-face);
+  }
+
+  & .settings-main {
+    --settings-inset: 15px;
+  }
+
+  & .settings-name,
+  & .settings-titlebar {
+    border-bottom: 1px solid var(--divider);
+    background: var(--resolve-dialog-titlebar);
+  }
+
+  & .settings-titlebar {
+    min-height: 29px;
+    padding: 2px 10px 2px var(--settings-inset);
+    gap: 4px 8px;
+  }
+
+  & .settings-titlebar h2,
+  & .settings-name [data-slot="dialog-title"] {
+    color: var(--text-primary);
+    font-size: var(--ui-font-body);
+    line-height: 1.25;
+    font-weight: 600;
+  }
+
+  & .settings-dismiss {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    border-radius: 2px;
+    color: var(--text-secondary);
+  }
+
+  & .settings-dismiss:hover {
+    color: var(--text-primary);
+    background: var(--surface-raised);
+  }
+
+  & .settings-nav {
+    gap: 0;
+    padding: 15px 0 0 16px;
+  }
+
+  & .settings-nav > button {
+    height: 31px;
+    padding-inline: 10px;
+    border-radius: 0;
+    color: var(--text-secondary);
+    font-weight: 400;
+  }
+
+  & .settings-nav > button[aria-current="page"] {
+    color: var(--text-primary);
+    background: #17181a;
+  }
+
+  & .settings-nav > button:focus-visible,
+  & .settings-dismiss:focus-visible {
+    outline: 1px solid var(--ring);
+    outline-offset: -1px;
+  }
+
+  & .settings-scroll {
+    padding-top: 15px;
+  }
+
+  & .settings-group {
+    border: 1px solid #000;
+    border-radius: 3px;
+    background: var(--resolve-dialog-face);
+  }
+
+  & .settings-scroll h3 {
+    font-size: var(--ui-font-body);
+    line-height: var(--ui-leading-body);
+    font-weight: 500;
+  }
+
+  & .settings-field {
+    display: grid;
+    grid-template-columns: minmax(0, 31%) minmax(0, 1fr);
+    align-items: center;
+    justify-items: start;
+    min-height: 28px;
+    padding-block: 2px;
+    gap: 4px 10px;
+    border: 0;
+  }
+
+  & .settings-field > :first-child {
+    justify-self: end;
+    text-align: end;
+    color: var(--text-secondary);
+    font-size: var(--ui-font-body);
+    font-weight: 400;
+  }
+
+  & .settings-field > div:nth-child(2) {
+    width: 100%;
+  }
+
+  & .settings-group:has(.settings-field) {
+    padding: 8px 12px;
+  }
+
+  & [data-ui="appearance-settings"] {
+    padding: 0;
+    border: 0;
+  }
+
+  & .settings-described-field {
+    padding-block: 8px;
+  }
+
+  & .settings-field [data-slot="select-trigger"] {
+    width: min(100%, 162px);
+    min-width: 0;
+    height: 21px;
+    padding-block: 0;
+  }
+
+  & .settings-field > [data-slot="select-trigger"] {
+    width: min(100%, 224px);
+  }
+
+  &
+    .settings-field
+    :is([data-slot="select-trigger"], [data-slot="select-value"]) {
+    min-height: 0;
+  }
+
+  &[data-settings-section="keyboard"] .settings-content .bg-surface-raised {
+    background: var(--resolve-dialog-face);
+  }
+
+  & ul.settings-group > [data-shortcut-row] {
+    border-bottom: 0;
+  }
+
+  &
+    [data-shortcut-row]:nth-child(even):not(
+      :hover,
+      :focus-within,
+      [data-on-active-key]
+    ) {
+    background: #2d2e33;
+  }
+
+  & [data-shortcut-row] > .grid {
+    min-height: 31px;
+    padding-block: 2px;
+  }
+
+  & [data-key-position] {
+    border-radius: 3px;
+  }
+
+  & .billing-workspace [data-slot="tabs-list"] {
+    align-self: center;
+    width: max-content;
+    max-width: 100%;
+    height: auto;
+    padding: 0;
+    gap: 0;
+    border: 1px solid var(--divider);
+    border-radius: 2px;
+    background: var(--resolve-dialog-titlebar);
+  }
+
+  & .billing-workspace [data-slot="tabs-trigger"] {
+    min-width: 96px;
+    min-height: 23px;
+    padding: 2px 10px;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  & .billing-workspace [data-slot="tabs-trigger"] + [data-slot="tabs-trigger"] {
+    border-inline-start: 1px solid var(--divider);
+  }
+
+  & .billing-workspace [data-slot="tabs-trigger"][data-state="active"] {
+    background: #17181a;
+  }
+
+  & .billing-plan,
+  & [data-billing-overview] > section {
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid var(--divider);
+    border-radius: 3px;
+  }
+}
+
+@container (min-width: 47.51rem) {
+  :root[data-chatcut-skin="davinci-resolve"] .settings-name {
+    height: 29px;
+    padding-inline: 16px;
+  }
+}
+
+@container (max-width: 47.5rem) {
+  :root[data-chatcut-skin="davinci-resolve"]
+    [data-ui="settings"][data-settings-section] {
+    & .settings-rail {
+      width: 56px;
+    }
+    & .settings-nav {
+      padding-inline: 4px;
+    }
+    & .settings-nav > button {
+      padding-inline: 0;
+    }
+  }
+}
+
+@media (max-width: 560px) {
+  :root[data-chatcut-skin="davinci-resolve"]
+    [data-ui="settings"][data-settings-section] {
+    width: calc(100vw - 12px);
+    & .settings-main {
+      --settings-inset: 8px;
+    }
+    & .settings-field {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2px;
+      padding-block: 5px;
+    }
+    & .settings-field > :first-child {
+      justify-self: start;
+      text-align: start;
+    }
+  }
+}

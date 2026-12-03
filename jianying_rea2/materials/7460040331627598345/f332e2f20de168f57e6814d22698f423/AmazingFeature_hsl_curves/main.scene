@@ -1,0 +1,650 @@
+%YAML 1.1
+--- !Scene &1
+name: !<str> Sticker_empty
+guid: {a: 15153885425754333084, b: 6338026097033626044}
+editSceneGuid: {a: 0, b: 0}
+calibrateVer: !<str> V4
+entities:
+  - __class: Entity
+    name: !<str> SeekModeScript
+    guid: {a: 5425188755595173512, b: 5588237447823589763}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 17}
+      - __class: ScriptComponent
+        name: !<str> ""
+        guid: {a: 18396847642771934211, b: 2085668267512466842}
+        enabled: true
+        path: !<str> lua/SeekModeScript.lua
+        properties:
+          __class: Map
+          __scriptfile: !<str> lua/SeekModeScript.lua
+          __scriptname: !<str> lua::SeekModeScript
+        className: !<str> SeekModeScript
+    layer: 0
+  - __class: Entity
+    name: !<str> Camera_Hue_vs_Hue
+    guid: {a: 6218881582528617391, b: 5691186171478137985}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 3}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 14649906787061502495, b: 17561559477031752846}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 1, values: [1]}
+        renderOrder: 0
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/curve_hue_vs_hue.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 0
+  - __class: Entity
+    name: !<str> Camera_Hue_vs_Sat
+    guid: {a: 1247079181420309690, b: 17471053736875984825}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 1
+    components:
+      - {localId: 4}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 13351522522198969196, b: 5849083251837065388}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 2, values: [2]}
+        renderOrder: 1
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/curve_hue_vs_sat.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 1
+  - __class: Entity
+    name: !<str> Camera_Hue_vs_Lum
+    guid: {a: 2252701210476844474, b: 8937501949404386456}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 2
+    components:
+      - {localId: 5}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 18178531126125296647, b: 10592554170554720135}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 3, values: [4]}
+        renderOrder: 2
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/curve_hue_vs_lum.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 2
+  - __class: Entity
+    name: !<str> Camera_Lum_vs_Sat
+    guid: {a: 14792948629810252897, b: 14114226001570482098}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 3
+    components:
+      - {localId: 6}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 10035327797942983972, b: 8426144355072497046}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 4, values: [8]}
+        renderOrder: 3
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/curve_lum_vs_sat.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 3
+  - __class: Entity
+    name: !<str> Camera_Sat_vs_Sat
+    guid: {a: 9389115130399240405, b: 3941027630923625910}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 4
+    components:
+      - {localId: 7}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 8954256436793838665, b: 6597144346824239030}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 5, values: [16]}
+        renderOrder: 4
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/curve_sat_vs_sat.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 4
+  - __class: Entity
+    name: !<str> Camera_Sat_vs_Lum
+    guid: {a: 13352640756723955931, b: 2502084981190370495}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 5
+    components:
+      - {localId: 8}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 1531485670260007113, b: 1678573445397971608}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 6, values: [32]}
+        renderOrder: 5
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/curve_sat_vs_lum.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 5
+  - __class: Entity
+    name: !<str> Camera_Adjust
+    guid: {a: 2396653470921189036, b: 5077185645680848566}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 6
+    components:
+      - {localId: 9}
+      - __class: Camera
+        name: !<str> Camera_camera
+        guid: {a: 1820586993151265898, b: 9225673069207064993}
+        enabled: true
+        layerVisibleMask: {__class: DynamicBitset, numBits: 7, values: [64]}
+        renderOrder: 6
+        type:
+          __class: CameraType
+          value: ORTHO
+        clearColor: {r: 0, g: 0, b: 0, a: 0}
+        clearType:
+          __class: CameraClearType
+          value: COLOR
+        alwaysClear: false
+        viewport: {x: 0, y: 0, w: 1, h: 1}
+        fovy: 60
+        orthoScale: 1
+        zNear: 0.1000000014901161
+        zFar: 1000
+        renderTexture: {localId: 1, path: rt/outputTex.rt}
+        isRootCamera: true
+        sortMethod:
+          __class: CameraSortMethod
+          value: SORT_ORDER_AND_RENDERQUEUES
+        rtBackupMode:
+          __class: CameraRTBackupMode
+          value: NEVER
+    layer: 6
+  - __class: Entity
+    name: !<str> Entity_Hue_vs_Hue
+    guid: {a: 3839692544094568065, b: 12790573100055220643}
+    scene: {localId: 1}
+    selfvisible: true
+    components:
+      - {localId: 10}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 11042837708013236219, b: 8725803109275856311}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/curve_Hue_vs_Hue.material}
+        sortingOrder: 0
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 0
+  - __class: Entity
+    name: !<str> Entity_Hue_vs_Sat
+    guid: {a: 17746365542366251049, b: 16568569761017945728}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 1
+    components:
+      - {localId: 11}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 6578830757170958860, b: 9650365110190597051}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/curve_Hue_vs_Sat.material}
+        sortingOrder: 1
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 1
+  - __class: Entity
+    name: !<str> Entity_Hue_vs_Lum
+    guid: {a: 15296277193781051647, b: 8737196506280990632}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 2
+    components:
+      - {localId: 12}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 2180231811260211388, b: 17395446335659769510}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/curve_Hue_vs_Lum.material}
+        sortingOrder: 2
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 2
+  - __class: Entity
+    name: !<str> Entity_Lum_vs_Sat
+    guid: {a: 12559618542156950664, b: 5295093979093700747}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 3
+    components:
+      - {localId: 13}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 1100385260263485869, b: 487781902542028719}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/curve_Lum_vs_Sat.material}
+        sortingOrder: 3
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 3
+  - __class: Entity
+    name: !<str> Entity_Sat_vs_Sat
+    guid: {a: 12990433276600734789, b: 3486256647179972509}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 4
+    components:
+      - {localId: 14}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 4921883004417612930, b: 4454302906554471350}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/curve_Sat_vs_Sat.material}
+        sortingOrder: 4
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 4
+  - __class: Entity
+    name: !<str> Entity_Sat_vs_Lum
+    guid: {a: 15080295578585953484, b: 9154859801696381836}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 5
+    components:
+      - {localId: 15}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 16737386009075949345, b: 4188065895495787679}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/curve_Sat_vs_Lum.material}
+        sortingOrder: 5
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 5
+  - __class: Entity
+    name: !<str> Entity_Adjust
+    guid: {a: 18394699118712516761, b: 3430109637016525502}
+    scene: {localId: 1}
+    selfvisible: true
+    tag: 6
+    components:
+      - {localId: 16}
+      - __class: MeshRenderer
+        name: !<str> ""
+        guid: {a: 12557456492889870445, b: 18157565527365717121}
+        enabled: true
+        sharedMaterials:
+          - {localId: 1, path: material/adjust.material}
+        sortingOrder: 6
+        autoSortingOrder: true
+        useFrustumCulling: true
+        receiveShadow: true
+        lightProbeBlendMode:
+          __class: LightProbeBlendMode
+          value: OFF
+        entirePingPong: false
+        mesh: {localId: 1, path: mesh/Quad.mesh}
+        castShadow: false
+    layer: 6
+visible: true
+config:
+  __class: Map
+msaa:
+  __class: MSAAMode
+  value: NONE
+scriptSystems:
+  - !<str> lua/ImageBusinessSlider.lua
+enableMultiTouch: false
+enableLightMultiPass: false
+pixelLightCount: 4
+resourceRendererType:
+  __class: RendererType
+  value: Auto
+--- !Transform &3
+name: !<str> Camera_transform
+guid: {a: 11622999423869379098, b: 2340191276904302776}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 10}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &4
+name: !<str> Camera_transform
+guid: {a: 9676359343864216893, b: 12040770658550495158}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 11}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &5
+name: !<str> Camera_transform
+guid: {a: 17890213524761605862, b: 13037082365448539550}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 12}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &6
+name: !<str> Camera_transform
+guid: {a: 7226222901920501558, b: 6531937430462136749}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 13}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &7
+name: !<str> Camera_transform
+guid: {a: 16953522890838970962, b: 2380631954355903363}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 14}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &8
+name: !<str> Camera_transform
+guid: {a: 1175413171715904369, b: 14288154243383037358}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 15}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &9
+name: !<str> Camera_transform
+guid: {a: 17603645283400825259, b: 18409356522709101753}
+enabled: true
+localPosition: {x: 0, y: 0, z: 20}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 17}
+children:
+  - {localId: 16}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &10
+name: !<str> ""
+guid: {a: 3837854181607770247, b: 13300604109398660014}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 3}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &11
+name: !<str> ""
+guid: {a: 13060971866422902948, b: 18025710248706811287}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 4}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &12
+name: !<str> ""
+guid: {a: 8090468884463562154, b: 16055439724344420743}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 5}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &13
+name: !<str> ""
+guid: {a: 15656611115987148030, b: 15571011869696462261}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 6}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &14
+name: !<str> ""
+guid: {a: 7154017744739582077, b: 13212014719414471330}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 7}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &15
+name: !<str> ""
+guid: {a: 15439768100488463854, b: 6852640096370913443}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 8}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &16
+name: !<str> ""
+guid: {a: 4991086890819679397, b: 3966304821604423052}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+parent: {localId: 9}
+mobility:
+  __class: Mobility
+  value: Dynamic
+--- !Transform &17
+name: !<str> ""
+guid: {a: 1821593076702783882, b: 15245840092971654807}
+enabled: true
+localPosition: {x: 0, y: 0, z: -10}
+localScale: {x: 1, y: 1, z: 1}
+localOrientation: {w: 1, x: 0, y: 0, z: 0}
+children:
+  - {localId: 3}
+  - {localId: 4}
+  - {localId: 5}
+  - {localId: 6}
+  - {localId: 7}
+  - {localId: 8}
+  - {localId: 9}
+mobility:
+  __class: Mobility
+  value: Dynamic

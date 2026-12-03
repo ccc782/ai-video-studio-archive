@@ -1,0 +1,8 @@
+{
+  "schema": "lyra.mg-editor.v1",
+  "groups": [{"id": "appearance", "label": "外观"}],
+  "fields": [
+    {"path": "/title", "label": "标题", "group": "appearance", "control": "text"},
+    {"path": "/accent", "label": "强调色", "group": "appearance", "control": "color"}
+  ]
+}

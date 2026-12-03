@@ -1,0 +1,62 @@
+﻿Search and download materials (stickers, audio, ...) from the Jianying/Capcut
+platform.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h, --help                            Print this help message and exit
+      --channel <online|test|local_test[@ppe-ppe_<env>]> 
+                                        Material request channel. Use `online`, `test`, or `local_test`;
+                                        append `@ppe-ppe_<env>` to route one request to PPE.
+  -v, --version                         Show version information and exit.
+      --jq TEXT                         Pretty-print JSON output; with an optional selector like
+                                        .result.items[0].id, output the selected JSON value instead of
+                                        the full schema envelope.
+
+SUBCOMMANDS:
+  search                                Search assets by type and natural-language intent.
+  download                              Download an asset file by type and resource ID.
+  query                                 Inspect metadata for a known material resource ID.
+  topic                                 Browse material topic collections, or list assets inside a
+                                        specific topic.
+  recommend                             Fetch a recommended / hot material list for the given asset type.
+                                        (WIP)
+  similar                               Fetch similar materials seeded by an existing resource ID. (WIP)
+  motiongraph                           MotionGraph runtime-data expert operations.
+
+WORKFLOW
+  Find resource_id through either discovery path:
+
+  Search by intent
+     material search   --type <asset_type> --prompt "<intent>"
+
+  Browse curated pools
+     material topic    --type <asset_type>
+     material topic    --type <asset_type> --id <topic_id>
+
+  Use resource_id after a candidate is selected:
+
+  Inspect metadata
+     material query    --resource-id <id>
+
+  Download asset
+     material download --type <asset_type> --resource-id <id>
+
+COMMON ASSET TYPES (examples)
+  template, music, sticker, effect, filter, transition, text_template, sound, photo, video
+
+EXAMPLES
+  $ lyra-cli material search   --type sticker --prompt "cute cat"
+  $ lyra-cli material search   --type music --prompt "warm acoustic vlog"
+  $ lyra-cli material topic    --type sticker
+  $ lyra-cli material topic    --type sticker --id 123 --limit 10
+  $ lyra-cli material query    --resource-id "7586591573920664856"
+  $ lyra-cli material download --type sticker --resource-id "7586591573920664856"
+
+HELP
+  Use `lyra-cli material <command> --help` for command-specific guidance.

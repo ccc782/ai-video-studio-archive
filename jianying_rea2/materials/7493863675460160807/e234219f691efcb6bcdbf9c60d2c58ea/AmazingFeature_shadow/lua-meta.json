@@ -1,0 +1,88 @@
+[
+    {
+        "ClassName": "makeup",
+        "Super": "ScriptComponent",
+        "FilePath": "lua/makeup.lua",
+        "FileAbsPath": "/Volumes/SSD/EffectCapacity/Reshape/LV/\u4e0b\u988c\u7ebf/AmazingFeature_shadow/lua/makeup.lua",
+        "Properties": [
+            {
+                "VarName": "intensity",
+                "VarType": "Double",
+                "Comment": "",
+                "AnnoItems": [
+                    {
+                        "ItemType": "UI",
+                        "Attributes": [
+                            {
+                                "AttrType": "Range",
+                                "RawValue": "",
+                                "Values": [
+                                    0.0,
+                                    1.0
+                                ]
+                            },
+                            {
+                                "AttrType": "Slider",
+                                "RawValue": "",
+                                "Values": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "Methods": [
+            {
+                "FuncName": "new",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "onStart",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "onUpdate",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "onEvent",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "handleIntensityEvent",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "updateFaceInfoBySize",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "getValue",
+                "Params": [],
+                "Comment": ""
+            }
+        ],
+        "Comment": "",
+        "ExportFiles": [],
+        "AnnoItems": [
+            {
+                "ItemType": "UI",
+                "Attributes": [
+                    {
+                        "AttrType": "Display",
+                        "RawValue": "",
+                        "Values": [
+                            "makeup"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

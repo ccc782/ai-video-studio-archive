@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "RegisterHub",
+    "target_origin":  "C:\\AI Video Studio工程参考\\_upstream\\RegisterHub",
+    "sandbox":  "C:\\AI Video Studio工程参考\\_iso\\runs\\RegisterHub",
+    "rea_argument":  "C:\\AIVIDE~1\\_iso\\runs\\REGIST~1\\src",
+    "mode":  "copy",
+    "isolated_at":  "2026-11-23T19:58:03.9989423+08:00",
+    "copy_seconds":  0.1,
+    "tree_sha256":  "a004245309619a9d76e5beadedcb5ce780bac5f3d5026e2dbb7268946cc3493e",
+    "file_count":  39,
+    "total_bytes":  238445,
+    "rea_version":  "6.10.1",
+    "node_version":  "v24.22.3",
+    "source_paths":  "",
+    "analyze_ok":  true,
+    "analyze_seconds":  1.8,
+    "evidence_id":  "ev_d52f488c1fe0b82a39a509d40aeadc3e5e3a915383e93f2e3018cf295a23488a",
+    "facts":  "out/rea-facts.json",
+    "digest":  "out/summary.md",
+    "stdout_log":  "out/rea.stdout.log",
+    "stderr_log":  "out/rea.stderr.log"
+}

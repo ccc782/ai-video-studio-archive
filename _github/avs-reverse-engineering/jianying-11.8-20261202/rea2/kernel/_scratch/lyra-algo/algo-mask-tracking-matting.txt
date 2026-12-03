@@ -1,0 +1,49 @@
+﻿Apply object matting to a draft segment from a seed mask or target description.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --segment-time TEXT REQUIRED 
+                              Time offset from the target segment visible start; explicit
+                              us/ms/s/min unit required
+          --seed-mask-rle-json, --mask-rle-json TEXT 
+                              Seed mask RLE JSON object or @path, e.g.
+                              {"counts":[...],"size":[height,width]}
+          --target-object-description, --target-object-desc, --sam3-target-object-desc TEXT 
+                              Target object description for seed mask generation; mutually
+                              exclusive with --seed-mask-rle-json
+          --feather TEXT      Matting feather, default 0
+          --expansion, --expand, --edge-size TEXT 
+                              Matting edge expansion / edge size, default 0
+          --reverse           Reverse the final matting result
+          --sam3-debug-artifacts 
+                              Keep the extracted seed frame and write SAM3 request/response
+                              debug JSON files when using --target-object-description
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Apply object matting from an externally supplied seed mask
+  $ lyra-cli draft algo object-matting --ref local://demo --seg-id <UUID> \
+      --segment-time 0s --seed-mask-rle-json '{"counts":[2,2],"size":[2,2]}' \
+      --feather 0 --edge-size 0
+  # Or describe the target object and let lyra-cli generate the seed mask
+  $ lyra-cli draft algo object-matting --ref local://demo --seg-id <UUID> \
+      --segment-time 0s --target-object-description "phone" --feather 0 --edge-size 0
+
+NOTES
+  - --seed-mask-rle-json and --target-object-description are mutually exclusive. --target-object-desc, --sam3-target-object-desc, and --mask-rle-json are accepted as compatibility aliases.
+  - With --target-object-description, lyra-cli extracts the seed frame, uploads it, requests SAM3, then feeds the returned RLE into the existing seed mask path.
+  - Use --sam3-debug-artifacts to keep the extracted seed frame and write sam3_request.json / sam3_response.json.
+  - lyra-cli converts the RLE mask to seed mask content; videoeditor maps segment relative time to source time and runs mask tracking.

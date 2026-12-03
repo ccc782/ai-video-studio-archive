@@ -1,0 +1,72 @@
+## 视频切片 draft_info：视频段 volume / speed / render_index / visible
+- `volume`: {1: 433}
+- `last_nonzero_volume`: {1: 433}
+- `speed`: {1: 433}
+- `render_index`: {0: 433}
+- `track_render_index`: {0: 433}
+- `track_attribute`: {0: 433}
+- `visible`: {True: 433}
+- `reverse`: {False: 433}
+- `enable_adjust`: {True: 433}
+- `enable_lut`: {True: 433}
+
+## 视频切片 draft_info：文字段 volume / render_index / track_render_index / source / template_scene / state
+- `volume`: {1: 615}
+- `render_index`: {14000: 615}
+- `track_render_index`: {1: 615}
+- `track_attribute`: {0: 615}
+- `source`: {'segmentsourcenormal': 615}
+- `template_scene`: {'default': 615}
+- `state`: {0: 615}
+- `is_loop`: {False: 615}
+- `is_placeholder`: {False: 615}
+- `responsive_layout`: {'{"enable": false, "horizontal_pos_layout": 0, "size_layout": 0, "target_follow": "", "vertical_pos_layout": 0}': 615}
+
+## 文字段 render_timerange 全量
+- {'{"duration": 0, "start": 0}': 615}
+
+## texts 表：letter_spacing / line_spacing / alignment / typesetting / font_size 分布
+- `letter_spacing`: {0: 615}
+- `line_spacing`: {0.02: 615}
+- `alignment`: {1: 615}
+- `typesetting`: {0: 615}
+- `font_size`: {5: 615}
+- `text_color`: {'#FFFFFF': 615}
+- `layer_weight`: {1: 615}
+- `check_flag`: {7: 615}
+- `background_alpha`: {1: 615}
+
+## texts.content 解析（第一条）
+- content JSON 顶层键: ['styles', 'text']
+- content.text = '你他妈哪学的这东西啊你？'
+- content.styles[0] 键: ['fill', 'font', 'range', 'size']
+- content.styles[0].font: {"id": "", "path": "C:\\Users\\xinwang\\AppData\\Local\\JianyingPro\\Apps\\11.6.0.14552\\Resources\\Font\\SystemFont\\zh-hans.ttf"}
+- content.styles[0].range: [0, 12] size=5
+- 宿主 font_size=5 font_path='C:\\Users\\xinwang\\AppData\\Local\\JianyingPro\\Apps\\11.6.0.14552\\Resources\\Font\\SystemFont\\zh-hans.ttf' text_color=#FFFFFF
+- 615 条 texts 中 content 可解析 JSON 的条数: 615
+- content 原文前 5 条 text 字段: ['你他妈哪学的这东西啊你？', '接个陪玩你还不长脑子', '你看现在要开除', '你咋办吗？', '你说话你都不过脑子吗？']
+
+## 批量剪辑视频 / 引擎体：volume 取值
+- draft_info 视频轨 volume: {0: 4, 1: 21}
+- draft_info 音频轨#1 volume: {1: 4}
+- draft_info 音频轨#2 volume: {1: 6}
+- 引擎体 视频轨 volume: {0.0: 4, None: 21}
+
+## 批量剪辑视频 draft_info：extra_material_refs 长度与位置
+- track=audio refs_len=1 : 10 段
+- track=text refs_len=1 : 43 段
+- track=video refs_len=1 : 25 段
+- track=audio refs[0] -> {'speeds': 10}
+- track=text refs[0] -> {'material_animations': 43}
+- track=video refs[0] -> {'speeds': 25}
+
+## 批量剪辑视频 draft_info 与引擎体：id 级同构检查
+- `video`: draft_info 25 段 / 引擎体 25 段 ; 完全相同=True
+- `audio`: draft_info 10 段 / 引擎体 10 段 ; 完全相同=True
+- `text`: draft_info 43 段 / 引擎体 43 段 ; 完全相同=True
+
+## 素材时长 vs source 区间越界检查（引擎体, 25+10 段）
+- 越界段数 = 0
+
+## 视频切片 433 段 source 越界检查（素材 1911240000）
+- 越界段数 = 0 / 433 ; 最大 end = 1666000000

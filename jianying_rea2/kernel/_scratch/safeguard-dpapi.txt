@@ -1,0 +1,6 @@
+size 630
+head 01000000d08c9ddf0115d1118c7a00c04fc297eb0100000029dc0e6052af2540
+CryptUnprotectData -> True  err=0
+decrypted 412 bytes
+hex: 7b22676c6f62616c223a7b22696e6a6563745f636865636b5f656e61626c65223a312c22696e6a6563745f7369676e5f636865636b223a302c22696e6a6563745f6170705f7369676e5f636865636b223a312c22707269766163795f636865636b5f656e61626c65223a307d2c22696e6a6563745f6d6f64756c655f626c61636b6c697374223a7b226d6f64756c6531223a226e6168696d69636f73642e646c6c222c226d6f64756c6532223a22617564696f64657670726f7073322e646c6c222c226d6f64756c
+text: b'{"global":{"inject_check_enable":1,"inject_sign_check":0,"inject_app_sign_check":1,"privacy_check_enable":0},"inject_module_blacklist":{"module1":"nahimicosd.dll","module2":"audiodevprops2.dll","module3":"shellexc64.dll","module4":"rtsshooks64.dll","module5":"grooveex.dll","module_size":5},"app_sign_check_list":{"app_sign_dir1":".","app_sign_dir1_mod1":"openvino.dll","app_sign_dir1_size":1,"app_sign_size":1}}'

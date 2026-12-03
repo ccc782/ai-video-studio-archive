@@ -1,0 +1,58 @@
+[
+    {
+        "ClassName": "graphBuild",
+        "Super": "ScriptComponent",
+        "FilePath": "lua/graphBuild.lua",
+        "FileAbsPath": "/Users/bytedance/Downloads/\u9a6c\u8d5b\u514b/\u5c40\u90e8\u9a6c\u8d5b\u514b/AmazingFeature/lua/graphBuild.lua",
+        "Properties": [
+            {
+                "VarName": "inputTexture",
+                "VarType": "Texture",
+                "Comment": "",
+                "AnnoItems": [
+                    {
+                        "ItemType": "UI",
+                        "Attributes": [
+                            {
+                                "AttrType": "Type",
+                                "RawValue": "",
+                                "Values": [
+                                    "Texture"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "Methods": [
+            {
+                "FuncName": "new",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "init",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "onStart",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "onUpdate",
+                "Params": [],
+                "Comment": ""
+            },
+            {
+                "FuncName": "onEvent",
+                "Params": [],
+                "Comment": ""
+            }
+        ],
+        "Comment": "",
+        "ExportFiles": []
+    }
+]

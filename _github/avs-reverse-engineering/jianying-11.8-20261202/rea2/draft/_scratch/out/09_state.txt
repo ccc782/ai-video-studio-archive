@@ -1,0 +1,2094 @@
+==========================================================================================
+## snaptest/key_value.json
+==========================================================================================
+- size=6638 bytes
+- 明文 JSON, 顶层键=['7399494077831466280', '7399495012515433728', '7399497357248843043', '7428290969181718569', '7665341904963554584', '7665571967142989080', '7687561012337495358', 'kLocalAgentSessionInfoKey', 'kPendingLocalAgentSessionInfoKey']
+```json
+{
+ "7399494077831466280": {
+  "douyin_music_is_avaliable": false,
+  "filter_category": "",
+  "filter_detail": "",
+  "is_favorite": true,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "0",
+  "keywordSource": "normal_search",
+  "materialCategory": "effect",
+  "materialId": "7399494077831466280",
+  "materialName": "荧幕噪点",
+  "materialSubcategory": "special_effect",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "heycan_search_effect",
+  "materialThirdcategoryId": "heycan_search_special_effect",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "1",
+  "rec_id": "20261123231500E9367ADAD387F380B6F3",
+  "requestId": "20261123231500E9367ADAD387F380B6F3",
+  "searchId": "20261123231724E9367ADAD387F3816AD9",
+  "searchKeyword": "暗角噪点",
+  "special_effect_loading_type": "non_loading",
+  "textTemplateVersion": ""
+ },
+ "7399495012515433728": {
+  "douyin_music_is_avaliable": false,
+  "filter_category": "",
+  "filter_detail": "",
+  "is_favorite": false,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "0",
+  "keywordSource": "normal_search",
+  "materialCategory": "effect",
+  "materialId": "7399495012515433728",
+  "materialName": "暗角",
+  "materialSubcategory": "special_effect",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "heycan_search_effect",
+  "materialThirdcategoryId": "heycan_search_special_effect",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "9",
+  "rec_id": "202611232317121720180072423257CDA",
+  "requestId": "202611232317121720180072423257CDA",
+  "searchId": "20261123231724E9367ADAD387F3816AD9",
+  "searchKeyword": "暗角噪点",
+  "special_effect_loading_type": "non_loading",
+  "textTemplateVersion": ""
+ },
+ "7399497357248843043": {
+  "douyin_music_is_avaliable": false,
+  "filter_category": "",
+  "filter_detail": "",
+  "is_favorite": false,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "0",
+  "keywordSource": "sug_search",
+  "materialCategory": "effect",
+  "materialId": "7399497357248843043",
+  "materialName": "精细锐化",
+  "materialSubcategory": "special_effect",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "heycan_search_effect",
+  "materialThirdcategoryId": "heycan_search_special_effect",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "20",
+  "rec_id": "20261123231508172018003167160B07F",
+  "requestId": "20261123231508172018003167160B07F",
+  "searchId": "202611232315089C19D80D916AC298B209",
+  "searchKeyword": "做旧",
+  "special_effect_loading_type": "non_loading",
+  "textTemplateVersion": ""
+ },
+ "7428290969181718569": {
+  "douyin_music_is_avaliable": true,
+  "filter_category": "",
+  "filter_detail": "",
+  "is_favorite": false,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "1",
+  "keywordSource": "search_history",
+  "materialCategory": "audio",
+  "materialId": "7428290969181718569",
+  "materialName": "消音哔声",
+  "materialSubcategory": "music",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "search_audio",
+  "materialThirdcategoryId": "search_audio",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "pgc",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "0",
+  "rec_id": "",
+  "requestId": "202611232306297DAF748F5F2DF9EBB1AC",
+  "searchId": "202611232306297DAF748F5F2DF9EBB1AC",
+  "searchKeyword": "消音哔声",
+  "special_effect_loading_type": "",
+  "textTemplateVersion": ""
+ },
+ "7665341904963554584": {
+  "douyin_music_is_avaliable": false,
+  "filter_category": "",
+  "filter_detail": "",
+  "is_favorite": false,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "1",
+  "keywordSource": "normal_search",
+  "materialCategory": "effect",
+  "materialId": "7665341904963554584",
+  "materialName": "流光暗角",
+  "materialSubcategory": "special_effect",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "heycan_search_effect",
+  "materialThirdcategoryId": "heycan_search_special_effect",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "6",
+  "rec_id": "20261123231500E9367ADAD387F380B6F3",
+  "requestId": "20261123231500E9367ADAD387F380B6F3",
+  "searchId": "20261123231724E9367ADAD387F3816AD9",
+  "searchKeyword": "暗角噪点",
+  "special_effect_loading_type": "non_loading",
+  "textTemplateVersion": ""
+ },
+ "7665571967142989080": {
+  "douyin_music_is_avaliable": false,
+  "filter_category": "",
+  "filter_detail": "",
+  "is_favorite": false,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "1",
+  "keywordSource": "normal_search",
+  "materialCategory": "effect",
+  "materialId": "7665571967142989080",
+  "materialName": "暗角划痕",
+  "materialSubcategory": "special_effect",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "heycan_search_effect",
+  "materialThirdcategoryId": "heycan_search_special_effect",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "0",
+  "rec_id": "20261123231508172018003167160B07F",
+  "request
+… (truncated, total 7502 chars)
+```
+
+==========================================================================================
+## snaptest/timeline_layout.json
+==========================================================================================
+- size=206 bytes
+- 明文 JSON, 顶层键=['activeTimeline', 'dockItems', 'layoutOrientation']
+```json
+{
+ "activeTimeline": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "dockItems": [
+  {
+   "dockIndex": 0,
+   "ratio": 1,
+   "timelineIds": [
+    "B4903C74-0070-49C2-B360-AD8CD52B165E"
+   ],
+   "timelineNames": [
+    "时间线01"
+   ]
+  }
+ ],
+ "layoutOrientation": 1
+}
+```
+
+==========================================================================================
+## snaptest/Timelines/project.json
+==========================================================================================
+- size=478 bytes
+- 明文 JSON, 顶层键=['config', 'create_time', 'id', 'main_timeline_id', 'timelines', 'update_time', 'version']
+```json
+{
+ "config": {
+  "color_space": 0,
+  "hdr_vivid": false,
+  "mixed_track_mode_on": false,
+  "render_index_track_mode_on": false,
+  "use_float_render": false
+ },
+ "create_time": 1795446226117644,
+ "id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "main_timeline_id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "timelines": [
+  {
+   "create_time": 1795446226117644,
+   "id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+   "is_marked_delete": false,
+   "name": "时间线01",
+   "update_time": 1795446226117644
+  }
+ ],
+ "update_time": 1795446226117644,
+ "version": 0
+}
+```
+
+==========================================================================================
+## snaptest/.backup/timeline_backup_manifest.json
+==========================================================================================
+- size=788 bytes
+- 明文 JSON, 顶层键=['B4903C74-0070-49C2-B360-AD8CD52B165E', 'projectBackUp']
+```json
+{
+ "B4903C74-0070-49C2-B360-AD8CD52B165E": {
+  "20261123230346": "20261123230346_c7f884109e53f04853ea08821c6d592f.load.bak",
+  "20261123230347": "20261123230347_7c37c7164205156c734d64c2c5afb019.save.bak",
+  "20261123231524": "20261123231524_67e68a3c73a6aba7b1a44ce82dddb3f7.save.bak",
+  "20261123232343": "20261123232343_021e8cc7025c2486d6db177ddddcd4ef.close.bak"
+ },
+ "projectBackUp": {
+  "20261123230346": "20261123230346_4e4f2f7040161ecf8ce2b6207206d97b.load.bak",
+  "20261123230347": "20261123230347_4e4f2f7040161ecf8ce2b6207206d97b.save.bak",
+  "20261123231524": "20261123231524_4e4f2f7040161ecf8ce2b6207206d97b.save.bak",
+  "20261123232343": "20261123232343_4e4f2f7040161ecf8ce2b6207206d97b.close.bak"
+ }
+}
+```
+
+==========================================================================================
+## snaptest/.backup/projectBackUp/load.bak
+==========================================================================================
+- size=478 bytes
+- 明文 JSON, 顶层键=['config', 'create_time', 'id', 'main_timeline_id', 'timelines', 'update_time', 'version']
+```json
+{
+ "config": {
+  "color_space": 0,
+  "hdr_vivid": false,
+  "mixed_track_mode_on": false,
+  "render_index_track_mode_on": false,
+  "use_float_render": false
+ },
+ "create_time": 1795446226117644,
+ "id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "main_timeline_id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "timelines": [
+  {
+   "create_time": 1795446226117644,
+   "id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+   "is_marked_delete": false,
+   "name": "时间线01",
+   "update_time": 1795446226117644
+  }
+ ],
+ "update_time": 1795446226117644,
+ "version": 0
+}
+```
+
+==========================================================================================
+## snaptest/.backup/projectBackUp/close.bak
+==========================================================================================
+- size=478 bytes
+- 明文 JSON, 顶层键=['config', 'create_time', 'id', 'main_timeline_id', 'timelines', 'update_time', 'version']
+```json
+{
+ "config": {
+  "color_space": 0,
+  "hdr_vivid": false,
+  "mixed_track_mode_on": false,
+  "render_index_track_mode_on": false,
+  "use_float_render": false
+ },
+ "create_time": 1795446226117644,
+ "id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "main_timeline_id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+ "timelines": [
+  {
+   "create_time": 1795446226117644,
+   "id": "B4903C74-0070-49C2-B360-AD8CD52B165E",
+   "is_marked_delete": false,
+   "name": "时间线01",
+   "update_time": 1795446226117644
+  }
+ ],
+ "update_time": 1795446226117644,
+ "version": 0
+}
+```
+
+==========================================================================================
+## snaptest/attachment_editing.json
+==========================================================================================
+- size=2931 bytes
+- 明文 JSON, 顶层键=['editing_draft']
+```json
+{
+ "editing_draft": {
+  "ai_remove_filter_words": {
+   "enter_source": "",
+   "right_id": ""
+  },
+  "ai_shorts_info": {
+   "report_params": "",
+   "type": 0
+  },
+  "cover_extra_info": {
+   "draft_id": "",
+   "position": 0,
+   "select_segment_id": "",
+   "select_segment_source_start": 0,
+   "select_segment_target_start": 0,
+   "slot_image_path": "",
+   "slot_info_config": {
+    "slot_image_path": "",
+    "used_video_algorithm_configs": []
+   },
+   "type": 1,
+   "video_draft_source": -1
+  },
+  "crop_info_extra": {
+   "crop_mirror_type": 0,
+   "crop_rotate": 0.0,
+   "crop_rotate_total": 0.0
+  },
+  "cutsame_to_image_edit_template_id": "",
+  "digital_human_template_to_video_info": {
+   "has_upload_material": false,
+   "template_type": 0
+  },
+  "draft_used_recommend_function": "",
+  "edit_type": 0,
+  "eye_correct_enabled_multi_face_time": 0,
+  "has_adjusted_render_layer": false,
+  "image_ai_chat_info": {
+   "before_chat_edit": false,
+   "draft_modify_time": 0,
+   "generate_type": "",
+   "inspiration_item_id": "",
+   "inspiration_item_name": "",
+   "keyword_content": "",
+   "keyword_id": "",
+   "keyword_name": "",
+   "keyword_type": "",
+   "message_id": "",
+   "model_name": "",
+   "need_restore": false,
+   "picture_id": "",
+   "prompt_content": "",
+   "prompt_from": "",
+   "skill_ids": "",
+   "sugs_info": []
+  },
+  "image_ai_template_info": {
+   "first_draw_type": "",
+   "inspiration_id": "",
+   "item_type": "",
+   "request_id": ""
+  },
+  "is_open_expand_player": false,
+  "is_template_text_ai_generate": false,
+  "is_use_adjust": false,
+  "is_use_ai_expand": false,
+  "is_use_ai_image": false,
+  "is_use_ai_remove": false,
+  "is_use_ai_video": false,
+  "is_use_audio_separation": false,
+  "is_use_chroma_key": false,
+  "is_use_curve_speed": false,
+  "is_use_digital_human": false,
+  "is_use_edit_multi_camera": false,
+  "is_use_lip_sync": false,
+  "is_use_lock_object": false,
+  "is_use_loudness_unify": false,
+  "is_use_noise_reduction": false,
+  "is_use_one_click_beauty": false,
+  "is_use_one_click_ultra_hd": false,
+  "is_use_retouch_face": false,
+  "is_use_smart_adjust_color": false,
+  "is_use_smart_body_beautify": false,
+  "is_use_smart_motion": false,
+  "is_use_subtitle_recognition": false,
+  "is_use_text_to_audio": false,
+  "material_edit_session": {
+   "material_edit_info": [],
+   "session_id": "",
+   "session_time": 0
+  },
+  "paste_segment_list": [
+   "1B89EBDA-D467-41c6-9D27-4C6CFE663A78",
+   "70385414-8916-40cf-AFED-D613177715E8",
+   "ACE7908A-52AD-453d-B1BF-46679DF8ABD3"
+  ],
+  "profile_entrance_type": "",
+  "publish_enter_from": "",
+  "publish_type": "",
+  "single_function_type": 0,
+  "text_convert_case_types": [],
+  "version": "1.0.0",
+  "video_recording_create_draft": "",
+  "video_to_image_edit": {
+   "enter_from": "",
+   "image": {
+    "draft_id": "",
+    "expected_version": "",
+    "generation_id": "",
+    "height": 0,
+    "index": 0,
+    "model_id": "",
+    "model_name": "",
+    "origin_path": "",
+    "path": "",
+    "picture_id": "",
+    "skill_id": "",
+    "status": 0,
+    "width": 0
+   },
+   "message_id": "",
+   "output_type": 1680765551,
+   "source_duration": 0,
+   "source_vid": ""
+  },
+  "video_to_image_info": {
+   "create_time": 0,
+   "enter_from": "",
+   "error_code": 0,
+   "finish_time": 0,
+   "images": [],
+   "log_id": "",
+   "message_id": "",
+   "origin_request_finish_time": 0,
+   "origin_request_id": "",
+   "output_type": 1,
+   "request_id": "",
+   "source_cover_path": "",
+   "source_duration": 0,
+   "source_local_identifier": "",
+   "source_vid": "",
+   "source_video_path": "",
+   "status": -1,
+   "title": ""
+  }
+ }
+}
+```
+
+==========================================================================================
+## snaptest/attachment_pc_common.json
+==========================================================================================
+- size=575 bytes
+- 明文 JSON, 顶层键=['ai_packaging_infos', 'ai_packaging_report_info', 'broll', 'commercial_music_category_ids', 'pc_feature_flag', 'recognize_tasks', 'template_item_infos', 'unlock_template_ids']
+```json
+{
+ "ai_packaging_infos": [],
+ "ai_packaging_report_info": {
+  "caption_id_list": [],
+  "commercial_material": "",
+  "material_source": "",
+  "method": "",
+  "page_from": "",
+  "style": "",
+  "task_id": "",
+  "text_style": "",
+  "tos_id": "",
+  "video_category": ""
+ },
+ "broll": {
+  "ai_packaging_infos": [],
+  "ai_packaging_report_info": {
+   "caption_id_list": [],
+   "commercial_material": "",
+   "material_source": "",
+   "method": "",
+   "page_from": "",
+   "style": "",
+   "task_id": "",
+   "text_style": "",
+   "tos_id": "",
+   "video_category": ""
+  }
+ },
+ "commercial_music_category_ids": [],
+ "pc_feature_flag": 0,
+ "recognize_tasks": [],
+ "template_item_infos": [],
+ "unlock_template_ids": []
+}
+```
+
+==========================================================================================
+## snaptest/attachment_id_mapping.json
+==========================================================================================
+- size=6336 bytes
+- 明文 JSON, 顶层键=['id_mapping']
+```json
+{
+ "id_mapping": {
+  "mapping": [
+   {
+    "short_id": "1035",
+    "uuid": "8A85FD49-04F2-4ED2-86EF-EB3F83C8FDDD"
+   },
+   {
+    "short_id": "1036",
+    "uuid": "2F778808-DF2D-4682-AF65-2C73678C19FA"
+   },
+   {
+    "short_id": "1037",
+    "uuid": "EACA701A-C18C-4288-AC1B-47A72AB266F3"
+   },
+   {
+    "short_id": "1038",
+    "uuid": "9104A6F0-16B3-4945-99FA-59DE23B9936E"
+   },
+   {
+    "short_id": "1039",
+    "uuid": "C9CB6E70-F7EA-4BA1-8F91-F16CAA2D4430"
+   },
+   {
+    "short_id": "1040",
+    "uuid": "ACD5CCB2-7F1A-4F2C-AC53-F7F6E0C2E6C7"
+   },
+   {
+    "short_id": "1041",
+    "uuid": "D9BFAF7E-C6F3-475F-B60F-EDB042792593"
+   },
+   {
+    "short_id": "1042",
+    "uuid": "794485C2-D1E6-44FE-AA11-A38A0C409D15"
+   },
+   {
+    "short_id": "1043",
+    "uuid": "510CA9EA-01E5-487A-B3BA-935EC8F2D737"
+   },
+   {
+    "short_id": "1044",
+    "uuid": "00769918-5CF9-4020-B9B5-167B35CB5768"
+   },
+   {
+    "short_id": "1045",
+    "uuid": "39C98BE4-63A7-4E30-8E1F-CFB05B0AE580"
+   },
+   {
+    "short_id": "1046",
+    "uuid": "3B3A67F9-70FC-4F26-899A-F483D1E9B294"
+   },
+   {
+    "short_id": "1047",
+    "uuid": "ACADCAF9-5685-4214-B6D6-50CF08044E33"
+   },
+   {
+    "short_id": "1048",
+    "uuid": "A0F538D7-FB83-4963-B639-BC9CB9F91097"
+   },
+   {
+    "short_id": "1049",
+    "uuid": "0F71861E-7C62-495D-A801-5FAE847A3FAF"
+   },
+   {
+    "short_id": "1050",
+    "uuid": "93D8E27D-C006-4A4E-BA4D-EC90D09090AF"
+   },
+   {
+    "short_id": "1051",
+    "uuid": "6EF6C8C5-32C1-44A3-87D7-5590233E989D"
+   },
+   {
+    "short_id": "1052",
+    "uuid": "216BC697-8F40-46C2-AD86-C89EF15DFCBA"
+   },
+   {
+    "short_id": "1053",
+    "uuid": "95C84634-F031-4F79-B145-F435A943BED8"
+   },
+   {
+    "short_id": "1054",
+    "uuid": "420449FC-894D-4CBF-92F4-3046C19D04DB"
+   },
+   {
+    "short_id": "1055",
+    "uuid": "FCAF66B8-B253-421C-AB5F-37CF611DEE95"
+   },
+   {
+    "short_id": "1056",
+    "uuid": "4CDF495B-CCA3-4ED2-938A-8C64044DEC62"
+   },
+   {
+    "short_id": "1057",
+    "uuid": "102321B7-781A-4F6F-86BA-29B93D9B6192"
+   },
+   {
+    "short_id": "1058",
+    "uuid": "56D0FF51-6FCC-46E4-9F77-A9083CA693EC"
+   },
+   {
+    "short_id": "1059",
+    "uuid": "5126F4FB-8F8E-41A5-8FE8-9EF5FAC1F936"
+   },
+   {
+    "short_id": "1060",
+    "uuid": "BABA3D78-D786-4553-8F49-32AA4FD88D84"
+   },
+   {
+    "short_id": "1061",
+    "uuid": "73C1BC41-B0A7-46DE-A624-8135140F7B36"
+   },
+   {
+    "short_id": "1062",
+    "uuid": "6F5165E9-964D-43F8-923D-D456C6D44ABD"
+   },
+   {
+    "short_id": "1063",
+    "uuid": "6DE5FD30-B772-4198-AD91-A98B963D1194"
+   },
+   {
+    "short_id": "1064",
+    "uuid": "34FBF968-B5D1-4996-A87B-5EF4296774BA"
+   },
+   {
+    "short_id": "1065",
+    "uuid": "65F3DB34-6906-42EB-9B1F-53B162EF75B9"
+   },
+   {
+    "short_id": "1066",
+    "uuid": "CCE88202-6A12-442F-941E-1AB575762056"
+   },
+   {
+    "short_id": "1067",
+    "uuid": "A206B04C-4670-4D7E-BF0D-A62ED2DA0431"
+   },
+   {
+    "short_id": "1068",
+    "uuid": "4BDD2607-F310-4740-9A42-853298741AA5"
+   },
+   {
+    "short_id": "1069",
+    "uuid": "1D05FC1F-3DDA-422E-B59F-383FF69D9C8D"
+   },
+   {
+    "short_id": "1070",
+    "uuid": "F404BB79-3BC4-4158-8B0F-3AAC644BB59D"
+   },
+   {
+    "short_id": "1071",
+    "uuid": "FF431EBF-C824-481E-94EF-390966CBFF9E"
+   },
+   {
+    "short_id": "1072",
+    "uuid": "A2B74BB0-B65F-4D34-ADC4-F981C0ED4EF8"
+   },
+   {
+    "short_id": "1073",
+    "uuid": "A5A8B705-1262-4AA1-A040-0F73C922F49D"
+   },
+   {
+    "short_id": "1074",
+    "uuid": "02C423C2-EB2E-47C8-9C84-6BF4F0034283"
+   },
+   {
+    "short_id": "1075",
+    "uuid": "8E888DB4-20D3-40C0-8BD1-5E5294472241"
+   },
+   {
+    "short_id": "1076",
+    "uuid": "AB317EE7-884E-485D-963A-956DCC522703"
+   },
+   {
+    "short_id": "1077",
+    "uuid": "EC3A2B33-672E-4013-B410-18EC95A334F1"
+   },
+   {
+    "short_id": "1085",
+    "uuid": "8496B751-713A-4a21-A331-03522BE68DFB"
+   },
+   {
+    "short_id": "1086",
+    "uuid": "AFBC9282-BC0F-463a-843A-61D4186E75BD"
+   },
+   {
+    "short_id": "1087",
+    "uuid": "BF3C9479-E49C-49e5-98FD-1205ABD1ACA3"
+   },
+   {
+    "short_id": "1088",
+    "uuid": "928C66E3-194B-49c6-A112-F9D2AF603A3F"
+   },
+   {
+    "short_id": "1089",
+    "uuid": "9DB6880F-8056-4734-A419-EBFECE3B09E5"
+   },
+   {
+    "short_id": "1092",
+    "uuid": "437BA994-118A-4057-80F3-63E7BF4E86AD"
+   },
+   {
+    "short_id": "1093",
+    "uuid": "150D4899-0919-445f-A537-2C4552F6D5DF"
+   },
+   {
+    "short_id": "1094",
+    "uuid": "61119B7A-DD28-44e3-BCAC-45760CCBDD80"
+   },
+   {
+    "short_id": "1095",
+    "uuid": "A72B5382-24E6-4efb-A921-FD501ED37CB0"
+   },
+   {
+    "short_id": "1096",
+    "uuid": "9503F674-3E09-413d-8504-A41FD862CCEE"
+   },
+   {
+    "short_id": "1097",
+    "uuid": "22C112EC-7D90-4512-A813-5E916F1AF035"
+   },
+   {
+    "short_id": "1098",
+    "uuid": "32078D6E-BC80-4206-BDB3-60C9D062DDDD"
+   },
+   {
+    "short_id": "1099",
+    "uuid": "423D2155-A0B2-488c-8C8F-A607DD5C4CC9"
+   },
+   {
+    "short_id": "1100",
+    "uuid": "70385414-8916-40cf-AFED-D613177715E8"
+   },
+   {
+    "short_id": "1101",
+    "uuid": "BE1B47A9-7E02-4dd3-B587-D48298482E9D"
+   },
+   {
+    "short_id": "1102",
+    "uuid": "79201264-7FDF-44e8-A1C6-F3F3FED80B51"
+   },
+   {
+    "short_id": "1103",
+    "uuid": "397E4940-C7EE-4e3a-8184-84A30AB6676D"
+   },
+   {
+    "short_id": "1104",
+    "uuid": "89AEEEB7-6539-4174-8C73-FBDAF5C0A3C3"
+   },
+   {
+    "short_id": "1105",
+    "uuid": "ACE7908A-52AD-453d-B1BF-46679DF8ABD3"
+   },
+   {
+    "short_id": "1106",
+    "uuid": "DC9998BA-6F22-4455-8A29-9DADAE681467"
+   },
+   {
+    "short_id": "1107",
+    "uuid": "3ACB2333-A370-4ef3-BFE0-4262CE6A34B4"
+   },
+   {
+    "short_id": "1108",
+    "uuid": "EDB0D3BF-591B-4e10-AD61-65CEC3D20DCA"
+   },
+   {
+    "short_id": "1109",
+    "uuid": "7913A75E-4631-4fde-B233-2088962F0B3E"
+   },
+   {
+    "short_id": "1110",
+    "uuid": "9B20802A-EF63-4300-B931-13908A0688A4"
+   },
+   {
+    "short_id": "1111",
+    "uuid": "8BDCC115-7B92-4bfe-9C7A-FE818435A2A7"
+   },
+   {
+    "short_id": "1112",
+    "uuid": "6EB8AD66-2780-4ec8-9E03-2061DF991B27"
+   },
+   {
+    "short_id": "1114",
+   
+… (truncated, total 8255 chars)
+```
+
+==========================================================================================
+## snaptest/attachment_ai_create.json
+==========================================================================================
+- size=691 bytes
+- 明文 JSON, 顶层键=['ai_create']
+```json
+{
+ "ai_create": {
+  "ai_agent_info": {
+   "common_task_id": "",
+   "conversation_id": "",
+   "edit_tone": "",
+   "edit_tone_id": "",
+   "enter_from": "",
+   "enter_id": "",
+   "enter_prompt": "",
+   "extra": "",
+   "fail_scene_cnt": 0,
+   "product_name": "",
+   "scene_cnt": 0,
+   "scene_image_cnt": 0,
+   "scene_video_cnt": 0,
+   "section_id": "",
+   "shotlist_type": "",
+   "style_pic_url": "",
+   "style_type": "",
+   "success_scene_cnt": 0,
+   "version": 0
+  },
+  "edited_editor": [],
+  "generate_card_id": "",
+  "generate_id": "",
+  "page_from": "",
+  "post_edit_info": {
+   "context": "",
+   "scene_list": []
+  },
+  "post_edit_scene": 0,
+  "prompt_understanding_info": {
+   "enter_from": "",
+   "flow_context": "",
+   "prompt_attempt": "",
+   "router_info": {
+    "first_router": -1,
+    "second_router": -1
+   }
+  },
+  "scene_type": "",
+  "track_info": "",
+  "version": "1.0.0"
+ }
+}
+```
+
+==========================================================================================
+## snaptest/attachment_script_video.json
+==========================================================================================
+- size=201 bytes
+- 明文 JSON, 顶层键=['script_video']
+```json
+{
+ "script_video": {
+  "attachment_valid": false,
+  "language": "",
+  "overdub_recover": [],
+  "overdub_sentence_ids": [],
+  "parts": [],
+  "sync_subtitle": false,
+  "translate_segments": [],
+  "translate_type": "",
+  "version": "1.0.0"
+ }
+}
+```
+
+==========================================================================================
+## snaptest/attachment_pc_timeline.json
+==========================================================================================
+- size=124 bytes
+- 明文 JSON, 顶层键=['reference_lines_config', 'safe_area_type']
+```json
+{
+ "reference_lines_config": {
+  "horizontal_lines": [],
+  "is_lock": false,
+  "is_visible": false,
+  "vertical_lines": []
+ },
+ "safe_area_type": 0
+}
+```
+
+==========================================================================================
+## snaptest/attachment_plugin_draft.json
+==========================================================================================
+(不存在)
+
+==========================================================================================
+## snaptest/attachment_action_scene.json
+==========================================================================================
+- size=61 bytes
+- 明文 JSON, 顶层键=['action_scene']
+```json
+{
+ "action_scene": {
+  "removed_segments": [],
+  "segment_infos": []
+ }
+}
+```
+
+==========================================================================================
+## snaptest/coperate_create.json
+==========================================================================================
+- size=29 bytes
+- 明文 JSON, 顶层键=['roomInfo']
+```json
+{
+ "roomInfo": {
+  "room_id": ""
+ }
+}
+```
+
+==========================================================================================
+## snaptest/draft_biz_config.json
+==========================================================================================
+- size=115 bytes
+- 明文 JSON, 顶层键=['track_settings']
+```json
+{
+ "track_settings": {
+  "b3b4a82f55b746dea4de0ae45d6ee7e7": {
+   "height": 76
+  }
+ }
+}
+```
+
+==========================================================================================
+## snaptest/draft_agency_config.json
+==========================================================================================
+- size=154 bytes
+- 明文 JSON, 顶层键=['is_auto_agency_enabled', 'is_auto_agency_popup', 'is_single_agency_mode', 'marterials', 'use_converter', 'video_resolution']
+```json
+{
+ "is_auto_agency_enabled": false,
+ "is_auto_agency_popup": false,
+ "is_single_agency_mode": false,
+ "marterials": null,
+ "use_converter": false,
+ "video_resolution": 720
+}
+```
+
+==========================================================================================
+## snaptest/performance_opt_info.json
+==========================================================================================
+- size=71 bytes
+- 明文 JSON, 顶层键=['manual_cancle_precombine_segs', 'need_auto_precombine_segs']
+```json
+{
+ "manual_cancle_precombine_segs": null,
+ "need_auto_precombine_segs": null
+}
+```
+
+==========================================================================================
+## snaptest/draft_settings
+==========================================================================================
+- size=152 bytes
+- 非明文（首字节 0x5b）
+- 前 96 字节 hex: 5b47656e6572616c5d0d0a64726166745f6372656174655f74696d653d313739353434363134390d0a64726166745f6c6173745f656469745f74696d653d313739353434373432320d0a7265616c5f656469745f6b6579733d310d0a7265616c
+- 前 96 字节 as-text: [General]
+draft_create_time=1795446149
+draft_last_edit_time=1795447422
+real_edit_keys=1
+real
+
+==========================================================================================
+## 视频切片/key_value.json
+==========================================================================================
+- size=1325 bytes
+- 明文 JSON, 顶层键=['7516816955475512615', 'kLocalAgentSessionInfoKey', 'kPendingLocalAgentSessionInfoKey']
+```json
+{
+ "7516816955475512615": {
+  "commerce_template_cate": "",
+  "commerce_template_pay_status": "",
+  "commerce_template_pay_type": "",
+  "douyin_music_is_avaliable": false,
+  "enter_from": "",
+  "filter_category": "",
+  "filter_detail": "",
+  "is_brand": 0,
+  "is_favorite": true,
+  "is_from_artist_shop": 0,
+  "is_limited": false,
+  "is_similar_music": false,
+  "is_vip": "1",
+  "keywordSource": "",
+  "materialCategory": "tone",
+  "materialId": "7516816955475512615",
+  "materialName": "真人播客女",
+  "materialSubcategory": "audio_effects",
+  "materialSubcategoryId": "",
+  "materialThirdcategory": "tone_fav",
+  "materialThirdcategoryId": "tone_fav",
+  "material_copyright": "",
+  "material_is_purchased": "1",
+  "music_source": "",
+  "original_song_id": "",
+  "original_song_name": "",
+  "pgc_id": "",
+  "pgc_name": "",
+  "previewed": 0,
+  "previewed_before_added": 0,
+  "rank": "0",
+  "rec_id": "",
+  "requestId": "",
+  "role": "",
+  "searchId": "",
+  "searchKeyword": "",
+  "special_effect_loading_type": "",
+  "team_id": "",
+  "template_author_id": "",
+  "template_drafts_price": 0,
+  "template_duration": 0,
+  "template_fragment_cnt": 0,
+  "template_need_purcahse": true,
+  "template_pay_type": "",
+  "template_type": "",
+  "template_use_cnt": 0,
+  "textTemplateVersion": ""
+ },
+ "kLocalAgentSessionInfoKey": {
+  "conversation_id_list": [
+   "867981887809786+DB03171F-6FB8-4649-A99F-C31101923300"
+  ]
+ },
+ "kPendingLocalAgentSessionInfoKey": {
+  "conversation_id_list": [
+   "867981887809786+DB03171F-6FB8-4649-A99F-C31101923300"
+  ]
+ }
+}
+```
+
+==========================================================================================
+## 视频切片/timeline_layout.json
+==========================================================================================
+- size=206 bytes
+- 明文 JSON, 顶层键=['activeTimeline', 'dockItems', 'layoutOrientation']
+```json
+{
+ "activeTimeline": "AFC9E2C5-EC83-4C61-80F3-14ADDDFB3BAD",
+ "dockItems": [
+  {
+   "dockIndex": 0,
+   "ratio": 1,
+   "timelineIds": [
+    "AFC9E2C5-EC83-4C61-80F3-14ADDDFB3BAD"
+   ],
+   "timelineNames": [
+    "时间线01"
+   ]
+  }
+ ],
+ "layoutOrientation": 1
+}
+```
+
+==========================================================================================
+## 视频切片/attachment_editing.json
+==========================================================================================
+- size=2805 bytes
+- 明文 JSON, 顶层键=['editing_draft']
+```json
+{
+ "editing_draft": {
+  "ai_remove_filter_words": {
+   "enter_source": "",
+   "right_id": ""
+  },
+  "ai_shorts_info": {
+   "report_params": "",
+   "type": 0
+  },
+  "cover_extra_info": {
+   "draft_id": "",
+   "position": 0,
+   "select_segment_id": "",
+   "select_segment_source_start": 0,
+   "select_segment_target_start": 0,
+   "slot_image_path": "",
+   "slot_info_config": {
+    "slot_image_path": "",
+    "used_video_algorithm_configs": []
+   },
+   "type": 1,
+   "video_draft_source": -1
+  },
+  "crop_info_extra": {
+   "crop_mirror_type": 0,
+   "crop_rotate": 0.0,
+   "crop_rotate_total": 0.0
+  },
+  "cutsame_to_image_edit_template_id": "",
+  "digital_human_template_to_video_info": {
+   "has_upload_material": false,
+   "template_type": 0
+  },
+  "draft_used_recommend_function": "",
+  "edit_type": 0,
+  "eye_correct_enabled_multi_face_time": 0,
+  "has_adjusted_render_layer": false,
+  "image_ai_chat_info": {
+   "before_chat_edit": false,
+   "draft_modify_time": 0,
+   "generate_type": "",
+   "inspiration_item_id": "",
+   "inspiration_item_name": "",
+   "keyword_content": "",
+   "keyword_id": "",
+   "keyword_name": "",
+   "keyword_type": "",
+   "message_id": "",
+   "model_name": "",
+   "need_restore": false,
+   "picture_id": "",
+   "prompt_content": "",
+   "prompt_from": "",
+   "skill_ids": "",
+   "sugs_info": []
+  },
+  "image_ai_template_info": {
+   "first_draw_type": "",
+   "inspiration_id": "",
+   "item_type": "",
+   "request_id": ""
+  },
+  "is_open_expand_player": false,
+  "is_template_text_ai_generate": false,
+  "is_use_adjust": false,
+  "is_use_ai_expand": false,
+  "is_use_ai_image": false,
+  "is_use_ai_remove": false,
+  "is_use_ai_video": false,
+  "is_use_audio_separation": false,
+  "is_use_chroma_key": false,
+  "is_use_curve_speed": false,
+  "is_use_digital_human": false,
+  "is_use_edit_multi_camera": false,
+  "is_use_lip_sync": false,
+  "is_use_lock_object": false,
+  "is_use_loudness_unify": false,
+  "is_use_noise_reduction": false,
+  "is_use_one_click_beauty": false,
+  "is_use_one_click_ultra_hd": false,
+  "is_use_retouch_face": false,
+  "is_use_smart_adjust_color": false,
+  "is_use_smart_body_beautify": false,
+  "is_use_smart_motion": false,
+  "is_use_subtitle_recognition": false,
+  "is_use_text_to_audio": false,
+  "material_edit_session": {
+   "material_edit_info": [],
+   "session_id": "",
+   "session_time": 0
+  },
+  "paste_segment_list": [],
+  "profile_entrance_type": "",
+  "publish_enter_from": "",
+  "publish_type": "",
+  "single_function_type": 0,
+  "text_convert_case_types": [],
+  "version": "1.0.0",
+  "video_recording_create_draft": "",
+  "video_to_image_edit": {
+   "enter_from": "",
+   "image": {
+    "draft_id": "",
+    "expected_version": "",
+    "generation_id": "",
+    "height": 0,
+    "index": 0,
+    "model_id": "",
+    "model_name": "",
+    "origin_path": "",
+    "path": "",
+    "picture_id": "",
+    "skill_id": "",
+    "status": 0,
+    "width": 0
+   },
+   "message_id": "",
+   "output_type": 0,
+   "source_duration": 0,
+   "source_vid": ""
+  },
+  "video_to_image_info": {
+   "create_time": 0,
+   "enter_from": "",
+   "error_code": 0,
+   "finish_time": 0,
+   "images": [],
+   "log_id": "",
+   "message_id": "",
+   "origin_request_finish_time": 0,
+   "origin_request_id": "",
+   "output_type": 0,
+   "request_id": "",
+   "source_cover_path": "",
+   "source_duration": 0,
+   "source_local_identifier": "",
+   "source_vid": "",
+   "source_video_path": "",
+   "status": 0,
+   "title": ""
+  }
+ }
+}
+```
+
+==========================================================================================
+## 视频切片/attachment_ai_create.json
+==========================================================================================
+- size=691 bytes
+- 明文 JSON, 顶层键=['ai_create']
+```json
+{
+ "ai_create": {
+  "ai_agent_info": {
+   "common_task_id": "",
+   "conversation_id": "",
+   "edit_tone": "",
+   "edit_tone_id": "",
+   "enter_from": "",
+   "enter_id": "",
+   "enter_prompt": "",
+   "extra": "",
+   "fail_scene_cnt": 0,
+   "product_name": "",
+   "scene_cnt": 0,
+   "scene_image_cnt": 0,
+   "scene_video_cnt": 0,
+   "section_id": "",
+   "shotlist_type": "",
+   "style_pic_url": "",
+   "style_type": "",
+   "success_scene_cnt": 0,
+   "version": 0
+  },
+  "edited_editor": [],
+  "generate_card_id": "",
+  "generate_id": "",
+  "page_from": "",
+  "post_edit_info": {
+   "context": "",
+   "scene_list": []
+  },
+  "post_edit_scene": 0,
+  "prompt_understanding_info": {
+   "enter_from": "",
+   "flow_context": "",
+   "prompt_attempt": "",
+   "router_info": {
+    "first_router": -1,
+    "second_router": -1
+   }
+  },
+  "scene_type": "",
+  "track_info": "",
+  "version": "1.0.0"
+ }
+}
+```
+
+==========================================================================================
+## 视频切片/attachment_gen_ai_info.json
+==========================================================================================
+- size=529 bytes
+- 明文 JSON, 顶层键=['gen_ai']
+```json
+{
+ "gen_ai": {
+  "ai_func_config": {
+   "ai_common_configs": [],
+   "ai_effect_configs": [],
+   "ai_func_list": [],
+   "aigc_generation_configs": []
+  },
+  "cc_agent_info": {
+   "agent_stringent_section_id_list": [],
+   "agent_stringent_used_tool_list": [],
+   "click_cnt": 0,
+   "consume_credits_function_list": [],
+   "conversation_ids": [],
+   "generate_success_cnt": 0,
+   "is_agent_stringent_used": false,
+   "is_agent_used": false,
+   "local_section_id_list": [],
+   "real_skill_list": [],
+   "request_cnt": 0,
+   "request_from": [],
+   "tool_list": [],
+   "user_select_skill_list": []
+  },
+  "id": "",
+  "scene": "",
+  "version": "1.0.0"
+ }
+}
+```
+
+==========================================================================================
+## 视频切片/common_attachment/attachment_id_mapping.json(head)
+==========================================================================================
+- size=67568 bytes
+- 明文 JSON, 顶层键=['id_mapping']
+```json
+{
+ "id_mapping": {
+  "mapping": [
+   {
+    "short_id": "1000",
+    "uuid": "1bb4c4ac983148428081466b1319d50d"
+   },
+   {
+    "short_id": "1001",
+    "uuid": "40d0bd5b5699462a97dbb43ed85e5e05"
+   },
+   {
+    "short_id": "1002",
+    "uuid": "d23b26bdcaeb431ea956b3cda384dc27"
+   },
+   {
+    "short_id": "1003",
+    "uuid": "435f0b4e527a44abb8dbc7de12dc6f7b"
+   },
+   {
+    "short_id": "1004",
+    "uuid": "e64c16870b6047d1a97c061573434c8d"
+   },
+   {
+    "short_id": "1005",
+    "uuid": "631cb8d090b54c5089268ec11f2b8d6e"
+   },
+   {
+    "short_id": "1006",
+    "uuid": "22daddd32d514a4d8a39da94f158f66d"
+   },
+   {
+    "short_id": "1007",
+    "uuid": "febfd2109519445cbd46a4a239534d51"
+   },
+   {
+    "short_id": "1008",
+    "uuid": "594b3242512243f3a26dd0964dd491a2"
+   },
+   {
+    "short_id": "1009",
+    "uuid": "fddd32588d774cc4b71cfa0b54d84c5a"
+   },
+   {
+    "short_id": "1010",
+    "uuid": "948ab84be2e94336b140fa7fb6252fda"
+   },
+   {
+    "short_id": "1011",
+    "uuid": "b0bb0cee105041e795e49bad58968618"
+   },
+   {
+    "short_id": "1012",
+    "uuid": "9315086680c743e5834f723edf3aaf1e"
+   },
+   {
+    "short_id": "1013",
+    "uuid": "26ffdd8bbcc243239737b04df7f1b8ac"
+   },
+   {
+    "short_id": "1014",
+    "uuid": "c4bd0d2c5323471985f2377be1c14745"
+   },
+   {
+    "short_id": "1015",
+    "uuid": "ccc7f2fc166548a986e85d08fee6ec23"
+   },
+   {
+    "short_id": "1016",
+    "uuid": "13601a61112948719fe3ac86f003aece"
+   },
+   {
+    "short_id": "1017",
+    "uuid": "82e96c6fee2a4386abb2492e2a6ba555"
+   },
+   {
+    "short_id": "1018",
+    "uuid": "9d79ce589c904a2595d384c56a892e73"
+   },
+   {
+    "short_id": "1019",
+    "uuid": "f37e83dff6fd4531b5eaf1b6349d0f39"
+   },
+   {
+    "short_id": "1020",
+    "uuid": "62fab38698fc4720bf1f959fbf19dd92"
+   },
+   {
+    "short_id": "1021",
+    "uuid": "fe00723f06a7431b885bec56123249de"
+   },
+   {
+    "short_id": "1022",
+    "uuid": "1ac16a4e205041179eb85a98907cba3e"
+   },
+   {
+    "short_id": "1023",
+    "uuid": "de8baa5307424967b2d8f4fce1a05173"
+   },
+   {
+    "short_id": "1024",
+    "uuid": "807492507bbf47389af11cf48a822e1d"
+   },
+   {
+    "short_id": "1025",
+    "uuid": "e999ebb3dc3847b3b92352309cf73d07"
+   },
+   {
+    "short_id": "1026",
+    "uuid": "e6024dd298bb425ca8b14da20007f84e"
+   },
+   {
+    "short_id": "1027",
+    "uuid": "892027dde70f415283f7f4049ac08792"
+   },
+   {
+    "short_id": "1028",
+    "uuid": "3be453b2baf24a95916001e74cc323e0"
+   },
+   {
+    "short_id": "1029",
+    "uuid": "ccb7457838aa41fd95f7fc53a80adb30"
+   },
+   {
+    "short_id": "1030",
+    "uuid": "00f208fb6e794430b4617298f97eccc1"
+   },
+   {
+    "short_id": "1031",
+    "uuid": "0879acc0fe964707b429164a4e3561ac"
+   },
+   {
+    "short_id": "1032",
+    "uuid": "815b65b81bf44dc6bf2b6a20693cb6a9"
+   },
+   {
+    "short_id": "1033",
+    "uuid": "afa4f99e5ef1410da3937138b326ee10"
+   },
+   {
+    "short_id": "1034",
+    "uuid": "d43eb95c1c144236806e3ea7fbb57854"
+   },
+   {
+    "short_id": "1035",
+    "uuid": "bc4e4b85c2b1403aa3b91f5ddaac66b0"
+   },
+   {
+    "short_id": "1036",
+    "uuid": "122a1c7d43144f4099ae07df040d4813"
+   },
+   {
+    "short_id": "1037",
+    "uuid": "4f0033725956428689564ebe983aa777"
+   },
+   {
+    "short_id": "1038",
+    "uuid": "4baf8d1514a84f29b36d6634816ff2db"
+   },
+   {
+    "short_id": "1039",
+    "uuid": "20be723930b047f69270b5d3479732cf"
+   },
+   {
+    "short_id": "1040",
+    "uuid": "c60925361af745e2a8500c20a05eb9df"
+   },
+   {
+    "short_id": "1041",
+    "uuid": "f313b0c52f28450eb676eb3ef160a59f"
+   },
+   {
+    "short_id": "1042",
+    "uuid": "f263d90eca3241ebac8ad6c4a8fa47df"
+   },
+   {
+    "short_id": "1043",
+    "uuid": "396a15ceab6646d6a9c324450de00e0e"
+   },
+   {
+    "short_id": "1044",
+    "uuid": "5cafc02982bd44448d4208029d3016cb"
+   },
+   {
+    "short_id": "1045",
+    "uuid": "8d8ba95ae6294517a036e3dfe4927ced"
+   },
+   {
+    "short_id": "1046",
+    "uuid": "e3bec215e8c446c68bbd9d7412ada9ab"
+   },
+   {
+    "short_id": "1047",
+    "uuid": "70adc6879a6948858f428885bc0cbb8b"
+   },
+   {
+    "short_id": "1048",
+    "uuid": "69ffed393d8d489887769758a87e1838"
+   },
+   {
+    "short_id": "1049",
+    "uuid": "1d5661f188c146fb8c4f82a8b58e4063"
+   },
+   {
+    "short_id": "1050",
+    "uuid": "3252301c7e57455fa49d40f8181b5108"
+   },
+   {
+    "short_id": "1051",
+    "uuid": "76b2f074b8ea4100a73476f0317aeff7"
+   },
+   {
+    "short_id": "1052",
+    "uuid": "8eb236dc5e424847b2dca906e70dd402"
+   },
+   {
+    "short_id": "1053",
+    "uuid": "74a10087732d409999682512aeddf091"
+   },
+   {
+    "short_id": "1054",
+    "uuid": "ab25855ec8304e469d3158d125e4bb19"
+   },
+   {
+    "short_id": "1055",
+    "uuid": "a1917df0ba974c3eb6c61dce5a300735"
+   },
+   {
+    "short_id": "1056",
+    "uuid": "b00725172c264df2afd52a267a397ab0"
+   },
+   {
+    "short_id": "1057",
+    "uuid": "adda8b7e6fcb4dadadace1cb0dba6527"
+   },
+   {
+    "short_id": "1058",
+    "uuid": "8319c19ceecb47bb9234903bcfbe21b1"
+   },
+   {
+    "short_id": "1059",
+    "uuid": "c8841d1d29b24c6cb1db12ddbfc249d0"
+   },
+   {
+    "short_id": "1060",
+    "uuid": "39b9417b0ce345ba96af5ddcb61e86c0"
+   },
+   {
+    "short_id": "1061",
+    "uuid": "ab7bae3b7193401cb14759f0bb80d1c5"
+   },
+   {
+    "short_id": "1062",
+    "uuid": "a0665c9aa86b459fa14aae61a5f66c16"
+   },
+   {
+    "short_id": "1063",
+    "uuid": "3d720de18b1944a890f28980033ecbf3"
+   },
+   {
+    "short_id": "1064",
+    "uuid": "049cb926e5cd40a89232c0246c62e281"
+   },
+   {
+    "short_id": "1065",
+    "uuid": "4b876d883130432d830d3970e4d5ea3a"
+   },
+   {
+    "short_id": "1066",
+    "uuid": "f3466d00b7f645bb9db8600ab85920ae"
+   },
+   {
+    "short_id": "1067",
+    "uuid": "a554d7baa7164baa8f2e5aaf4a8f5c59"
+   },
+   {
+    "short_id": "1068",
+    "uuid": "757da42a7e9e446e937fb18366e20d6b"
+   },
+   {
+    "short_id": "1069",
+    "uuid": "bcd6fa0f4485443b8b2dc2f6a536315a"
+   },
+   {
+    "short_id": "1070",
+    "uuid": "ff82538975f94e53ab29394ffea0fa43"
+   },
+   {
+    "short_id": "1071",
+    "uuid": "aa46e3d5dd514858ae56e869107751ec"
+   },
+   {
+    "short_id": "1072",
+    "uuid": "761eee76b7464bef9b97
+… (truncated, total 88567 chars)
+```
+
+==========================================================================================
+## 11月24日/draft_virtual_store.json
+==========================================================================================
+- size=355 bytes
+- 明文 JSON, 顶层键=['draft_materials', 'draft_virtual_store']
+```json
+{
+ "draft_materials": [],
+ "draft_virtual_store": [
+  {
+   "type": 0,
+   "value": [
+    {
+     "creation_time": 0,
+     "display_name": "",
+     "filter_type": 0,
+     "id": "",
+     "import_time": 0,
+     "import_time_us": 0,
+     "material_color_tag": "",
+     "sort_sub_type": 0,
+     "sort_type": 0,
+     "subdraft_filter_type": 0
+    }
+   ]
+  },
+  {
+   "type": 1,
+   "value": [
+    {
+     "child_id": "c426b7cf-4a12-483d-88c1-168d4bd08430",
+     "parent_id": ""
+    }
+   ]
+  },
+  {
+   "type": 2,
+   "value": []
+  }
+ ]
+}
+```
+
+==========================================================================================
+## 视频切片/subdraft/697D.../sub_draft_config.json
+==========================================================================================
+- size=465 bytes
+- 明文 JSON, 顶层键=['audio_path', 'cover_height', 'cover_path', 'cover_width', 'create_time', 'draft_json_file', 'id', 'import_time_ms', 'is_from_multi_timeline', 'is_from_sub_draft', 'material_color_tag', 'name', 'project_id', 'rough_cut_duration', 'rough_cut_start', 'source', 'type']
+```json
+{
+ "audio_path": "",
+ "cover_height": 180,
+ "cover_path": "draft_cover.jpg",
+ "cover_width": 320,
+ "create_time": 1795315241,
+ "draft_json_file": "draft_content.json",
+ "id": "697D288B-203F-4cef-8E40-F7742141E221",
+ "import_time_ms": 1795315241430,
+ "is_from_multi_timeline": false,
+ "is_from_sub_draft": true,
+ "material_color_tag": "",
+ "name": "复合片段2",
+ "project_id": "697D288B-203F-4cef-8E40-F7742141E221",
+ "rough_cut_duration": 873000000,
+ "rough_cut_start": 0,
+ "source": "timeline",
+ "type": "video"
+}
+```
+
+==========================================================================================
+## 视频切片/subdraft/D15F.../sub_draft_config.json
+==========================================================================================
+- size=464 bytes
+- 明文 JSON, 顶层键=['audio_path', 'cover_height', 'cover_path', 'cover_width', 'create_time', 'draft_json_file', 'id', 'import_time_ms', 'is_from_multi_timeline', 'is_from_sub_draft', 'material_color_tag', 'name', 'project_id', 'rough_cut_duration', 'rough_cut_start', 'source', 'type']
+```json
+{
+ "audio_path": "",
+ "cover_height": 180,
+ "cover_path": "draft_cover.jpg",
+ "cover_width": 320,
+ "create_time": 1795315195,
+ "draft_json_file": "draft_content.json",
+ "id": "D15F83FA-D315-4d91-9DFE-9B3DF757A6B9",
+ "import_time_ms": 1795315195346,
+ "is_from_multi_timeline": false,
+ "is_from_sub_draft": true,
+ "material_color_tag": "",
+ "name": "复合片段1",
+ "project_id": "D15F83FA-D315-4d91-9DFE-9B3DF757A6B9",
+ "rough_cut_duration": 21633333,
+ "rough_cut_start": 0,
+ "source": "timeline",
+ "type": "video"
+}
+```
+
+==========================================================================================
+## 11月24日/draft_meta_info.json
+==========================================================================================
+- size=2512 bytes
+- 明文 JSON, 顶层键=['cloud_draft_cover', 'cloud_draft_sync', 'cloud_package_completed_time', 'draft_cloud_capcut_purchase_info', 'draft_cloud_last_action_download', 'draft_cloud_package_type', 'draft_cloud_purchase_info', 'draft_cloud_template_id', 'draft_cloud_tutorial_info', 'draft_cloud_videocut_purchase_info', 'draft_cover', 'draft_deeplink_url', 'draft_enterprise_info', 'draft_fold_path', 'draft_has_unfinished_aigc_video_effect', 'draft_id', 'draft_is_ae_produce', 'draft_is_ai_packaging_used', 'draft_is_ai_shorts', 'draft_is_ai_translate', 'draft_is_article_video_draft', 'draft_is_cloud_temp_draft', 'draft_is_from_deeplink', 'draft_is_infinite_canvas_draft', 'draft_is_invisible', 'draft_is_pippit_draft', 'draft_is_web_article_video', 'draft_materials', 'draft_materials_copied_info', 'draft_name', 'draft_need_rename_folder', 'draft_new_version', 'draft_removable_storage_device', 'draft_root_path', 'draft_segment_extra_info', 'draft_timeline_materials_size_', 'draft_type', 'draft_web_article_video_enter_from', 'pippit_avatar_url', 'pippit_extra_info', 'pippit_id', 'pippit_user_name', 'tm_draft_cloud_completed', 'tm_draft_cloud_entry_id', 'tm_draft_cloud_modified', 'tm_draft_cloud_parent_entry_id', 'tm_draft_cloud_space_id', 'tm_draft_cloud_user_id', 'tm_draft_create', 'tm_draft_modified', 'tm_draft_removed', 'tm_duration']
+```json
+{
+ "cloud_draft_cover": false,
+ "cloud_draft_sync": false,
+ "cloud_package_completed_time": "",
+ "draft_cloud_capcut_purchase_info": "",
+ "draft_cloud_last_action_download": false,
+ "draft_cloud_package_type": "",
+ "draft_cloud_purchase_info": "",
+ "draft_cloud_template_id": "",
+ "draft_cloud_tutorial_info": "",
+ "draft_cloud_videocut_purchase_info": "",
+ "draft_cover": "draft_cover.jpg",
+ "draft_deeplink_url": "",
+ "draft_enterprise_info": {
+  "draft_enterprise_extra": "",
+  "draft_enterprise_id": "",
+  "draft_enterprise_name": "",
+  "enterprise_material": []
+ },
+ "draft_fold_path": "C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/11月24日",
+ "draft_has_unfinished_aigc_video_effect": false,
+ "draft_id": "47A4EBA3-5AAD-4762-9367-DC48041509EE",
+ "draft_is_ae_produce": false,
+ "draft_is_ai_packaging_used": false,
+ "draft_is_ai_shorts": false,
+ "draft_is_ai_translate": false,
+ "draft_is_article_video_draft": false,
+ "draft_is_cloud_temp_draft": false,
+ "draft_is_from_deeplink": "false",
+ "draft_is_infinite_canvas_draft": false,
+ "draft_is_invisible": false,
+ "draft_is_pippit_draft": false,
+ "draft_is_web_article_video": false,
+ "draft_materials": [
+  {
+   "type": 0,
+   "value": [
+    {
+     "ai_group_type": "",
+     "create_time": 1795181568,
+     "duration": 220440000,
+     "enter_from": 0,
+     "extra_info": "1.飘柔直接宣告倒闭？.mp4",
+     "file_Path": "D:/BaiduNetdiskDownload/1.飘柔直接宣告倒闭？.mp4",
+     "height": 2160,
+     "id": "c426b7cf-4a12-483d-88c1-168d4bd08430",
+     "import_time": 1795496737,
+     "import_time_ms": 1795496736168876,
+     "item_source": 1,
+     "material_color_tag": "",
+     "md5": "",
+     "metetype": "video",
+     "roughcut_time_range": {
+      "duration": 220440000,
+      "start": 0
+     },
+     "sub_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "type": 0,
+     "width": 3840
+    }
+   ]
+  },
+  {
+   "type": 1,
+   "value": []
+  },
+  {
+   "type": 2,
+   "value": []
+  },
+  {
+   "type": 3,
+   "value": []
+  },
+  {
+   "type": 6,
+   "value": []
+  },
+  {
+   "type": 7,
+   "value": []
+  },
+  {
+   "type": 8,
+   "value": []
+  }
+ ],
+ "draft_materials_copied_info": [],
+ "draft_name": "11月24日",
+ "draft_need_rename_folder": false,
+ "draft_new_version": "",
+ "draft_removable_storage_device": "",
+ "draft_root_path": "C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft",
+ "draft_segment_extra_info": [],
+ "draft_timeline_materials_size_": 0,
+ "draft_type": "",
+ "draft_web_article_video_enter_from": "",
+ "pippit_avatar_url": "",
+ "pippit_extra_info": "",
+ "pippit_id": "",
+ "pippit_user_name": "",
+ "tm_draft_cloud_completed": "",
+ "tm_draft_cloud_entry_id": -1,
+ "tm_draft_cloud_modified": 0,
+ "tm_draft_cloud_parent_entry_id": -1,
+ "tm_draft_cloud_space_id": -1,
+ "tm_draft_cloud_user_id": -1,
+ "tm_draft_create": 1795496730029316,
+ "tm_draft_modified": 1795496979900223,
+ "tm_draft_removed": 0,
+ "tm_duration": 220466666
+}
+```
+
+==========================================================================================
+## 批量剪辑视频/draft_meta_info.json(ENC head)
+==========================================================================================
+- size=6793 bytes
+- 明文 JSON, 顶层键=['cloud_draft_cover', 'cloud_draft_sync', 'cloud_package_completed_time', 'draft_cloud_capcut_purchase_info', 'draft_cloud_last_action_download', 'draft_cloud_package_type', 'draft_cloud_purchase_info', 'draft_cloud_template_id', 'draft_cloud_tutorial_info', 'draft_cloud_videocut_purchase_info', 'draft_cover', 'draft_deeplink_url', 'draft_enterprise_info', 'draft_fold_path', 'draft_has_unfinished_aigc_video_effect', 'draft_id', 'draft_is_ae_produce', 'draft_is_ai_packaging_used', 'draft_is_ai_shorts', 'draft_is_ai_translate', 'draft_is_article_video_draft', 'draft_is_cloud_temp_draft', 'draft_is_from_deeplink', 'draft_is_infinite_canvas_draft', 'draft_is_invisible', 'draft_is_pippit_draft', 'draft_is_web_article_video', 'draft_materials', 'draft_materials_copied_info', 'draft_name', 'draft_need_rename_folder', 'draft_new_version', 'draft_removable_storage_device', 'draft_root_path', 'draft_segment_extra_info', 'draft_timeline_materials_size_', 'draft_type', 'draft_web_article_video_enter_from', 'pippit_avatar_url', 'pippit_extra_info', 'pippit_id', 'pippit_user_name', 'tm_draft_cloud_completed', 'tm_draft_cloud_entry_id', 'tm_draft_cloud_modified', 'tm_draft_cloud_parent_entry_id', 'tm_draft_cloud_space_id', 'tm_draft_cloud_user_id', 'tm_draft_create', 'tm_draft_modified', 'tm_draft_removed', 'tm_duration']
+```json
+{
+ "cloud_draft_cover": false,
+ "cloud_draft_sync": false,
+ "cloud_package_completed_time": "",
+ "draft_cloud_capcut_purchase_info": "",
+ "draft_cloud_last_action_download": false,
+ "draft_cloud_package_type": "",
+ "draft_cloud_purchase_info": "",
+ "draft_cloud_template_id": "",
+ "draft_cloud_tutorial_info": "",
+ "draft_cloud_videocut_purchase_info": "",
+ "draft_cover": "draft_cover.jpg",
+ "draft_deeplink_url": "",
+ "draft_enterprise_info": {
+  "draft_enterprise_extra": "",
+  "draft_enterprise_id": "",
+  "draft_enterprise_name": "",
+  "enterprise_material": []
+ },
+ "draft_fold_path": "C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/批量剪辑视频",
+ "draft_has_unfinished_aigc_video_effect": false,
+ "draft_id": "CC809518-7052-435e-9404-ABA5DC96B4D7",
+ "draft_is_ae_produce": false,
+ "draft_is_ai_packaging_used": false,
+ "draft_is_ai_shorts": false,
+ "draft_is_ai_translate": false,
+ "draft_is_article_video_draft": false,
+ "draft_is_cloud_temp_draft": false,
+ "draft_is_from_deeplink": "false",
+ "draft_is_infinite_canvas_draft": false,
+ "draft_is_invisible": false,
+ "draft_is_pippit_draft": false,
+ "draft_is_web_article_video": false,
+ "draft_materials": [
+  {
+   "type": 0,
+   "value": [
+    {
+     "ai_group_type": "",
+     "create_time": -1,
+     "duration": 175821995,
+     "enter_from": 0,
+     "extra_info": "4.去看比赛无人接单.mp4",
+     "file_Path": "./media/4.去看比赛无人接单.mp4",
+     "height": 1080,
+     "id": "ee7cf57f52a74661a6f5e1b85b29d4cd",
+     "import_time": -1,
+     "import_time_ms": -1,
+     "item_source": 1,
+     "material_color_tag": "",
+     "md5": "",
+     "metetype": "video",
+     "roughcut_time_range": {
+      "duration": 175821995,
+      "start": 0
+     },
+     "sub_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "type": 0,
+     "width": 1920
+    },
+    {
+     "ai_group_type": "",
+     "create_time": -1,
+     "duration": 175821995,
+     "enter_from": 0,
+     "extra_info": "4.去看比赛无人接单.mp4",
+     "file_Path": "./media/4.去看比赛无人接单.mp4",
+     "height": 0,
+     "id": "0c92544d104f48d7b3da6759cc09cca6",
+     "import_time": -1,
+     "import_time_ms": -1,
+     "item_source": 1,
+     "material_color_tag": "",
+     "md5": "",
+     "metetype": "music",
+     "roughcut_time_range": {
+      "duration": 175821995,
+      "start": 0
+     },
+     "sub_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "type": 0,
+     "width": 0
+    },
+    {
+     "ai_group_type": "",
+     "create_time": -1,
+     "duration": 792000,
+     "enter_from": 0,
+     "extra_info": "eae41041-a8f3-4d74-a52b-09b3be48795e-e5ca028666fd5d8ef823a42d-Censor Beep.mp3",
+     "file_Path": "./media/eae41041-a8f3-4d74-a52b-09b3be48795e-e5ca028666fd5d8ef823a42d-Censor Beep.mp3",
+     "height": 0,
+     "id": "4139b6d13224470aa7ac1059137d4aaa",
+     "import_time": -1,
+     "import_time_ms": -1,
+     "item_source": 1,
+     "material_color_tag": "",
+     "md5": "",
+     "metetype": "music",
+     "roughcut_time_range": {
+      "duration": 792000,
+      "start": 0
+     },
+     "sub_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "type": 0,
+     "width": 0
+    }
+   ]
+  },
+  {
+   "type": 1,
+   "value": []
+  },
+  {
+   "type": 2,
+   "value": []
+  },
+  {
+   "type": 3,
+   "value": []
+  },
+  {
+   "type": 6,
+   "value": []
+  },
+  {
+   "type": 7,
+   "value": []
+  },
+  {
+   "type": 8,
+   "value": [
+    {
+     "ai_group_type": "",
+     "create_time": 0,
+     "duration": 0,
+     "enter_from": 0,
+     "extra_info": "{\n  \"musicPanelType\": \"musictype_audio\",\n  \"resouceType\": \"Platform_SongLib\",\n  \"resourceID\": \"6990639268372695041\",\n  \"signHeader\": false,\n  \"url\": \"https://v9-jianying.vlabvod.com/c496d14ad00a826882e5fe9c00294c5d/6b2be378/video/tos/cn/tos-cn-ve-2774/0812ef1394054d57b8c3c4d51aa82ac8/?a=1775&ch=0&cr=0&dr=0&er=2&cd=0%7C0%7C0%7C0&br=130&bt=130&ft=OV.Cu77JWH6BM4Kubxr0PD1IN&mime_type=audio_mp4&qs=6&rc=ZTU6aWg2ZDs4ODY7N2dpPEBpMzo0eWQ6ZjVlPDMzODlkNEBhNDQwL2IzNV8xLjIwXmEzYSNjNmBhcjQwMjVgLS1kYS1zcw%3D%3D&btag=c0000e00008000&dy_q=1795446390&l=202611232306297DAF748F5F2DF9EBB1AC\"\n}",
+     "file_Path": "C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Cache/music/e389e16e74488a4b0e6b93ede2660b89.mp3",
+     "height": 0,
+     "id": "45D72E06-4E57-4782-ADEB-FAFF63986834",
+     "import_time": 1795446402,
+     "import_time_ms": -1,
+     "item_source": 1,
+     "material_color_tag": "",
+     "md5": "",
+     "metetype": "none",
+     "roughcut_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "sub_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "type": 8,
+     "width": 0
+    },
+    {
+     "ai_group_type": "",
+     "create_time": 0,
+     "duration": 0,
+     "enter_from": 0,
+     "extra_info": "{\n  \"musicPanelType\": \"musictype_audio\",\n  \"resouceType\": \"Platform_SongLib\",\n  \"resourceID\": \"6990639268372695041\",\n  \"signHeader\": true,\n  \"url\": \"https://lf3-lv-music-tos.faceu.com/obj/tos-cn-v-2774c002/o4IneBwLztXAwCVfIAAVDbSSCNXSlICosAXZg4\"\n}",
+     "file_Path": "C:/Users/xinwang/AppData/Local/JianyingPro/User Data/Cache/music/581ff4e463e467a80b25525e332355eb.beat",
+     "height": 0,
+     "id": "F3925CDA-9D1D-4fb6-92A6-4DD75D9106A9",
+     "import_time": 1795446402,
+     "import_time_ms": -1,
+     "item_source": 1,
+     "material_color_tag": "",
+     "md5": "",
+     "metetype": "none",
+     "roughcut_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "sub_time_range": {
+      "duration": -1,
+      "start": -1
+     },
+     "type": 8,
+     "width": 0
+    }
+   ]
+  },
+  {
+   "type": 18,
+   "value": [
+    {
+     "ai_group_type": "",
+     "create_time": 1795446412,
+     "duration": 2633333,
+     "enter_from": 0,
+     "extra_info": "复合片段1",
+     "file_Path": "./subdraft/5C11B936-5621-4d21-B35F-0CCFBA1981CA/sub_draft_config.json",
+     "height": 0,
+     "id": "012219C7-707B-4ed4-BC27-EFE1ED03079C",
+     "import_time": 1795446412,
+     "import_time_ms": 1795446412260,
+     "item_source": 1,
+     "mater
+… (truncated, total 8438 chars)
+```

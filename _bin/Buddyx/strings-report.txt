@@ -1,0 +1,269 @@
+﻿=== URLs (24) ===
+  http://creditsbalanceenabledmessagecheckedsuccessalreadyskippedAPPDATAAppDataRoaming.configapp.log%s
+  http://localhost:8080
+  http://ns.adobe.com/exif/1.0/
+  http://schemas.microsoft.com/SMI/2005/WindowsSettings
+  http://schemas.microsoft.com/SMI/2016/WindowsSettings
+  http://wails.localhost/*missing
+  http://wails.localhost:*/*x-wails-stream-chunk-totalx-wails-stream-chunk-indexcannot
+  http://www.w3.org/1998/Math/MathML
+  http://www.w3.org/1999/02/22-rdf-syntax-ns#
+  http://www.w3.org/1999/xlink
+  http://www.w3.org/2000/svg
+  https://ai876.xyz/tutorial2.html
+  https://detectedUSERNAMEProgramsusernamepasswordorderIdsdial
+  https://github.com/wailsapp/wails/issues
+  https://go.dev/issue/66821):
+  https://go.dev/pkg/crypto/rsa#hdr-Minimum_key_size)tls:
+  https://v3.wails.io/
+  https://v3.wails.io/feedback/
+  https://v3.wails.io/learn/build/#using-a-browser-for-development
+  https://vuejs.org/error-r
+  https://wails.iohttpcook
+  https://work-api.ai876.xyzELECTRON_NO_ATTACH_CONSOLEELECTRON_FORCE_IS_PACKAGED
+  https://www.codebuddy.cnhttps://www.workbuddy.cnJSON
+  https://www.workbuddy.cn/billing/meter/get-user-resource-summary
+
+=== domains (39) ===
+  1github.com
+  2github.com
+  5github.com
+  7github.com
+  9github.com
+  a.co
+  ai876.xyz
+  casedieresis.cn
+  casetilde.cn
+  commaaccentright.cn
+  cyrillictail.cn
+  cyrillictic.cn
+  e.app
+  eq.github.com
+  eq.golang.org
+  eq.io
+  eq.modernc.org
+  eq.net
+  github.com
+  go.dev
+  golang.org
+  hash.net
+  i.app
+  ithub.com
+  koronisaccentleft.cn
+  l.top
+  main.app
+  modernc.org
+  n.top
+  ns.adobe.com
+  schemas.microsoft.com
+  t.top
+  ub.com
+  v3.wails.io
+  value.top
+  vuejs.org
+  window.top
+  www.w3.org
+  www.workbuddy.cn
+
+=== keyword lines ===
+  checkingH9
+  checkingH
+  checkingL
+  odebuddyH9P
+  odebuddyH9~
+  odebuddyH9H
+  VaultList
+  syncVault
+  reordered
+  DeviceKey
+  CheckinAll
+  DeviceInfo
+  vaultToken
+  DeviceName
+  VaultRemove
+  buddycrypto
+  SetDeviceID
+  OrderPayload
+  BorderColour
+  DmDeviceName
+  DeviceString
+  CheckinStatus
+  SwitchToVault
+  VaultSaveJSON
+  CheckInterval
+  *vtab.OrderBy
+  insertOrdered
+  PlatformOrders
+  PlatformRedeem
+  VaultSaveLocal
+  refundUsername
+  GetBorderSizes
+  getBorderSizes
+  *main.vaultDisk
+  AddOrderToLocal
+  checkinAccounts
+  docToVaultEntry
+  checkFrameOrder
+  ExtraExtensions
+  *regexp.machine
+  *[]vtab.OrderBy
+  checkInvariants
+  CxWindowBorders
+  CyWindowBorders
+  OrderByConsumed
+  *main.RefundStep
+  *main.VaultEntry
+  *main.vaultStore
+  *main.DeviceInfo
+  refundClearVault
+  NetworkByteOrder
+  *main.CheckinItem
+  CodeBuddyCNStatus
+  SwitchToWorkBuddy
+  checkinCredential
+  closeAppForRefund
+  goLookupHostOrder
+  *[]main.VaultEntry
+  *main.RefundResult
+  *[]main.RefundStep
+  syncStaleIntoVault
+  MarkOrdersRefunded
+  TdDeviceNameOffset
+  *[]main.CheckinItem
+  *main.PlatformOrder
+  *main.RefundRequest
+  SwitchToCodeBuddyCN
+  resizeBorderHitTest
+  *buddycrypto.Client
+  *w32.DVTargetDevice
+  *w32.DISPLAY_DEVICE
+  *norm.reorderBuffer
+  *main.checkinAccount
+  *main.AddOrderResult
+  PlatformOrderPayload
+  SwitchToCodeBuddyCLI
+  *buddycrypto.KeyPair
+  *net.hostLookupOrder
+  goLookupIPCNAMEOrder
+  *[]main.PlatformOrder
+  *buddycrypto.APIError
+  *buddycrypto.Envelope
+  *main.deviceFileOnDisk
+  **buddycrypto.APIError
+  *main.CheckinAllResult
+  *main.CodeBuddyCNCheck
+  json:"orderId"
+  *buddycrypto.Preshared
+  *regexp.onePassMachine
+  *main.CheckinStatusInfo
+  SwitchToVscodeCodeBuddy
+  refundRemoveCurrentAuth
+  json:"deviceId"
+  json:"orderIds"
+  CodeBuddyCNCurrentAccount
+  *edge.iDCompositionDevice
+  WorkBuddy
+  json:"workBuddy"
+  RefundCode
+  json:"refundCode"
+  *main.CodeBuddyCNSwitchResult
+  *func() main.CodeBuddyCNCheck
+  *edge.iDCompositionDeviceVtbl
+  CodeBuddyCN
+  json:"codeBuddyCN"
+  *func(int, main.checkinAccount)
+  GetIsReputationCheckingRequired
+  PutIsReputationCheckingRequired
+  *map[net.hostLookupOrder]string
+  *func(*norm.reorderBuffer) bool
+   *func() (main.DeviceInfo, error)
+   *map[string]*main.checkinAccount
+  json:"CODEBUDDY_AUTH_TOKEN"
+  "*func() ([]main.VaultEntry, error)
+  $*func(main.VaultEntry) (bool, error)
+  WorkBuddyReady
+  json:"workBuddyReady"
+  RefundedOrders
+  json:"refundedOrders"
+  OrderMarkError
+  json:"orderMarkError"
+  %*func() ([]main.PlatformOrder, error)
+  %*map.group[net.hostLookupOrder]string
+  &*func(string) (main.VaultEntry, error)
+  &*map.group[string]*main.checkinAccount
+  '*func() (*main.CheckinAllResult, error)
+  CodeBuddyCNReady
+  json:"codeBuddyCNReady"
+  CodeBuddyCLIReady
+  json:"codeBuddyCLIReady"
+  **func(string) main.CodeBuddyCNSwitchResult
+  +*func(main.RefundRequest) main.RefundResult
+  .*func(string) (*main.CheckinStatusInfo, error)
+  /*func(main.VaultEntry) (main.VaultEntry, error)
+  VscodeCodeBuddyReady
+  json:"vscodeCodeBuddyReady"
+  0*struct { key net.hostLookupOrder; elem string }
+  1*func(int64, string) (main.AddOrderResult, error)
+  1*struct { key string; elem *main.checkinAccount }
+  2*[]struct { key net.hostLookupOrder; elem string }
+  3*[]struct { key string; elem *main.checkinAccount }
+  3*[8]struct { key net.hostLookupOrder; elem string }
+  CodeBuddyCNReason"json:"codeBuddyCNReason,omitempty"
+  4*[8]struct { key string; elem *main.checkinAccount }
+  7*struct { Items []main.PlatformOrder "json:\"items\"" }
+  LaunchCommandCodeBuddyCN
+  json:"launchCommandCodeBuddyCN"
+  8*struct { Token string "json:\"CODEBUDDY_AUTH_TOKEN\"" }
+  LaunchCommandCodeBuddyCNCleared0json:"launchCommandCodeBuddyCNCleared,omitempty"
+  V*struct { Env struct { Token string "json:\"CODEBUDDY_AUTH_TOKEN\"" } "json:\"env\"" }
+  X*struct { F uintptr; X0 func(int, main.checkinAccount); X1 int; X2 main.checkinAccount }
+  USTARole32ClassschemedomainBearer%s: %vimportcookiebearerrepeatfailedsqlitelockedBufferPublicbuddyxBuddyx"<>|*?planIdmodel=model:close-
+  vxifmaavxvnniBashToolprojectsenvelopenicknamehttps://detectedUSERNAMEProgramsusernamepasswordorderIdsdial tcpmodelId=,;"}
+  slot go/typesnet/httpgo/buildnetedns0tlsmlkemDurationfunctiondurationcheckingdownload
+  captchaIdconnectexdevice-id
+  lastLoginexpiresInno-sourceusedQuotaquotaUsedremainingavailablequotaUnitresetTimeperiodEndvault.datvault.keyisCreatorconvertedempty uid
+  /api/loginrefundCode 
+  HTTP_PROXYhttp_proxy.codebuddysessionId=requestId=2006-01-02
+  : codebuddycn
+  ageWSandboxShellcodebuddy-cnCodeBuddy CNworkbuddy.db$wbEncryptedenterpriseIdrefreshTokentodayChecked
+  codebuddy cnkernel32.dllLOCALAPPDATA
+  : todayCheckedIn%x-%x-%x-%x-%xDisplayVersionBUDDYX_PROFILE/.workbuddy-ai
+   %sresolved model=/.workbuddy-ai/
+  refund-progress
+  20060102-150405.buddyx-backup-
+  de-codebuddyrefreshExpiresAt
+  : %stoday_checked_inCodeBuddy CN.exeCryptProtectData
+  CodeBuddyExtension
+  /api/shop?size=100/api/orders/refundserver misbehavingconnection refused
+  : codebuddy-extensionProgram Files (x86)2006-01-02 15:04:05platform-token.json
+   HTTP %d/api/orders?size=100ELECTRON_RUN_AS_NODE
+  : CODEBUDDY_AUTH_TOKEN
+  Egyptian_HieroglyphsMeroitic_HieroglyphsRtlIsDosDeviceName_UGetProcessMemoryInfobcryptprimitives.dllLogValue panicked
+  c: already startedlink has been severedpackage not installedblock device requiredstate not recoverableread-only file systemstale NFS file handle
+   CodeBuddy CN/api/orders/%d/payloadC:\Program Files (x86)
+  9: bad public keyinvalid scalar encodinghttps://www.codebuddy.cnhttps://www.workbuddy.cnJSON 
+  : %sCodeBuddy CN 
+  : %w20060102-150405.000000000CodeBuddy CN Safe Storage
+   CodeBuddy CN
+  estroyDeviceInfoListSetupDiDestroyDriverInfoListfile descriptor in bad statedestination address requiredprotocol driver not attached
+  CODEBUDDY_INTERNET_ENVIRONMENT
+  CodeBuddyExtension 
+  RSA-3072 + AES-256-GCM + RSA-PSS/v2/billing/meter/checkin-status
+   CodeBuddy CN 
+   WorkBuddy 
+  iSetDeviceRegistryPropertyWtoo many levels of symbolic links
+  : %wcodebuddyextension/logs/codebuddyide
+   base64: %wCodeBuddy CN 
+   BUDDYX_PROFILE=settings.json 
+   VS Code CodeBuddy 
+   CodeBuddy CLI 
+   env.CODEBUDDY_AUTH_TOKEN
+   BUDDYX_PROFILE=%s 
+   WorkBuddy
+   "CodeBuddy CN"
+  =============================================================================CREATE INDEX IF NOT EXISTS idx_buddyx_local_cwd
+   ORDER BY COALESCE(last_activity_at, updated_at) DESC
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+      <title>Buddyx</title>
+      --glass-border: rgba(255, 255, 255, 0.12);
+  * { box-sizing: border-box; }

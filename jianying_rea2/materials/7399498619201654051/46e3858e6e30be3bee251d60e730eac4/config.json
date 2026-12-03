@@ -1,0 +1,26 @@
+{
+	"ae_tool" : "AmazingEditor",
+	"bALG_BACH_CONFIG" : true,
+	"effect" : 
+	{
+		"forceRender": true,
+		"Link" : 
+		[
+			{
+				"path" : "AmazingFeature/",
+				"type" : "AmazingFeature",
+				"zorder" : 8011
+			}
+		],
+		"model_names" : 
+		{
+			"alg_model" : 
+			[
+				"tt_fsnew_base_jianying",
+				"tt_freid"
+			]
+		}
+	},
+	"name" : "2021_11_29_15_20_18_ce4ec15850e411ecb439acde48001122",
+	"version" : "7.0.0"
+}

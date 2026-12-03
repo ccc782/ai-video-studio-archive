@@ -1,0 +1,28 @@
+{
+	"ImageBusinessSlider" : 
+	{
+		"LV" : 
+		{
+			"blur" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 75.0
+			},
+			"filter" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 20.0
+			},
+			"range" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 80.0
+			},
+			"speed" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 40.0
+			}
+		}
+	}
+}

@@ -1,0 +1,22 @@
+﻿{
+    "slug":  "grok-register",
+    "target_origin":  "C:\\AI Video Studio工程参考\\_upstream\\grok-register",
+    "sandbox":  "C:\\AI Video Studio工程参考\\_iso\\runs\\grok-register",
+    "rea_argument":  "C:\\AIVIDE~1\\_iso\\runs\\GROK-R~1\\src",
+    "mode":  "copy",
+    "isolated_at":  "2026-11-23T19:54:54.1935170+08:00",
+    "copy_seconds":  0.2,
+    "tree_sha256":  "8fbce0594393e6e2a528b3564ad22aaf7eb35f070558e710c5e0961c22208004",
+    "file_count":  146,
+    "total_bytes":  4591817,
+    "rea_version":  "6.10.1",
+    "node_version":  "v24.22.3",
+    "source_paths":  "",
+    "analyze_ok":  true,
+    "analyze_seconds":  7.5,
+    "evidence_id":  "ev_22caf26a3fb9d272c574243e3f12da9f73a7379a60187fd59321f9d8370544cf",
+    "facts":  "out/rea-facts.json",
+    "digest":  "out/summary.md",
+    "stdout_log":  "out/rea.stdout.log",
+    "stderr_log":  "out/rea.stderr.log"
+}

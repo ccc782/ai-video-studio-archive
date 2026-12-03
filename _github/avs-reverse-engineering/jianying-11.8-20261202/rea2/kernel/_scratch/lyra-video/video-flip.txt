@@ -1,0 +1,36 @@
+﻿Flip a video segment horizontally and/or vertically.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id <SEG_ID[,SEG_ID...]> ... 
+                              Target segment id; repeat --seg-id or pass a comma-separated list
+          --seg-type <TYPE[,TYPE...]> 
+                              Target segment type; must match this typed shortcut
+          --target-track <INDEX[,INDEX...]> 
+                              Target track index(es)
+          --seg-index <INDEX[,INDEX...]> 
+                              Comma-separated segment indexes within one target track, e.g.
+                              0,2,-1
+          --time-window <START,END> 
+                              Select segments overlapping the half-open timeline window
+                              [start,end); start must be less than end
+          --horizontal TEXT   Flip horizontally / left-right (true/false)
+          --vertical TEXT     Flip vertically / top-bottom (true/false)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Flip left-right only
+  $ lyra-cli draft video flip --seg-id <UUID> --horizontal true
+  # Flip both left-right and top-bottom
+  $ lyra-cli draft video flip --seg-id <UUID> --horizontal true --vertical true

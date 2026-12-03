@@ -1,0 +1,33 @@
+{
+	"setting" : 
+	{
+		"effect_adjust_params" : 
+		[
+			{
+				"default" : 0.75,
+				"effect_key" : "effects_adjust_blur",
+				"max" : 1.0,
+				"min" : 0.0
+			},
+			{
+				"default" :0.8,
+				"effect_key" : "effects_adjust_range",
+				"max" : 1.0,
+				"min" : 0.0
+			},
+			{
+				"default" : 0.4,
+				"effect_key" : "effects_adjust_speed",
+				"max" : 1.0,
+				"min" : 0.0
+			},
+			{
+				"default" : 0.2,
+				"effect_key" : "effects_adjust_filter",
+				"max" : 1.0,
+				"min" : 0.0
+			}
+			
+		]
+	}
+}

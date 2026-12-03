@@ -1,0 +1,15 @@
+{
+	"ae_tool" : "AmazingEditor",
+	"content" : {},
+	"requirement" : 
+	{
+		"3dFaceMeshPerspective" : true,
+		"FaceAttributes" : false,
+		"faceDetect" : true,
+		"faceVerify" : false,
+		"hairColor" : false,
+		"handDetect" : false
+	},
+	"tag" : "AMG_106859014142554532896312010637608630147",
+	"version" : "1.0"
+}

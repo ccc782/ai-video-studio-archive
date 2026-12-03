@@ -1,0 +1,31 @@
+%YAML 1.1
+--- !Material &1
+name: !<str> ""
+guid: {a: 5352703424459300835, b: 2558788719617998260}
+xshader: {localId: 1, path: xshader/curve_Sat_vs_Lum.xshader}
+properties:
+  __class: PropertySheet
+  name: !<str> ""
+  guid: {a: 18180095244323241464, b: 9441369485117427853}
+  floatmap:
+    __class: Map
+  vec4map:
+    __class: Map
+  vec3map:
+    __class: Map
+  vec2map:
+    __class: Map
+  mat4map:
+    __class: Map
+  texmap:
+    __class: Map
+  intmap:
+    __class: Map
+renderQueue: 1
+enabledMacros:
+  __class: Map
+  AE_AreaLightNum: !<str> 0
+  AE_DirLightNum: !<str> 0
+  AE_PointLightNum: !<str> 0
+  AE_SpotLightNum: !<str> 0
+mshaderPath: !<str> ""

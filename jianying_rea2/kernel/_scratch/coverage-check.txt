@@ -1,0 +1,102 @@
+文档数 22
+
+== 关键帧/插值: 总命中 45  文件 9
+   DRAFT-MODEL.md  x12
+   JSON-MAPPING.md  x8
+   UI-FEATURE-MAP.md  x6
+   RENDER-PIPELINE.md  x5
+
+== 导出参数/GOP/码率: 总命中 7  文件 4
+   UI-MENU-ENUMS.md  x2
+   RENDER-PIPELINE.md  x2
+   MODEL-ORIGINAL-VS-OPEN.md  x2
+   JSON-MAPPING.md  x1
+
+== 反调试/完整性: 总命中 2  文件 2
+   MODELS-AND-LOCALIZATION.md  x1
+   CRYPTO.md  x1
+
+== QML资源/qrc: 总命中 22  文件 4
+   UI-FEATURE-MAP.md  x12
+   README.md  x7
+   JIANYING-逆向报告.md  x2
+   RUNTIME-ARCHITECTURE.md  x1
+
+== vimo资源体系: 总命中 11  文件 3
+   UI-MENU-ENUMS.md  x8
+   XML-SCHEMA.md  x2
+   JSON-MAPPING.md  x1
+
+== 子草稿/subdraft: 总命中 35  文件 6
+   DRAFT-MODEL.md  x15
+   CRYPTO.md  x7
+   JIANYING-逆向报告.md  x5
+   CRYPTO-MODEL.md  x4
+
+== 多机位: 总命中 5  文件 2
+   TIMELINE-KERNEL.md  x3
+   UI-MENU-ENUMS.md  x2
+
+== 命名管道帧协议: 总命中 36  文件 7
+   RUNTIME-ARCHITECTURE.md  x16
+   README.md  x10
+   RENDER-PIPELINE.md  x4
+   MODEL-ORIGINAL-VS-OPEN.md  x2
+
+== mojo接口: 总命中 31  文件 4
+   RUNTIME-ARCHITECTURE.md  x19
+   README.md  x7
+   UI-FEATURE-MAP.md  x4
+   UI-MENU-ENUMS.md  x1
+
+== CEF bridge: 总命中 42  文件 9
+   RUNTIME-ARCHITECTURE.md  x14
+   RENDER-PIPELINE.md  x8
+   README.md  x4
+   MODELS-AND-LOCALIZATION.md  x4
+
+== byteNN容器: 总命中 94  文件 5
+   MODELS-AND-LOCALIZATION.md  x56
+   MODEL-ORIGINAL-VS-OPEN.md  x22
+   RENDER-PIPELINE.md  x10
+   ASSET-FORMAT.md  x4
+
+== 向量索引: 总命中 7  文件 2
+   MODELS-AND-LOCALIZATION.md  x5
+   MODEL-ORIGINAL-VS-OPEN.md  x2
+
+== 音频引擎/混音: 总命中 23  文件 9
+   JSON-MAPPING.md  x7
+   UI-MENU-ENUMS.md  x4
+   UI-FEATURE-MAP.md  x3
+   XML-SCHEMA.md  x2
+
+== 插件体系: 总命中 15  文件 7
+   UI-FEATURE-MAP.md  x5
+   JSON-MAPPING.md  x3
+   RENDER-PIPELINE.md  x2
+   ASSET-FORMAT.md  x2
+
+== 云侧协议: 总命中 9  文件 5
+   RUNTIME-ARCHITECTURE.md  x4
+   UI-FEATURE-MAP.md  x2
+   RENDER-PIPELINE.md  x1
+   JIANYING-逆向报告.md  x1
+
+== 色彩管理/HDR: 总命中 14  文件 6
+   RENDER-PIPELINE.md  x6
+   JSON-MAPPING.md  x4
+   XML-SCHEMA.md  x1
+   UI-FEATURE-MAP.md  x1
+
+== 字体/文本排版: 总命中 13  文件 4
+   XML-SCHEMA.md  x5
+   JSON-MAPPING.md  x5
+   UI-FEATURE-MAP.md  x2
+   CLI-CONTRACT.md  x1
+
+== 吸附阈值算法: 总命中 11  文件 4
+   TIMELINE-KERNEL.md  x5
+   README.md  x3
+   UI-FEATURE-MAP.md  x2
+   RENDER-PIPELINE.md  x1

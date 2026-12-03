@@ -1,0 +1,393 @@
+{
+  "id": "travel",
+  "version": 2,
+  "name": "旅行 · Vlog",
+  "for": "出行、徒步、自驾、城市漫游：一两天到一周的行程剪成 1–3 分钟。开场高光闪切接片头大标题；按天、按地点分章（DAY 卡、地点卡带海拔）；风景卡点混剪、照片快门快闪；对白跳切跟着配乐的拍；结尾一句感受、「下一站，见」",
+  "aspects": [
+    "9:16",
+    "16:9"
+  ],
+  "rhythm": {
+    "pad": {
+      "inMs": 50,
+      "outMs": 80
+    },
+    "audibleRoles": [
+      "A_camera",
+      "reaction",
+      "insert"
+    ],
+    "tighten": {
+      "roles": [
+        "A_camera"
+      ],
+      "maxPauseMs": 450,
+      "keepMs": 160,
+      "edgeMs": 300,
+      "minPieceMs": 500
+    },
+    "maxBrollSeconds": 2.4
+  },
+  "coldOpen": {
+    "flashes": 4,
+    "seconds": 1.0,
+    "mood": "uplifting"
+  },
+  "edges": {
+    "in": 0,
+    "out": 1.6
+  },
+  "transitions": {
+    "default": "cut"
+  },
+  "chapterCut": {
+    "kind": "dissolve",
+    "seconds": 0.4,
+    "note": "推镜(zoom-in)更像旅行片,但分层渲染还画不了推镜转场,会把 4K HDR 视频退回浏览器逐帧画(导出不稳);引擎原生支持后改回 zoom-in"
+  },
+  "grade": {
+    "default": "0.12 0.03 0.12 -0.2 0.3",
+    "note": "暖调胶片:暖一点、暗部抬一点、高光压一点,四角轻压暗(第 5 个数是暗角)。分层渲染原生画暗角(灰度遮罩乘进去),不退浏览器"
+  },
+  "music": {
+    "moods": [
+      "uplifting",
+      "warm",
+      "chill",
+      "fun"
+    ],
+    "keywords": {
+      "uplifting": [
+        "energetic",
+        "warm",
+        "fun"
+      ],
+      "warm": [
+        "warm",
+        "chill"
+      ],
+      "reflective": [
+        "chill",
+        "calm"
+      ],
+      "closing": [
+        "warm",
+        "calm"
+      ]
+    },
+    "attack": 0.1,
+    "release": 0.5,
+    "fade": [
+      0.4,
+      1.6
+    ],
+    "crossfade": 1.0,
+    "minSegment": 20,
+    "avoid": [
+      "tense",
+      "dramatic",
+      "mysterious"
+    ]
+  },
+  "sfx": {
+    "flash": {
+      "files": [
+        "sfx/whoosh-fast-soft.flac"
+      ],
+      "gain": 0.75,
+      "sync": 0.1
+    },
+    "chapter": {
+      "files": [
+        "sfx/whoosh-medium.flac"
+      ],
+      "gain": 0.85,
+      "sync": 0.23,
+      "minGap": 6
+    },
+    "photo": {
+      "files": [
+        "sfx/shutter-light.flac"
+      ],
+      "gain": 0.7,
+      "minGap": 0.3
+    },
+    "opener": {
+      "files": [
+        "sfx/shimmer.flac"
+      ],
+      "gain": 0.55
+    },
+    "day": {
+      "files": [
+        "sfx/swipe.flac"
+      ],
+      "gain": 0.7
+    },
+    "place": {
+      "files": [
+        "sfx/pop-in.flac"
+      ],
+      "gain": 0.6
+    },
+    "punch": {
+      "files": [
+        "sfx/pop-large.flac"
+      ],
+      "gain": 0.7
+    },
+    "ending": {
+      "files": [
+        "sfx/sting-warm.flac"
+      ],
+      "gain": 0.6
+    }
+  },
+  "stills": {
+    "loop": "push-in",
+    "sfx": "photo",
+    "flash": "flash",
+    "note": "照片慢慢推近(分层渲染原生画,SDR 成片;导出保留 HDR 时退浏览器);快门的闪一下用一张白闪包装页叠在照片上"
+  },
+  "components": {
+    "opener": {
+      "page": "pages/opener.html",
+      "length": 3.4,
+      "lane": "title",
+      "slots": {
+        "title": "#title",
+        "sub": "#sub",
+        "place": "#place",
+        "kicker": "#kicker"
+      },
+      "fonts": [
+        "fonts/SmileySans-Oblique.ttf.woff2",
+        "fonts/travel-kai.woff2",
+        "fonts/DSEG7Classic-Bold.woff2"
+      ]
+    },
+    "day": {
+      "page": "pages/day.html",
+      "length": 2.6,
+      "lane": "corner",
+      "slots": {
+        "day": "#day",
+        "date": "#date",
+        "place": "#place"
+      },
+      "fonts": [
+        "fonts/SmileySans-Oblique.ttf.woff2",
+        "fonts/travel-kai.woff2"
+      ]
+    },
+    "place": {
+      "page": "pages/place.html",
+      "length": 2.8,
+      "lane": "corner",
+      "slots": {
+        "name": "#name",
+        "meta": "#meta"
+      },
+      "fonts": [
+        "fonts/travel-kai.woff2",
+        "fonts/DSEG7Classic-Bold.woff2"
+      ]
+    },
+    "punch": {
+      "page": "pages/punch.html",
+      "length": 1.4,
+      "lane": "center",
+      "slots": {
+        "text": "#text"
+      },
+      "fonts": [
+        "fonts/DouyinSansBold.ttf"
+      ]
+    },
+    "say": {
+      "page": "pages/say.html",
+      "length": 3.6,
+      "lane": "center",
+      "slots": {
+        "text": "#text"
+      },
+      "fonts": [
+        "fonts/travel-kai.woff2"
+      ]
+    },
+    "ending": {
+      "page": "pages/ending.html",
+      "length": 4.0,
+      "lane": "title",
+      "slots": {
+        "title": "#title",
+        "kicker": "#kicker"
+      },
+      "fonts": [
+        "fonts/travel-kai.woff2",
+        "fonts/DSEG7Classic-Bold.woff2"
+      ]
+    },
+    "flash": {
+      "page": "pages/flash.html",
+      "length": 0.3,
+      "lane": "fx",
+      "slots": {}
+    }
+  },
+  "wrap": {
+    "opener": {
+      "component": "opener"
+    },
+    "day": {
+      "component": "day"
+    },
+    "place": {
+      "component": "place",
+      "delay": 0.2
+    },
+    "say": {
+      "component": "say",
+      "delay": 0.8
+    },
+    "ending": {
+      "title": "下一站，见"
+    }
+  },
+  "overlays": {
+    "title_main": "punch",
+    "callout": "punch"
+  },
+  "cut": {
+    "maxCells": 14,
+    "pauseMs": 350
+  },
+  "captions": {
+    "on": true,
+    "pos": {
+      "x": 0.5,
+      "y": 0.74
+    },
+    "maxWidthPct": 80,
+    "align": "center",
+    "font": {
+      "family": "PingFang SC",
+      "sizePct": 5.4,
+      "weight": 600,
+      "italic": false,
+      "letterSpacingEm": 0.02,
+      "lineHeight": 1.35,
+      "upper": false
+    },
+    "fill": "#FFF8EC",
+    "stroke": {
+      "widthEm": 0.035,
+      "color": "rgba(29,43,51,0.55)"
+    },
+    "shadow": {
+      "dxEm": 0,
+      "dyEm": 0.035,
+      "blurEm": 0.14,
+      "color": "rgba(0,0,0,0.45)"
+    },
+    "box": null,
+    "karaoke": null,
+    "voices": {
+      "本人": "#FFF8EC",
+      "*": "#D6EEF2"
+    },
+    "selfBy": "auto",
+    "language": "zh",
+    "bilingual": false
+  },
+  "audio": {
+    "dialogueLufs": -16,
+    "ambientLufs": -28,
+    "ambient": true,
+    "musicLufs": -20,
+    "duckDb": -8,
+    "strikeDb": -22,
+    "sfxLufs": -22,
+    "peakDbtp": -1.5,
+    "maxBoostDb": 18
+  },
+  "score": {
+    "sections": {
+      "hook": {
+        "music": "opener",
+        "cut": "beat",
+        "beats": [
+          2,
+          2
+        ],
+        "level": "front"
+      },
+      "story": {
+        "cut": "speech",
+        "level": "bed"
+      },
+      "rally": {
+        "music": "high",
+        "cut": "beat",
+        "beats": [
+          1,
+          2
+        ],
+        "level": "front"
+      },
+      "ending": {
+        "music": "ending",
+        "cut": "speech",
+        "level": "front"
+      }
+    },
+    "story": {
+      "music": [
+        "opener",
+        "groove",
+        "groove2",
+        "groove",
+        "groove2"
+      ],
+      "chapterSeconds": 45
+    },
+    "snap": {
+      "maxMoveBeats": 0.5,
+      "downbeatBonus": 0.4,
+      "beatBonus": 0.3,
+      "half": true
+    },
+    "levels": {
+      "front": -16,
+      "bed": -26
+    },
+    "duckDb": {
+      "front": -10,
+      "bed": -7
+    },
+    "targets": {
+      "speechRatio": [
+        0.35,
+        0.92
+      ],
+      "maxPauseSec": 0.9,
+      "sceneCutOnBeat": 0.45,
+      "sceneCutOnHalfBeat": 0.65,
+      "beatCutOnBeat": 0.9,
+      "hookSec": [
+        3,
+        10
+      ],
+      "punchPerMin": [
+        0.3,
+        3
+      ],
+      "musicCoverage": 0.95,
+      "shotMedianSec": [
+        0.8,
+        4
+      ]
+    },
+    "targetsNote": "旅行片比对白片画面多、话少:说话占比下限放宽到 35%。配乐没人说话时台前 −16 LUFS;对白段垫底 −26、说话时再压 7 dB;开场 / 卡点 / 结尾台前,说话时压 10 dB。11-08 实测(人声分离后量):垫底 −22 / 压 4 时说话段配乐只比人声低 4.7 dB,−24 / 压 6 时 8.3 dB;参考片 10–13.5 dB,调研建议 15–20"
+  }
+}

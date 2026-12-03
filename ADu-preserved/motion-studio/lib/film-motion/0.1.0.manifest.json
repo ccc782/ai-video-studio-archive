@@ -1,0 +1,14 @@
+{
+  "profile": "adudir.film-motion-release/1",
+  "name": "film-motion",
+  "version": "0.1.0",
+  "license": "MIT",
+  "file": "film-motion-0.1.0.mjs",
+  "bytes": 9766,
+  "sha256": "77de194b7bb7ed3e293ea7fcfa3f8380bab5fb330c1d6ace071b0dc860b7d072",
+  "hosting": {
+    "projectCopy": "vendor/film-motion@0.1.0.mjs",
+    "adudir": "__film/lib/film-motion/0.1.0.mjs"
+  },
+  "changes": "first release: paint(root, t, {tier, beats}) — entrances/exits, staggered children, text reveal, emphasis and camera steps on hits, ambient, beat bumps, from data- attributes"
+}

@@ -1,0 +1,43 @@
+{
+    "transition": {
+        "defaultDura": 1.6,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "效果进度",
+                "type": "float",
+                "default": 0.4683749999402789,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "driftSpeed",
+                "effect_key_cn": "driftSpeed",
+                "type": "float",
+                "default": 1,
+                "min": 0,
+                "max": 2
+            },
+            {
+                "effect_key": "grainDensity",
+                "effect_key_cn": "grainDensity",
+                "type": "float",
+                "default": 1.1,
+                "min": 0.5,
+                "max": 3
+            },
+            {
+                "effect_key": "grainIntensity",
+                "effect_key_cn": "grainIntensity",
+                "type": "float",
+                "default": 2,
+                "min": 0,
+                "max": 2
+            }
+        ]
+    }
+}

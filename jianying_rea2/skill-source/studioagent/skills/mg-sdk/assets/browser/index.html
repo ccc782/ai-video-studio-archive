@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MG 动画</title>
+  <style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#111827}canvas{width:100%;height:100%;object-fit:contain}</style>
+</head>
+<body>
+<canvas id="animation" width="1280" height="720"></canvas>
+<script>
+(() => {
+  const canvas = document.getElementById('animation');
+  const ctx = canvas.getContext('2d');
+  let parameters = {title:'灵感，开始流动', accent:'#6ee7b7'};
+  const clamp = value => Math.max(0, Math.min(1, value));
+  function draw(time) {
+    const {width, height} = canvas;
+    ctx.resetTransform(); ctx.globalAlpha = 1;
+    ctx.fillStyle = '#111827'; ctx.fillRect(0, 0, width, height);
+    const progress = 1 - (1 - clamp(time / 1.2)) ** 3;
+    const x = width * (0.15 + progress * 0.35);
+    const y = height * 0.40 - Math.sin(clamp(time / 1.2) * Math.PI) * height * 0.14;
+    ctx.fillStyle = parameters.accent;
+    ctx.beginPath(); ctx.arc(x, y, height * 0.12, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = clamp((time - 0.6) / 0.6);
+    ctx.fillStyle = '#f9fafb'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.font = `600 ${Math.round(height * 0.075)}px sans-serif`;
+    ctx.fillText(parameters.title, width / 2, height * 0.72);
+    ctx.globalAlpha = 1;
+  }
+  window.__LYRA_MG_SOURCE__ = {
+    version:1, capture:'canvas', canvas,
+    initialize({width, height, params}) {canvas.width = width; canvas.height = height; parameters = {...parameters, ...params};},
+    updateParameters({params}) {parameters = {...parameters, ...params};},
+    renderFrame({time_ms, params}) {parameters = {...parameters, ...params}; draw(time_ms / 1000);}
+  };
+  // A static first frame is useful when opening the source directly; the Host owns playback.
+  draw(0);
+})();
+</script>
+</body>
+</html>

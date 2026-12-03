@@ -1,0 +1,29 @@
+{
+    "params": {
+        "ending_control": "1.0",
+        "duration": 3000,
+        "ratio": "3:4",
+        "tab_id": "from-image",
+        "motion_speed": "Moderate",
+        "media_mode": "serial",
+        "model": "dit_start_end_dreamontage_ar",
+        "prompt": "主体固定不动，镜头围绕主体快速丝滑环绕到主体背后,再绕回主体正面，电影画质,4K视觉",
+        "frame_type": "both_frame",
+        "ability_list": [],
+        "lens_motion_type": "Still",
+        "prompt_source": "custom"
+    },
+    "infos": {
+        "default_duration": 3000,
+        "min_duration": 2000,
+        "max_duration": 5000,
+        "duration_step": 1000,
+        "support_ratio": [
+            "1:1",
+            "3:4",
+            "4:3",
+            "16:9",
+            "9:16"
+        ]
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "version": "9.3.0",
+    "effect": {
+        "Link": [
+            {
+                "zorder": 8011, 
+                "path": "AmazingFeature/", 
+                "type": "AmazingFeature"
+            }
+        ],
+        "model_names": {
+            "matting": ["tt_matting"],
+            "faceDetect": ["tt_face"]
+        }
+    }, 
+    "bALG_BACH_CONFIG": true, 
+    "name": "2021_08_13_15_52_39_6e9fe1a1fc0b11eb8a01acde48001122"
+}

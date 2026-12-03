@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "about": "ADu Director's own rules for what may show in a film: what protects the person (what looks like a secret), the names that are ours (never a hit), faces to confirm, and the frame words keep to. 总指挥 11-15: another company's names and brands, words and phrases, our subtitle style and labels are the rules of our own films (rules/own-films.rules.json, in the account's rules.json of the machines that make them), never a check of a person's own film. An account's rules (<app data>/rules.json) and a project's (.adudir-motion/rules.json) are laid on top.",
+  "brands": {
+    "allow": [
+      "阿杜导演",
+      "ADuDir",
+      "ADu Director",
+      "AduNext",
+      "阿杜Next",
+      "MotionGit",
+      "adu-motion",
+      "Aripu",
+      "OpenAiCut"
+    ]
+  },
+  "secrets": {
+    "deny": [
+      "api[-_ ]?keys?",
+      "\\.key\\b",
+      "密钥",
+      "\\bsk-(?=(?:[^\\d\\s]*\\d){3})[A-Za-z0-9_-]{20,}",
+      "Bearer\\s+[A-Za-z0-9._-]{16,}",
+      "\\b(?:secret|password|passwd|token|口令)\\s*[:=：]\\s*\\S{6,}"
+    ],
+    "warn": [
+      "\\bsecrets?\\.(?:md|txt|json)\\b",
+      "\\bpasswords?\\.(?:md|txt|json)\\b"
+    ]
+  },
+  "faces": "confirm",
+  "notes": [
+    "Maps and lists of regions: Hong Kong, Macao and Taiwan belong to China (EP34). Not checked automatically: look at every map."
+  ],
+  "layout": {
+    "safe": 0.05,
+    "subtitles": true,
+    "uprightCenter": 0.04,
+    "about": "the frame words keep to (a4 report ④): out of the subtitle band when subtitles are on; and for an upright film (9:16) its words not shifted to one side as a whole (their middle at most 4% of the width off). The title-safe frame (5% each side) is an extra the person turns on (用户 11-09: 安全框 or 竖屏遮挡区 among the preview's guides, upright films only; a landscape film has none): only then are words outside it said. The editor marks what breaks it while paused"
+  }
+}

@@ -1,0 +1,6 @@
+Music Separation uses Meta's HTDemucs v4 model (Demucs 4.0.1).
+Instrument Separation uses the six-source htdemucs_6s checkpoint from the
+same release to estimate drums, bass, other sounds, vocals, guitar and piano.
+Source: https://github.com/facebookresearch/demucs
+The neural graph is converted to ONNX; Flux implements the STFT, inverse STFT,
+window normalization and overlap-add in its native audio processing runtime.

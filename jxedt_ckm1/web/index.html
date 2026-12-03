@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>驾考循环刷题 · 科目一 / 科目四</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="tb-left">
+    <span class="logo">驾考<span class="logo-acc">循环</span>刷题</span>
+    <span class="round-tag" id="roundTag">第 1 轮</span>
+  </div>
+  <div class="tb-right">
+    <button class="icon-btn" id="btnStats" title="数据统计">📊</button>
+    <button class="icon-btn" id="btnTable" title="速记口诀">📖</button>
+    <button class="icon-btn" id="btnSetting" title="设置">⚙️</button>
+  </div>
+</header>
+
+<div class="progress-wrap">
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="progress-text" id="progressText">准备中…</div>
+</div>
+
+<main id="app">
+
+  <!-- 首页 -->
+  <section class="screen active" id="screen-home">
+    <div class="hero">
+      <h1>循序渐进 · 循环刷题</h1>
+      <p class="hero-sub">答错的题自动入库 · 循环重考 · 全部轮完进入下一轮</p>
+    </div>
+
+    <!-- 科目切换 -->
+    <div class="subject-tabs" id="subjectTabs">
+      <button class="subj active" data-sub="1">科目一<span class="subj-n" id="n1">8151</span></button>
+      <button class="subj" data-sub="4">科目四<span class="subj-n" id="n4">—</span></button>
+    </div>
+
+    <div class="stats-grid" id="homeStats"></div>
+
+    <div class="mode-list">
+      <div class="mode-card" data-mode="continue">
+        <div class="mc-icon">▶️</div>
+        <div class="mc-body">
+          <div class="mc-title">继续练习</div>
+          <div class="mc-desc" id="continueDesc">从上次断开的地方接着做</div>
+        </div>
+      </div>
+
+      <div class="mode-card" data-mode="sequence">
+        <div class="mc-icon">📋</div>
+        <div class="mc-body">
+          <div class="mc-title">顺序训练</div>
+          <div class="mc-desc" id="seqDesc">按题库原顺序逐题过，适合第一遍通读</div>
+        </div>
+      </div>
+
+      <div class="mode-card" data-mode="random">
+        <div class="mc-icon">🎲</div>
+        <div class="mc-body">
+          <div class="mc-title">随机训练</div>
+          <div class="mc-desc">全库乱序出题，错题循环重考，一轮接一轮</div>
+        </div>
+      </div>
+
+      <div class="mode-card" data-mode="topic">
+        <div class="mc-icon">🎯</div>
+        <div class="mc-body">
+          <div class="mc-title">专项练习</div>
+          <div class="mc-desc">按章节 / 题型 / 关键词精准打击</div>
+        </div>
+      </div>
+
+      <div class="mode-card" data-mode="hard">
+        <div class="mc-icon">🔥</div>
+        <div class="mc-body">
+          <div class="mc-title">难题攻克</div>
+          <div class="mc-desc" id="hardDesc">错题库 + 多选题 + 易错题集中攻</div>
+        </div>
+      </div>
+
+      <div class="mode-card" data-mode="exam">
+        <div class="mc-icon">📝</div>
+        <div class="mc-body">
+          <div class="mc-title">模拟考试</div>
+          <div class="mc-desc" id="examDesc">科目一 100 题 / 45 分钟 / 90 分及格</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专项练习选择 -->
+  <section class="screen" id="screen-topic">
+    <div class="subhead">
+      <button class="back-btn" data-back="home">‹ 返回</button>
+      <h2>专项练习</h2>
+    </div>
+    <div class="tabs" id="topicTabs">
+      <button class="tab active" data-topic="chapter">按章节</button>
+      <button class="tab" data-topic="type">按题型</button>
+      <button class="tab" data-topic="skill">按技巧类型</button>
+      <button class="tab" data-topic="kw">关键词搜索</button>
+    </div>
+    <div id="topicBody"></div>
+  </section>
+
+  <!-- 做题 -->
+  <section class="screen" id="screen-quiz">
+    <div class="quiz-head">
+      <button class="back-btn" id="quizBack">‹ 退出</button>
+      <div class="quiz-meta">
+        <span id="quizType">判断题</span>
+        <span id="quizIndex">1 / 100</span>
+      </div>
+    </div>
+
+    <div class="qcard">
+      <div class="q-tags">
+        <span class="tag tag-round" id="qTagRound">第1轮</span>
+        <span class="tag tag-ch" id="qTagChapter"></span>
+        <span class="tag" id="qTagType"></span>
+      </div>
+      <div class="q-text" id="qText"></div>
+      <div class="q-img" id="qImg"></div>
+      <div class="options" id="qOptions"></div>
+
+      <div class="feedback" id="qFeedback"></div>
+
+      <div class="skill-box" id="qSkill">
+        <div class="skill-head">💡 本题技巧</div>
+        <div class="skill-body" id="qSkillText"></div>
+      </div>
+
+      <div class="explain-box" id="qExplain">
+        <div class="explain-head">📘 本题解析</div>
+        <div class="explain-body" id="qExplainText"></div>
+      </div>
+
+      <div class="comment-box" id="qComment">
+        <div class="comment-head">💬 考友互动</div>
+        <div class="comment-body" id="qCommentText"></div>
+      </div>
+    </div>
+
+    <div class="quiz-footer">
+      <button class="btn btn-ghost" id="btnPrev">上一题</button>
+      <button class="btn btn-primary" id="btnNext" disabled>下一题</button>
+    </div>
+  </section>
+
+  <!-- 统计 -->
+  <section class="screen" id="screen-stats">
+    <div class="subhead">
+      <button class="back-btn" data-back="home">‹ 返回</button>
+      <h2>刷题数据</h2>
+    </div>
+    <div class="stats-detail" id="statsDetail"></div>
+    <button class="btn btn-danger" id="btnReset">清空全部进度</button>
+  </section>
+
+  <!-- 口诀表 -->
+  <section class="screen" id="screen-table">
+    <div class="subhead">
+      <button class="back-btn" data-back="home">‹ 返回</button>
+      <h2>速记口诀总表</h2>
+    </div>
+    <div class="tabs" id="tableTabs">
+      <button class="tab active" data-tab="score">记分</button>
+      <button class="tab" data-tab="penalty">罚款吊销</button>
+      <button class="tab" data-tab="revoke">禁考年限</button>
+      <button class="tab" data-tab="vis">能见度</button>
+      <button class="tab" data-tab="limit">限速</button>
+    </div>
+    <div class="table-wrap" id="tableView"></div>
+  </section>
+
+  <!-- 设置 -->
+  <section class="screen" id="screen-setting">
+    <div class="subhead">
+      <button class="back-btn" data-back="home">‹ 返回</button>
+      <h2>设置</h2>
+    </div>
+    <div class="setting-list">
+      <label class="set-row"><span>答完立即显示本题技巧</span><input type="checkbox" id="setAutoSkill" checked></label>
+      <label class="set-row"><span>答错的题重排到本轮末尾再考</span><input type="checkbox" id="setRequeue" checked></label>
+      <label class="set-row"><span>一轮结束后自动进入下一轮</span><input type="checkbox" id="setAutoRound" checked></label>
+      <label class="set-row"><span>显示考友互动</span><input type="checkbox" id="setComment"></label>
+      <label class="set-row"><span>显示本题解析</span><input type="checkbox" id="setExplain" checked></label>
+      <label class="set-row"><span>顺序训练时跳过已答对的题</span><input type="checkbox" id="setSkipOk"></label>
+    </div>
+  </section>
+
+  <!-- 轮次完成弹窗 -->
+  <div class="modal" id="modalRound">
+    <div class="modal-card">
+      <h3 id="mrTitle">第 1 轮完成！</h3>
+      <div class="mr-stats" id="mrStats"></div>
+      <div class="mr-actions">
+        <button class="btn btn-primary" id="mrNext">进入下一轮</button>
+        <button class="btn btn-ghost" id="mrWrong">先刷错题</button>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<script src="bank.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+    "effect": [
+               {
+               "name": "CrossZoom",
+               "vertexShader": "resource1/shader/CrossZoom.vert",
+               "vUniforms": [],
+               "fragmentShader": "resource1/shader/CrossZoom.frag",
+               "fUniforms": [
+                              {
+                                  "name": "inputWidth",
+                                  "type": 200
+                              },
+                              {
+                                  "name": "inputHeight",
+                                  "type": 201
+                              },
+                              {
+                                "name": "strength",
+                                "type": 3,
+                                "data": [0.4]
+                              },
+                              {
+                                  "name": "inputImageTexture",
+                                  "type": 103,
+                                  "inputTextureIndex": 0
+                              },
+                              {
+                                  "name": "inputImageTexture2",
+                                  "type": 103,
+                                  "inputTextureIndex": 1
+                              },
+                              {
+                                  "name":"progress",
+                                  "type": 3007,
+                                  "timeType": 2,
+                                  "keyframes": [
+                                      {
+                                          "time": 0.0,
+                                          "value": 0.0,
+                                          "function": "Linear"
+                                      },
+                                      {
+                                          "time": 1.0,
+                                          "value": 1.0, 
+                                          "function": "Linear"
+                                      }                                                                                                                   
+                               ]
+                              }                                                                                                                    
+                             ]
+               }                                
+               ],
+    "version": 1.0
+}
+
+
+
+
+

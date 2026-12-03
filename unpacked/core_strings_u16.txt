@@ -1,0 +1,19 @@
+balance|
+|quota|insufficient
+[^\w
+^(l$|left|
+^(r$|right|
+^(t$|top|
+^(b$|bottom|
+^(cy|middle|
+^(cx|center|centre|
+ENOENT|not recognized|
+402|balance|
+|insufficient|billing|credit
+404|model.*(not|
+)|not.?found|does not exist|unknown model
+not recognized|ENOENT|
+accompaniment
+!?]$
+node:readline
+node:inspector

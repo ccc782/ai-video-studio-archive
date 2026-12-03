@@ -1,0 +1,49 @@
+﻿=== https:// occurrences (cleaned) ===
+  http://creditsbalanceenabledmessagecheckedsuccessalreadyskippedAPPDATAAppDataRoaming.configapp.log%s
+  https://detectedUSERNAMEProgramsusernamepasswordorderIdsdial
+  https://wails.iohttpcookiemaxnumapplication/wasmSETTINGS_TIMEOUTFRAME_SIZE_ERRORhttp:
+  http://localhost:8080
+  https://www.codebuddy.cnhttps://www.workbuddy.cnJSON
+  https://www.workbuddy.cnJSON
+  http://wails.localhost/*missing
+  https://work-api.ai876.xyzELECTRON_NO_ATTACH_CONSOLEELECTRON_FORCE_IS_PACKAGED
+  http://wails.localhost:*/*x-wails-stream-chunk-totalx-wails-stream-chunk-indexcannot
+  https://www.workbuddy.cn/billing/meter/get-user-resource-summary
+  https://github.com/wailsapp/wails/issues
+  https://go.dev/issue/66821):
+  https://go.dev/pkg/crypto/rsa#hdr-Minimum_key_size)tls:
+  http://www.w3.org/2000/svg
+  http://www.w3.org/1999/xlink
+  http://www.w3.org/1999/02/22-rdf-syntax-ns#
+  http://ns.adobe.com/exif/1.0/
+  https://vuejs.org/error-reference/#runtime-$
+  http://www.w3.org/1998/Math/MathML
+  https://v3.wails.io/learn/build/#using-a-browser-for-development
+  https://ai876.xyz/tutorial2.html
+  https://v3.wails.io/
+  https://v3.wails.io/feedback/
+  http://schemas.microsoft.com/SMI/2005/WindowsSettings
+  http://schemas.microsoft.com/SMI/2016/WindowsSettings
+
+=== crypto identifiers ===
+  0x00839A09  b'AES-GCM'
+  0x0071B678  b'chacha20'
+  0x008402E2  b'scrypt'
+  0x00700032  b'hkdf'
+  0x006F9A07  b'crypto/aes'
+  0x00BADD18  b'chromius'
+  0x0082E01E  b'v10'
+  0x0082E039  b'v11'
+  0x0083765C  b'DPAPI'
+  0x0083766E  b'CryptUnprotectData'
+  0x00836805  b'Safe Storage'
+  0x00719C75  b'encrypted_key'
+
+=== context around work-api / ai876 ===
+  [work-api.ai876.xyz] ...b'p fileWindowsGetStringRawBuffer%08x-%04x-%04x-%04x-%012x\xe8\xaf\xbb\xe5\x8f\x96\xe8\xb4\xa6\xe5\x8f\xb7\xe6\x96\x87\xe4\xbb\xb6\xe5\xa4\xb1\xe8\xb4\xa5: https://work-api.ai876.xyzELECTRON_NO_ATTACH_CONSOLEELECTRON_FORCE_IS_PACKAGED\xe7\xbb\x93\xe6\x9d\x9f\xe8\xbf\x9b\xe7\xa8\x8b %d \xe5\xa4\xb1\xe8\xb4\xa5: %wratelimit \xe6\x89'
+  [ai876.xyz] ...b'dowsGetStringRawBuffer%08x-%04x-%04x-%04x-%012x\xe8\xaf\xbb\xe5\x8f\x96\xe8\xb4\xa6\xe5\x8f\xb7\xe6\x96\x87\xe4\xbb\xb6\xe5\xa4\xb1\xe8\xb4\xa5: https://work-api.ai876.xyzELECTRON_NO_ATTACH_CONSOLEELECTRON_FORCE_IS_PACKAGED\xe7\xbb\x93\xe6\x9d\x9f\xe8\xbf\x9b\xe7\xa8\x8b %d \xe5\xa4\xb1\xe8\xb4\xa5: %wratelimit \xe6\x89'
+  [ai876.xyz] ...b'class:`toast`},Tg={class:`rl-pop__head`},Eg=5,Dg=3e3,Og=`a445566`,kg=3,Ag=5e3,jg=`https://ai876.xyz/tutorial2.html`,Mg=5e3;Io(tr({__name:`App`,setup(e){let t=B(`home`),n=B(!1),r=B(``),i=B(v'
+  [workbuddy.cn] ...b'd verifyed25519: bad public keyinvalid scalar encodinghttps://www.codebuddy.cnhttps://www.workbuddy.cnJSON \xe6\xa0\xbc\xe5\xbc\x8f\xe4\xb8\x8d\xe5\x90\x88\xe6\xb3\x95: %w\xe8\xae\xa2\xe5\x8d\x95\xe8\xb4\xa6\xe5\x8f\xb7\xe7\xbc\xba\xe5\xb0\x91\xe6\xa0\x87\xe8\xaf\x86\xe8\xb4\xa6\xe5\x8f\xb7\xe5\x86\x85\xe5\xae\xb9\xe6\x97\xa0\xe6\xb3\x95\xe8\xa7\xa3\xe6\x9e\x90\xe6\x97\xa0\xe6\x9c\x89\xe6\x95\x88\xe5\x87\xad\xe8\xaf\x81\xef\xbc\x8c'
+  [workbuddy.cn] ...b'dentity elementcryptobyte: BuilderContinuation reallocated a fixed-size bufferhttps://www.workbuddy.cn/billing/meter/get-user-resource-summary\xe5\x86\x99\xe5\x85\xa5 VS Code \xe7\x99\xbb\xe5\xbd\x95\xe6\x80\x81\xe5\xa4\xb1\xe8\xb4\xa5\xef\xbc\x88\xe5\x8e\x9f\xe6\x96\x87\xe4\xbb\xb6\xe5\xb7\xb2\xe5\xa4\x87\xe4\xbb'
+  [codebuddy.cn] ...b' reset\xe5\x90\xaf\xe5\x8a\xa8\xe5\xa4\xb1\xe8\xb4\xa5: %wC:\\Program Filescodebuddy-ide-cnSending request:0123456789abcdefwww.codebuddy.cnrefreshExpiresIntarget uid emptyapplication/jsonsubscriptionNameareaInfoComplete"updated_a'
+  [codebuddy.cn] ...b' on curveEd25519 sign and verifyed25519: bad public keyinvalid scalar encodinghttps://www.codebuddy.cnhttps://www.workbuddy.cnJSON \xe6\xa0\xbc\xe5\xbc\x8f\xe4\xb8\x8d\xe5\x90\x88\xe6\xb3\x95: %w\xe8\xae\xa2\xe5\x8d\x95\xe8\xb4\xa6\xe5\x8f\xb7\xe7\xbc\xba\xe5\xb0\x91\xe6\xa0\x87\xe8\xaf\x86\xe8\xb4\xa6\xe5\x8f\xb7\xe5\x86\x85\xe5\xae\xb9\xe6\x97\xa0\xe6\xb3\x95'

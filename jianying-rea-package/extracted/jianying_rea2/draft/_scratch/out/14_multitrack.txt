@@ -1,0 +1,62 @@
+# 1) 找 video+text+text+audio+text 的草稿，逐轨 dump
+## C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\.recycle_bin\2.陪玩乱玩梗直接飞升\draft_info.json
+- duration=1070220000
+- 非空材料表: {'audios': 1, 'speeds': 295, 'texts': 482, 'videos': 294}
+- track#0 type=video flag=0 attribute=0 name='主视频' id=fe43c420 segs=294
+  - render_index: {0: 294}
+  - track_render_index: {0: 294}
+  - track_attribute: {0: 294}
+  - material_id 去重数: 294 / 294 段
+  - extra_material_refs 长度: {1: 294}
+  - 段 id 重复: 无
+- track#1 type=text flag=0 attribute=0 name='标题' id=ecb7ddca segs=5
+  - render_index: {1: 5}
+  - track_render_index: {0: 5}
+  - track_attribute: {0: 5}
+  - material_id 去重数: 5 / 5 段
+  - extra_material_refs 长度: {1: 5}
+  - 段 id 重复: 无
+- track#2 type=text flag=0 attribute=0 name='字幕' id=6370645b segs=476
+  - render_index: {2: 476}
+  - track_render_index: {0: 476}
+  - track_attribute: {0: 476}
+  - material_id 去重数: 476 / 476 段
+  - extra_material_refs 长度: {1: 476}
+  - 段 id 重复: 无
+- track#3 type=audio flag=0 attribute=0 name='开头口播' id=36798712 segs=1
+  - render_index: {3: 1}
+  - track_render_index: {0: 1}
+  - track_attribute: {0: 1}
+  - material_id 去重数: 1 / 1 段
+  - extra_material_refs 长度: {1: 1}
+  - 段 id 重复: 无
+- track#4 type=text flag=0 attribute=0 name='水印' id=5c761f66 segs=1
+  - render_index: {4: 1}
+  - track_render_index: {0: 1}
+  - track_attribute: {0: 1}
+  - material_id 去重数: 1 / 1 段
+  - extra_material_refs 长度: {1: 1}
+  - 段 id 重复: 无
+
+# 2) 2.陪玩乱玩梗直接飞升：294 视频段 / 294 videos 行 —— 去重键检查
+- videos 行数=294, 不同 id=294, 不同 path=2, 不同 material_name=2
+- 视频段数=294, 不同 material_id=294
+- duration=1070220000 主轨求和=1070000000 差=220000
+- transitions 表条数: 0
+- 主轨相邻段 gap 分布: {0: 293}
+- 每段 target.duration 种类数=18 ; source.duration 种类数=18
+- transition 样本: []
+- 段里是否有 extra 指向 transitions: Counter({1: 294})
+
+# 3) 各草稿 videos 行 id 唯一性 + 段-材料基数
+- `2.陪玩乱玩梗直接飞升`: videos=294 (唯一 id 294) 视频段=294 不同 material_id=294
+- `打手洗号`: videos=1 (唯一 id 1) 视频段=134 不同 material_id=1
+- `D44F88C0-1DC2-4D5D-B260-B65685AAD43E`: videos=1 (唯一 id 1) 视频段=134 不同 material_id=1
+- `视频切片`: videos=1 (唯一 id 1) 视频段=433 不同 material_id=1
+- `AFC9E2C5-EC83-4C61-80F3-14ADDDFB3BAD`: videos=1 (唯一 id 1) 视频段=433 不同 material_id=1
+- `试剪02-啄木鸟怒斥`: videos=1 (唯一 id 1) 视频段=1 不同 material_id=1
+- `f4a2a8b3-d779-48c4-97be-c10d9081b20d`: videos=1 (唯一 id 1) 视频段=1 不同 material_id=1
+- `snaptest`: videos=1 (唯一 id 1) 视频段=25 不同 material_id=1
+- `B4903C74-0070-49C2-B360-AD8CD52B165E`: videos=1 (唯一 id 1) 视频段=25 不同 material_id=1
+- `批量剪辑视频`: videos=1 (唯一 id 1) 视频段=25 不同 material_id=1
+- `B4903C74-0070-49C2-B360-AD8CD52B165E`: videos=1 (唯一 id 1) 视频段=25 不同 material_id=1

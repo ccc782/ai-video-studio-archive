@@ -1,0 +1,786 @@
+{
+ "manifest": {
+  "schemaVersion": 1,
+  "packageName": "@chatcut/flux-win32-x64",
+  "version": "2.0.6",
+  "platform": "win32-x64",
+  "gitSha": "5e1ae2f761f27bdaeaab09b0c2a1a0681a651b78",
+  "onnxRuntime": {
+   "linkage": "static",
+   "version": "1.30.0"
+  },
+  "fileCount": 849,
+  "totalBytes": 209529288,
+  "byDir": {
+   "(root)": {
+    "count": 25,
+    "bytes": 87212002
+   },
+   "inference": {
+    "count": 10,
+    "bytes": 72138975
+   },
+   "appearance-textures": {
+    "count": 660,
+    "bytes": 38453330
+   },
+   "geometry": {
+    "count": 4,
+    "bytes": 7096714
+   },
+   "licenses": {
+    "count": 99,
+    "bytes": 3296957
+   },
+   "builtin-pixel-effects": {
+    "count": 48,
+    "bytes": 838724
+   },
+   "asset-preview": {
+    "count": 3,
+    "bytes": 492586
+   }
+  }
+ },
+ "audioEffects": [
+  {
+   "id": "builtin:audio-effect-chorus",
+   "name": "Chorus",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-compressor",
+   "name": "Compressor",
+   "props": 6
+  },
+  {
+   "id": "builtin:audio-effect-deesser",
+   "name": "De-esser",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-delay",
+   "name": "Delay / Echo",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-dialogue-clarity",
+   "name": "Dialogue Clarity",
+   "props": 2
+  },
+  {
+   "id": "builtin:audio-effect-dialogue-level",
+   "name": "Dialogue Level",
+   "props": 6
+  },
+  {
+   "id": "builtin:audio-effect-distortion",
+   "name": "Saturation / Distortion",
+   "props": 3
+  },
+  {
+   "id": "builtin:audio-effect-dynamic-equalizer",
+   "name": "Dynamic EQ",
+   "props": 9
+  },
+  {
+   "id": "builtin:audio-effect-equalizer",
+   "name": "Equalizer",
+   "props": 18
+  },
+  {
+   "id": "builtin:audio-effect-flanger",
+   "name": "Flanger",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-gain",
+   "name": "Gain",
+   "props": 1
+  },
+  {
+   "id": "builtin:audio-effect-gate",
+   "name": "Noise Gate",
+   "props": 6
+  },
+  {
+   "id": "builtin:audio-effect-hall",
+   "name": "Hall",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-high-pass",
+   "name": "High-pass Filter",
+   "props": 2
+  },
+  {
+   "id": "builtin:audio-effect-limiter",
+   "name": "Limiter",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-low-pass",
+   "name": "Low-pass Filter",
+   "props": 2
+  },
+  {
+   "id": "builtin:audio-effect-pan",
+   "name": "Pan",
+   "props": 1
+  },
+  {
+   "id": "builtin:audio-effect-phaser",
+   "name": "Phaser",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-reverb",
+   "name": "Reverb",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-small-room",
+   "name": "Small Room",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-subtle-echo",
+   "name": "Subtle Echo",
+   "props": 4
+  },
+  {
+   "id": "builtin:audio-effect-telephone",
+   "name": "Telephone",
+   "props": 2
+  }
+ ],
+ "audioTransitions": [
+  {
+   "id": "builtin:transition-audio-constant-gain",
+   "name": "Constant Gain",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-audio-exponential-fade",
+   "name": "Exponential Fade",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-audio-fade-through-silence",
+   "name": "Fade Through Silence",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-audio-cross-fade",
+   "name": "Constant Power",
+   "props": 0
+  }
+ ],
+ "pixelTransitions": [
+  {
+   "id": "builtin:transition-anticipation-zoom",
+   "name": "Anticipation Zoom",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-clean-line-wipe",
+   "name": "Clean Line Wipe",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-cross-dissolve",
+   "name": "Cross Dissolve",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-dip-to-black",
+   "name": "Dip to Black",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-flash",
+   "name": "Flash",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-blend",
+   "name": "blend",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-push-down",
+   "name": "push-down",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-push-left",
+   "name": "push-left",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-push-right",
+   "name": "push-right",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-push-up",
+   "name": "push-up",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-slide-down",
+   "name": "slide-down",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-slide-left",
+   "name": "slide-left",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-slide-right",
+   "name": "slide-right",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-slide-up",
+   "name": "slide-up",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-barn-door-h",
+   "name": "wipe-barn-door-h",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-barn-door-v",
+   "name": "wipe-barn-door-v",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-circle",
+   "name": "wipe-circle",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-down",
+   "name": "wipe-down",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-left",
+   "name": "wipe-left",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-rect",
+   "name": "wipe-rect",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-right",
+   "name": "wipe-right",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-wipe-up",
+   "name": "wipe-up",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-frei0r-xfade0r",
+   "name": "xfade0r",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-impact-shake",
+   "name": "Impact Shake",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-luma-blend",
+   "name": "Luma Blend",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-organic-dissolve",
+   "name": "Organic Light Dissolve",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-page-curl",
+   "name": "Page Curl",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-rack-focus",
+   "name": "Rack Focus",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-soft-wipe",
+   "name": "Soft Wipe",
+   "props": 0
+  },
+  {
+   "id": "builtin:transition-whip-pan",
+   "name": "Whip Pan",
+   "props": 0
+  }
+ ],
+ "pixelEffects": [
+  {
+   "id": "builtin:effect-ai-portrait-matte",
+   "name": "AI Portrait Matte",
+   "props": 9
+  },
+  {
+   "id": "builtin:effect-ai-smart-object-matte",
+   "name": "AI Smart Object Matte",
+   "props": 9
+  },
+  {
+   "id": "builtin:effect-ape",
+   "name": "Ape Face",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-ascii-rain",
+   "name": "ASCII Rain",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-awkward",
+   "name": "Awkward",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-big-head",
+   "name": "Big Head",
+   "props": 7
+  },
+  {
+   "id": "builtin:effect-bigmouth",
+   "name": "Big Mouth Monkey",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-brain-confusion",
+   "name": "Brain Confusion",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-camera-tracking",
+   "name": "Camera Tracking",
+   "props": 10
+  },
+  {
+   "id": "builtin:canon-log3-709",
+   "name": "Canon Log3 to Canon 709",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-circle-mask",
+   "name": "Circle Mask",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-color-wheels",
+   "name": "Color Wheels",
+   "props": 9
+  },
+  {
+   "id": "builtin:effect-cool-red-eye",
+   "name": "Cool Red Eye",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-crt",
+   "name": "CRT Retro",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-custom-curves",
+   "name": "Custom Curves",
+   "props": 8
+  },
+  {
+   "id": "builtin:effect-dome-magnifier",
+   "name": "Dome Magnifier",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-doubt",
+   "name": "Doubt",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-down",
+   "name": "Loading…",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-face-laser-eyes",
+   "name": "Face Laser Eyes",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-face-tracking-zoom",
+   "name": "Face Tracking Zoom",
+   "props": 6
+  },
+  {
+   "id": "builtin:effect-frei0r-autothresh0ld",
+   "name": "autothreshold",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-c0rners",
+   "name": "c0rners",
+   "props": 15
+  },
+  {
+   "id": "builtin:effect-frei0r-camerashake",
+   "name": "Camera Shake Ultimate",
+   "props": 8
+  },
+  {
+   "id": "builtin:effect-frei0r-cartoon",
+   "name": "Cartoon",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-colordistance",
+   "name": "Color Distance",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-colorhalftone",
+   "name": "colorhalftone",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-frei0r-defish0r",
+   "name": "Defish0r",
+   "props": 11
+  },
+  {
+   "id": "builtin:effect-frei0r-dither",
+   "name": "dither",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-edgeglow",
+   "name": "Edgeglow",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-frei0r-elastic-scale",
+   "name": "Elastic scale filter",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-frei0r-emboss",
+   "name": "emboss",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-frei0r-flippo",
+   "name": "Flippo",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-glow",
+   "name": "Glow",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-heatmap0r",
+   "name": "heatmap0r",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-frei0r-lenscorrection",
+   "name": "Lens Correction",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-frei0r-letterb0xed",
+   "name": "LetterB0xed",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-ndvi",
+   "name": "NDVI filter",
+   "props": 10
+  },
+  {
+   "id": "builtin:effect-frei0r-nosync0r",
+   "name": "nosync0r",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-perspective",
+   "name": "Perspective",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-frei0r-pixeliz0r",
+   "name": "pixeliz0r",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-frei0r-posterize",
+   "name": "posterize",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-primaries",
+   "name": "primaries",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-rgbsplit0r",
+   "name": "rgbsplit0r",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-scanline0r",
+   "name": "scanline0r",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-frei0r-sharpness",
+   "name": "Sharpness",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-sigmoidaltransfer",
+   "name": "sigmoidaltransfer",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-frei0r-sobel",
+   "name": "Sobel",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-frei0r-softglow",
+   "name": "softglow",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-frei0r-squareblur",
+   "name": "Squareblur",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-threelay0r",
+   "name": "threelay0r",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-frei0r-threshold0r",
+   "name": "Threshold0r",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-frei0r-twolay0r",
+   "name": "Twolay0r",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-gaunt",
+   "name": "Gaunt",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-gaussian-blur",
+   "name": "Gaussian Blur",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-ghost",
+   "name": "Graffiti Ghost",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-hair-regions",
+   "name": "Hair Regions",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-hand-landmarks",
+   "name": "Hand Landmarks",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-highlight",
+   "name": "Highlight",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-inspiration",
+   "name": "Inspiration",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-laser-eyes",
+   "name": "Laser Eyes",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-lightning",
+   "name": "Lightning Eyes",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-linear-mask",
+   "name": "Linear Mask",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-local-mosaic",
+   "name": "Local Mosaic",
+   "props": 6
+  },
+  {
+   "id": "builtin:effect-lost",
+   "name": "Lost",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-luma-key",
+   "name": "Black Overlay (Screen)",
+   "props": 4
+  },
+  {
+   "id": "builtin:lut",
+   "name": "LUT",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-magnify",
+   "name": "Magnifying Glass",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-person-focus",
+   "name": "Person Focus",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-person-regions",
+   "name": "Person Regions",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-pose-landmarks",
+   "name": "Body Landmarks",
+   "props": 0
+  },
+  {
+   "id": "builtin:effect-question-marks",
+   "name": "Question Marks",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-rect-mask",
+   "name": "Rectangle Mask",
+   "props": 7
+  },
+  {
+   "id": "builtin:effect-red-face",
+   "name": "Red Hot Face",
+   "props": 6
+  },
+  {
+   "id": "builtin:effect-sad",
+   "name": "Sad",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-shake",
+   "name": "Camera Shake",
+   "props": 5
+  },
+  {
+   "id": "builtin:effect-shuai",
+   "name": "Gloomy",
+   "props": 6
+  },
+  {
+   "id": "builtin:slog3-s709",
+   "name": "Sony S-Log3 s709",
+   "props": 1
+  },
+  {
+   "id": "builtin:effect-stone",
+   "name": "Stone",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-surprise",
+   "name": "Surprise",
+   "props": 4
+  },
+  {
+   "id": "builtin:effect-thanks",
+   "name": "Really Thanks",
+   "props": 2
+  },
+  {
+   "id": "builtin:effect-tilt-shift",
+   "name": "Tilt-Shift",
+   "props": 7
+  },
+  {
+   "id": "builtin:effect-what",
+   "name": "Is Something Wrong",
+   "props": 3
+  },
+  {
+   "id": "builtin:effect-zoom",
+   "name": "Zoom",
+   "props": 7
+  }
+ ],
+ "runtimes": [
+  {
+   "name": "audio-web-runtime.js",
+   "bytes": 684788
+  },
+  {
+   "name": "caption-runtime.js",
+   "bytes": 2272934
+  },
+  {
+   "name": "module-graph-runtime.js",
+   "bytes": 332356
+  },
+  {
+   "name": "motion-graphic-html-runtime.js",
+   "bytes": 7270729
+  },
+  {
+   "name": "motion-graphic-remotion-runtime.js",
+   "bytes": 5520410
+  },
+  {
+   "name": "pixel-html-runtime.js",
+   "bytes": 8342443
+  },
+  {
+   "name": "pixel-web-runtime.js",
+   "bytes": 1081887
+  },
+  {
+   "name": "render-item-runtime.js",
+   "bytes": 8764
+  },
+  {
+   "name": "text-runtime.js",
+   "bytes": 5635
+  }
+ ]
+}

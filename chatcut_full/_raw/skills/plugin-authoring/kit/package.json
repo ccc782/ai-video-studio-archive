@@ -1,0 +1,13 @@
+{
+  "name": "chatcut-plugin-authoring-kit",
+  "private": true,
+  "version": "0.10.10",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "esbuild": "0.27.3",
+    "typescript": "5.9.2"
+  }
+}

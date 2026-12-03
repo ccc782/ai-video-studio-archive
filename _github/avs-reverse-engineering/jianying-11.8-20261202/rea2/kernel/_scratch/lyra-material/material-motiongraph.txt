@@ -1,0 +1,30 @@
+﻿MotionGraph runtime-data expert operations.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h, --help                            Print this help message and exit
+      --channel <online|test|local_test[@ppe-ppe_<env>]> 
+                                        Material request channel. Use `online`, `test`, or `local_test`;
+                                        append `@ppe-ppe_<env>` to route one request to PPE.
+  -v, --version                         Show version information and exit.
+      --jq TEXT                         Pretty-print JSON output; with an optional selector like
+                                        .result.items[0].id, output the selected JSON value instead of
+                                        the full schema envelope.
+
+SUBCOMMANDS:
+  build-runtime-manifest                Expert: build MotionGraph runtime_data_manifest from the package
+                                        runtime_data_acquisition_recipe.
+
+WORKFLOW
+  build-runtime-manifest  strictly resolves package recipe steps into a standard runtime_data_manifest. It is the only public material motiongraph expert command.
+  Other runtime-data atomic steps are hidden internal steps dispatched by the orchestrator.
+
+NOTE
+  Normal Agent calls should use `draft effect motiongraph generate/apply`. Use this command only when the package runtime_data_manifest must be materialized explicitly.
+  Produces subject_alpha.v1 / subject_transform.v1 / plane_quad.v1 with time_base=draft_us (frame time_us rebased to 0). Apply via `draft effect motiongraph apply --resource <package> --runtime-data-manifest <manifest>`; the legacy `draft effect add --type motiongraph` form remains accepted.

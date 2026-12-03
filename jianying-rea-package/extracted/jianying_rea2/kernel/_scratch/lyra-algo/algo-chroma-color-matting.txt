@@ -1,0 +1,31 @@
+﻿Run chroma color matting on a target segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target video segment id (raw id, no seg_id= prefix)
+          --color TEXT        Key color to remove, e.g. #00FF00FF (#RRGGBBAA)
+          --intensity TEXT    Normalized keying intensity in [0,1] or 0%-100%
+          --shadow TEXT       Shadow strength, numeric (0.0 - 1.0)
+          --edge-smooth TEXT  Edge smoothing, numeric (0.0 - 1.0)
+          --spill TEXT        Spill removal, numeric (0.0 - 1.0)
+          --path TEXT         Chroma resource package path; defaults to bundled Chroma2
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Key out a green screen color
+  $ lyra-cli draft algo chroma-color-matting --seg-id <UUID> --color #00FF00FF
+  # Key out with fine-tuned intensity / shadow / edge / spill
+  $ lyra-cli draft algo chroma-color-matting --seg-id <UUID> --color #00FF00FF \
+      --intensity 0.8 --shadow 0.2 --edge-smooth 0.3 --spill 0.4

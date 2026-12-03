@@ -1,0 +1,48 @@
+扫描 138674 个文件
+
+== B-roll [utf8]  21 处
+   <APP>\agent_runtime_addon.node  @0x5c8cde
+   <APP>\CefCreator.dll  @0x1a4a4e
+   <APP>\DeepAgentsService.dll  @0x2a48ae
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068.dmp  @0xcca0b
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068_1.dmp  @0xcca0b
+   <APP>\eh_core_dump_2026-11-04_21-12-26-683.dmp  @0xcadcb
+
+== 上下分屏 [utf8]  1 处
+   <UD>\Cache\agentCache\inspirations\867981887809786.json  @0x65
+
+== 抖音视频搜索 [utf8]  11 处
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068.dmp  @0xcc65e
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068_1.dmp  @0xcc65e
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123.dmp  @0x46f72
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123_1.dmp  @0x46f72
+   <APP>\eh_core_dump_2026-11-20_14-12-03-169.dmp  @0x1010a9
+   <APP>\eh_core_dump_2026-11-20_14-12-03-169_1.dmp  @0x1010a9
+
+== 粗剪素材 [utf8]  13 处
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068.dmp  @0xc7edd
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068_1.dmp  @0xc7edd
+   <APP>\eh_core_dump_2026-11-04_21-12-26-683.dmp  @0xc75e2
+   <APP>\eh_core_dump_2026-11-04_21-12-26-683_1.dmp  @0xc75e2
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123.dmp  @0x45f82
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123_1.dmp  @0x45f82
+
+== 素材推荐 [utf16]  2 处
+   <UD>\CEF\Cache\Code Cache\js\124f4d09f229ba13_0  @0x701bc
+   <UD>\CEF\Cache\Code Cache\js\33082a4711b1f389_0  @0x701bc
+
+== 素材推荐 [utf8]  11 处
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068.dmp  @0xcabf4
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068_1.dmp  @0xcabf4
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123.dmp  @0x4a3f2
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123_1.dmp  @0x4a3f2
+   <APP>\eh_core_dump_2026-11-20_14-12-03-169.dmp  @0xff63f
+   <APP>\eh_core_dump_2026-11-20_14-12-03-169_1.dmp  @0xff63f
+
+== 轨道整理 [utf8]  14 处
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068.dmp  @0xcc1bb
+   <APP>\eh_core_dump_2026-10-30_20-57-38-068_1.dmp  @0xcc1bb
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123.dmp  @0xc5664
+   <APP>\eh_core_dump_2026-11-05_15-00-09-123_1.dmp  @0xc5664
+   <APP>\eh_core_dump_2026-11-20_14-12-03-169.dmp  @0x100c06
+   <APP>\eh_core_dump_2026-11-20_14-12-03-169_1.dmp  @0x100c06

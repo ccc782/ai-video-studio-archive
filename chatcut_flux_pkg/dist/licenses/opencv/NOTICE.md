@@ -1,0 +1,1 @@
+Flux includes reduced numerical routines adapted from OpenCV 2.4 under its BSD license. The face-surface solver implements matrix multiplication, Jacobi SVD, Cholesky factorization, Rodrigues transforms, DLT and Levenberg–Marquardt without an OpenCV runtime dependency.

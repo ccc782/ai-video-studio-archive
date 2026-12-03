@@ -1,0 +1,1011 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://adudir.com/contracts/motion/v1",
+  "title": "Motion V2 App contract v1",
+  "description": "Schema validation permits incomplete drafts. validate_film_plan additionally enforces coverage, selected authored-group requirements, time, tracking and audio contracts before a build.",
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "frame": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "templateSelection": {
+      "type": "object",
+      "required": [
+        "template_id",
+        "style_id",
+        "package_id",
+        "package_version",
+        "engine_version",
+        "selection_source"
+      ],
+      "properties": {
+        "template_id": {
+          "type": "string"
+        },
+        "style_id": {
+          "type": "string"
+        },
+        "package_id": {
+          "type": "string"
+        },
+        "package_version": {
+          "type": "string"
+        },
+        "engine_version": {
+          "type": "string"
+        },
+        "selection_source": {
+          "const": "user"
+        },
+        "layout": {
+          "enum": [
+            "landscape",
+            "portrait"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-A"
+            },
+            "package_id": {
+              "const": "classic-performance"
+            },
+            "package_version": {
+              "const": "1.0.0"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-B"
+            },
+            "package_id": {
+              "const": "continuous-performance"
+            },
+            "package_version": {
+              "const": "1.0.0"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-C"
+            },
+            "package_id": {
+              "const": "stage-performance"
+            },
+            "package_version": {
+              "const": "1.0.0"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-D"
+            },
+            "package_id": {
+              "const": "editorial-performance"
+            },
+            "package_version": {
+              "const": "1.2.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape",
+                "portrait"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-E"
+            },
+            "package_id": {
+              "const": "kinetic-performance"
+            },
+            "package_version": {
+              "const": "1.2.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape",
+                "portrait"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "02"
+            },
+            "style_id": {
+              "const": "02-A"
+            },
+            "package_id": {
+              "const": "paper-balance"
+            },
+            "package_version": {
+              "const": "1.0.0"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "02"
+            },
+            "style_id": {
+              "const": "02-B"
+            },
+            "package_id": {
+              "const": "paper-ball-performance"
+            },
+            "package_version": {
+              "const": "1.0.0"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "03"
+            },
+            "style_id": {
+              "const": "03-A"
+            },
+            "package_id": {
+              "const": "anim4-showcase-macro"
+            },
+            "package_version": {
+              "const": "1.3.1-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape",
+                "portrait"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "04"
+            },
+            "style_id": {
+              "const": "04-A"
+            },
+            "package_id": {
+              "const": "doubao-console-performance"
+            },
+            "package_version": {
+              "const": "0.3.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape",
+                "portrait"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "05"
+            },
+            "style_id": {
+              "const": "05-A"
+            },
+            "package_id": {
+              "const": "vivid-sticker-performance"
+            },
+            "package_version": {
+              "const": "0.2.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "landscape",
+                "portrait"
+              ]
+            }
+          }
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-A"
+            },
+            "package_id": {
+              "const": "classic-performance"
+            },
+            "package_version": {
+              "const": "1.1.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "portrait"
+              ]
+            }
+          },
+          "required": [
+            "layout"
+          ]
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-B"
+            },
+            "package_id": {
+              "const": "continuous-performance"
+            },
+            "package_version": {
+              "const": "1.1.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "portrait"
+              ]
+            }
+          },
+          "required": [
+            "layout"
+          ]
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "01"
+            },
+            "style_id": {
+              "const": "01-C"
+            },
+            "package_id": {
+              "const": "stage-performance"
+            },
+            "package_version": {
+              "const": "1.1.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "portrait"
+              ]
+            }
+          },
+          "required": [
+            "layout"
+          ]
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "02"
+            },
+            "style_id": {
+              "const": "02-A"
+            },
+            "package_id": {
+              "const": "paper-balance"
+            },
+            "package_version": {
+              "const": "1.1.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "portrait"
+              ]
+            }
+          },
+          "required": [
+            "layout"
+          ]
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "02"
+            },
+            "style_id": {
+              "const": "02-B"
+            },
+            "package_id": {
+              "const": "paper-ball-performance"
+            },
+            "package_version": {
+              "const": "1.1.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "portrait"
+              ]
+            }
+          },
+          "required": [
+            "layout"
+          ]
+        },
+        {
+          "properties": {
+            "template_id": {
+              "const": "06"
+            },
+            "style_id": {
+              "const": "06-A"
+            },
+            "package_id": {
+              "const": "vibrant-color-performance"
+            },
+            "package_version": {
+              "const": "0.1.0-candidate"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            },
+            "layout": {
+              "enum": [
+                "portrait"
+              ]
+            }
+          },
+          "required": [
+            "layout"
+          ]
+        }
+      ]
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "path",
+        "filename",
+        "sha256",
+        "size_bytes",
+        "kind"
+      ],
+      "properties": {
+        "asset_id": {
+          "$ref": "#/$defs/id"
+        },
+        "path": {
+          "type": "string"
+        },
+        "filename": {
+          "type": "string"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kind": {
+          "enum": [
+            "image",
+            "video",
+            "audio",
+            "subtitle",
+            "master",
+            "tracking",
+            "font"
+          ]
+        },
+        "attachment_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration_ms": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    },
+    "cue": {
+      "type": "object",
+      "required": [
+        "id",
+        "start_ms",
+        "end_ms",
+        "text"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "index": {
+          "type": "integer"
+        },
+        "start_ms": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end_ms": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "raw_text": {
+          "type": "string"
+        },
+        "line": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "anchor": {
+      "type": "object",
+      "required": [
+        "id",
+        "output_frame",
+        "source"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "output_frame": {
+          "$ref": "#/$defs/frame"
+        },
+        "source": {
+          "enum": [
+            "manual_verified",
+            "aligned",
+            "needs_review"
+          ]
+        },
+        "word_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "additionalProperties": false
+    },
+    "group": {
+      "type": "object",
+      "required": [
+        "id",
+        "package_id",
+        "package_version",
+        "group_id",
+        "start_frame",
+        "end_frame",
+        "source_cue_ids",
+        "slots",
+        "cues"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "package_id": {
+          "$ref": "#/$defs/id"
+        },
+        "package_version": {
+          "const": "1.0.0"
+        },
+        "group_id": {
+          "$ref": "#/$defs/id"
+        },
+        "start_frame": {
+          "$ref": "#/$defs/frame"
+        },
+        "end_frame": {
+          "$ref": "#/$defs/frame"
+        },
+        "source_cue_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "uniqueItems": true
+        },
+        "slots": {
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "asset_id": {
+                    "$ref": "#/$defs/id"
+                  },
+                  "text": {
+                    "type": "string"
+                  },
+                  "original_audio_enabled": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          }
+        }
+      }
+    },
+    "continuity": {
+      "type": "object",
+      "required": [
+        "from_group_id",
+        "to_group_id",
+        "kind",
+        "visual_intent",
+        "audio_intent"
+      ],
+      "properties": {
+        "from_group_id": {
+          "$ref": "#/$defs/id"
+        },
+        "to_group_id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "enum": [
+            "continuous",
+            "cut",
+            "turn",
+            "chapter"
+          ]
+        },
+        "visual_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "audio_intent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_build_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "filmPlan": {
+      "type": "object",
+      "required": [
+        "fps",
+        "width",
+        "height",
+        "total_frames",
+        "groups",
+        "package_lock",
+        "continuity",
+        "audio_plan"
+      ],
+      "properties": {
+        "fps": {
+          "const": 60
+        },
+        "width": {
+          "const": 1920
+        },
+        "height": {
+          "const": 1080
+        },
+        "total_frames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/group"
+          }
+        },
+        "package_lock": {
+          "type": "object",
+          "required": [
+            "engine_commit",
+            "engine_version"
+          ],
+          "properties": {
+            "engine_commit": {
+              "const": "f1465a0cf55225bbd6fff05a4867976811b9b652"
+            },
+            "engine_version": {
+              "const": "3.13.0-rc.2"
+            }
+          }
+        },
+        "continuity": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/continuity"
+          }
+        },
+        "audio_plan": {
+          "$ref": "#/$defs/audioPlan"
+        },
+        "external_font_bindings": {
+          "type": "object",
+          "maxProperties": 32,
+          "propertyNames": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/fontBinding"
+          }
+        }
+      }
+    },
+    "audioPlan": {
+      "type": "object",
+      "required": [
+        "policy",
+        "mixer_count",
+        "narration",
+        "events"
+      ],
+      "properties": {
+        "policy": {
+          "const": "template_first"
+        },
+        "mixer_count": {
+          "const": 1
+        },
+        "template_event_policy": {
+          "const": "preserve_all"
+        },
+        "narration": {
+          "type": "object",
+          "required": [
+            "asset_id"
+          ],
+          "properties": {
+            "asset_id": {
+              "$ref": "#/$defs/id"
+            }
+          }
+        },
+        "compiled_template_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "origin",
+              "group_instance_id",
+              "start_frame",
+              "duration_frames",
+              "asset_id"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "origin": {
+                "enum": [
+                  "template",
+                  "user_adopted"
+                ]
+              },
+              "group_instance_id": {
+                "$ref": "#/$defs/id"
+              },
+              "start_frame": {
+                "type": "integer"
+              },
+              "duration_frames": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "asset_id": {
+                "$ref": "#/$defs/id"
+              },
+              "boundary_policy": {
+                "const": "explicit_trim"
+              }
+            }
+          }
+        }
+      }
+    },
+    "tracking": {
+      "type": "object",
+      "required": [
+        "sha256",
+        "timebase",
+        "coordinate_space",
+        "subject_id",
+        "total_frames"
+      ],
+      "properties": {
+        "asset_id": {
+          "$ref": "#/$defs/id"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "timebase": {
+          "const": "output_frames"
+        },
+        "coordinate_space": {
+          "enum": [
+            "normalized",
+            "source_pixels"
+          ]
+        },
+        "subject_id": {
+          "$ref": "#/$defs/id"
+        },
+        "total_frames": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "narrationMaster": {
+      "type": "object",
+      "required": [
+        "fps",
+        "total_frames",
+        "source_asset_id",
+        "sha256",
+        "tracking",
+        "cue_ids",
+        "cue_ranges"
+      ],
+      "properties": {
+        "fps": {
+          "const": 60
+        },
+        "total_frames": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_asset_id": {
+          "$ref": "#/$defs/id"
+        },
+        "sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "cue_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          }
+        },
+        "tracking": {
+          "$ref": "#/$defs/tracking"
+        },
+        "edit_map": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "source_start_frame",
+              "source_end_frame",
+              "output_start_frame"
+            ],
+            "properties": {
+              "source_start_frame": {
+                "$ref": "#/$defs/frame"
+              },
+              "source_end_frame": {
+                "$ref": "#/$defs/frame"
+              },
+              "output_start_frame": {
+                "$ref": "#/$defs/frame"
+              }
+            }
+          }
+        },
+        "cue_ranges": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "start_frame",
+              "end_frame"
+            ],
+            "properties": {
+              "id": {
+                "$ref": "#/$defs/id"
+              },
+              "start_frame": {
+                "$ref": "#/$defs/frame"
+              },
+              "end_frame": {
+                "$ref": "#/$defs/frame"
+              }
+            }
+          }
+        }
+      }
+    },
+    "mutation": {
+      "type": "object",
+      "required": [
+        "project_id",
+        "base_revision"
+      ],
+      "properties": {
+        "project_id": {
+          "$ref": "#/$defs/id"
+        },
+        "base_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_action_id": {
+          "$ref": "#/$defs/id"
+        }
+      }
+    },
+    "previewRequest": {
+      "type": "object",
+      "required": [
+        "build_id",
+        "seek_seq",
+        "output_frame"
+      ],
+      "properties": {
+        "build_id": {
+          "$ref": "#/$defs/id"
+        },
+        "seek_seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "output_frame": {
+          "$ref": "#/$defs/frame"
+        }
+      }
+    },
+    "fontBinding": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "usage_confirmed"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "usage_confirmed": {
+          "type": "boolean",
+          "const": true
+        }
+      }
+    }
+  }
+}

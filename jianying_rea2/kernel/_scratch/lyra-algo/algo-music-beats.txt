@@ -1,0 +1,46 @@
+﻿Detect music beats or melody points.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT       Target segment id (required; raw id, no seg_id= prefix)
+          --level TEXT        Algorithm level, e.g. 0 / 1 / 2
+          --mode TEXT         Detection target: beat (rhythm points) / melody (melody points)
+          --level-count TEXT  Beat level granularity: 2 or 5 (default 5). When 2, --level must
+                              be 0 or 1
+          --apply TEXT        Apply detected beat points to the draft: true / false
+          --return-beats-info TEXT 
+                              Return detected beat details: true / false
+          --need-audio-has-music TEXT 
+                              Require music-content detection: true / false
+          --music-id TEXT     Music material id
+          --music-beat-query TEXT 
+                              Music beat query mode
+          --upload-vid TEXT   Uploaded media vid
+          --output-dir TEXT   Directory for beat-analysis output
+          --timeout <duration> 
+                              Beat-analysis timeout; explicit unit required (us, ms, s, min)
+          --poll-interval <duration> 
+                              Beat-analysis poll interval; explicit unit required (us, ms, s,
+                              min)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Detect beat points at detection level 2
+  $ lyra-cli draft algo music-beats --mode beat --level 2 --seg-id <UUID>
+  # Detect melody points
+  $ lyra-cli draft algo music-beats --mode melody --seg-id <UUID>
+  # Use the coarse 2-level granularity (level must be 0 or 1)
+  $ lyra-cli draft algo music-beats --mode beat --level-count 2 --level 1 --seg-id <UUID>
+  # Return beat details without applying them
+  $ lyra-cli draft algo music-beats --mode beat --apply false --return-beats-info true --seg-id <UUID>

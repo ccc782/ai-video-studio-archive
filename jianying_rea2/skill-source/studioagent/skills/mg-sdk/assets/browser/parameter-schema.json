@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "accent"],
+  "properties": {
+    "title": {"type": "string", "maxLength": 60, "default": "灵感，开始流动"},
+    "accent": {"type": "string", "pattern": "^#[0-9a-fA-F]{6}$", "default": "#6ee7b7"}
+  }
+}

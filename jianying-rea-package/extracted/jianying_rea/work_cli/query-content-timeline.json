@@ -1,0 +1,41 @@
+[
+ {
+  "attributes": {
+   "height": 300,
+   "width": 318
+  },
+  "id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "type": "draft"
+ },
+ {
+  "attributes": {
+   "flag": 0,
+   "track_index": 0
+  },
+  "id": "D7194AF0-EBA1-469b-A9D4-B69F6518D819",
+  "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "type": "track"
+ },
+ {
+  "attributes": {
+   "flag": 2,
+   "segments": [
+    "DF096F4A-3F25-4fab-9180-ECCBE88CEE13"
+   ],
+   "track_index": 1
+  },
+  "id": "F6F812CA-EB57-4eb8-B811-6ABADB002AD3",
+  "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "type": "track"
+ },
+ {
+  "id": "DF096F4A-3F25-4fab-9180-ECCBE88CEE13",
+  "parent_id": "EE1FD26A-050B-4971-AD3E-60910C8A1AB8",
+  "timeline": {
+   "duration.ms": 8833,
+   "end.ms": 8833,
+   "start.ms": 0
+  },
+  "type": "video"
+ }
+]

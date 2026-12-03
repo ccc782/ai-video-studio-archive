@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Fragment 样例：往已有 multi 追加 overlay 节点。
+  用法：draft.select("multi").appendXml(<本文件内容>); draft.apply();
+  子节点只能是 multi 的合法子标签（audio/sound/text/subtitle/sticker/filter/effect/...），
+  不能再包一层 <multi>。
+-->
+<subtitle id="s1" font_ref="font1" letter_spacing="0" line_spacing="10" text_alignment="center">
+  <time start="0" duration="2000"/>
+  <content><sub text="第一句字幕" size="10" color="#FFFFFF"/></content>
+  <transform justify-self="center" align-self="end" padding-bottom="12%"/>
+</subtitle>
+<text id="t1" font_ref="font1" letter_spacing="0" line_spacing="10" text_alignment="center">
+  <time start="500" duration="3000"/>
+  <content><sub text="开场标题" size="16" color="#FFFFFF"/></content>
+  <transform justify-self="center" align-self="start" padding-top="8%" max_width="80%" overflow="scale-down"/>
+</text>
+<audio id="a1" ref="music1" volume="40">
+  <time start="0" duration="5000" material_start="0"/>
+  <fade in="500" out="800"/>
+</audio>

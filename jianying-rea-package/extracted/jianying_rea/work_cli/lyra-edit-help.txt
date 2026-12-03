@@ -1,0 +1,66 @@
+﻿$ lyra-cli draft edit --help
+  rc=0
+  FROZEN LEGACY RAW COMPATIBILITY FOR EXISTING INTEGRATIONS.
+This surface no longer evolves. New Agent edits must use typed `draft <domain>
+...` commands.
+
+ACTIONS:
+--remove [expr] Remove segment(s) or segment properties
+--add <expr> Add segment(s) to draft
+--move <expr> Move target segment(s)
+--update <expr> Update properties of target segment(s)
+--op <name> Run split / duplicate / freeze_frame / extract_frames /
+extract_music / group / ungroup
+--params <expr> Parameters for --op
+--target <selector> Select target segment(s) for current action
+--scope <expr> Select sub-range/object within target(s)
+
+COMBINATION RULES:
+--remove must be used alone with --target
+--op must be used alone with --params/--target optional
+others can be chained: add/update/move
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --minidraft TEXT    Minidraft JSON content for gen_patch mode (bypass engine)
+          --add TEXT          Add segment(s) to draft
+          --remove TEXT       Remove segment(s) or segment properties
+          --move TEXT         Move target segment(s)
+          --update TEXT       Update properties of target segment(s)
+          --op TEXT           Run a complex op on target segment(s)
+          --target TEXT       Select target segment(s) for current action
+          --scope TEXT        Select sub-range/object within current target(s)
+          --params TEXT       Parameters for --op
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SELECTORS
+  seg_id=<id,...>              Select by segment id
+  seg_type=<video,...>         Select by segment type
+  track_index=<index,...>      Select by track index
+  seg_index=<i,[a:b],...>      Select by segment index/slice
+  tw=[10s,20s]                 Select by time window
+
+SCOPES
+  text.range=[1:3]             Select rich-text UTF-16 range [start,end)
+
+EXPR SYNTAX
+  Use `k=v;k=v` form. Separator: `;`  Key/value: `=`  Multi-value: `,`
+
+FROZEN COMPATIBILITY EXAMPLES (do not use for new Agent edits)
+  $ lyra-cli draft edit --ref local://my_project --add "type=video;resource=local:///xx/yy/test.mp4"
+  $ lyra-cli draft edit --ref local://my_project --remove --target "seg_id=id_0"
+  $ lyra-cli draft edit --ref local://my_project --op split --params "points=2000000,3500000" --target "seg_id=id_0,id_1"
+  $ lyra-cli draft edit --ref local://my_project --op extract_music --params "resource=local:///xx/yy/test.mp4;start=0s"
+  $ lyra-cli draft edit --ref local://my_project --op extract_music --target "seg_id=id_0"
+  $ lyra-cli draft edit --ref local://my_project --add "type=audio;resource=local:///xx/yy/1.mp3" --update "volume.linear=0.5"

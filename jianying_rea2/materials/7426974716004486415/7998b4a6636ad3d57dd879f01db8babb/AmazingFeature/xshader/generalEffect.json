@@ -1,0 +1,93 @@
+{
+    "effect": [
+        {
+            "name": "normal",
+            "vertexShader": "resource1/shader/normal.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/normal.frag",
+            "fUniforms": [
+                {
+                    "name": "blendTexture",
+                    "type": 1,
+                    "refreshInterval": 1,
+                    "data": [
+                        "resource1/texture/11_00000.png"
+                    ]
+                },
+                {
+                    "name": "main1Tex",
+                    "type": 103,
+                    "inputTextureIndex": 0
+                },
+                {
+                    "name": "main2Tex",
+                    "type": 103,
+                    "inputTextureIndex": 1
+                },
+                {
+                    "name": "process",
+                    "type": 3007,
+                    "timeType": 2,
+                    "keyframes": [
+                        {
+                            "time": 0.0,
+                            "value": 0.0,
+                            "function": "Linear"
+                        },
+                        {
+                            "time": 1.0,
+                            "value": 1.0,
+                            "function": "Linear"
+                        }
+                    ]
+                },
+                {
+                    "name": "block_size",
+                    "type": 3,
+                    "data": [
+                        4
+                    ]
+                },
+                {
+                    "name": "block_intensity",
+                    "type": 3,
+                    "data": [
+                        1
+                    ]
+                },
+                {
+                    "name": "firstClip",
+                    "type": 3,
+                    "data": [
+                        0.3
+                    ]
+                },
+                {
+                    "name": "secondClip",
+                    "type": 3,
+                    "data": [
+                        0.7
+                    ]
+                },
+                {
+                    "name": "line_intensity",
+                    "type": 3,
+                    "data": [
+                        10
+                    ]
+                },
+                {
+                    "name": "inputHeight",
+                    "type": 201
+                },
+                {
+                    "name": "inputWidth",
+                    "type": 200
+                }
+            ],
+            "vertexShaderMetal": "resource1/shader/normal.vert.metal",
+            "fragmentShaderMetal": "resource1/shader/normal.frag.metal"
+        }
+    ],
+    "version": 1.0
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apple Store 风格 · 驾考刷题</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1d1d1f;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid #d2d2d7}
+.nav .in{max-width:1024px;margin:0 auto;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:12px;color:#1d1d1f}
+.nav .in a{margin:0 12px;color:#1d1d1f;text-decoration:none}
+.hud{background:#fafafa;border-bottom:1px solid #e8e8ea}
+.hud .in{max-width:1024px;margin:0 auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;font-size:12px}
+.lv{background:#0071e3;color:#fff;border-radius:99px;padding:2px 10px;font-weight:600}
+.time{color:#1d1d1f;font-weight:700;font-variant-numeric:tabular-nums}
+.bar{display:inline-block;width:80px;height:4px;background:#e8e8ea;border-radius:9px;overflow:hidden;vertical-align:middle;margin-left:8px}
+.bar i{display:block;height:100%;width:80%;background:#0071e3;border-radius:9px}
+.score{font-size:14px;font-weight:700;letter-spacing:-.02em}
+.main{max-width:820px;margin:0 auto;padding:64px 22px 100px}
+.head{text-align:center;margin-bottom:48px}
+.head .k{font-size:12px;font-weight:600;letter-spacing:.12em;color:#0071e3;text-transform:uppercase;margin:0 0 14px}
+.head h1{font-size:clamp(40px,6vw,64px);line-height:1.08;letter-spacing:-.045em;font-weight:700;margin:0 0 14px}
+.head p{font-size:19px;color:#6e6e73;line-height:1.5;margin:0}
+.qcard{background:#fff;border:1px solid #e8e8ea;border-radius:28px;padding:40px;box-shadow:0 20px 60px -30px rgba(0,0,0,.12)}
+.tags{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.t{font-size:12px;padding:5px 12px;border-radius:99px;background:#f5f5f7;color:#6e6e73}
+.t.on{background:#0071e3;color:#fff}
+.qcard h2{font-size:25px;line-height:1.4;letter-spacing:-.02em;font-weight:650;margin:0 0 28px}
+.opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;background:#fafafa;border:1px solid #e8e8ea;border-radius:16px;padding:17px 20px;margin-bottom:12px;font-size:16px;color:#1d1d1f;transition:.2s}
+.opt b{width:28px;height:28px;border-radius:50%;background:#fff;border:1px solid #d2d2d7;display:grid;place-items:center;font-size:13px;font-weight:600;flex:none}
+.opt:hover{border-color:#0071e3;background:#fff}
+.opt.sel{border-color:#0071e3;background:#f5f9ff;box-shadow:0 0 0 3px rgba(0,113,227,.1)}
+.opt.sel b{background:#0071e3;color:#fff;border-color:#0071e3}
+.foot{display:flex;justify-content:space-between;align-items:center;margin-top:32px}
+.hint{font-size:13px;color:#86868b}
+.btn{border:0;border-radius:99px;background:#0071e3;color:#fff;font-size:15px;font-weight:600;padding:14px 30px;cursor:pointer}
+.btn:hover{background:#0077ed}
+.note{max-width:820px;margin:30px auto 0;padding:20px 24px;background:#f5f5f7;border-radius:18px;font-size:13px;line-height:1.8;color:#6e6e73}
+@media(max-width:700px){.main{padding:44px 18px 70px}.qcard{padding:26px 20px;border-radius:22px}.head h1{font-size:40px}.opt{font-size:15px;padding:14px 16px}}
+</style></head><body>
+<nav class="nav"><div class="in"><span style="font-weight:600">Voss Wang</span><div><a href="#">首页</a><a href="#">游戏</a><a href="#">收藏</a><a href="#">驾考刷题</a></div><span>🔍 &nbsp; 🛒</span></div></nav>
+<div class="hud"><div class="in"><div>❤️ ❤️ ❤️ &nbsp;<span class="lv">Lv.3</span></div><div><span class="time">⏱ 26s</span><span class="bar"><i></i></span></div><div>连击 0 &nbsp;&nbsp; <span class="score">1155 分</span></div></div></div>
+<main class="main">
+<div class="head"><p class="k">专项练习 · 交通信号</p><h1>这个标志是何含义？</h1><p>1 / 1190 · 30 秒内作答</p></div>
+<div class="qcard">
+<div class="tags"><span class="t on">专项练习</span><span class="t">交通信号与标志标线</span><span class="t">单选题</span></div>
+<h2>请从以下四个选项中选择正确答案。</h2>
+<button class="opt"><b>A</b>高速公路停车区预告</button>
+<button class="opt sel"><b>B</b>高速公路避险处预告</button>
+<button class="opt"><b>C</b>高速公路服务区预告</button>
+<button class="opt"><b>D</b>高速公路停车场预告</button>
+<div class="foot"><span class="hint">答对自动跳下一题 · 答错扣一颗心</span><button class="btn">下一题 →</button></div>
+</div>
+<div class="note">Apple Store 风格要点：纯白底、大留白、超大标题、圆角卡片、柔和灰边、蓝色强调、半透明导航。长时间看着不累。</div>
+</main></body></html>

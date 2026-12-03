@@ -1,0 +1,18 @@
+{
+    "transition": {
+        "defaultDura": 1.0,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "effect_adjust_v2_params": [
+            {
+                "effect_key": "effects_adjust_volume",
+                "default": 0.2,
+                "max": 1.0,
+                "min": 0.0
+            }
+        ],
+        "video_effect_sub_type": 3
+    }
+}

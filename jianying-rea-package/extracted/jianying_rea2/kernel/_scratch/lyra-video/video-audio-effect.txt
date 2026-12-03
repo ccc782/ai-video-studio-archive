@@ -1,0 +1,21 @@
+﻿video audio-effect shortcuts.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  add                         Add an audio effect (voice change) to a video or audio segment.
+
+LEARN MORE
+  Use `lyra-cli draft video audio-effect <subcommand> --help` for a specific shortcut.

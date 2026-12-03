@@ -1,0 +1,30 @@
+{
+    "setting":{
+        "effect_adjust_params":[
+            {
+                "effect_key":"effects_adjust_size",
+                "default":0.5,
+                "max":1.0,
+                "min":0.0
+            },
+            {
+                "effect_key":"effects_adjust_vertical_shift",
+                "default":0.5,
+                "max":1.0,
+                "min":0.0
+            },
+            {
+                "effect_key":"effects_adjust_horizontal_shift",
+                "default":0.5,
+                "max":1.0,
+                "min":0.0
+            },
+            {
+                "effect_key":"effects_adjust_background_animation",
+                "default":0.8,
+                "max":1.0,
+                "min":0.0
+            }
+        ]
+    }
+}

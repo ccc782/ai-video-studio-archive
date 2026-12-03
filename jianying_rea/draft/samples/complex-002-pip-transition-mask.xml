@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  复杂样例：1080x1920 竖屏
+  主轨 2 段视频（v1 -> v2，v1 尾部挂 800ms 转场）
+  副轨：画中画图片（矩形蒙版 + 模糊画布 + 90% 不透明）、BGM（淡入淡出 + 节拍）、标题文字（带阴影）、字幕（带重点词）
+  注意：transition1 / mask1 必须来自本轮 MaterialRecall 的 blueprint_ref
+        （蒙版 asset_type=video_mask；转场用对应 transition 资源），未绑定则省略该节点。
+-->
+<draft version="1" width="1080" height="1920" ratio="9:16" fps="30"
+       background_color="#000000" loudness_normalize="off">
+  <main>
+    <!-- 非尾部主轨片段才允许挂 transition；duration=转场自身时长，不计入主轨累计 -->
+    <video id="v1" ref="video1" volume="100" z_order="0">
+      <time duration="4000" material_start="0" speed="1"/>
+      <transition id="tr1" ref="transition1" duration="800"/>
+    </video>
+
+    <!-- 素材内入点 2000ms、成片 6000ms：要求源素材 >= 8000ms -->
+    <video id="v2" ref="video2" volume="0">
+      <time duration="6000" material_start="2000"/>
+      <fade in="0" out="500"/>
+    </video>
+  </main>
+
+  <multi>
+    <!-- 画中画：absolute 布局必须同时给数值 x / y；fit 与 scale 互斥，这里只用 scale -->
+    <image id="pip1" ref="image1">
+      <time start="1000" duration="5000"/>
+      <transform layout="absolute" x="0.5" y="0.35" scale="0.4" rotation="0"/>
+      <alpha value="0.9"/>
+      <mask ref="mask1" shape="rectangle" width="0.45" height="0.3"
+            center_x="0" center_y="0" feather="0.08" invert="false" round_corner="0.1"/>
+      <canvas type="blur" blur="0.375"/>
+    </image>
+
+    <audio id="bgm1" ref="music1" volume="35">
+      <time start="0" duration="10000" material_start="0"/>
+      <fade in="1000" out="1500"/>
+      <beats mode="1" level="2"/>
+    </audio>
+
+    <text id="t1" font_ref="font1" letter_spacing="0" line_spacing="10" text_alignment="center"
+          text_shadow="true" text_shadow_color="#000000" text_shadow_distance="8"
+          text_shadow_angle="-45" text_shadow_alpha="60" text_shadow_smoothing="10">
+      <time start="500" duration="3500"/>
+      <content><sub text="竖屏标题" size="14" color="#FFFFFF"/></content>
+      <transform justify-self="center" align-self="start" padding-top="10%" max_width="80%" overflow="scale-down"/>
+    </text>
+
+    <subtitle id="s1" font_ref="font1" letter_spacing="0" line_spacing="10" text_alignment="center">
+      <time start="1000" duration="3000"/>
+      <content><sub text="第一句字幕" size="8" color="#FFFFFF"/></content>
+      <transform justify-self="center" align-self="end" padding-bottom="16%"/>
+      <keyword text="字幕" color="#FFD700" bold="true" occurrence="1"/>
+    </subtitle>
+  </multi>
+</draft>

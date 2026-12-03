@@ -1,0 +1,36 @@
+﻿Reverse one audio or video segment.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+          --ref TEXT          Unified draft reference
+          --seg-id TEXT REQUIRED 
+                              Target audio or video segment id (raw id, no seg_id= prefix)
+          --timeout <duration> 
+                              Media generation timeout; explicit us/ms/s/min unit required
+                              (default 10min)
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+EXAMPLES
+  # Reverse an audio segment's selected source window
+  $ lyra-cli draft algo reverse --ref local://demo \
+      --seg-id <AUDIO_UUID>
+  # Reverse a video segment and wait up to ten minutes
+  $ lyra-cli draft algo reverse --ref local://demo \
+      --seg-id <VIDEO_UUID> --timeout 10min
+
+NOTES
+  - The target must be exactly one audio or video segment.
+  - The target segment type deterministically selects the audio or video path.
+  - Photo targets are rejected; video media must resolve to a readable source.
+  - The command waits for media generation and verifies draft writeback.
+  - Re-running the command on its generated artifact is idempotent.

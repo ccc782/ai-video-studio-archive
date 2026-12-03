@@ -1,0 +1,1 @@
+import{r}from"./vendor-react-C8oVeEnH.js";import{y as t,bi as i,bj as a,bk as u}from"./index-x4yUBsUj.js";function c(e){const{currentProject:s}=t(),o=(s==null?void 0:s.id)??"";return r.useSyncExternalStore(i,()=>a(o,e),()=>null)}function d(e){return c(e)??(e.startsWith("file://")||e.startsWith("adudir-media:")?e:u(e))}export{d as a,c as u};

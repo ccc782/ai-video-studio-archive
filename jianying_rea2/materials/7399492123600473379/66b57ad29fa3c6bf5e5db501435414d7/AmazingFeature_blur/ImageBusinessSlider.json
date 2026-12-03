@@ -1,0 +1,23 @@
+{
+	"ImageBusinessSlider" : 
+	{
+		"LV" : 
+		{
+			"background_animation" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 100.0
+			},
+			"filter" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 100.0
+			},
+			"intensity" : 
+			{
+				"materialValue" : null,
+				"sliderIntensity" : 30.000001907348633
+			}
+		}
+	}
+}

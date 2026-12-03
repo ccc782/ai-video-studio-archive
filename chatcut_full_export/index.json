@@ -1,0 +1,383 @@
+{
+ "skills": {
+  "app-promo-guide": {
+   "skillBytes": 16041,
+   "refs": {
+    "execution-mg.md": 5937,
+    "execution-seedance.md": 2250,
+    "info-gathering.md": 7216,
+    "script-templates.md": 5674
+   },
+   "scripts": [
+    "scripts/decode-data-uri.mjs",
+    "scripts/extract-asset-from-json.mjs"
+   ]
+  },
+  "audio-processing-gen": {
+   "skillBytes": 6459,
+   "refs": {
+    "audio-contract.md": 4367
+   },
+   "scripts": []
+  },
+  "auto-screen-recorder": {
+   "skillBytes": 2731,
+   "refs": {},
+   "scripts": []
+  },
+  "caption-template-impl": {
+   "skillBytes": 9420,
+   "refs": {
+    "mg-captions.en.md": 28817,
+    "native-processing.md": 9945
+   },
+   "scripts": []
+  },
+  "create-motion-graphics": {
+   "skillBytes": 28199,
+   "refs": {
+    "convert-to-video.md": 1308,
+    "font-matching.md": 1667,
+    "import-existing-animation.md": 1695,
+    "instance-and-template-reuse.md": 2601,
+    "jsx-layout.md": 3368,
+    "media-composition.md": 3916,
+    "overlay-composition.md": 1901,
+    "processing-capabilities.md": 20232,
+    "revising-existing-mg.md": 3190,
+    "runtime-api.md": 27085
+   },
+   "scripts": []
+  },
+  "create-pixel-processor": {
+   "skillBytes": 17128,
+   "refs": {
+    "builtins.md": 8256,
+    "html-contract.md": 5984,
+    "processing-capabilities.md": 10571,
+    "web-contract.md": 4418
+   },
+   "scripts": []
+  },
+  "digital-human": {
+   "skillBytes": 20951,
+   "refs": {},
+   "scripts": []
+  },
+  "doctor": {
+   "skillBytes": 15450,
+   "refs": {
+    "authorized-no-tools.md": 8447,
+    "desktop-updates.md": 7974,
+    "four-failure-paths.md": 10781,
+    "https-inspection.md": 5681,
+    "local-cases.md": 22369,
+    "public-framing-provenance.md": 1399,
+    "recovery-paths.md": 6971,
+    "sources.md": 14383
+   },
+   "scripts": [
+    "scripts/capture-public-framing.cjs",
+    "scripts/inspect-capture.mjs",
+    "scripts/run-doctor.ps1",
+    "scripts/run-doctor.sh",
+    "scripts/cli/package.json",
+    "scripts/cli/README.md",
+    "scripts/cli/bin/chatcut.mjs",
+    "scripts/cli/src/acquisition-skills.mjs",
+    "scripts/cli/src/agent.mjs",
+    "scripts/cli/src/cli-cancellation.mjs",
+    "scripts/cli/src/cli.mjs",
+    "scripts/cli/src/clients.mjs",
+    "scripts/cli/src/desktop.mjs",
+    "scripts/cli/src/doctor-reports.mjs",
+    "scripts/cli/src/doctor.mjs",
+    "scripts/cli/src/install-handoff.mjs",
+    "scripts/cli/src/rpc.mjs",
+    "scripts/cli/src/terminal-agents.mjs",
+    "scripts/cli/src/doctor/axiom-canonical-fields.chatcut-frontend.generated.mjs",
+    "scripts/cli/src/doctor/axiom-event.generated.mjs",
+    "scripts/cli/src/doctor/case-outcome.mjs",
+    "scripts/cli/src/doctor/cases.mjs",
+    "scripts/cli/src/doctor/client.mjs",
+    "scripts/cli/src/doctor/desktop.mjs",
+    "scripts/cli/src/doctor/evidence.mjs",
+    "scripts/cli/src/doctor/finish.mjs",
+    "scripts/cli/src/doctor/frontend-transport.generated.manifest.json",
+    "scripts/cli/src/doctor/frontend-transport.generated.mjs",
+    "scripts/cli/src/doctor/hosted-operation-delivery.mjs",
+    "scripts/cli/src/doctor/hosted.mjs",
+    "scripts/cli/src/doctor/messages.mjs",
+    "scripts/cli/src/doctor/native-codex.mjs",
+    "scripts/cli/src/doctor/operation-result.mjs",
+    "scripts/cli/src/doctor/personal-data.generated.mjs",
+    "scripts/cli/src/doctor/resume.mjs",
+    "scripts/cli/src/doctor/source-handoff.mjs",
+    "scripts/cli/src/doctor/task-verification.mjs",
+    "scripts/cli/src/doctor/transport-storage.mjs",
+    "scripts/cli/src/doctor/unified.mjs",
+    "scripts/cli/src/doctor/hosted/mcp-doctor.mjs",
+    "scripts/cli/src/doctor/hosted/mcp-evidence.mjs",
+    "scripts/cli/src/doctor/hosted/mcp-failure.mjs",
+    "scripts/cli/src/doctor/hosted/mcp-wire.mjs"
+   ]
+  },
+  "image-gen": {
+   "skillBytes": 17463,
+   "refs": {
+    "character-sheet.md": 4422,
+    "gpt-image-2.5.md": 2316,
+    "gpt-image-2.6.md": 7456,
+    "gpt-image-2.md": 3074,
+    "gpt-image.md": 4170,
+    "kling-image-4.md": 4066,
+    "nano-banana-2.1.md": 4398,
+    "nano-banana-2.md": 4200,
+    "nano-banana.md": 2658,
+    "product-and-props.md": 6266,
+    "provider-catalog.md": 10606,
+    "scene-plate.md": 6017,
+    "seedream-5.5.md": 2118,
+    "storyboard.md": 5728,
+    "tool-contract.md": 6588
+   },
+   "scripts": []
+  },
+  "lipsync": {
+   "skillBytes": 10590,
+   "refs": {},
+   "scripts": []
+  },
+  "media-offer": {
+   "skillBytes": 1846,
+   "refs": {},
+   "scripts": []
+  },
+  "motion-graphic-gen": {
+   "skillBytes": 17534,
+   "refs": {
+    "brief-examples.md": 3995,
+    "convert-to-video.md": 1251,
+    "font-matching.md": 1667,
+    "instance-and-template-reuse.md": 3617,
+    "media-composition.md": 3998,
+    "overlay-composition.md": 2391,
+    "property-changes.md": 6175,
+    "revising-existing-mg.md": 3665,
+    "runtime-code-rules.md": 2197
+   },
+   "scripts": []
+  },
+  "multicam-sync": {
+   "skillBytes": 14226,
+   "refs": {},
+   "scripts": [
+    "scripts/transcript-offset.mjs"
+   ]
+  },
+  "music": {
+   "skillBytes": 10602,
+   "refs": {
+    "as-generation-input.md": 4158,
+    "provider-facts.md": 8242,
+    "song.md": 3711
+   },
+   "scripts": []
+  },
+  "plugin-authoring": {
+   "skillBytes": 6418,
+   "refs": {
+    "authoring.md": 5759
+   },
+   "scripts": []
+  },
+  "product-help": {
+   "skillBytes": 6790,
+   "refs": {},
+   "scripts": []
+  },
+  "recreate-a-video": {
+   "skillBytes": 1627,
+   "refs": {},
+   "scripts": []
+  },
+  "replace-background": {
+   "skillBytes": 3752,
+   "refs": {},
+   "scripts": []
+  },
+  "short-drama": {
+   "skillBytes": 14773,
+   "refs": {
+    "adapt-script.md": 2048,
+    "premises.md": 22010
+   },
+   "scripts": []
+  },
+  "short-film-guide": {
+   "skillBytes": 10534,
+   "refs": {
+    "narrative-ad.md": 1571,
+    "project-assets.md": 6033
+   },
+   "scripts": []
+  },
+  "skill-creator": {
+   "skillBytes": 7942,
+   "refs": {},
+   "scripts": []
+  },
+  "talking-head-guide": {
+   "skillBytes": 27954,
+   "refs": {
+    "audio-and-music.md": 5381,
+    "b-roll.md": 7560,
+    "captions.md": 2159,
+    "motion-graphics.md": 16075,
+    "multicam.md": 1037,
+    "other-a-roll-editing-scenarios.md": 8195,
+    "target-script-sources.md": 1786
+   },
+   "scripts": []
+  },
+  "transcription": {
+   "skillBytes": 20033,
+   "refs": {
+    "source-transcripts.md": 2447
+   },
+   "scripts": []
+  },
+  "ugc-ad-guide": {
+   "skillBytes": 34542,
+   "refs": {
+    "automotive.md": 5764,
+    "beauty.md": 8231,
+    "cleaning.md": 6487,
+    "crafts-tools.md": 9101,
+    "creative-toolbox.md": 2361,
+    "electronics.md": 19154,
+    "fashion.md": 4152,
+    "food-beverage.md": 3596,
+    "home.md": 19763,
+    "kitchen.md": 7707,
+    "outdoor.md": 9532,
+    "pets-kids.md": 6321
+   },
+   "scripts": [
+    "scripts/extract-amazon.js",
+    "scripts/extract-generic.js"
+   ]
+  },
+  "video-gen": {
+   "skillBytes": 33245,
+   "refs": {
+    "acting.md": 7851,
+    "kling-4.md": 4197,
+    "kling.md": 1487,
+    "minimax-h3-max.md": 2834,
+    "minimax-h3.md": 2624,
+    "omni.md": 4167,
+    "route-inputs.md": 3831,
+    "screen-test.md": 1766,
+    "seedance-prompt-writer.md": 26603,
+    "seedance2.md": 22585,
+    "seedance25.md": 12380,
+    "take-review.md": 7046
+   },
+   "scripts": []
+  },
+  "video-translation": {
+   "skillBytes": 28889,
+   "refs": {},
+   "scripts": []
+  },
+  "viral-video-cloner": {
+   "skillBytes": 1930,
+   "refs": {},
+   "scripts": []
+  },
+  "visual-analysis": {
+   "skillBytes": 11164,
+   "refs": {
+    "scene-breakdown.md": 6727
+   },
+   "scripts": [
+    "scripts/concat-images.mjs"
+   ]
+  },
+  "voice": {
+   "skillBytes": 26886,
+   "refs": {
+    "continuity.md": 7133,
+    "delivery-controls.md": 3744,
+    "fix-spoken-mistakes.md": 5453,
+    "provider-facts.md": 12044,
+    "video-sync.md": 8974
+   },
+   "scripts": []
+  },
+  "voice-isolation": {
+   "skillBytes": 2909,
+   "refs": {},
+   "scripts": []
+  },
+  "web-browser": {
+   "skillBytes": 6552,
+   "refs": {},
+   "scripts": []
+  },
+  "widget-forms": {
+   "skillBytes": 41037,
+   "refs": {
+    "elicit-recipes.md": 14277,
+    "production-decisions.md": 13685,
+    "widget-media.json": 11226
+   },
+   "scripts": []
+  }
+ },
+ "categories": {
+  "剪辑核心": [
+   "talking-head-guide",
+   "multicam-sync",
+   "transcription",
+   "caption-template-impl",
+   "visual-analysis",
+   "recreate-a-video",
+   "viral-video-cloner"
+  ],
+  "生成类": [
+   "video-gen",
+   "image-gen",
+   "music",
+   "voice",
+   "voice-isolation",
+   "lipsync",
+   "digital-human",
+   "video-translation"
+  ],
+  "动效图形": [
+   "create-motion-graphics",
+   "motion-graphic-gen",
+   "create-pixel-processor",
+   "audio-processing-gen"
+  ],
+  "商业场景": [
+   "ugc-ad-guide",
+   "app-promo-guide",
+   "short-film-guide",
+   "short-drama",
+   "replace-background"
+  ],
+  "系统能力": [
+   "widget-forms",
+   "skill-creator",
+   "plugin-authoring",
+   "web-browser",
+   "doctor",
+   "product-help",
+   "media-offer",
+   "auto-screen-recorder"
+  ]
+ }
+}

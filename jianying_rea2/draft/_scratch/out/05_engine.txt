@@ -1,0 +1,326 @@
+# 引擎体 (B4903C74.load.bak, 明文) 结构
+- 顶层键 (16): id, version, new_version, duration, color_space, config, canvas_config, tracks, materials, keyframes, platform, last_modified_platform, path, uneven_animation_template_info, smart_ads_info, function_assistant_info
+- duration=64033334 canvas={'width': 1920, 'height': 1080} fps=None color_space=0 version=360000 new_version=110.0.0
+- config={"maintrack_adsorb": false}
+
+## 引擎体 tracks
+| # | id | type | flag | attribute | is_default_name | segs |
+|---:|---|---|---:|---|---|---:|
+| 0 | `b3b4a82f55b746dea4de0ae45d6ee7e7` | `video` | None | None | True | 25 |
+| 1 | `97e0c5aa930e41aa96b01c4d1e5aa5a3` | `audio` | None | None | True | 4 |
+| 2 | `9073f59407ba43379b2fa9df5e307410` | `audio` | None | None | True | 6 |
+| 3 | `E1E83316-0FAA-4404-9DD3-A63E45D07DB2` | `text` | None | None | True | 43 |
+
+## 引擎体 materials 非空表
+- `audios`: 10 条
+- `canvases`: 25 条
+- `material_animations`: 43 条
+- `material_colors`: 25 条
+- `placeholder_infos`: 35 条
+- `sound_channel_mappings`: 35 条
+- `speeds`: 35 条
+- `texts`: 43 条
+- `videos`: 25 条
+- `vocal_separations`: 35 条
+
+## videos 表（引擎体, 25 条）
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+- id=ee7cf57f52a74661a6f5e1b85b29d4cd name='4.去看比赛无人接单.mp4' duration=175821995 w=1920 h=1080 path=C:\Users\xinwang\AppData\Local\JianyingPro\User Data\Projects\com.lveditor.draft\批量剪辑视频\me
+
+## 引擎体 首段 video segment 全字段
+```json
+{
+ "id": "3eb236980aca4f5aa83f765e46171f3a",
+ "source_timerange": {
+  "start": 96066667,
+  "duration": 2633333
+ },
+ "target_timerange": {
+  "duration": 2633333
+ },
+ "render_timerange": {},
+ "volume": 0.0,
+ "clip": {
+  "scale": {
+   "x": 1.0,
+   "y": 1.0
+  },
+  "transform": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "flip": {}
+ },
+ "uniform_scale": {},
+ "material_id": "ee7cf57f52a74661a6f5e1b85b29d4cd",
+ "extra_material_refs": [
+  "2090400c9efe44e5b9dcb469a97601b9",
+  "DDEE3316-A2F3-4f58-B1C4-EDC079F3A487",
+  "5E2ED21D-48E3-45f6-B70B-27C8AE6DFA4B",
+  "A3573D08-A7ED-4c6f-856E-7593A3B384AF",
+  "43196235-84C3-465b-840C-A01B8E7E5C3A",
+  "15EE53CE-A0BD-4000-86B9-FFAB38B05FEE"
+ ],
+ "responsive_layout": {},
+ "source": "segmentsourcenormal"
+}
+```
+
+## 引擎体 vs draft_info：轨道/段/材料计数
+- 引擎体: {'tracks': 4, 'segs': 78, 'mat_nonempty': 10, 'mat_total': 10} ; 每轨类型=Counter({'audio': 2, 'video': 1, 'text': 1})
+    - `audio` material_id=0c92544d × 4
+    - `audio` material_id=4139b6d1 × 6
+    - `text` material_id=017F7868 × 1
+    - `text` material_id=0AB86D02 × 1
+    - `text` material_id=0F18ACEB × 1
+    - `text` material_id=174D6C69 × 1
+    - `text` material_id=1FDA6620 × 1
+    - `text` material_id=20B60B1D × 1
+    - `text` material_id=2773B8A6 × 1
+    - `text` material_id=2C84F537 × 1
+    - `text` material_id=3EBEFE37 × 1
+    - `text` material_id=4C3396BF × 1
+    - `text` material_id=4E18DC7D × 1
+    - `text` material_id=51E6BCAB × 1
+    - `text` material_id=5E01D565 × 1
+    - `text` material_id=60E9473B × 1
+    - `text` material_id=61511B62 × 1
+    - `text` material_id=680D6A3F × 1
+    - `text` material_id=6FF6F19A × 1
+    - `text` material_id=71D199BB × 1
+    - `text` material_id=747D9852 × 1
+    - `text` material_id=7BF59C1C × 1
+    - `text` material_id=82C8C16F × 1
+    - `text` material_id=8BCC00E2 × 1
+    - `text` material_id=960B6A4F × 1
+    - `text` material_id=96F34D5F × 1
+    - `text` material_id=97E24922 × 1
+    - `text` material_id=9BAF36DD × 1
+    - `text` material_id=A1C19C59 × 1
+    - `text` material_id=A20E4121 × 1
+    - `text` material_id=A9172640 × 1
+    - `text` material_id=A99E2226 × 1
+    - `text` material_id=AD4083D5 × 1
+    - `text` material_id=B2D6FB11 × 1
+    - `text` material_id=BDDA205B × 1
+    - `text` material_id=C0CE015F × 1
+    - `text` material_id=C9E82945 × 1
+    - `text` material_id=CDF7AA7C × 1
+    - `text` material_id=DB273671 × 1
+    - `text` material_id=DC16CB23 × 1
+    - `text` material_id=DCBA9425 × 1
+    - `text` material_id=DE8F2BE3 × 1
+    - `text` material_id=E2319C05 × 1
+    - `text` material_id=F6293EBC × 1
+    - `text` material_id=FFC16F81 × 1
+    - `video` material_id=ee7cf57f × 25
+- draft_info: {'tracks': 4, 'segs': 78, 'mat_nonempty': 5, 'mat_total': 45} ; 每轨类型=Counter({'audio': 2, 'video': 1, 'text': 1})
+    - `audio` material_id=0c92544d × 4
+    - `audio` material_id=4139b6d1 × 6
+    - `text` material_id=017F7868 × 1
+    - `text` material_id=0AB86D02 × 1
+    - `text` material_id=0F18ACEB × 1
+    - `text` material_id=174D6C69 × 1
+    - `text` material_id=1FDA6620 × 1
+    - `text` material_id=20B60B1D × 1
+    - `text` material_id=2773B8A6 × 1
+    - `text` material_id=2C84F537 × 1
+    - `text` material_id=3EBEFE37 × 1
+    - `text` material_id=4C3396BF × 1
+    - `text` material_id=4E18DC7D × 1
+    - `text` material_id=51E6BCAB × 1
+    - `text` material_id=5E01D565 × 1
+    - `text` material_id=60E9473B × 1
+    - `text` material_id=61511B62 × 1
+    - `text` material_id=680D6A3F × 1
+    - `text` material_id=6FF6F19A × 1
+    - `text` material_id=71D199BB × 1
+    - `text` material_id=747D9852 × 1
+    - `text` material_id=7BF59C1C × 1
+    - `text` material_id=82C8C16F × 1
+    - `text` material_id=8BCC00E2 × 1
+    - `text` material_id=960B6A4F × 1
+    - `text` material_id=96F34D5F × 1
+    - `text` material_id=97E24922 × 1
+    - `text` material_id=9BAF36DD × 1
+    - `text` material_id=A1C19C59 × 1
+    - `text` material_id=A20E4121 × 1
+    - `text` material_id=A9172640 × 1
+    - `text` material_id=A99E2226 × 1
+    - `text` material_id=AD4083D5 × 1
+    - `text` material_id=B2D6FB11 × 1
+    - `text` material_id=BDDA205B × 1
+    - `text` material_id=C0CE015F × 1
+    - `text` material_id=C9E82945 × 1
+    - `text` material_id=CDF7AA7C × 1
+    - `text` material_id=DB273671 × 1
+    - `text` material_id=DC16CB23 × 1
+    - `text` material_id=DCBA9425 × 1
+    - `text` material_id=DE8F2BE3 × 1
+    - `text` material_id=E2319C05 × 1
+    - `text` material_id=F6293EBC × 1
+    - `text` material_id=FFC16F81 × 1
+    - `video` material_id=ee7cf57f × 25
+
+## 空模板 template.tmp（新建草稿骨架）
+- 顶层键 (36): canvas_config, color_space, config, cover, create_time, draft_type, duration, extra_info, fps, free_render_index_mode_on, function_assistant_info, group_container, id, is_drop_frame_timecode, keyframe_graph_list, keyframes, last_modified_platform, lyrics_effects, materials, mixed_track_mode_on, mutable_config, name, new_version, path, platform, relationships, render_index_track_mode_on, retouch_cover, smart_ads_info, source, static_cover_image_path, time_marks, tracks, uneven_animation_template_info, update_time, version
+- materials 表数 = 56
+- 表名: ai_generate_holders, ai_text_effects, ai_translates, audio_balances, audio_effects, audio_fades, audio_pannings, audio_pitch_shifts, audio_track_indexes, audios, beats, canvases, chromas, color_curves, common_mask, digital_human_model_dressing, digital_humans, drafts, effects, flowers, green_screens, handwrites, hsl, hsl_curves, images, log_color_wheels, loudnesses, manual_beautys, manual_deformations, material_animations, material_colors, multi_language_refs, placeholder_infos, placeholders, plugin_effects, primary_color_wheels, realtime_denoises, shapes, smart_crops, smart_relights, sound_channel_mappings, speeds, stickers, tail_leaders, text_templates, texts, time_marks, transitions, video_effects, video_radius, video_shadows, video_strokes, video_trackings, videos, vocal_beautifys, vocal_separations
+- tracks=[] duration=0 canvas={'background': None, 'height': 0, 'ratio': 'original', 'width': 0} new_version=75.0.0 version=360000
+- 顶层键集合 == 引擎体顶层键集合 ? False
+- 模板有而引擎体无: ['cover', 'create_time', 'draft_type', 'extra_info', 'fps', 'free_render_index_mode_on', 'group_container', 'is_drop_frame_timecode', 'keyframe_graph_list', 'lyrics_effects', 'mixed_track_mode_on', 'mutable_config', 'name', 'relationships', 'render_index_track_mode_on', 'retouch_cover', 'source', 'static_cover_image_path', 'time_marks', 'update_time']
+- 引擎体有而模板无: []
+
+## 表集合三方差集
+- 模板 56 / 引擎体 10 / draft_info 45
+- 引擎体 有、模板 无: []
+- 模板 有、引擎体 无: ['ai_generate_holders', 'ai_text_effects', 'ai_translates', 'audio_balances', 'audio_effects', 'audio_fades', 'audio_pannings', 'audio_pitch_shifts', 'audio_track_indexes', 'beats', 'chromas', 'color_curves', 'common_mask', 'digital_human_model_dressing', 'digital_humans', 'drafts', 'effects', 'flowers', 'green_screens', 'handwrites', 'hsl', 'hsl_curves', 'images', 'log_color_wheels', 'loudnesses', 'manual_beautys', 'manual_deformations', 'multi_language_refs', 'placeholders', 'plugin_effects', 'primary_color_wheels', 'realtime_denoises', 'shapes', 'smart_crops', 'smart_relights', 'stickers', 'tail_leaders', 'text_templates', 'time_marks', 'transitions', 'video_effects', 'video_radius', 'video_shadows', 'video_strokes', 'video_trackings', 'vocal_beautifys']
+- draft_info 有、模板 无: []
+- 模板 有、draft_info 无: ['ai_generate_holders', 'ai_text_effects', 'audio_pannings', 'audio_pitch_shifts', 'digital_human_model_dressing', 'hsl_curves', 'manual_beautys', 'placeholder_infos', 'video_radius', 'video_shadows', 'video_strokes']
+
+## 引擎体 segment 字段稀疏性（哪些默认值被省略）
+### `video` (引擎体第 0 轨首段) 键=['clip', 'extra_material_refs', 'id', 'material_id', 'render_timerange', 'responsive_layout', 'source', 'source_timerange', 'target_timerange', 'uniform_scale', 'volume']
+```json
+{
+ "id": "3eb236980aca4f5aa83f765e46171f3a",
+ "source_timerange": {
+  "start": 96066667,
+  "duration": 2633333
+ },
+ "target_timerange": {
+  "duration": 2633333
+ },
+ "render_timerange": {},
+ "volume": 0.0,
+ "clip": {
+  "scale": {
+   "x": 1.0,
+   "y": 1.0
+  },
+  "transform": {
+   "x": 0.0,
+   "y": 0.0
+  },
+  "flip": {}
+ },
+ "uniform_scale": {},
+ "material_id": "ee7cf57f52a74661a6f5e1b85b29d4cd",
+ "extra_material_refs": [
+  "2090400c9efe44e5b9dcb469a97601b9",
+  "DDEE3316-A2F3-4f58-B1C4-EDC079F3A487",
+  "5E2ED21D-48E3-45f6-B70B-27C8AE6DFA4B",
+  "A3573D08-A7ED-4c6f-856E-7593A3B384AF",
+  "43196235-84C3-465b-840C-A01B8E7E5C3A",
+  "15EE53CE-A0BD-4000-86B9-FFAB38B05FEE"
+ ],
+ "responsive_layout": {},
+ "source": "segmentsourcenormal"
+}
+```
+- draft_info 同类型段键 (25): ['clip', 'common_keyframes', 'enable_adjust', 'enable_color_correct_adjust', 'enable_color_curves', 'enable_color_match_adjust', 'enable_color_wheels', 'enable_lut', 'enable_smart_color_adjust', 'extra_material_refs', 'id', 'is_tone_modify', 'keyframe_refs', 'last_nonzero_volume', 'material_id', 'render_index', 'reverse', 'source_timerange', 'speed', 'target_timerange', 'track_attribute', 'track_render_index', 'uniform_scale', 'visible', 'volume']
+- 引擎体缺、draft_info 有: ['common_keyframes', 'enable_adjust', 'enable_color_correct_adjust', 'enable_color_curves', 'enable_color_match_adjust', 'enable_color_wheels', 'enable_lut', 'enable_smart_color_adjust', 'is_tone_modify', 'keyframe_refs', 'last_nonzero_volume', 'render_index', 'reverse', 'speed', 'track_attribute', 'track_render_index', 'visible']
+- 引擎体有、draft_info 缺: ['render_timerange', 'responsive_layout', 'source']
+
+### `audio` (引擎体第 1 轨首段) 键=['enable_adjust', 'enable_adjust_mask', 'enable_hsl', 'enable_lut', 'extra_material_refs', 'id', 'material_id', 'render_timerange', 'responsive_layout', 'source', 'source_timerange', 'target_timerange']
+```json
+{
+ "id": "5d66ea0d54dd4862935d8b8d9987bf63",
+ "source_timerange": {
+  "start": 96066667,
+  "duration": 2633333
+ },
+ "target_timerange": {
+  "duration": 2633333
+ },
+ "render_timerange": {},
+ "material_id": "0c92544d104f48d7b3da6759cc09cca6",
+ "extra_material_refs": [
+  "1986af26936444be91abcb40d7e9b3fc",
+  "B2388EA1-8A23-49c4-9001-81C96AEC7707",
+  "31E990C2-1EF6-49fe-BE7C-991868833452",
+  "C2AE590B-39F2-46ce-8402-92C33D484BEE"
+ ],
+ "enable_lut": false,
+ "enable_adjust": false,
+ "enable_hsl": false,
+ "responsive_layout": {},
+ "enable_adjust_mask": false,
+ "source": "segmentsourcenormal"
+}
+```
+- draft_info 同类型段键 (25): ['clip', 'common_keyframes', 'enable_adjust', 'enable_color_correct_adjust', 'enable_color_curves', 'enable_color_match_adjust', 'enable_color_wheels', 'enable_lut', 'enable_smart_color_adjust', 'extra_material_refs', 'hdr_settings', 'id', 'is_tone_modify', 'keyframe_refs', 'last_nonzero_volume', 'material_id', 'render_index', 'reverse', 'source_timerange', 'speed', 'target_timerange', 'track_attribute', 'track_render_index', 'visible', 'volume']
+- 引擎体缺、draft_info 有: ['clip', 'common_keyframes', 'enable_color_correct_adjust', 'enable_color_curves', 'enable_color_match_adjust', 'enable_color_wheels', 'enable_smart_color_adjust', 'hdr_settings', 'is_tone_modify', 'keyframe_refs', 'last_nonzero_volume', 'render_index', 'reverse', 'speed', 'track_attribute', 'track_render_index', 'visible', 'volume']
+- 引擎体有、draft_info 缺: ['enable_adjust_mask', 'enable_hsl', 'render_timerange', 'responsive_layout', 'source']
+
+### `text` (引擎体第 3 轨首段) 键=['clip', 'enable_adjust', 'enable_adjust_mask', 'enable_hsl', 'enable_lut', 'extra_material_refs', 'id', 'material_id', 'render_index', 'render_timerange', 'responsive_layout', 'source', 'target_timerange', 'track_render_index', 'uniform_scale']
+```json
+{
+ "id": "8A85FD49-04F2-4ED2-86EF-EB3F83C8FDDD",
+ "target_timerange": {
+  "duration": 2600000
+ },
+ "render_timerange": {},
+ "clip": {
+  "scale": {
+   "x": 1.0,
+   "y": 1.0
+  },
+  "transform": {
+   "x": 0.0,
+   "y": -0.8
+  },
+  "flip": {}
+ },
+ "uniform_scale": {},
+ "material_id": "96F34D5F-D0AF-4495-885E-13C1CD6684B0",
+ "extra_material_refs": [
+  "57A8AF58-A687-49AD-95A9-1F9CFC696BA0"
+ ],
+ "render_index": 14000,
+ "enable_lut": false,
+ "enable_adjust": false,
+ "enable_hsl": false,
+ "track_render_index": 1,
+ "responsive_layout": {},
+ "enable_adjust_mask": false,
+ "source": "segmentsourcenormal"
+}
+```
+- draft_info 同类型段键 (35): ['clip', 'common_keyframes', 'enable_adjust', 'enable_color_correct_adjust', 'enable_color_curves', 'enable_color_match_adjust', 'enable_color_wheels', 'enable_hsl_curves', 'enable_lut', 'enable_smart_color_adjust', 'enable_video_mask', 'extra_material_refs', 'hdr_settings', 'id', 'is_loop', 'is_placeholder', 'is_tone_modify', 'keyframe_refs', 'last_nonzero_volume', 'material_id', 'render_index', 'render_timerange', 'responsive_layout', 'reverse', 'source', 'source_timerange', 'speed', 'state', 'target_timerange', 'template_scene', 'track_attribute', 'track_render_index', 'uniform_scale', 'visible', 'volume']
+- 引擎体缺、draft_info 有: ['common_keyframes', 'enable_color_correct_adjust', 'enable_color_curves', 'enable_color_match_adjust', 'enable_color_wheels', 'enable_hsl_curves', 'enable_smart_color_adjust', 'enable_video_mask', 'hdr_settings', 'is_loop', 'is_placeholder', 'is_tone_modify', 'keyframe_refs', 'last_nonzero_volume', 'reverse', 'source_timerange', 'speed', 'state', 'template_scene', 'track_attribute', 'visible', 'volume']
+- 引擎体有、draft_info 缺: ['enable_adjust_mask', 'enable_hsl']
+
+## 引擎体 track 键
+- type=video keys=['id', 'is_default_name', 'segments', 'type'] flag=None attribute=None
+- type=audio keys=['id', 'is_default_name', 'segments', 'type'] flag=None attribute=None
+- type=audio keys=['id', 'is_default_name', 'segments', 'type'] flag=None attribute=None
+- type=text keys=['id', 'is_default_name', 'segments', 'type'] flag=None attribute=None
+
+## draft_info track 键
+- type=video keys=['attribute', 'flag', 'id', 'is_default_name', 'name', 'segments', 'type'] flag=0 attribute=0
+- type=audio keys=['attribute', 'flag', 'id', 'is_default_name', 'name', 'segments', 'type'] flag=0 attribute=0
+- type=audio keys=['attribute', 'flag', 'id', 'is_default_name', 'name', 'segments', 'type'] flag=0 attribute=0
+- type=text keys=['attribute', 'flag', 'id', 'is_default_name', 'name', 'segments', 'type'] flag=0 attribute=0

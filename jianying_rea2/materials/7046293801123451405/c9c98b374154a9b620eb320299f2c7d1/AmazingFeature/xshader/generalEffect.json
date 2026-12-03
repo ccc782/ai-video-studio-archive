@@ -1,0 +1,79 @@
+{
+    "effect": [
+        {
+            "name": "normal",
+            "vertexShader": "resource1/shader/normal.vert",
+            "vUniforms": [],
+            "fragmentShader": "resource1/shader/normal.frag",
+            "fUniforms": [
+                {
+                    "name": "blendTexture",
+                    "type": 1,
+                    "refreshInterval": 1,
+                    "data": [
+                        "resource1/texture/11_00000.png"
+                    ]
+                },
+                {
+                    "name": "main1Tex",
+                    "type": 103,
+                    "inputTextureIndex": 0
+                },
+                {
+                    "name": "main2Tex",
+                    "type": 103,
+                    "inputTextureIndex": 1
+                },
+                {
+                    "name": "process",
+                    "type": 3007
+                },
+                {
+                    "name": "block_size",
+                    "type": 3,
+                    "data": [
+                        4
+                    ]
+                },
+                {
+                    "name": "intensity",
+                    "type": 3,
+                    "data": [
+                        1
+                    ]
+                },
+                {
+                    "name": "firstClip",
+                    "type": 3,
+                    "data": [
+                        0.3
+                    ]
+                },
+                {
+                    "name": "secondClip",
+                    "type": 3,
+                    "data": [
+                        0.8
+                    ]
+                },
+                {
+                    "name": "_LinesWidth",
+                    "type": 3,
+                    "data": [
+                        0.8
+                    ]
+                },
+                {
+                    "name": "_Alpha",
+                    "type": 3,
+                    "data": [
+                        0.3
+                    ]
+                }
+            ],
+            "vertexShaderMetal": "resource1/shader/normal.vert.metal",
+            "fragmentShaderMetal": "resource1/shader/normal.frag.metal"
+        }
+    ],
+    "version": 1.0
+}

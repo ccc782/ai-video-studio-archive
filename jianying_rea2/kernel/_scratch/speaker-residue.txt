@@ -1,0 +1,4 @@
+C:\Users\xinwang\AppData\Local\JianyingPro\User Data\custom_agent\user-data\remote-skills\current\skills\jianying.hub.spoken_video_cut_packaging
+C:\Users\xinwang\AppData\Local\JianyingPro\User Data\custom_agent\user-data\remote-skills\current\studioagent\skills\jianying.studio.spoken_video_cut
+C:\Users\xinwang\AppData\Local\JianyingPro\User Data\custom_agent\user-data\remote-skills\next\skills\jianying.hub.spoken_video_cut_packaging
+C:\Users\xinwang\AppData\Local\JianyingPro\User Data\custom_agent\user-data\remote-skills\next\studioagent\skills\jianying.studio.spoken_video_cut

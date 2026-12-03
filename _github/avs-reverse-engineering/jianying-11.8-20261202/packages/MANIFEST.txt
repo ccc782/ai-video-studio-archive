@@ -1,0 +1,55 @@
+剪映 11.6.0.14552 逆向交付包  MANIFEST
+生成时间: 2026-11-24 18:40:03
+
+jianying-rea-docs-20261124.zip
+  size    : 49.2 MB
+  entries : 1482
+  sha256  : 818ec596b1e5027c18939c62f8bb03c6f6394a99a432c45e1bbb4dfb6ef4e220
+
+jianying-rea-full-20261124.zip
+  size    : 84.5 MB
+  entries : 1492
+  sha256  : b9a7c5e31f2dd79911c3830dfe08f9fb1656bf5f5a4d504744768e331678e9cd
+
+jianying-rea-lite-20261124.zip
+  size    : 1.0 MB
+  entries : 337
+  sha256  : 2cc46297014d55bd58ffe7c702662f08a2116edae5943f98c51b0556bec26827
+
+lite 包内文档 36 份：
+  jianying_rea/JIANYING-逆向报告.md
+  jianying_rea/cli/CLI-CONTRACT.md
+  jianying_rea/crypto/CRYPTO.md
+  jianying_rea/draft/JSON-MAPPING.md
+  jianying_rea/draft/XML-SCHEMA.md
+  jianying_rea2/ADSORB-EXPERIMENT.md
+  jianying_rea2/MODEL-ORIGINAL-VS-OPEN.md
+  jianying_rea2/MODELS-AND-LOCALIZATION.md
+  jianying_rea2/PACK-INDEX.md
+  jianying_rea2/README.md
+  jianying_rea2/RUNTIME-ARCHITECTURE.md
+  jianying_rea2/STATIC-4-ITEMS.md
+  jianying_rea2/TIMELINE-ADSORB.md
+  jianying_rea2/TIMELINE-KERNEL.md
+  jianying_rea2/UI-FEATURE-MAP.md
+  jianying_rea2/UI-MENU-ENUMS.md
+  jianying_rea2/UI-QML.md
+  jianying_rea2/crypto/CRYPTO-MODEL.md
+  jianying_rea2/crypto/_out/01_structure.md
+  jianying_rea2/crypto/_out/02_length_model.md
+  jianying_rea2/crypto/_out/02b_anchor.md
+  jianying_rea2/crypto/_out/03_head32.md
+  jianying_rea2/crypto/_out/04_alphabet30.md
+  jianying_rea2/crypto/_out/05_keystore.md
+  jianying_rea2/draft/DRAFT-MODEL.md
+  jianying_rea2/render/ASSET-FORMAT.md
+  jianying_rea2/render/EXPORT-PARAMS-REPORT.md
+  jianying_rea2/render/EXPORT-PARAMS.md
+  jianying_rea2/render/RENDER-PIPELINE.md
+  jianying_rea2/security/BINARY-FORMATS.md
+  jianying_rea2/security/EXPORT-NAMES.md
+  jianying_rea2/security/GUARD-MECHANISM.md
+  jianying_rea2/security/PRESIGN-DIFF.md
+  jianying_rea2/security/SECURITY-API.md
+  jianying_rea2/security/SECURITY-MECHANISM.md
+  jianying_rea2/security/VMProtect.md

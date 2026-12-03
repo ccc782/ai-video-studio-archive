@@ -1,0 +1,57 @@
+{
+  "name": "@adudir/motion-studio",
+  "version": "0.1.7",
+  "description": "ADuDir Motion editor engine.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./film-doc": "./src/film-doc.mjs",
+    "./host": "./src/host.mjs",
+    "./shared": "./src/shared.mjs",
+    "./look": "./src/look.mjs",
+    "./render": "./src/render.mjs",
+    "./studio": "./studio/server/server.mjs",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "@agentclientprotocol/claude-agent-acp": "^0.81.2",
+    "@agentclientprotocol/codex-acp": "^1.13.1",
+    "@agentclientprotocol/sdk": "1.5.0",
+    "@earendil-works/pi-coding-agent": "1.1.0",
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "acorn": "8.16.0",
+    "diff": "9.0.0",
+    "parse5": "7.3.0",
+    "playwright-core": "1.61.1",
+    "tinyglobby": "0.2.17",
+    "undici": "6.29.1",
+    "ws": "8.22.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "test": "node --import ./test/isolate-home.mjs --test --test-concurrency=1 --test-timeout=300000 src/*.test.mjs src/adudir-mcp/*.test.mjs src/guidance/*.test.mjs src/expert-code/*.test.mjs studio/*.test.mjs studio/server/*.test.mjs studio/server/providers/*.test.mjs",
+    "typecheck": "tsc -p studio/server",
+    "test:desktop": "node --import ./test/isolate-home.mjs --test desktop/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "overrides": {
+    "@earendil-works/chord": "1.1.0",
+    "@earendil-works/pi-agent-core": "1.1.0",
+    "@earendil-works/pi-ai": "1.1.0",
+    "@earendil-works/pi-codemode": "1.1.0",
+    "@earendil-works/pi-mcp": "1.1.0",
+    "@earendil-works/pi-telemetry": "1.1.0",
+    "@earendil-works/pi-tui": "1.1.0",
+    "@earendil-works/pi-coding-agent": {
+      "undici": "6.29.1"
+    },
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,40 @@
+﻿adjust shortcuts.
+
+AGENT QUICKSTART (driving this as an agent? start here):
+  Browse commands:  lyra-cli <domain> --help
+
+USAGE:
+  lyra-cli <domain> <[subdomain] ...> <action> [--flags] [--options]
+
+
+OPTIONS:
+  -h,     --help              Print this help message and exit
+  -v,     --version           Show version information and exit.
+          --jq TEXT           Pretty-print JSON output; with an optional selector like
+                              .result.items[0].id, output the selected JSON value instead of
+                              the full schema envelope.
+
+SUBCOMMANDS:
+  add                         Add a global picture-adjust segment to the draft.
+  remove                      Remove an adjust segment.
+                              Alias of `draft segment remove`.
+
+ACTION CHAINING
+  Targetless object adds:
+    lyra-cli draft adjust [--ref <draft>] --action add <options> --action add <options>
+  Shared target:
+    lyra-cli draft adjust [--ref <draft>] <selector> --action <path> <options> ...
+  Per-block targets:
+    lyra-cli draft adjust [--ref <draft>] --action <path> <selector> <options> ...
+  Public selectors:
+    --seg-id, --seg-type, --target-track, --seg-index, --time-window
+  Rules:
+    Targetless add blocks do not accept selectors.
+    Use a shared selector only when every action requires the same target.
+    Without a shared selector, every target-requiring action block must declare one.
+    Do not mix shared and per-block targets in one chain.
+    Shortcut paths use space-separated tokens, for example `filter update`.
+    Cross-object chains use `draft --action <object> <path> ...` and per-block targets.
+
+LEARN MORE
+  Use `lyra-cli draft adjust <subcommand> --help` for a specific shortcut.

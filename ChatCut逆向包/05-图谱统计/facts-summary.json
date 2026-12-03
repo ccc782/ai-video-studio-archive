@@ -1,0 +1,25 @@
+{
+ "nodeKinds": {
+  "javascript-asset": 6490,
+  "unknown": 7917,
+  "endpoint": 50,
+  "ipc-handler": 415,
+  "ipc-channel": 820,
+  "javascript-module": 1595,
+  "artifact": 450,
+  "url-scheme": 4,
+  "context-bridge-api": 1,
+  "worker": 1,
+  "electron-utility": 1,
+  "browser-window": 2,
+  "storage": 1
+ },
+ "edgeKinds": {
+  "null": 20311
+ },
+ "relationFamilies": {
+  "null": 46670
+ },
+ "ipcNodeCount": 0,
+ "ipcSample": []
+}

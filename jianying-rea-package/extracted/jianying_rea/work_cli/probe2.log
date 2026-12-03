@@ -1,0 +1,93 @@
+﻿### 1. �����ֶ����Ƿ񱻾� (validate-patch)
+  field='zzz'  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].zzz is not allowed","ok":false,"result":{},"runId":"local-run"}
+  field='opx'  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].opx is not allowed","ok":false,"result":{},"runId":"local-run"}
+  field=''     rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0]. is not allowed","ok":false,"result":{},"runId":"local-run"}
+  field='op '  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].op  is not allowed","ok":false,"result":{},"runId":"local-run"}
+
+### 2. value ���������
+  value=str    rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=int    rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=negint rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=float  rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=bool   rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=obj    rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=arr    rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  value=null   rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].value must not be null","ok":false,"result":{},"runId":"local-run"}
+
+### 3. enabled ����ֵ
+  enabled=true  rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  enabled=false rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  enabled=int1  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].enabled must be a boolean","ok":false,"result":{},"runId":"local-run"}
+  enabled=str   rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].enabled must be a boolean","ok":false,"result":{},"runId":"local-run"}
+  enabled=null  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.operations[0].enabled must be a boolean","ok":false,"result":{},"runId":"local-run"}
+
+### 4. lyraCommands flag ������ö�� (validate-patch)
+  sub=edit    flag=--add         rc=0 ALLOWED
+  sub=edit    flag=--move        rc=0 ALLOWED
+  sub=edit    flag=--update      rc=0 ALLOWED
+  sub=edit    flag=--remove      rc=0 ALLOWED
+  sub=edit    flag=--query       rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: v","ok":false,"result":{},"runId"
+  sub=edit    flag=--target      rc=0 ALLOWED
+  sub=edit    flag=--params      rc=0 ALLOWED
+  sub=edit    flag=--tool        rc=0 ALLOWED
+  sub=edit    flag=--format      rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --format","ok":false,"result":{},
+  sub=edit    flag=--ref         rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands must not set --ref or --minidraft","ok":false,"result"
+  sub=edit    flag=--minidraft   rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands must not set --ref or --minidraft","ok":false,"result"
+  sub=edit    flag=--evil        rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --evil","ok":false,"result":{},"r
+  sub=edit    flag=-x            rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: -x","ok":false,"result":{},"runId
+  sub=edit    flag=notaflag      rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: notaflag","ok":false,"result":{},
+  sub=edit    flag=--project-id  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --project-id","ok":false,"result"
+  sub=edit    flag=--api-version rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --api-version","ok":false,"result
+  sub=edit    flag=--doc         rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --doc","ok":false,"result":{},"ru
+  sub=edit    flag=--scope       rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --scope","ok":false,"result":{},"
+  sub=edit    flag=--max-depth   rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --max-depth","ok":false,"result":
+  sub=extract flag=--add         rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --add","ok":false,"result":{},"ru
+  sub=extract flag=--move        rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --move","ok":false,"result":{},"r
+  sub=extract flag=--update      rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --update","ok":false,"result":{},
+  sub=extract flag=--remove      rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --remove","ok":false,"result":{},
+  sub=extract flag=--query       rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --query","ok":false,"result":{},"
+  sub=extract flag=--target      rc=0 ALLOWED
+  sub=extract flag=--params      rc=0 ALLOWED
+  sub=extract flag=--tool        rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --tool","ok":false,"result":{},"r
+  sub=extract flag=--format      rc=0 ALLOWED
+  sub=extract flag=--ref         rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands must not set --ref or --minidraft","ok":false,"result"
+  sub=extract flag=--minidraft   rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands must not set --ref or --minidraft","ok":false,"result"
+  sub=extract flag=--evil        rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --evil","ok":false,"result":{},"r
+  sub=extract flag=-x            rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: -x","ok":false,"result":{},"runId
+  sub=extract flag=notaflag      rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: notaflag","ok":false,"result":{},
+  sub=extract flag=--project-id  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --project-id","ok":false,"result"
+  sub=extract flag=--api-version rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --api-version","ok":false,"result
+  sub=extract flag=--doc         rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --doc","ok":false,"result":{},"ru
+  sub=extract flag=--scope       rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --scope","ok":false,"result":{},"
+  sub=extract flag=--max-depth   rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag is not allowed: --max-depth","ok":false,"result":
+
+### 5. lyraCommands args �� flag ��β(ȱֵ)
+  trailing --add     rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag requires a value: --add","ok":false,"result":{},"runId":"local-run"}
+  trailing --params  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands flag requires a value: --params","ok":false,"result":{},"runId":"local-run"}
+  trailing --query   rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+
+### 6. args ��ֵΪ��һ�� flag
+  rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands value for --add must not be another flag","ok":false,"result":{},"runId":"local-run"}
+  int value rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"draft_patch.lyraCommands value for --add must be a string","ok":false,"result":{},"runId":"local-run"}
+
+### 7. �����ֶΣ������ / type / schemaVersion
+  top=zzz           rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  top=type          rc=2 {"code":"INVALID_ARGUMENT","command":"draft validate-patch","message":"input is not a draft_patch artifact","ok":false,"result":{},"runId":"local-run"}
+  top=schemaVersion rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  top=summary       rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  top=inputKeys     rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+
+### 8. targetProjectId / runId һ����
+  proj mismatch rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"local-run"}
+  runId mismatch rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"run-777"}
+  runId match    rc=0 {"code":"OK","command":"draft validate-patch","message":"","ok":true,"result":{"schemaVersion":1,"valid":true},"runId":"run-777"}
+
+### 9. apply-patch բ��˳��
+  no confirm      rc=2 {"code":"PERMISSION_DENIED","command":"draft apply-patch","message":"apply-patch requires PC confirmation","ok":false,"result":{},"runId":"local-run"}
+  confirm=1       rc=2 {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH","ok":false,"result":{},"runId":"local-run"}
+  confirm=true    rc=2 {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH","ok":false,"result":{},"runId":"local-run"}
+  confirm=yes     rc=2 {"code":"PERMISSION_DENIED","command":"draft apply-patch","message":"apply-patch requires PC confirmation","ok":false,"result":{},"runId":"local-run"}
+  +real lyra      rc=2 {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"JIANYING_AGENT_LYRA_CLI is required for real lyra apply","ok":false,"result":{"applied":false,"baseRevision":0,"lyraCli":"","lyraDraftRef":"","patchType":"draft_patch","projectId":"p1","runId":"local-run","schemaVersion":1},"runId":"local-run"}
+  no draftRef     rc=2 {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH","ok":false,"result":{},"runId":"local-run"}
+  empty commands  rc=2 {"code":"INVALID_ARGUMENT","command":"draft apply-patch","message":"apply-patch requires a real lyra-cli runtime; set JIANYING_AGENT_LYRA_CLI or put lyra-cli on PATH","ok":false,"result":{},"runId":"local-run"}
+  lyra=cmd.exe    rc=-999 

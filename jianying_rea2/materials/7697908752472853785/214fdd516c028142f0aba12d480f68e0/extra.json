@@ -1,0 +1,27 @@
+{
+    "transition": {
+        "defaultDura": 2.0,
+        "isOverlap": true
+    },
+    "External_Producer": true,
+    "setting": {
+        "lumiai_material_properties": [
+            {
+                "effect_key": "progress",
+                "effect_key_cn": "progress",
+                "type": "float",
+                "default": 0,
+                "min": 0,
+                "max": 1
+            },
+            {
+                "effect_key": "spinCount",
+                "effect_key_cn": "spinCount",
+                "type": "float",
+                "default": 2,
+                "min": 0,
+                "max": 6
+            }
+        ]
+    }
+}
