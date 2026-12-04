@@ -15,11 +15,5 @@ _iso/runs/CloakBrowser/out/rea-facts.json
 _iso/runs/CloakBrowser/out/rea.stdout.log
 _rea_out/runtime.evidence.json
 
-# 纯构建垃圾（可随时重建）
-node_modules/
-__pycache__/
-*.pyc
-
-# 例外：TraeAccountCreator 是 PyInstaller 解包产物，pyc 即逆向证据，必须入库
-!_bin/TraeAccountCreator/**/*.pyc
-!_bin/TraeAccountCreator/*.pyc
+# 说明：node_modules / __pycache__ / *.pyc 按要求全量入库（不再排除）。
+# 原 PyInstaller 例外规则已无必要，一并移除。

@@ -1,0 +1,1688 @@
+{
+  "schema": 1,
+  "resources": [
+    {
+      "file": "face-deformation-v1.bin",
+      "schema": 1,
+      "bytes": 5669352,
+      "sha256": "e00c8db745481337ec19ac50cc789ed3f0c51706493dbaafd4d8465454653ed2",
+      "sourceSha256": "0166adce8d0f72d76a83c102e4f8a9d241545a34fd286e5dd85117ff3ce7e0ca",
+      "sections": [
+        {
+          "name": "flux::face_deformation::kModel0X",
+          "type": "float",
+          "count": 140,
+          "offset": 0,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel0Y",
+          "type": "float",
+          "count": 146,
+          "offset": 560,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel0Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 1152,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel0Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 2000,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel0Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 3584,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel0Profile0Positions",
+          "type": "uint32_t",
+          "count": 303,
+          "offset": 5840,
+          "bytes": 1212,
+          "sha256": "195e5e04d4f1f2bce593d308012ea172c587232879042110d3fbafb9a3b5426d"
+        },
+        {
+          "name": "flux::face_deformation::kModel0Profile0Offsets",
+          "type": "Point",
+          "count": 303,
+          "offset": 7056,
+          "bytes": 2424,
+          "sha256": "6292d710c1145505992e7170f6ef97a142472d3824a8d7c4fc2d194457f0ac72"
+        },
+        {
+          "name": "flux::face_deformation::kModel1X",
+          "type": "float",
+          "count": 140,
+          "offset": 9488,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Y",
+          "type": "float",
+          "count": 146,
+          "offset": 10048,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 10640,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 11488,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 13072,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Profile0Positions",
+          "type": "uint32_t",
+          "count": 676,
+          "offset": 15328,
+          "bytes": 2704,
+          "sha256": "67b27fff142286a65e7bcf819dbaa2ce4488b75f3d3b1d33c8e5fd107446b40d"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Profile0Offsets",
+          "type": "Point",
+          "count": 676,
+          "offset": 18032,
+          "bytes": 5408,
+          "sha256": "bfbdcd74903b1555598e91a1db5b270e79da2f8286671d10278c0a3ae90cc10f"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Profile1Positions",
+          "type": "uint32_t",
+          "count": 581,
+          "offset": 23440,
+          "bytes": 2324,
+          "sha256": "5c74ec2676db3efd4c791b553b060a3bf17214b7544ba7ef9e73883f97414e08"
+        },
+        {
+          "name": "flux::face_deformation::kModel1Profile1Offsets",
+          "type": "Point",
+          "count": 581,
+          "offset": 25776,
+          "bytes": 4648,
+          "sha256": "b377cf2a9cbf4341e2c1b4a69727afad67da71711c1980ace5bad735970db480"
+        },
+        {
+          "name": "flux::face_deformation::kModel2X",
+          "type": "float",
+          "count": 140,
+          "offset": 30432,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Y",
+          "type": "float",
+          "count": 146,
+          "offset": 30992,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 31584,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 32432,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 34016,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile0Positions",
+          "type": "uint32_t",
+          "count": 425,
+          "offset": 36272,
+          "bytes": 1700,
+          "sha256": "8fb0425bb4c3a481a236eb4ec417d04239147817265487f2b7eb6bac055a734d"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile0Offsets",
+          "type": "Point",
+          "count": 425,
+          "offset": 37984,
+          "bytes": 3400,
+          "sha256": "0b6f89d532eb71e487d17799ef19de91a07a7bfb08a00366a90aa41b38f28b8d"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile1Positions",
+          "type": "uint32_t",
+          "count": 470,
+          "offset": 41392,
+          "bytes": 1880,
+          "sha256": "409d12548905eaa067013873a52d639d3aaa747a5227698c6e5ca344742cf6cf"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile1Offsets",
+          "type": "Point",
+          "count": 470,
+          "offset": 43280,
+          "bytes": 3760,
+          "sha256": "4ef40522f1c98cfd3f231255c936f0a3cac29c0955ab7ea0c7fa8da3c0b1ba1a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile2Positions",
+          "type": "uint32_t",
+          "count": 788,
+          "offset": 47040,
+          "bytes": 3152,
+          "sha256": "0a79cc20d88691c0ee6836714b4aa09399d0abb3eb189a6ee98f1c4301ee6b1a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile2Offsets",
+          "type": "Point",
+          "count": 788,
+          "offset": 50192,
+          "bytes": 6304,
+          "sha256": "33e3d9dc1949820e282dc5400799022fcff2664f9f6fc4e0326aec5bd7f63326"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile3Positions",
+          "type": "uint32_t",
+          "count": 717,
+          "offset": 56496,
+          "bytes": 2868,
+          "sha256": "51c20e263b6d60b91cc83f43315d183fbc9ef681ddb64998468a82b9f4249a4b"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile3Offsets",
+          "type": "Point",
+          "count": 717,
+          "offset": 59376,
+          "bytes": 5736,
+          "sha256": "9484b997111d89bab35d42f7e55546e057faed0d475b5a0068c7e047759ff5f8"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile4Positions",
+          "type": "uint32_t",
+          "count": 595,
+          "offset": 65120,
+          "bytes": 2380,
+          "sha256": "c02b44ae3a4396e2ae870d4c4c07aaca46bb031a168576ba0500825f995cb57e"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile4Offsets",
+          "type": "Point",
+          "count": 595,
+          "offset": 67504,
+          "bytes": 4760,
+          "sha256": "8abbb0f00e4f204aa7b70ecad24350c5f90a222462ada6d2cdde42bd72ed9692"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile5Positions",
+          "type": "uint32_t",
+          "count": 750,
+          "offset": 72272,
+          "bytes": 3000,
+          "sha256": "2c365be4685a7215d097c87e13e1790cc58d006ff6d9dbfff0baeee63af3ae60"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile5Offsets",
+          "type": "Point",
+          "count": 750,
+          "offset": 75280,
+          "bytes": 6000,
+          "sha256": "4bf17afcebd555ae163ef90d0bae2ebf55bd7d6ff39e8e6d009e9715a48e2694"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile6Positions",
+          "type": "uint32_t",
+          "count": 1153,
+          "offset": 81280,
+          "bytes": 4612,
+          "sha256": "8b5405dedc6ab61d18d0f95509b621d950e4d6b97b02ed417103806f09dd194e"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile6Offsets",
+          "type": "Point",
+          "count": 1153,
+          "offset": 85904,
+          "bytes": 9224,
+          "sha256": "8e3cb2f6f326acbf1d41e7bfcd67746e05bf942f599e8052dfca12bdac30d4a5"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile7Positions",
+          "type": "uint32_t",
+          "count": 1227,
+          "offset": 95136,
+          "bytes": 4908,
+          "sha256": "a842ffad4814a75c71c79c70300504fcb904bf84e6eb952bc7b73a51bd0c0df8"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile7Offsets",
+          "type": "Point",
+          "count": 1227,
+          "offset": 100048,
+          "bytes": 9816,
+          "sha256": "06d0bc98dd240e7e6e8f5635087af75d552636cb36deef217507e79a412bd95e"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile8Positions",
+          "type": "uint32_t",
+          "count": 914,
+          "offset": 109872,
+          "bytes": 3656,
+          "sha256": "5200bdd4bd783f3b74cb9f1f968c2175d673f3be2e309394542cf1643f6c4d5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile8Offsets",
+          "type": "Point",
+          "count": 914,
+          "offset": 113536,
+          "bytes": 7312,
+          "sha256": "0901a13a9d6d6f63641148c61631426bf876868b7fedbd65b2c29dbf9ba00be6"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile9Positions",
+          "type": "uint32_t",
+          "count": 2033,
+          "offset": 120848,
+          "bytes": 8132,
+          "sha256": "5364565473277a83b36c5c36f6345afad3e89ef1761c62be56f3bb3fe9e4c07a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile9Offsets",
+          "type": "Point",
+          "count": 2033,
+          "offset": 128992,
+          "bytes": 16264,
+          "sha256": "e28f2a3d6aa5f703cd1a0f84dde23d096e41ac96e925aa14674ca203628deee9"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile10Positions",
+          "type": "uint32_t",
+          "count": 4895,
+          "offset": 145264,
+          "bytes": 19580,
+          "sha256": "b909ae74338c58d45f2636ae724f5e9d6833ece7e024ed9f330cb31dd05b2505"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile10Offsets",
+          "type": "Point",
+          "count": 4895,
+          "offset": 164848,
+          "bytes": 39160,
+          "sha256": "e5cd36216a84e7ccf33396ab32edf7926f70e746269576735d33f66af850b8f1"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile11Positions",
+          "type": "uint32_t",
+          "count": 4495,
+          "offset": 204016,
+          "bytes": 17980,
+          "sha256": "3094f77629353a35ec5cca0edb9da66a9810745fd6def9572cf50c254f5d2520"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile11Offsets",
+          "type": "Point",
+          "count": 4495,
+          "offset": 222000,
+          "bytes": 35960,
+          "sha256": "4381051c4a23b4289e0ff00094a4cf80f6858750f1e1369c07b21de5a0cb0481"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile12Positions",
+          "type": "uint32_t",
+          "count": 1077,
+          "offset": 257968,
+          "bytes": 4308,
+          "sha256": "cdb5ef0a382309cc896388b1453f9d9f50cd3db8d386fd275999ef3eed06feaf"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile12Offsets",
+          "type": "Point",
+          "count": 1077,
+          "offset": 262288,
+          "bytes": 8616,
+          "sha256": "f6a79e9a03ce00aba5dcdde9191fd78fb67ec9f98c01e3e4675adf21a97d387c"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile13Positions",
+          "type": "uint32_t",
+          "count": 1080,
+          "offset": 270912,
+          "bytes": 4320,
+          "sha256": "536e314ae3330aaec79487153135786ba103679cf43419afef205a06726c37aa"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile13Offsets",
+          "type": "Point",
+          "count": 1080,
+          "offset": 275232,
+          "bytes": 8640,
+          "sha256": "210179a04f8e6cb7af334fc5891bc981c95232b5cc5186aa566bcec8e876f5ed"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile14Positions",
+          "type": "uint32_t",
+          "count": 902,
+          "offset": 283872,
+          "bytes": 3608,
+          "sha256": "11dedf942f689387eed047631ad98a6eb8afd1d2e9979e8b8b8a0bb645cb6f57"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile14Offsets",
+          "type": "Point",
+          "count": 902,
+          "offset": 287488,
+          "bytes": 7216,
+          "sha256": "3b718eb25c26538cccc7dd2e0b98a5147b57be92c486df573141d9b40ed9a21a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile15Positions",
+          "type": "uint32_t",
+          "count": 809,
+          "offset": 294704,
+          "bytes": 3236,
+          "sha256": "773ac92104c8fa139f3b8f2266af17a101e5376e9d44208ed5af581015292b61"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile15Offsets",
+          "type": "Point",
+          "count": 809,
+          "offset": 297952,
+          "bytes": 6472,
+          "sha256": "2ea812dccab26071b9150fcce6cc9c4d363e0775efd0587b89765143a5389408"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile16Positions",
+          "type": "uint32_t",
+          "count": 681,
+          "offset": 304432,
+          "bytes": 2724,
+          "sha256": "d1166796d5da6e742e25cd47516f96388c84b2e7d1921f9556ee8b56dea17e71"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile16Offsets",
+          "type": "Point",
+          "count": 681,
+          "offset": 307168,
+          "bytes": 5448,
+          "sha256": "efee5a2f9d0ab837bf3065e9dc76c72468516560aa898f73eaf5c52158f4a7f5"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile17Positions",
+          "type": "uint32_t",
+          "count": 1060,
+          "offset": 312624,
+          "bytes": 4240,
+          "sha256": "77e904d17cbf00cd5d00e088fe92c568b1e404ee9d539ddf3df15fe5ec8bc764"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile17Offsets",
+          "type": "Point",
+          "count": 1060,
+          "offset": 316864,
+          "bytes": 8480,
+          "sha256": "6270d2c377fd67513985b2d07acdd36d01efff403c6a0d06f44cdcf071c39851"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile18Positions",
+          "type": "uint32_t",
+          "count": 747,
+          "offset": 325344,
+          "bytes": 2988,
+          "sha256": "85b47b19e1d902b12252333ad89492a445d40910ba5403fce72f6f8bb8f119e7"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile18Offsets",
+          "type": "Point",
+          "count": 747,
+          "offset": 328336,
+          "bytes": 5976,
+          "sha256": "342e2b5c9fff82913a6861d2a148a45b4a154b01be9e0ca68ed365c1e02e91f2"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile19Positions",
+          "type": "uint32_t",
+          "count": 3566,
+          "offset": 334320,
+          "bytes": 14264,
+          "sha256": "a146a2aa32512c8f497f5165b4aaf4f835abb7c0c9651cb53ea2d6d0a9df737a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile19Offsets",
+          "type": "Point",
+          "count": 3566,
+          "offset": 348592,
+          "bytes": 28528,
+          "sha256": "5e212f89cac12399887a0b16a6f7f3b2f6a2acb7df22d1fb4f24c07368c699a9"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile20Positions",
+          "type": "uint32_t",
+          "count": 3105,
+          "offset": 377120,
+          "bytes": 12420,
+          "sha256": "147a53cbd0ea29fca2985c78dd2d9966986fcc40e3f225a91262032c42a7786d"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile20Offsets",
+          "type": "Point",
+          "count": 3105,
+          "offset": 389552,
+          "bytes": 24840,
+          "sha256": "880608f8a87aa043cc7bc37ec18c247012940d86391a35877b99f2c12544a09c"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile21Positions",
+          "type": "uint32_t",
+          "count": 222,
+          "offset": 414400,
+          "bytes": 888,
+          "sha256": "86f6427bdd3e253b3a4d51d86b299f9fbf0b4064eaa5b97e2a365d7fb14d4b9d"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile21Offsets",
+          "type": "Point",
+          "count": 222,
+          "offset": 415296,
+          "bytes": 1776,
+          "sha256": "1bf3bba006ca6ef8a9f9a3e315728f76062c5826560c6a3b3834afe936909415"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile22Positions",
+          "type": "uint32_t",
+          "count": 4688,
+          "offset": 417072,
+          "bytes": 18752,
+          "sha256": "a4be277dc068b7bfb1e33fa3d795360ef02b5dcbdd2e918864699260dd1a389f"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile22Offsets",
+          "type": "Point",
+          "count": 4688,
+          "offset": 435824,
+          "bytes": 37504,
+          "sha256": "cc725863ea8cee357eb949a4ecb02d72b4670b04f3ca02c4f913db7afce9ad22"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile23Positions",
+          "type": "uint32_t",
+          "count": 4773,
+          "offset": 473328,
+          "bytes": 19092,
+          "sha256": "757c526278c8d28fef7d16fd519e635da3d8a7013689fe703bb005124220aaa7"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile23Offsets",
+          "type": "Point",
+          "count": 4773,
+          "offset": 492432,
+          "bytes": 38184,
+          "sha256": "1c2ca0e2cd6e15d47798e09b3e1efe1bebb7706c0bbf86562a1a130086f061b6"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile24Positions",
+          "type": "uint32_t",
+          "count": 4143,
+          "offset": 530624,
+          "bytes": 16572,
+          "sha256": "55af312a793be93f4428b9a2abf58cb4e347c862da5c6818d23db55e452f2982"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile24Offsets",
+          "type": "Point",
+          "count": 4143,
+          "offset": 547200,
+          "bytes": 33144,
+          "sha256": "c3b3de3c7c62c94c248294a54d27d0f92334b7d0c2786eff6cf7fb2fca5d7610"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile25Positions",
+          "type": "uint32_t",
+          "count": 4256,
+          "offset": 580352,
+          "bytes": 17024,
+          "sha256": "7da1ebff1a152a23595165bcba32d2a2f743493d81cf4b64995a7ab203ca31b9"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile25Offsets",
+          "type": "Point",
+          "count": 4256,
+          "offset": 597376,
+          "bytes": 34048,
+          "sha256": "4def69b5c1fb01cc818abadd505cede91cce3dbaa6ab5681acca9460bdd4d694"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile26Positions",
+          "type": "uint32_t",
+          "count": 294,
+          "offset": 631424,
+          "bytes": 1176,
+          "sha256": "e7b12e752574b623d0c1c03494fe8fd1ce46678d07bd781930f838d3b78f3675"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile26Offsets",
+          "type": "Point",
+          "count": 294,
+          "offset": 632608,
+          "bytes": 2352,
+          "sha256": "06063e3797a4dca343d2b4aa5a4ccf448b86e4e0facd8c45f1b14e30748303c5"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile27Positions",
+          "type": "uint32_t",
+          "count": 290,
+          "offset": 634960,
+          "bytes": 1160,
+          "sha256": "6711746456fbf28699d45dbfc05523e8f358fa812f5bbea80b4415b960d79681"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile27Offsets",
+          "type": "Point",
+          "count": 290,
+          "offset": 636128,
+          "bytes": 2320,
+          "sha256": "05b9cb5601274e8dea241ff7b7c971d1c82a4865cff0ccc8339f55f3f34a05fc"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile28Positions",
+          "type": "uint32_t",
+          "count": 971,
+          "offset": 638448,
+          "bytes": 3884,
+          "sha256": "8fe3e53673d507c0bf76e9dcf1085b4192ecb25c32bd5a9e757684ef5714f957"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile28Offsets",
+          "type": "Point",
+          "count": 971,
+          "offset": 642336,
+          "bytes": 7768,
+          "sha256": "7d2b30e942b3e509c3cb6609ecdf666857702e29c9b254d3bcea8e0efbd72003"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile29Positions",
+          "type": "uint32_t",
+          "count": 897,
+          "offset": 650112,
+          "bytes": 3588,
+          "sha256": "d9c4fff2a145c7164a30bfd145ff137139bea3fc6f3aa9e4c94bbf6125c20e6b"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile29Offsets",
+          "type": "Point",
+          "count": 897,
+          "offset": 653712,
+          "bytes": 7176,
+          "sha256": "ed23e22c2a5a33c675f564ac20ccac545b0ed560388b972390fbd4a348f5bf1a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile30Positions",
+          "type": "uint32_t",
+          "count": 1082,
+          "offset": 660896,
+          "bytes": 4328,
+          "sha256": "a9dcb94960a49ae82822edaa3c236b4cc8db19f1be1d258efa9718341031bf93"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile30Offsets",
+          "type": "Point",
+          "count": 1082,
+          "offset": 665232,
+          "bytes": 8656,
+          "sha256": "526d4982e53c1f9fda52c9e8fa1f0a350f3faed6b4d2ec729b1ea87d6943635b"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile31Positions",
+          "type": "uint32_t",
+          "count": 1175,
+          "offset": 673888,
+          "bytes": 4700,
+          "sha256": "bbbd284cf04271a3639ea8edad0a6f2cfeaab8dbeb795819ff4b30e2eb5cefe4"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile31Offsets",
+          "type": "Point",
+          "count": 1175,
+          "offset": 678592,
+          "bytes": 9400,
+          "sha256": "15b54e9863e54ca9f9fc85b4a02a8db3dd1be5796bc3bc6a2dc2a8f7d61cdacc"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile32Positions",
+          "type": "uint32_t",
+          "count": 927,
+          "offset": 688000,
+          "bytes": 3708,
+          "sha256": "b25acfbe6e29426549e26f186862af6e5b2e33978d405e6994d317be316d56dd"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile32Offsets",
+          "type": "Point",
+          "count": 927,
+          "offset": 691712,
+          "bytes": 7416,
+          "sha256": "b43f08bfd690c296fe20654d276ae8476772a6a36c5d12f14a8783101a78a774"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile33Positions",
+          "type": "uint32_t",
+          "count": 928,
+          "offset": 699136,
+          "bytes": 3712,
+          "sha256": "3d55cdef692ee6f1e66ebfd08bf6c782a31ec12f392e3d7143e5b8395cbfe847"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile33Offsets",
+          "type": "Point",
+          "count": 928,
+          "offset": 702848,
+          "bytes": 7424,
+          "sha256": "b8f7d0bb595d36340219281f86cfe393960c74c47cf842e8cd79698f18191060"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile34Positions",
+          "type": "uint32_t",
+          "count": 522,
+          "offset": 710272,
+          "bytes": 2088,
+          "sha256": "8d47f14ab2d22f4f8779a4f6c1a9e70a35976da13bf16894f90cde7f268e3f24"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile34Offsets",
+          "type": "Point",
+          "count": 522,
+          "offset": 712368,
+          "bytes": 4176,
+          "sha256": "bb2a867256cd42f9fd80ffc906ece6f6dc2d618dc5dc30ad1b61530563a2e045"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile35Positions",
+          "type": "uint32_t",
+          "count": 460,
+          "offset": 716544,
+          "bytes": 1840,
+          "sha256": "e01e28a6fe4800103a64317aa80ad88d5c8b0ec214ebacb22c29c05c53df1fb8"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile35Offsets",
+          "type": "Point",
+          "count": 460,
+          "offset": 718384,
+          "bytes": 3680,
+          "sha256": "4f8efb1aaf0b0e0c66e54828dc960e4d35a4e8141fe234fc70d6cd2877d4b620"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile36Positions",
+          "type": "uint32_t",
+          "count": 676,
+          "offset": 722064,
+          "bytes": 2704,
+          "sha256": "62310ce30f6602b4ea7a016b81d50a2b763e4c923119b40ad6c632174ecd80c3"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile36Offsets",
+          "type": "Point",
+          "count": 676,
+          "offset": 724768,
+          "bytes": 5408,
+          "sha256": "f9b237e92547cfe7cdea9b24e2b4a04d050794dee3e9b33969d09cdfd4d73a42"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile37Positions",
+          "type": "uint32_t",
+          "count": 724,
+          "offset": 730176,
+          "bytes": 2896,
+          "sha256": "e700f4688bf9a1e5f99c6f675a74b87fbab9d52c78403c0db597e07a8e74bc7c"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile37Offsets",
+          "type": "Point",
+          "count": 724,
+          "offset": 733072,
+          "bytes": 5792,
+          "sha256": "826b96d2fdd2de6eaab55094731563119613514ed2bec0dee1f68ed4458a4eab"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile38Positions",
+          "type": "uint32_t",
+          "count": 178,
+          "offset": 738864,
+          "bytes": 712,
+          "sha256": "ada2918319cf3a4a1ff7955a40d7d49fe9bae0b96ae88090bc2f8c3fb698b2dd"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile38Offsets",
+          "type": "Point",
+          "count": 178,
+          "offset": 739584,
+          "bytes": 1424,
+          "sha256": "801451ee68fb828b988d50ec87d313021e9bf20fcbf0d94ca2260e9744607de4"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile39Positions",
+          "type": "uint32_t",
+          "count": 334,
+          "offset": 741008,
+          "bytes": 1336,
+          "sha256": "00978c8d5c1f854544eb7aa8f39355ced302fe2c6a0d013c3ebc08c501f2a0ba"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile39Offsets",
+          "type": "Point",
+          "count": 334,
+          "offset": 742352,
+          "bytes": 2672,
+          "sha256": "f15a04bfaced13a4f8e414f88aaba1767e59e777b459d77386edbe28e98e74de"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile40Positions",
+          "type": "uint32_t",
+          "count": 5100,
+          "offset": 745024,
+          "bytes": 20400,
+          "sha256": "da1a33c77d4d366be9bc59e3f31edb82ec6af1aba9ff0305dcc1a15f08b6db65"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile40Offsets",
+          "type": "Point",
+          "count": 5100,
+          "offset": 765424,
+          "bytes": 40800,
+          "sha256": "3295326e1b8d20212e9a801a9bd66e66f110acc2309279c6362ac2df2d258988"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile41Positions",
+          "type": "uint32_t",
+          "count": 10091,
+          "offset": 806224,
+          "bytes": 40364,
+          "sha256": "4d93fe9f0da7eaf83886cf29dce8ce3b4aa6e85fe66aa6e3dc1349eee8cf9945"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile41Offsets",
+          "type": "Point",
+          "count": 10091,
+          "offset": 846592,
+          "bytes": 80728,
+          "sha256": "a60fe7ca86fa4637b96e0f9547649f27a731c2ca50862e8e4513ced7235cced1"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile42Positions",
+          "type": "uint32_t",
+          "count": 5444,
+          "offset": 927328,
+          "bytes": 21776,
+          "sha256": "e61f3cbed86750a7586aaf482ba402b7872a30c744dcd9de6b637b60ca45b77a"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile42Offsets",
+          "type": "Point",
+          "count": 5444,
+          "offset": 949104,
+          "bytes": 43552,
+          "sha256": "fb2cac5da0c0e0dd24700864c572c8f2e01ca1c22e8671cea895102cd46de0a1"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile43Positions",
+          "type": "uint32_t",
+          "count": 2510,
+          "offset": 992656,
+          "bytes": 10040,
+          "sha256": "89d0ee5e51a4d23a1067912716d223b3a0d64e743bd3c728ce3a09d974d68568"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile43Offsets",
+          "type": "Point",
+          "count": 2510,
+          "offset": 1002704,
+          "bytes": 20080,
+          "sha256": "1b765a96c53b12dc415a437eec97cc80f0d4b719b09e57e10337314baf5ff5d5"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile44Positions",
+          "type": "uint32_t",
+          "count": 2516,
+          "offset": 1022784,
+          "bytes": 10064,
+          "sha256": "37d66ada26f84e802fd85bbc2cf86dbf893473d99f602ea6dcee9e86776463d7"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile44Offsets",
+          "type": "Point",
+          "count": 2516,
+          "offset": 1032848,
+          "bytes": 20128,
+          "sha256": "88f448159a79e638ea856ffa64c319d83df3622fe37017d7ec923c477f962f4f"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile45Positions",
+          "type": "uint32_t",
+          "count": 2349,
+          "offset": 1052976,
+          "bytes": 9396,
+          "sha256": "a3ca4422196421dafbcc8696cc76ac5fe46cfb4668d28dd8b4b7d012b39d0357"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile45Offsets",
+          "type": "Point",
+          "count": 2349,
+          "offset": 1062384,
+          "bytes": 18792,
+          "sha256": "64668135f08d637d3bb303715e5ae38ac566ecf022363257fcc3395b0e1d9668"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile46Positions",
+          "type": "uint32_t",
+          "count": 2310,
+          "offset": 1081184,
+          "bytes": 9240,
+          "sha256": "3eb127e37b01a33516cc87ba59d0e072b60939e537022c5716a6a5abe633bed1"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile46Offsets",
+          "type": "Point",
+          "count": 2310,
+          "offset": 1090432,
+          "bytes": 18480,
+          "sha256": "290129aaa0cb1e919e11239133079e72884a84e4e123b53a7bf4363820577500"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile47Positions",
+          "type": "uint32_t",
+          "count": 2142,
+          "offset": 1108912,
+          "bytes": 8568,
+          "sha256": "f4651732a2a1b411f99ba3bb8e58963308beb3ddbe36f9dcee10bd1fa79bec56"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile47Offsets",
+          "type": "Point",
+          "count": 2142,
+          "offset": 1117488,
+          "bytes": 17136,
+          "sha256": "b5cbcd7dd5d21ed215081ab988357a4ce93f1dd196e7dbbc5c792ec861d3b402"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile48Positions",
+          "type": "uint32_t",
+          "count": 927,
+          "offset": 1134624,
+          "bytes": 3708,
+          "sha256": "9051772b7c541b96037d350c964c160a407041f357149e4c30c9fcc8cb0e8449"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile48Offsets",
+          "type": "Point",
+          "count": 927,
+          "offset": 1138336,
+          "bytes": 7416,
+          "sha256": "0a0355cf4eb2e140bc569be1dcef23f41bc5a242d8dd01bb10133b26bf00ccd1"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile49Positions",
+          "type": "uint32_t",
+          "count": 923,
+          "offset": 1145760,
+          "bytes": 3692,
+          "sha256": "8a6be12ee6c9acd7c5fea4312661df2cf02636241c496cee6fc67f5c616cf031"
+        },
+        {
+          "name": "flux::face_deformation::kModel2Profile49Offsets",
+          "type": "Point",
+          "count": 923,
+          "offset": 1149456,
+          "bytes": 7384,
+          "sha256": "f7f9aea4e26c50f2b167371d47e7db5221005b13e536c264e398b19f60fde27f"
+        },
+        {
+          "name": "flux::face_deformation::kModel3X",
+          "type": "float",
+          "count": 140,
+          "offset": 1156848,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel3Y",
+          "type": "float",
+          "count": 146,
+          "offset": 1157408,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel3Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 1158000,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel3Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 1158848,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel3Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 1160432,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel3Profile0Positions",
+          "type": "uint32_t",
+          "count": 303,
+          "offset": 1162688,
+          "bytes": 1212,
+          "sha256": "195e5e04d4f1f2bce593d308012ea172c587232879042110d3fbafb9a3b5426d"
+        },
+        {
+          "name": "flux::face_deformation::kModel3Profile0Offsets",
+          "type": "Point",
+          "count": 303,
+          "offset": 1163904,
+          "bytes": 2424,
+          "sha256": "6292d710c1145505992e7170f6ef97a142472d3824a8d7c4fc2d194457f0ac72"
+        },
+        {
+          "name": "flux::face_deformation::kModel4X",
+          "type": "float",
+          "count": 140,
+          "offset": 1166336,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel4Y",
+          "type": "float",
+          "count": 146,
+          "offset": 1166896,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel4Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 1167488,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel4Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 1168336,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel4Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 1169920,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel4Profile0Positions",
+          "type": "uint32_t",
+          "count": 312,
+          "offset": 1172176,
+          "bytes": 1248,
+          "sha256": "b5c3ee9cdefea822885932eb76aa3c80f8afac3c8101f20892f7e3e1596a6202"
+        },
+        {
+          "name": "flux::face_deformation::kModel4Profile0Offsets",
+          "type": "Point",
+          "count": 312,
+          "offset": 1173424,
+          "bytes": 2496,
+          "sha256": "d82f1ffba3d06f879352d66052033fab9bfbd45c62251e749aa896f44fab2b5e"
+        },
+        {
+          "name": "flux::face_deformation::kModel5X",
+          "type": "float",
+          "count": 140,
+          "offset": 1175920,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel5Y",
+          "type": "float",
+          "count": 146,
+          "offset": 1176480,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel5Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 1177072,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel5Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 1177920,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel5Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 1179504,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel5Profile0Positions",
+          "type": "uint32_t",
+          "count": 1349,
+          "offset": 1181760,
+          "bytes": 5396,
+          "sha256": "e32636bbadb6678916874724278944a7bed4e71839c65532221d708cf5bb3d88"
+        },
+        {
+          "name": "flux::face_deformation::kModel5Profile0Offsets",
+          "type": "Point",
+          "count": 1349,
+          "offset": 1187168,
+          "bytes": 10792,
+          "sha256": "927766f7885ddf4db289a9cfe5e66e5fc9ca9cf135d82b241da6046dd3bff05a"
+        },
+        {
+          "name": "flux::face_deformation::kModel6X",
+          "type": "float",
+          "count": 140,
+          "offset": 1197968,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel6Y",
+          "type": "float",
+          "count": 146,
+          "offset": 1198528,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel6Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 1199120,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel6Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 1199968,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel6Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 1201552,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel6Profile0Positions",
+          "type": "uint32_t",
+          "count": 1144,
+          "offset": 1203808,
+          "bytes": 4576,
+          "sha256": "167454d09a56b169f5f1e65a4f1fbfe8119fcf903fe4405b864c7ac87ed7093a"
+        },
+        {
+          "name": "flux::face_deformation::kModel6Profile0Offsets",
+          "type": "Point",
+          "count": 1144,
+          "offset": 1208384,
+          "bytes": 9152,
+          "sha256": "b1a5d91b34cc6051c0c5b25de1fcbfeb056762b7c316cfe507db604545bdd0e4"
+        },
+        {
+          "name": "flux::face_deformation::kModel7X",
+          "type": "float",
+          "count": 140,
+          "offset": 1217536,
+          "bytes": 560,
+          "sha256": "d2aa8abdcfb237add639f0919345d2e3ac59614df7f837ae6e24151ffb9cfbaa"
+        },
+        {
+          "name": "flux::face_deformation::kModel7Y",
+          "type": "float",
+          "count": 146,
+          "offset": 1218096,
+          "bytes": 584,
+          "sha256": "bf838ef358c2e88164ae7bd3adcc4d5fdbe7070e5624430ef6e05e805eb6bd5b"
+        },
+        {
+          "name": "flux::face_deformation::kModel7Reference",
+          "type": "Point",
+          "count": 106,
+          "offset": 1218688,
+          "bytes": 848,
+          "sha256": "3bfd4c6ccd03221d7c33d2248c01574885b3226f475abf0ae6b4771beeb372c1"
+        },
+        {
+          "name": "flux::face_deformation::kModel7Boundary",
+          "type": "uint32_t",
+          "count": 396,
+          "offset": 1219536,
+          "bytes": 1584,
+          "sha256": "64c0ea71567639cd532694edc876b8d3c5615e94461a911dfb7a7d3c2732aa30"
+        },
+        {
+          "name": "flux::face_deformation::kModel7Organ",
+          "type": "uint32_t",
+          "count": 561,
+          "offset": 1221120,
+          "bytes": 2244,
+          "sha256": "7ff8b2edea488ff88ddef1436dad3d9d87078e99a80d1eb13f8e0ed390196eb9"
+        },
+        {
+          "name": "flux::face_deformation::kModel7Profile0Positions",
+          "type": "uint32_t",
+          "count": 1348,
+          "offset": 1223376,
+          "bytes": 5392,
+          "sha256": "3dee4bb32b4aca7e95022a21d3e344eed64d3f9af36f688a512b96d22aa59c9f"
+        },
+        {
+          "name": "flux::face_deformation::kModel7Profile0Offsets",
+          "type": "Point",
+          "count": 1348,
+          "offset": 1228768,
+          "bytes": 10784,
+          "sha256": "fac908450f25048e1a7b1f9c23e3025f07b8a1dc93777bb7fb796e67513806b0"
+        },
+        {
+          "name": "flux::face_deformation::kExpandedReference",
+          "type": "Point",
+          "count": 238,
+          "offset": 1239552,
+          "bytes": 1904,
+          "sha256": "98e88c6936bed2fbe1c2edafdb740e1cf058147d655ca9a958ef6f7fcbfec184"
+        },
+        {
+          "name": "flux::face_deformation::kBoundaryLookup",
+          "type": "uint8_t",
+          "count": 1638400,
+          "offset": 1241456,
+          "bytes": 1638400,
+          "sha256": "817e51c11602cb3cc2f536d5ed068b90f7592c376e6ccbe79b1b51079ded1c71"
+        },
+        {
+          "name": "flux::face_deformation::kOrganLookup",
+          "type": "uint8_t",
+          "count": 1638400,
+          "offset": 2879856,
+          "bytes": 1638400,
+          "sha256": "9182a7d62df3861944cf6bc9e8be9fd12d886810fbeac2bfb6003f9e7c1decb7"
+        },
+        {
+          "name": "flux::face_deformation::kIndicesV3",
+          "type": "uint32_t",
+          "count": 242352,
+          "offset": 4518256,
+          "bytes": 969408,
+          "sha256": "6c4134fb1c17f2506d3b7de999ef4bad98591e841520f28fa91a777dd634bcd3"
+        },
+        {
+          "name": "flux::face_deformation::kIndicesV5",
+          "type": "uint32_t",
+          "count": 45408,
+          "offset": 5487664,
+          "bytes": 181632,
+          "sha256": "4f392bceb13acbe1365d397db9da04e176627776f2e894172efcd56dea869927"
+        }
+      ]
+    },
+    {
+      "file": "nose-deformation-v1.bin",
+      "schema": 1,
+      "bytes": 189572,
+      "sha256": "b030bd2dd5404fd6ae142643b3e0abbc68698091720b2e906d59466d243580bb",
+      "sourceSha256": "3abb5008984cf606bbb65085fcf55a428a3147906faaa75fd54a27e1e69f1e30",
+      "sections": [
+        {
+          "name": "flux::nose_deformation::kVertices",
+          "type": "float",
+          "count": 34968,
+          "offset": 0,
+          "bytes": 139872,
+          "sha256": "4688233a45dd65770e66cd1fc4de647f692889364c7739393ceded9652f15390"
+        },
+        {
+          "name": "flux::nose_deformation::kIndices",
+          "type": "uint16_t",
+          "count": 2586,
+          "offset": 139872,
+          "bytes": 5172,
+          "sha256": "13705080bf6f7683f5641367c72c3a932d66bc32c494c20d644f4da88c9d561f"
+        },
+        {
+          "name": "flux::nose_deformation::kOtherSlotIndices",
+          "type": "uint16_t",
+          "count": 2586,
+          "offset": 145056,
+          "bytes": 5172,
+          "sha256": "c9dab893dfbce742c45920bcd9462705159e222f47a283a3e275d324fb10d7ae"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel0Indices",
+          "type": "uint32_t",
+          "count": 89,
+          "offset": 150240,
+          "bytes": 356,
+          "sha256": "e7599fab0dd3bd3213283471bec9d94644cf0b816a158616f2d0e7f6ceedeb28"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel0Offsets",
+          "type": "Vector3",
+          "count": 89,
+          "offset": 150608,
+          "bytes": 1068,
+          "sha256": "5f0fbce0d58473916b812b42fae9ad9f2db05eab98b680d16b2513a6eaa820ea"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel1Indices",
+          "type": "uint32_t",
+          "count": 317,
+          "offset": 151680,
+          "bytes": 1268,
+          "sha256": "8e697342d826d0d4476fa8381a4c9094b0606939d069762014fa437df48f7551"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel1Offsets",
+          "type": "Vector3",
+          "count": 317,
+          "offset": 152960,
+          "bytes": 3804,
+          "sha256": "01e6203a9be7c6f91ec708ccc5796050c6ba222b7a0f20b96f76df808923bfcd"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel2Indices",
+          "type": "uint32_t",
+          "count": 261,
+          "offset": 156768,
+          "bytes": 1044,
+          "sha256": "a6db9007272b8b05eb33fb790c5e9f100653ed9b837ad9bd418f1b0bc8999461"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel2Offsets",
+          "type": "Vector3",
+          "count": 261,
+          "offset": 157824,
+          "bytes": 3132,
+          "sha256": "682a9b5c15c309cf34ef5173e99915af4d1fd80d99cd4baced8326385f0a5722"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel3Indices",
+          "type": "uint32_t",
+          "count": 166,
+          "offset": 160960,
+          "bytes": 664,
+          "sha256": "71f512313442330a052bc3d1e851475a2f1f9aa550c09383a2d984fb586ab902"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel3Offsets",
+          "type": "Vector3",
+          "count": 166,
+          "offset": 161632,
+          "bytes": 1992,
+          "sha256": "d4de7601920e3aa9b797425e527556ad59a59b4a1de368e56f6fe9f10bdc27a3"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel4Indices",
+          "type": "uint32_t",
+          "count": 89,
+          "offset": 163632,
+          "bytes": 356,
+          "sha256": "e7599fab0dd3bd3213283471bec9d94644cf0b816a158616f2d0e7f6ceedeb28"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel4Offsets",
+          "type": "Vector3",
+          "count": 89,
+          "offset": 164000,
+          "bytes": 1068,
+          "sha256": "2856007c5afa00e3c33bd60477e63ca9cc159bb16dc7db192695951e1a9c714d"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel5Indices",
+          "type": "uint32_t",
+          "count": 216,
+          "offset": 165072,
+          "bytes": 864,
+          "sha256": "6eb3f9d3bc4ed05b030b46e86fbe49cf708a82fdb8f4288ec3b2aab30e08b2d8"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel5Offsets",
+          "type": "Vector3",
+          "count": 216,
+          "offset": 165936,
+          "bytes": 2592,
+          "sha256": "a4affc60d84520353a9e91ef114eb54a01155f22c38a14731ee2b020efe6f101"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel6Indices",
+          "type": "uint32_t",
+          "count": 233,
+          "offset": 168528,
+          "bytes": 932,
+          "sha256": "1f41ccd3ea24b0fe6953869b2a1f4b78e12f31419d41affc9282afacf11c4956"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel6Offsets",
+          "type": "Vector3",
+          "count": 233,
+          "offset": 169472,
+          "bytes": 2796,
+          "sha256": "c5b9d81f440a66f795635897b617f6edf13862bf57c207407b7374b8057af2a0"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel7Indices",
+          "type": "uint32_t",
+          "count": 190,
+          "offset": 172272,
+          "bytes": 760,
+          "sha256": "12bc765f6d4c55aa1629859f75d03889abe7ace2a6f3bcaa8e4b2222a4e8932d"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel7Offsets",
+          "type": "Vector3",
+          "count": 190,
+          "offset": 173040,
+          "bytes": 2280,
+          "sha256": "7d2a99ea55a08923505fcee7a8f9d8cdc2e8b708895de16b0e677ff7f4c1a8a1"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel8Indices",
+          "type": "uint32_t",
+          "count": 34,
+          "offset": 175328,
+          "bytes": 136,
+          "sha256": "1db1de1d34d0d8cf29f080847bb6a825ff34cd64c7baca2a2afe64d5715fc2df"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel8Offsets",
+          "type": "Vector3",
+          "count": 34,
+          "offset": 175472,
+          "bytes": 408,
+          "sha256": "706a60e805acf1dbbda5b3abfcc706b0079d38b4812f0352261ff12dc0933dc1"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel9Indices",
+          "type": "uint32_t",
+          "count": 74,
+          "offset": 175888,
+          "bytes": 296,
+          "sha256": "8065a33b59f763d088cc8baf1d720c3fff44f1eb5ff688b7b3e8b8741a727b7f"
+        },
+        {
+          "name": "flux::nose_deformation::kChannel9Offsets",
+          "type": "Vector3",
+          "count": 74,
+          "offset": 176192,
+          "bytes": 888,
+          "sha256": "e6e573d9024e477c4e7bcc5a1fa4457c791ef39d0ec873bc6c9a735162ecd313"
+        },
+        {
+          "name": "flux::nose_deformation::kAddedVertices",
+          "type": "AddedVertex",
+          "count": 30,
+          "offset": 177088,
+          "bytes": 720,
+          "sha256": "446820438808fb68ae8eeb568c8f4eaf845f893181438c45e6bf6ee52063439a"
+        },
+        {
+          "name": "flux::nose_deformation::kInnerTriangles",
+          "type": "InnerTriangle",
+          "count": 16,
+          "offset": 177808,
+          "bytes": 448,
+          "sha256": "51eda810295053a6113cff3dc70366b774aabde47cb4d05432e8967e2a67ede4"
+        },
+        {
+          "name": "flux::nose_deformation::kOuterTriangles",
+          "type": "OuterTriangle",
+          "count": 12,
+          "offset": 178256,
+          "bytes": 192,
+          "sha256": "3b6d5b62f0dc3ede3990514ad23d2df310bba0fc364883887b5d18c9f5afd7d5"
+        },
+        {
+          "name": "flux::nose_deformation::kFinalIndices",
+          "type": "uint16_t",
+          "count": 2766,
+          "offset": 178448,
+          "bytes": 5532,
+          "sha256": "d8576e6833659a4d18bdd63db98720c298564e1c7d23e0bbac05c904c25a5ece"
+        },
+        {
+          "name": "flux::nose_deformation::kFinalOtherSlotIndices",
+          "type": "uint16_t",
+          "count": 2766,
+          "offset": 183984,
+          "bytes": 5532,
+          "sha256": "31d43389a37c45c76610f8b3e78c2f02d21e6c5c703dbd1245cefffafdaa3904"
+        }
+      ]
+    },
+    {
+      "file": "face-fitting-v1.bin",
+      "schema": 1,
+      "bytes": 1178808,
+      "sha256": "bc9b210dc2a454f81a2e84b1988fa3f4618ddf9c29f4589555a0f539b652c361",
+      "sourceSha256": "d73fff94dbe23ce8545c5a5d9c560a103e66597dccab5114899cc2cc3a03eb33",
+      "sections": [
+        {
+          "name": "flux::appearance_resource::fitting1256::kFaceBasis",
+          "type": "int16_t",
+          "count": 307230,
+          "offset": 0,
+          "bytes": 614460,
+          "sha256": "1025f344dff0e0e1b696ea189c6f536a7568eef26586068e56c5eb8ced1b5880"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kLandmarkIds",
+          "type": "uint16_t",
+          "count": 68,
+          "offset": 614464,
+          "bytes": 136,
+          "sha256": "b1e60accf55fa52e5f33a199ddb3725ff8fb3e13808bab230c81065cdb56fa99"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kVertexIds",
+          "type": "uint16_t",
+          "count": 68,
+          "offset": 614608,
+          "bytes": 136,
+          "sha256": "86d639f8abb27191892831ea58337e0b6d8df8e4aa635be6531d5f5f1d8e43db"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kWeights",
+          "type": "float",
+          "count": 68,
+          "offset": 614752,
+          "bytes": 272,
+          "sha256": "705f25b35cea2917e193e578467ecacb707edc7aad81f6e9a54ec4ad48ac8c76"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kTriangles",
+          "type": "uint16_t",
+          "count": 7128,
+          "offset": 615024,
+          "bytes": 14256,
+          "sha256": "8730b5eb881d77b10bfda50289b2feab63c1eabc9af4dc343a24dbf7abd3c5df"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kShapeSigma",
+          "type": "float",
+          "count": 30,
+          "offset": 629280,
+          "bytes": 120,
+          "sha256": "b447b51e41dbd56e861ced8cb3863a4c5de1816edc944ecd0c098410fda17a3f"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kExpressionRegularization",
+          "type": "float",
+          "count": 40,
+          "offset": 629408,
+          "bytes": 160,
+          "sha256": "584d1b103e6b5f72d45043c11abc31a398d8e12a5a2d58d3b82e03b11cc3d8db"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kSemanticOffsets",
+          "type": "uint16_t",
+          "count": 22,
+          "offset": 629568,
+          "bytes": 44,
+          "sha256": "d0b85b78cc533dee3728ff08ed865477deb5fed0ad1f52fb73147cdb9c5476a2"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1256::kSemanticGroups",
+          "type": "float",
+          "count": 3660,
+          "offset": 629616,
+          "bytes": 14640,
+          "sha256": "9d109ae17b788f99c1b6efaf00d30bc52ea0fc559eb18a05922d799c773c98ba"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kFaceBasis",
+          "type": "int16_t",
+          "count": 252579,
+          "offset": 644256,
+          "bytes": 505158,
+          "sha256": "2a65b23b4f21033e56dae555e1609d481eab7a066c58893455e92b6411e08771"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kLandmarkIds",
+          "type": "uint16_t",
+          "count": 66,
+          "offset": 1149424,
+          "bytes": 132,
+          "sha256": "03436e741c70316b3e50040ff93f7b8a584f1f0e5c9ba66e0cc5b940310892b7"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kVertexIds",
+          "type": "uint16_t",
+          "count": 66,
+          "offset": 1149568,
+          "bytes": 132,
+          "sha256": "f30e840ec1d817df6a60818eae480d15556619ca311cddebafc83b1af51e7043"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kWeights",
+          "type": "float",
+          "count": 66,
+          "offset": 1149712,
+          "bytes": 264,
+          "sha256": "4e219cdd78b5a5a7fb1a7fca86c0f5d8e844cabb820f46ead608b39485eebef6"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kTriangles",
+          "type": "uint16_t",
+          "count": 6912,
+          "offset": 1149984,
+          "bytes": 13824,
+          "sha256": "b08ea5c368f83245abea0a1c2b89c097b60afb9101e17b2c4f85322413525715"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kShapeSigma",
+          "type": "float",
+          "count": 30,
+          "offset": 1163808,
+          "bytes": 120,
+          "sha256": "b447b51e41dbd56e861ced8cb3863a4c5de1816edc944ecd0c098410fda17a3f"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kExpressionRegularization",
+          "type": "float",
+          "count": 29,
+          "offset": 1163936,
+          "bytes": 116,
+          "sha256": "db3528d6cb17c29877a319c6c897eb3265c46e373721c10aed6f0b0f6e62626d"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kSemanticOffsets",
+          "type": "uint16_t",
+          "count": 22,
+          "offset": 1164064,
+          "bytes": 44,
+          "sha256": "d0b85b78cc533dee3728ff08ed865477deb5fed0ad1f52fb73147cdb9c5476a2"
+        },
+        {
+          "name": "flux::appearance_resource::fitting1220::kSemanticGroups",
+          "type": "float",
+          "count": 3660,
+          "offset": 1164112,
+          "bytes": 14640,
+          "sha256": "9d109ae17b788f99c1b6efaf00d30bc52ea0fc559eb18a05922d799c773c98ba"
+        }
+      ]
+    }
+  ]
+}

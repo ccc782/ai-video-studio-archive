@@ -1,0 +1,8 @@
+Depth Anything V2 Small
+Copyright 2024 Depth Anything authors.
+https://github.com/DepthAnything/Depth-Anything-V2
+
+The Small model is licensed under Apache-2.0. Flux uses the onnx-community
+FP16 ONNX conversion; model weights are downloaded separately, not embedded
+in the native runtime. Base and Large model weights are not covered by this
+notice and must not replace the Small model.

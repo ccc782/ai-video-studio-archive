@@ -1,0 +1,7 @@
+docs(jianying): 剪映 11.8 全量逆向资料与 12-02 抓取归档
+
+- 新增 jianying-11.8-20261202/：总目录、两轮文档、脚本、QML、AI 粗剪源码与关键证据
+- 目标版本 JianyingPro 11.8.0.14778，保留 11.6 / 11.7 基线
+- 新增 CAPTURE-1220、UI-SOURCE、SPEAKER-CUT、TIMELINE-KERNEL
+- 361 个素材包 / 19,033 文件走 GitHub Release 全量 zip
+- 轻量包 jianying-rea-lite-20261202.zip 入库，附 SHA256SUMS

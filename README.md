@@ -32,6 +32,27 @@
 
 `.gitignore` 默认排除 `*.pyc` 与 `node_modules/`；唯一例外是 `_bin/TraeAccountCreator/**/*.pyc` —— 那是 PyInstaller 解包产物，pyc 本身就是逆向证据，已全部入库（508 个）。
 
+> **更新（第二轮补全）**：按要求改为**全量入库**，`node_modules/`（73 个目录 / 14,433 文件）、`__pycache__/`（31 个）、`*.pyc` 均不再排除。
+
+### 嵌套 Git 仓库的处理方式
+
+Git 不会跟踪任何包含 `.git` 的目录。为了把 16 个嵌套仓库（`_rea`、`_upstream/*`、`_iso/runs/*/src`、`_github/*`）的**全部字节**也归档，入库时目录名改为 `.git-archive`：
+
+```
+_upstream/openfilm/.git          →  _upstream/openfilm/.git-archive
+_rea/.git                        →  _rea/.git-archive
+_github/avs-reverse-engineering/.git → .../.git-archive
+```
+
+内容逐字节一致（含 `objects/pack/*.pack`、`refs`、`logs`）。要恢复成可用仓库，把目录名改回去即可：
+
+```powershell
+Move-Item '.git-archive' '.git'   # 在对应子目录内执行
+git -C . log --oneline -3
+```
+
+共 16 个，合计 131 MB。
+
 ## 相关仓库
 
 - [ccc782/ai-video-studio-research](https://github.com/ccc782/ai-video-studio-research) — 技术底座研究、架构选型、路线图

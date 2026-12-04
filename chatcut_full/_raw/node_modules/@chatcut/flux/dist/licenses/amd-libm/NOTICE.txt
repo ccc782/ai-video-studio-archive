@@ -1,0 +1,12 @@
+AMD AOCL-LibM
+https://github.com/amd/aocl-libm-ose/blob/master/src/ref/asinf.c
+https://github.com/amd/aocl-libm-ose/blob/master/src/isa/avx/masm/cosf.asm
+https://github.com/amd/aocl-libm-ose/blob/master/src/ref/tanf.c
+https://github.com/amd/aocl-libm-ose/blob/master/src/ref/atanf.c
+
+The reference asin/tan/atan rational approximations and scalar sine/cosine kernels
+are adapted to TypeScript for parameter-only geometry calculations,
+preserving Windows float rounding.
+Modifications: JavaScript float32 arithmetic, fixed-point large-angle reduction
+and special-value handling (2026).
+The BSD-3-Clause license accompanies this notice.

@@ -1,0 +1,91 @@
+frei0r GPU adaptations
+https://github.com/dyne/frei0r
+
+The WebGL effects and transitions in resources/pixel-effects and
+resources/pixel-transitions adapt frei0r 3.1.2 algorithms.
+Modifications: TypeScript/WebGL execution, GPU-only byte conversion,
+parameter binding and GPU reductions (2026).
+
+blend and sobel:
+Copyright (C) 2005-2006 Jean-Sebastien Senecal. GPL-2.0-or-later.
+posterize:
+Copyright 2006 Jerry Huxtable; Copyright 2012 Janne Liljeblad.
+GPL-2.0-or-later.
+emboss:
+Copyright 2006 Jerry Huxtable; Copyright 2012 Janne Liljeblad.
+GPL-2.0-or-later.
+sigmoidaltransfer:
+Copyright 2012 Janne Liljeblad, 2025 Cynthia. GPL-2.0-or-later.
+spillsupress:
+Copyright 2012 Janne Liljeblad. GPL-2.0-or-later.
+letterb0xed, transparency, colordistance and lenscorrection:
+Richard Spindler. GPL-2.0-or-later.
+Premultiply:
+Copyright (C) 2018 Dan Dennedy. GPL-2.0-or-later.
+rgbsplit0r:
+Copyright (C) 2016 IDENT Software. GPL-2.0-or-later.
+primaries and bluescreen0r:
+Copyright 2009 Hedde Bosman. GPL-3.0-or-later.
+Timeout:
+Simon A. Eugster. GPL-2.0-or-later.
+alphagrad and alphaspot:
+Copyright (C) 2010 Marko Cebokli. GPL-2.0-or-later.
+alpha0ps and its second-order scalar alpha blur:
+Copyright (C) 2010 Marko Cebokli. GPL-2.0-or-later.
+measure_pr0be, measure_pr0file and their bitmap font:
+Copyright (C) 2010 Marko Cebokli. GPL-2.0-or-later.
+keyspillm0pup and its scalar edge-mask recurrence:
+Copyright (C) 2012 Marko Cebokli. GPL-2.0-or-later.
+sharpness:
+Copyright (C) 2010 Marko Cebokli; Remi Guyomarch. GPL-2.0-or-later.
+squareblur:
+Copyright (C) 2004-2005 Mathieu Guindon, Julien Keable and
+Jean-Sebastien Senecal; modifications by Richard Spindler.
+GPL-2.0-or-later.
+Softglow:
+Port of the GIMP Softglow plug-in, Copyright 2012 Janne Liljeblad.
+GPL-2.0-or-later.
+heatmap0r:
+Copyright (C) 2025 Cynthia. GPL-2.0-or-later.
+colorhalftone:
+Copyright 2006 Jerry Huxtable; Copyright 2012 Janne Liljeblad.
+GPL-2.0-or-later.
+Edgeglow:
+Salsaman. GPL-2.0-or-later.
+Cartoon:
+Copyright (C) 2003 Dries Pruimboom; optimizations and frei0r port by
+Denis Rojo. GPL-2.0-or-later.
+Perspective:
+Copyright (C) 2008 Richard Spindler. GPL-2.0-or-later.
+Elastic Scale:
+Copyright (C) 2018 Matthias Schnöll. GPL-2.0-or-later.
+Twolay0r:
+Martin Bayer. GPL-2.0-or-later.
+Threelay0r:
+Hedde Bosman. GPL-3.0-or-later.
+Autothreshold:
+Copyright (C) 2025 Cynthia. GPL-2.0-or-later.
+NDVI and GradientLut:
+Copyright (C) 2014 Brian Matherly. LGPL-2.1-or-later.
+Camera Shake Ultimate:
+Copyright (C) 2026 PakeMPC. GPL-3.0-or-later.
+threshold0r:
+Copyright (C) 2005 Jean-Sebastien Senecal. GPL-2.0-or-later.
+xfade0r, scanline0r, nosync0r:
+Martin Bayer. Distributed under frei0r's GPL-2.0-or-later license.
+pixeliz0r and Tutorial:
+Distributed under frei0r's GPL-2.0-or-later license.
+sleid0r push, slide and wipe transitions:
+Copyright (C) 2013 Vadim Druzhin <cdslow@mail.ru>.
+LGPL-3.0-or-later.
+
+License texts accompany this notice. Adapted sources are distributed as
+TypeScript/WebGL modules under resources/pixel-effects and
+resources/pixel-transitions. Original upstream release:
+https://github.com/dyne/frei0r/tree/v3.1.2
+
+Defish0r, c0rners and shared geometry interpolation:
+Copyright (C) 2010 Marko Cebokli. GPL-2.0-or-later.
+
+IIR blur and parameter coefficients:
+Copyright (C) 2011 Marko Cebokli. GPL-2.0-or-later.
