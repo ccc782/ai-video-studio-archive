@@ -65,8 +65,9 @@ git -C . log --oneline -3
 
 1. **逐字节比对**：81,838 个源文件按路径映射到仓库（`.git` → `.git-archive`），逐个 SHA256 对比暂存区工作副本，除 33 个大文件外 **81,805 / 81,805 全部一致**。
 2. **大文件比对**：33 个 >100MB 文件用 GitHub Release API 返回的 `size` + `digest`（sha256）与本地文件比对，**33 / 33 完全一致**，见 [RELEASE-ASSETS.md](RELEASE-ASSETS.md)。
-3. **换行符说明**：25 个 Windows 脚本（`.bat` / `.vbs` / `.cmd` / `push.ps1`）在 Git 树内按 LF 存储，因为上游自带的 `.gitattributes` 声明了 `*.bat text eol=crlf`。`git checkout` 后自动还原为 CRLF，与源文件逐字节一致（抽样 3 个实测 `match=True`）。这是有意保留的上游行为，不是丢失。
-4. **唯一路径改写**：16 个嵌套仓库的 `.git` 目录改名为 `.git-archive`（Git 硬限制，见上节），内容逐字节一致。
+3. **换行符说明**：25 个 Windows 脚本（`.bat` / `.vbs` / `.cmd` / `push.ps1`）在 Git 树内按 LF 存储，因为上游自带的 `.gitattributes` 声明了 `*.bat text eol=crlf`。`git checkout` 后自动还原为 CRLF，与源文件逐字节一致（**25 / 25 实测全部 match**）。这是有意保留的上游行为，不是丢失。
+4. **空目录**：源目录里 `innounp/` 和 `installed/` 两个空文件夹 Git 无法表示，内容为 0 字节，无文件丢失。
+5. **唯一路径改写**：16 个嵌套仓库的 `.git` 目录改名为 `.git-archive`（Git 硬限制，见上节），内容逐字节一致。
 ## 相关仓库
 
 - [ccc782/ai-video-studio-research](https://github.com/ccc782/ai-video-studio-research) — 技术底座研究、架构选型、路线图
