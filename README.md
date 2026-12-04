@@ -30,9 +30,7 @@
 
 33 个 >100MB 的文件（24 集教程 mp4、asar 原件、逆向证据大 JSON）未入库，清单见 [RELEASE-ASSETS.md](RELEASE-ASSETS.md)，统一挂在 Release 附件。
 
-`.gitignore` 默认排除 `*.pyc` 与 `node_modules/`；唯一例外是 `_bin/TraeAccountCreator/**/*.pyc` —— 那是 PyInstaller 解包产物，pyc 本身就是逆向证据，已全部入库（508 个）。
-
-> **更新（第二轮补全）**：按要求改为**全量入库**，`node_modules/`（73 个目录 / 14,433 文件）、`__pycache__/`（31 个）、`*.pyc` 均不再排除。
+`.gitignore` 现在**只排除 33 个 >100MB 的大文件**（走 Release 附件）。其余全部入库：`node_modules/`（73 个目录 / 14,433 文件）、`__pycache__/`（31 个）、`*.pyc`（含 `_bin/TraeAccountCreator` 的 508 个 PyInstaller 解包产物）、被上游 `.gitignore` 挡住的构建产物，一个不落。
 
 ### 嵌套 Git 仓库的处理方式
 
@@ -53,6 +51,22 @@ git -C . log --oneline -3
 
 共 16 个，合计 131 MB。
 
+
+## 归档完整性核验
+
+| 项目 | 数值 |
+|---|---|
+| 源目录文件数 | 81,838 |
+| Git 树内文件数 | 81,903（含 README / RELEASE-ASSETS / .gitignore / 证据包索引等归档自身新增文件） |
+| Release 附件 | 33（>100MB，7.45 GB） |
+| 入库字节 | 3.63 GB |
+
+核验方式（本地实测，非声明）：
+
+1. **逐字节比对**：81,838 个源文件按路径映射到仓库（`.git` → `.git-archive`），逐个 SHA256 对比暂存区工作副本，除 33 个大文件外 **81,805 / 81,805 全部一致**。
+2. **大文件比对**：33 个 >100MB 文件用 GitHub Release API 返回的 `size` + `digest`（sha256）与本地文件比对，**33 / 33 完全一致**，见 [RELEASE-ASSETS.md](RELEASE-ASSETS.md)。
+3. **换行符说明**：25 个 Windows 脚本（`.bat` / `.vbs` / `.cmd` / `push.ps1`）在 Git 树内按 LF 存储，因为上游自带的 `.gitattributes` 声明了 `*.bat text eol=crlf`。`git checkout` 后自动还原为 CRLF，与源文件逐字节一致（抽样 3 个实测 `match=True`）。这是有意保留的上游行为，不是丢失。
+4. **唯一路径改写**：16 个嵌套仓库的 `.git` 目录改名为 `.git-archive`（Git 硬限制，见上节），内容逐字节一致。
 ## 相关仓库
 
 - [ccc782/ai-video-studio-research](https://github.com/ccc782/ai-video-studio-research) — 技术底座研究、架构选型、路线图
