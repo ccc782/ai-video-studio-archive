@@ -10,16 +10,27 @@
 | `ChatCut逆向包` / `ChatCut逆向包-分卷` | ChatCut 全量逆向：源码、二进制层、Agent 接入、证据包（分卷压缩） |
 | `chatcut_full` / `chatcut_ui` / `chatcut_rea` / `chatcut_agent_src` | ChatCut 解包产物、UI 资源、REA 证据、Agent 源码 |
 | `ADu-preserved` / `adu-director` / `adudir-tutorials` | ADu 桌面端 asar 解包、motion-studio 源码、24 集教程 |
-| `edigent_re` | Edigent 逆向原理与产物 |
+| `edigent_re` | Edigent 逆向原理与产物（第一轮探索） |
+| `edigent_evidence` | **Edigent 1.0.x 证据包**：两版 core.bin、解密参数、V8 校验、15 个 pyc 反汇编、可复现脚本 |
+| `edigent_evidence_v206` | **Edigent 2.0.6 增量证据包**：22 个 pyc 反汇编、5 个模块字节码 diff、motion 渲染引擎实测出片、prepare 全链路 |
 | `_rea` / `_rea_out` / `_rea_tools` / `_node24` | REA 工具主仓、运行产物、Node 24 工具链 |
 | `_iso` / `_upstream` | 隔离运行环境快照、上游仓库副本（含各自 .git） |
 | `_bin` / `_tools` / `tools` / `tools26` / `package` | 二进制工具、脚本、打包产物 |
 | `_github` | 已发布到 GitHub 的两个仓库工作副本（ai-video-studio-research / avs-reverse-engineering） |
 | `docs` | 文献与工程资料索引（前两轮汇总）、本归档说明 |
 
+### Edigent 证据包索引
+
+- `edigent_evidence/证据报告.md` — 1.0.0 / 1.0.3 完整报告（EDG1 容器格式、密钥推导、MCP 桥、回放样片）
+- `edigent_evidence/新模块说明.txt` — 从 pyc docstring 还原的开发者原始注释（cutsnap 修剪口为何要留 0.08/0.12 秒）
+- `edigent_evidence_v206/README-v2.0.6.md` — 2.0.6 增量报告（版本对比、7 个新模块实测、motion 引擎、GPU 实况、已验证/未验证分栏）
+- `edigent_evidence_v206/runtest/prep_full/transcript.json` — 真实直播素材的逐字时间轴（19 段 / 1142 字 / 0–216.76 s）
+
 ## 大文件
 
 33 个 >100MB 的文件（24 集教程 mp4、asar 原件、逆向证据大 JSON）未入库，清单见 [RELEASE-ASSETS.md](RELEASE-ASSETS.md)，统一挂在 Release 附件。
+
+`.gitignore` 默认排除 `*.pyc` 与 `node_modules/`；唯一例外是 `_bin/TraeAccountCreator/**/*.pyc` —— 那是 PyInstaller 解包产物，pyc 本身就是逆向证据，已全部入库（508 个）。
 
 ## 相关仓库
 
