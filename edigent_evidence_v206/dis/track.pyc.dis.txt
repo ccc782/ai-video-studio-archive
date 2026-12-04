@@ -1,0 +1,2703 @@
+FILE: track.pyc
+
+#### <module>  args=() line=1
+CONSTS: ['逐帧跟踪：给一个时间点和人身上的一个点（比如脸），算出这一段每一帧这个点在哪，贴人的花字、打码就能跟着动。\n12-01 改（客户：马赛克老跟不上人脸，有时候好有时候不行）：\n- 以前不管横竖屏都压成 640×360 来跟，竖屏视频横着压扁三倍多，脸都变形了；现在按原片比例缩，长边 640。\n- 点在脸上时（或者脸旁边），每一帧都在预测位置附近重新找一次脸（YuNet，和 qa_faces.py 同一个模型）：找到就对准、纠正漂移、\n  记下脸的大小（马赛克跟着变大变小）；找不到（被手机挡住、侧脸、糊了）才用模板匹配接着跟；跟丢了会扩大范围再找回来。\n- 不在脸上（胸口、手里的东西）还是模板匹配，搜索范围按画面大小来，动得快也跟得上。\n输入：{video, segs:[{start,end,src}], start, end, at, anchor:[x,y], box?, models?}（时间都是时间线秒，坐标是画面比例）\n输出：{"result": {"anchor":[x,y], "at": t, "pts": [[t,x,y,s],…], "lost": 比例, "face": 是否按脸跟}}（s = 脸相对锚点那一帧的大小，不按脸跟时是 1）', 0, None, 'EDIGENT_FFMPEG', 'ffmpeg', 'EDIGENT_FFPROBE', 'ffprobe', 'CREATE_NO_WINDOW', (640, 30), '<code video_size>', '<code face_detector>', '<code FaceFinder>', 'FaceFinder', '<code track_dir>', '<code main>', '__main__', 'error', False, ('ensure_ascii',), True, ('flush',)]
+NAMES : ('__doc__', 'json', 'os', 'subprocess', 'sys', 'numpy', 'np', 'cv2', 'path', 'insert', 'dirname', 'abspath', '__file__', 'timemap', 'TMP', 'environ', 'get', 'FFMPEG', 'FFPROBE', 'getattr', 'NOWIN', 'LONG', 'FPS', 'video_size', 'face_detector', 'FaceFinder', 'track_dir', 'main', '__name__', 'Exception', 'e', 'print', 'dumps', 'str')
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('逐帧跟踪：给一个时间点和人身上的一个点（比如脸），算出这一段每一帧这个点在哪，贴人的花字、打码就能跟着动。\n12-01 改（客户：马赛克老跟不上人脸，有时候好有时候不行）：\n- 以前不管横竖屏都压成 640×360 来跟，竖屏视频横着压扁三倍多，脸都变形了；现在按原片比例缩，长边 640。\n- 点在脸上时（或者脸旁边），每一帧都在预测位置附近重新找一次脸（YuNet，和 qa_faces.py 同一个模型）：找到就对准、纠正漂移、\n  记下脸的大小（马赛克跟着变大变小）；找不到（被手机挡住、侧脸、糊了）才用模板匹配接着跟；跟丢了会扩大范围再找回来。\n- 不在脸上（胸口、手里的东西）还是模板匹配，搜索范围按画面大小来，动得快也跟得上。\n输入：{video, segs:[{start,end,src}], start, end, at, anchor:[x,y], box?, models?}（时间都是时间线秒，坐标是画面比例）\n输出：{"result": {"anchor":[x,y], "at": t, "pts": [[t,x,y,s],…], "lost": 比例, "face": 是否按脸跟}}（s = 脸相对锚点那一帧的大小，不按脸跟时是 1）')
+              4 STORE_NAME               0 (__doc__)
+
+  9           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (json)
+             12 STORE_NAME               1 (json)
+             14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               2 (None)
+             18 IMPORT_NAME              2 (os)
+             20 STORE_NAME               2 (os)
+             22 LOAD_CONST               1 (0)
+             24 LOAD_CONST               2 (None)
+             26 IMPORT_NAME              3 (subprocess)
+             28 STORE_NAME               3 (subprocess)
+             30 LOAD_CONST               1 (0)
+             32 LOAD_CONST               2 (None)
+             34 IMPORT_NAME              4 (sys)
+             36 STORE_NAME               4 (sys)
+
+ 10          38 LOAD_CONST               1 (0)
+             40 LOAD_CONST               2 (None)
+             42 IMPORT_NAME              5 (numpy)
+             44 STORE_NAME               6 (np)
+             46 LOAD_CONST               1 (0)
+             48 LOAD_CONST               2 (None)
+             50 IMPORT_NAME              7 (cv2)
+             52 STORE_NAME               7 (cv2)
+
+ 11          54 LOAD_NAME                4 (sys)
+             56 LOAD_ATTR               16 (path)
+             76 LOAD_ATTR               19 (NULL|self + insert)
+             96 LOAD_CONST               1 (0)
+             98 LOAD_NAME                2 (os)
+            100 LOAD_ATTR               16 (path)
+            120 LOAD_ATTR               21 (NULL|self + dirname)
+            140 LOAD_NAME                2 (os)
+            142 LOAD_ATTR               16 (path)
+            162 LOAD_ATTR               23 (NULL|self + abspath)
+            182 LOAD_NAME               12 (__file__)
+            184 CALL                     1
+            192 CALL                     1
+            200 CALL                     2
+            208 POP_TOP
+
+ 12         210 LOAD_CONST               1 (0)
+            212 LOAD_CONST               2 (None)
+            214 IMPORT_NAME             13 (timemap)
+            216 STORE_NAME              14 (TMP)
+
+ 14         218 LOAD_NAME                2 (os)
+            220 LOAD_ATTR               30 (environ)
+            240 LOAD_ATTR               33 (NULL|self + get)
+            260 LOAD_CONST               3 ('EDIGENT_FFMPEG')
+            262 CALL                     1
+            270 COPY                     1
+            272 POP_JUMP_IF_TRUE         2 (to 278)
+            274 POP_TOP
+            276 LOAD_CONST               4 ('ffmpeg')
+        >>  278 STORE_NAME              17 (FFMPEG)
+
+ 15         280 LOAD_NAME                2 (os)
+            282 LOAD_ATTR               30 (environ)
+            302 LOAD_ATTR               33 (NULL|self + get)
+            322 LOAD_CONST               5 ('EDIGENT_FFPROBE')
+            324 CALL                     1
+            332 COPY                     1
+            334 POP_JUMP_IF_TRUE         2 (to 340)
+            336 POP_TOP
+            338 LOAD_CONST               6 ('ffprobe')
+        >>  340 STORE_NAME              18 (FFPROBE)
+
+ 16         342 PUSH_NULL
+            344 LOAD_NAME               19 (getattr)
+            346 LOAD_NAME                3 (subprocess)
+            348 LOAD_CONST               7 ('CREATE_NO_WINDOW')
+            350 LOAD_CONST               1 (0)
+            352 CALL                     3
+            360 STORE_NAME              20 (NOWIN)
+
+ 17         362 LOAD_CONST               8 ((640, 30))
+            364 UNPACK_SEQUENCE          2
+            368 STORE_NAME              21 (LONG)
+            370 STORE_NAME              22 (FPS)
+
+ 20         372 LOAD_CONST               9 (<code object video_size at 0x0000029784F7C340, file "track.py", line 20>)
+            374 MAKE_FUNCTION            0
+            376 STORE_NAME              23 (video_size)
+
+ 38         378 LOAD_CONST              10 (<code object face_detector at 0x0000029785155730, file "track.py", line 38>)
+            380 MAKE_FUNCTION            0
+            382 STORE_NAME              24 (face_detector)
+
+ 46         384 PUSH_NULL
+            386 LOAD_BUILD_CLASS
+            388 LOAD_CONST              11 (<code object FaceFinder at 0x000002978511ADB0, file "track.py", line 46>)
+            390 MAKE_FUNCTION            0
+            392 LOAD_CONST              12 ('FaceFinder')
+            394 CALL                     2
+            402 STORE_NAME              25 (FaceFinder)
+
+ 76         404 LOAD_CONST              13 (<code object track_dir at 0x000002978522C880, file "track.py", line 76>)
+            406 MAKE_FUNCTION            0
+            408 STORE_NAME              26 (track_dir)
+
+175         410 LOAD_CONST              14 (<code object main at 0x000002978527B7E0, file "track.py", line 175>)
+            412 MAKE_FUNCTION            0
+            414 STORE_NAME              27 (main)
+
+246         416 LOAD_NAME               28 (__name__)
+            418 LOAD_CONST              15 ('__main__')
+            420 COMPARE_OP              40 (==)
+            424 POP_JUMP_IF_FALSE        9 (to 444)
+
+247         426 NOP
+
+248         428 PUSH_NULL
+            430 LOAD_NAME               27 (main)
+            432 CALL                     0
+            440 POP_TOP
+            442 RETURN_CONST             2 (None)
+
+246     >>  444 RETURN_CONST             2 (None)
+        >>  446 PUSH_EXC_INFO
+
+249         448 LOAD_NAME               29 (Exception)
+            450 CHECK_EXC_MATCH
+            452 POP_JUMP_IF_FALSE       46 (to 546)
+            454 STORE_NAME              30 (e)
+
+250         456 PUSH_NULL
+            458 LOAD_NAME               31 (print)
+            460 PUSH_NULL
+            462 LOAD_NAME                1 (json)
+            464 LOAD_ATTR               64 (dumps)
+            484 LOAD_CONST              16 ('error')
+            486 PUSH_NULL
+            488 LOAD_NAME               33 (str)
+            490 LOAD_NAME               30 (e)
+            492 CALL                     1
+            500 BUILD_MAP                1
+            502 LOAD_CONST              17 (False)
+            504 KW_NAMES                18 (('ensure_ascii',))
+            506 CALL                     2
+            514 LOAD_CONST              19 (True)
+            516 KW_NAMES                20 (('flush',))
+            518 CALL                     2
+            526 POP_TOP
+            528 POP_EXCEPT
+            530 LOAD_CONST               2 (None)
+            532 STORE_NAME              30 (e)
+            534 DELETE_NAME             30 (e)
+            536 RETURN_CONST             2 (None)
+        >>  538 LOAD_CONST               2 (None)
+            540 STORE_NAME              30 (e)
+            542 DELETE_NAME             30 (e)
+            544 RERAISE                  1
+
+249     >>  546 RERAISE                  0
+        >>  548 COPY                     3
+            550 POP_EXCEPT
+            552 RERAISE                  1
+ExceptionTable:
+  428 to 440 -> 446 [0]
+  446 to 454 -> 548 [1] lasti
+  456 to 526 -> 538 [1] lasti
+  538 to 546 -> 548 [1] lasti
+
+#### <module>.video_size  args=('path',) line=20
+CONSTS: [None, '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height:stream_side_data=rotation', '-of', 'json', True, ('capture_output', 'creationflags'), b'{}', 'streams', 0, 'width', 'height', 'side_data_list', 'rotation', 180, 90, (16, 9)]
+NAMES : ('subprocess', 'run', 'FFPROBE', 'NOWIN', 'stdout', 'json', 'loads', 'get', 'int', 'abs', 'Exception')
+ 20           0 RESUME                   0
+
+ 21           2 NOP
+
+ 22           4 LOAD_GLOBAL              1 (NULL + subprocess)
+             14 LOAD_ATTR                2 (run)
+             34 LOAD_GLOBAL              4 (FFPROBE)
+             44 LOAD_CONST               1 ('-v')
+             46 LOAD_CONST               2 ('error')
+             48 LOAD_CONST               3 ('-select_streams')
+             50 LOAD_CONST               4 ('v:0')
+             52 LOAD_CONST               5 ('-show_entries')
+             54 LOAD_CONST               6 ('stream=width,height:stream_side_data=rotation')
+
+ 23          56 LOAD_CONST               7 ('-of')
+             58 LOAD_CONST               8 ('json')
+             60 LOAD_FAST                0 (path)
+
+ 22          62 BUILD_LIST              10
+
+ 23          64 LOAD_CONST               9 (True)
+             66 LOAD_GLOBAL              6 (NOWIN)
+
+ 22          76 KW_NAMES                10 (('capture_output', 'creationflags'))
+             78 CALL                     3
+
+ 23          86 LOAD_ATTR                8 (stdout)
+
+ 22         106 STORE_FAST               1 (out)
+
+ 24         108 LOAD_GLOBAL             11 (NULL + json)
+            118 LOAD_ATTR               12 (loads)
+            138 LOAD_FAST                1 (out)
+            140 COPY                     1
+            142 POP_JUMP_IF_TRUE         2 (to 148)
+            144 POP_TOP
+            146 LOAD_CONST              11 (b'{}')
+        >>  148 CALL                     1
+            156 LOAD_ATTR               15 (NULL|self + get)
+            176 LOAD_CONST              12 ('streams')
+            178 BUILD_MAP                0
+            180 BUILD_LIST               1
+            182 CALL                     2
+            190 LOAD_CONST              13 (0)
+            192 BINARY_SUBSCR
+            196 STORE_FAST               2 (s)
+
+ 25         198 LOAD_GLOBAL             17 (NULL + int)
+            208 LOAD_FAST                2 (s)
+            210 LOAD_ATTR               15 (NULL|self + get)
+            230 LOAD_CONST              14 ('width')
+            232 CALL                     1
+            240 COPY                     1
+            242 POP_JUMP_IF_TRUE         2 (to 248)
+            244 POP_TOP
+            246 LOAD_CONST              13 (0)
+        >>  248 CALL                     1
+            256 LOAD_GLOBAL             17 (NULL + int)
+            266 LOAD_FAST                2 (s)
+            268 LOAD_ATTR               15 (NULL|self + get)
+            288 LOAD_CONST              15 ('height')
+            290 CALL                     1
+            298 COPY                     1
+            300 POP_JUMP_IF_TRUE         2 (to 306)
+            302 POP_TOP
+            304 LOAD_CONST              13 (0)
+        >>  306 CALL                     1
+            314 STORE_FAST               4 (h)
+            316 STORE_FAST               3 (w)
+
+ 26         318 LOAD_CONST              13 (0)
+            320 STORE_FAST               5 (rot)
+
+ 27         322 LOAD_FAST                2 (s)
+            324 LOAD_ATTR               15 (NULL|self + get)
+            344 LOAD_CONST              16 ('side_data_list')
+            346 CALL                     1
+            354 COPY                     1
+            356 POP_JUMP_IF_TRUE         2 (to 362)
+            358 POP_TOP
+            360 BUILD_LIST               0
+        >>  362 GET_ITER
+        >>  364 FOR_ITER                32 (to 432)
+            368 STORE_FAST               6 (sd)
+
+ 28         370 LOAD_GLOBAL             17 (NULL + int)
+            380 LOAD_FAST                6 (sd)
+            382 LOAD_ATTR               15 (NULL|self + get)
+            402 LOAD_CONST              17 ('rotation')
+            404 CALL                     1
+            412 COPY                     1
+            414 POP_JUMP_IF_TRUE         2 (to 420)
+            416 POP_TOP
+            418 LOAD_CONST              13 (0)
+        >>  420 CALL                     1
+            428 STORE_FAST               5 (rot)
+            430 JUMP_BACKWARD           34 (to 364)
+
+ 27     >>  432 END_FOR
+
+ 29         434 LOAD_GLOBAL             19 (NULL + abs)
+            444 LOAD_FAST                5 (rot)
+            446 CALL                     1
+            454 LOAD_CONST              18 (180)
+            456 BINARY_OP                6 (%)
+            460 LOAD_CONST              19 (90)
+            462 COMPARE_OP              40 (==)
+            466 POP_JUMP_IF_FALSE        4 (to 476)
+
+ 30         468 LOAD_FAST                4 (h)
+            470 LOAD_FAST                3 (w)
+            472 STORE_FAST               4 (h)
+            474 STORE_FAST               3 (w)
+
+ 31     >>  476 LOAD_FAST                3 (w)
+            478 LOAD_CONST              13 (0)
+            480 COMPARE_OP              68 (>)
+            484 POP_JUMP_IF_FALSE        9 (to 504)
+            486 LOAD_FAST                4 (h)
+            488 LOAD_CONST              13 (0)
+            490 COMPARE_OP              68 (>)
+            494 POP_JUMP_IF_FALSE        4 (to 504)
+
+ 32         496 LOAD_FAST                3 (w)
+            498 LOAD_FAST                4 (h)
+            500 BUILD_TUPLE              2
+            502 RETURN_VALUE
+
+ 35     >>  504 RETURN_CONST            20 ((16, 9))
+        >>  506 PUSH_EXC_INFO
+
+ 33         508 LOAD_GLOBAL             20 (Exception)
+            518 CHECK_EXC_MATCH
+            520 POP_JUMP_IF_FALSE        3 (to 528)
+            522 POP_TOP
+
+ 34         524 POP_EXCEPT
+
+ 35         526 RETURN_CONST            20 ((16, 9))
+
+ 33     >>  528 RERAISE                  0
+        >>  530 COPY                     3
+            532 POP_EXCEPT
+            534 RERAISE                  1
+ExceptionTable:
+  4 to 500 -> 506 [0]
+  506 to 522 -> 530 [1] lasti
+  528 to 528 -> 530 [1] lasti
+
+#### <module>.face_detector  args=('models',) line=38
+CONSTS: [None, 0, ('detector',)]
+NAMES : ('qa_faces', 'detector', 'Exception')
+ 38           0 RESUME                   0
+
+ 39           2 NOP
+
+ 40           4 LOAD_CONST               1 (0)
+              6 LOAD_CONST               2 (('detector',))
+              8 IMPORT_NAME              0 (qa_faces)
+             10 IMPORT_FROM              1 (detector)
+             12 STORE_FAST               1 (detector)
+             14 POP_TOP
+
+ 41          16 PUSH_NULL
+             18 LOAD_FAST                1 (detector)
+             20 LOAD_FAST                0 (models)
+             22 CALL                     1
+             30 RETURN_VALUE
+        >>   32 PUSH_EXC_INFO
+
+ 42          34 LOAD_GLOBAL              4 (Exception)
+             44 CHECK_EXC_MATCH
+             46 POP_JUMP_IF_FALSE        3 (to 54)
+             48 POP_TOP
+
+ 43          50 POP_EXCEPT
+             52 RETURN_CONST             0 (None)
+
+ 42     >>   54 RERAISE                  0
+        >>   56 COPY                     3
+             58 POP_EXCEPT
+             60 RERAISE                  1
+ExceptionTable:
+  4 to 28 -> 32 [0]
+  32 to 48 -> 56 [1] lasti
+  54 to 54 -> 56 [1] lasti
+
+#### <module>.FaceFinder  args=() line=46
+CONSTS: ['FaceFinder', '在一帧里某个区域找脸，返回 [(cx, cy, w, h, score)]（帧内像素）', '<code __init__>', '<code find>', None, (0.5,)]
+NAMES : ('__name__', '__module__', '__qualname__', '__doc__', '__init__', 'find')
+ 46           0 RESUME                   0
+              2 LOAD_NAME                0 (__name__)
+              4 STORE_NAME               1 (__module__)
+              6 LOAD_CONST               0 ('FaceFinder')
+              8 STORE_NAME               2 (__qualname__)
+
+ 47          10 LOAD_CONST               1 ('在一帧里某个区域找脸，返回 [(cx, cy, w, h, score)]（帧内像素）')
+             12 STORE_NAME               3 (__doc__)
+
+ 49          14 LOAD_CONST               2 (<code object __init__ at 0x000002978511A6B0, file "track.py", line 49>)
+             16 MAKE_FUNCTION            0
+             18 STORE_NAME               4 (__init__)
+
+ 52          20 LOAD_CONST               5 ((0.5,))
+             22 LOAD_CONST               3 (<code object find at 0x000002978522E190, file "track.py", line 52>)
+             24 MAKE_FUNCTION            1 (defaults)
+             26 STORE_NAME               5 (find)
+             28 RETURN_CONST             4 (None)
+
+#### <module>.FaceFinder.__init__  args=('self', 'det') line=49
+CONSTS: [None]
+NAMES : ('det',)
+ 49           0 RESUME                   0
+
+ 50           2 LOAD_FAST                1 (det)
+              4 LOAD_FAST                0 (self)
+              6 STORE_ATTR               0 (det)
+             16 RETURN_CONST             0 (None)
+
+#### <module>.FaceFinder.find  args=('self', 'img', 'x0', 'y0', 'x1', 'y1', 'thr') line=52
+CONSTS: [None, 2, 0, 24, 200, 2.0, 1.0, 1, ('fx', 'fy'), 4, -1]
+NAMES : ('det', 'shape', 'max', 'int', 'min', 'cv2', 'resize', 'setInputSize', 'setScoreThreshold', 'detect', 'Exception', 'float', 'append')
+ 52           0 RESUME                   0
+
+ 53           2 LOAD_FAST                0 (self)
+              4 LOAD_ATTR                0 (det)
+             24 POP_JUMP_IF_NOT_NONE     2 (to 30)
+
+ 54          26 BUILD_LIST               0
+             28 RETURN_VALUE
+
+ 55     >>   30 LOAD_FAST                1 (img)
+             32 LOAD_ATTR                2 (shape)
+             52 LOAD_CONST               0 (None)
+             54 LOAD_CONST               1 (2)
+             56 BINARY_SLICE
+             58 UNPACK_SEQUENCE          2
+             62 STORE_FAST               7 (H)
+             64 STORE_FAST               8 (W)
+
+ 56          66 LOAD_GLOBAL              5 (NULL + max)
+             76 LOAD_CONST               2 (0)
+             78 LOAD_GLOBAL              7 (NULL + int)
+             88 LOAD_FAST                2 (x0)
+             90 CALL                     1
+             98 CALL                     2
+            106 LOAD_GLOBAL              5 (NULL + max)
+            116 LOAD_CONST               2 (0)
+            118 LOAD_GLOBAL              7 (NULL + int)
+            128 LOAD_FAST                3 (y0)
+            130 CALL                     1
+            138 CALL                     2
+            146 LOAD_GLOBAL              9 (NULL + min)
+            156 LOAD_FAST                8 (W)
+            158 LOAD_GLOBAL              7 (NULL + int)
+            168 LOAD_FAST                4 (x1)
+            170 CALL                     1
+            178 CALL                     2
+            186 LOAD_GLOBAL              9 (NULL + min)
+            196 LOAD_FAST                7 (H)
+            198 LOAD_GLOBAL              7 (NULL + int)
+            208 LOAD_FAST                5 (y1)
+            210 CALL                     1
+            218 CALL                     2
+            226 BUILD_TUPLE              4
+            228 UNPACK_SEQUENCE          4
+            232 STORE_FAST               2 (x0)
+            234 STORE_FAST               3 (y0)
+            236 STORE_FAST               4 (x1)
+            238 STORE_FAST               5 (y1)
+
+ 57         240 LOAD_FAST                4 (x1)
+            242 LOAD_FAST                2 (x0)
+            244 BINARY_OP               10 (-)
+            248 LOAD_CONST               3 (24)
+            250 COMPARE_OP               2 (<)
+            254 POP_JUMP_IF_TRUE         8 (to 272)
+            256 LOAD_FAST                5 (y1)
+            258 LOAD_FAST                3 (y0)
+            260 BINARY_OP               10 (-)
+            264 LOAD_CONST               3 (24)
+            266 COMPARE_OP               2 (<)
+            270 POP_JUMP_IF_FALSE        2 (to 276)
+
+ 58     >>  272 BUILD_LIST               0
+            274 RETURN_VALUE
+
+ 59     >>  276 LOAD_FAST                1 (img)
+            278 LOAD_FAST                3 (y0)
+            280 LOAD_FAST                5 (y1)
+            282 BUILD_SLICE              2
+            284 LOAD_FAST                2 (x0)
+            286 LOAD_FAST                4 (x1)
+            288 BUILD_SLICE              2
+            290 BUILD_TUPLE              2
+            292 BINARY_SUBSCR
+            296 STORE_FAST               9 (crop)
+
+ 60         298 LOAD_GLOBAL              5 (NULL + max)
+            308 LOAD_FAST                9 (crop)
+            310 LOAD_ATTR                2 (shape)
+            330 LOAD_CONST               0 (None)
+            332 LOAD_CONST               1 (2)
+            334 BINARY_SLICE
+            336 CALL                     1
+            344 LOAD_CONST               4 (200)
+            346 COMPARE_OP               2 (<)
+            350 POP_JUMP_IF_FALSE        2 (to 356)
+            352 LOAD_CONST               5 (2.0)
+            354 JUMP_FORWARD             1 (to 358)
+        >>  356 LOAD_CONST               6 (1.0)
+        >>  358 STORE_FAST              10 (k)
+
+ 61         360 LOAD_FAST               10 (k)
+            362 LOAD_CONST               7 (1)
+            364 COMPARE_OP              55 (!=)
+            368 POP_JUMP_IF_FALSE       25 (to 420)
+            370 LOAD_GLOBAL             11 (NULL + cv2)
+            380 LOAD_ATTR               12 (resize)
+            400 LOAD_FAST                9 (crop)
+            402 LOAD_CONST               0 (None)
+            404 LOAD_FAST               10 (k)
+            406 LOAD_FAST               10 (k)
+            408 KW_NAMES                 8 (('fx', 'fy'))
+            410 CALL                     4
+            418 JUMP_FORWARD             1 (to 422)
+        >>  420 LOAD_FAST                9 (crop)
+        >>  422 STORE_FAST              11 (im)
+
+ 62         424 LOAD_FAST                0 (self)
+            426 LOAD_ATTR                0 (det)
+            446 LOAD_ATTR               15 (NULL|self + setInputSize)
+            466 LOAD_FAST               11 (im)
+            468 LOAD_ATTR                2 (shape)
+            488 LOAD_CONST               7 (1)
+            490 BINARY_SUBSCR
+            494 LOAD_FAST               11 (im)
+            496 LOAD_ATTR                2 (shape)
+            516 LOAD_CONST               2 (0)
+            518 BINARY_SUBSCR
+            522 BUILD_TUPLE              2
+            524 CALL                     1
+            532 POP_TOP
+
+ 63         534 LOAD_FAST                0 (self)
+            536 LOAD_ATTR                0 (det)
+            556 LOAD_ATTR               17 (NULL|self + setScoreThreshold)
+            576 LOAD_FAST                6 (thr)
+            578 CALL                     1
+            586 POP_TOP
+
+ 64         588 NOP
+
+ 65         590 LOAD_FAST                0 (self)
+            592 LOAD_ATTR                0 (det)
+            612 LOAD_ATTR               19 (NULL|self + detect)
+            632 LOAD_FAST               11 (im)
+            634 CALL                     1
+            642 UNPACK_SEQUENCE          2
+            646 STORE_FAST              12 (_)
+            648 STORE_FAST              13 (out)
+
+ 68         650 BUILD_LIST               0
+            652 STORE_FAST              14 (res)
+
+ 69         654 LOAD_FAST               13 (out)
+            656 POP_JUMP_IF_NONE        95 (to 848)
+
+ 70         658 LOAD_FAST               13 (out)
+            660 GET_ITER
+        >>  662 FOR_ITER                90 (to 846)
+            666 STORE_FAST              15 (f)
+
+ 71         668 LOAD_FAST               15 (f)
+            670 LOAD_CONST               0 (None)
+            672 LOAD_CONST               9 (4)
+            674 BINARY_SLICE
+            676 GET_ITER
+            678 LOAD_FAST_AND_CLEAR     16 (v)
+            680 SWAP                     2
+            682 BUILD_LIST               0
+            684 SWAP                     2
+        >>  686 FOR_ITER                16 (to 722)
+            690 STORE_FAST              16 (v)
+            692 LOAD_GLOBAL             23 (NULL + float)
+            702 LOAD_FAST               16 (v)
+            704 CALL                     1
+            712 LOAD_FAST               10 (k)
+            714 BINARY_OP               11 (/)
+            718 LIST_APPEND              2
+            720 JUMP_BACKWARD           18 (to 686)
+        >>  722 END_FOR
+            724 SWAP                     2
+            726 STORE_FAST              16 (v)
+            728 UNPACK_SEQUENCE          4
+            732 STORE_FAST              17 (fx)
+            734 STORE_FAST              18 (fy)
+            736 STORE_FAST              19 (fw)
+            738 STORE_FAST              20 (fh)
+
+ 72         740 LOAD_FAST               14 (res)
+            742 LOAD_ATTR               25 (NULL|self + append)
+            762 LOAD_FAST                2 (x0)
+            764 LOAD_FAST               17 (fx)
+            766 BINARY_OP                0 (+)
+            770 LOAD_FAST               19 (fw)
+            772 LOAD_CONST               1 (2)
+            774 BINARY_OP               11 (/)
+            778 BINARY_OP                0 (+)
+            782 LOAD_FAST                3 (y0)
+            784 LOAD_FAST               18 (fy)
+            786 BINARY_OP                0 (+)
+            790 LOAD_FAST               20 (fh)
+            792 LOAD_CONST               1 (2)
+            794 BINARY_OP               11 (/)
+            798 BINARY_OP                0 (+)
+            802 LOAD_FAST               19 (fw)
+            804 LOAD_FAST               20 (fh)
+            806 LOAD_GLOBAL             23 (NULL + float)
+            816 LOAD_FAST               15 (f)
+            818 LOAD_CONST              10 (-1)
+            820 BINARY_SUBSCR
+            824 CALL                     1
+            832 BUILD_TUPLE              5
+            834 CALL                     1
+            842 POP_TOP
+            844 JUMP_BACKWARD           92 (to 662)
+
+ 70     >>  846 END_FOR
+
+ 73     >>  848 LOAD_FAST               14 (res)
+            850 RETURN_VALUE
+        >>  852 PUSH_EXC_INFO
+
+ 66         854 LOAD_GLOBAL             20 (Exception)
+            864 CHECK_EXC_MATCH
+            866 POP_JUMP_IF_FALSE        5 (to 878)
+            868 POP_TOP
+
+ 67         870 BUILD_LIST               0
+            872 SWAP                     2
+            874 POP_EXCEPT
+            876 RETURN_VALUE
+
+ 66     >>  878 RERAISE                  0
+        >>  880 COPY                     3
+            882 POP_EXCEPT
+            884 RERAISE                  1
+        >>  886 SWAP                     2
+            888 POP_TOP
+
+ 71         890 SWAP                     2
+            892 STORE_FAST              16 (v)
+            894 RERAISE                  0
+ExceptionTable:
+  590 to 648 -> 852 [0]
+  682 to 722 -> 886 [3]
+  852 to 872 -> 880 [1] lasti
+  878 to 878 -> 880 [1] lasti
+
+#### <module>.track_dir  args=('frames', 'i0', 'start', 'step', 'ff', 'AW', 'AH') line=76
+CONSTS: ["start = {'c': (cx, cy) 跟的点, 'face': (fcx, fcy, fw, fh) 或 None}", 'bs', 'c', 'face', None, 0, 2, 1, 3, '<code crop_t>', 1.0, False, 0.0, '<code <lambda>>', 28, True, 6, 1.8, 10, 0.35, 1e-06, 0.55, 1.6, 0.3, 0.5, 0.6, 0.4, 0.08, 15, 0.85, 0.15, 0.7, 0.8]
+NAMES : ('cv2', 'cvtColor', 'COLOR_BGR2GRAY', 'len', 'float', 'np', 'mean', 'abs', 'max', 'det', 'min', 'find', 'hypot', 'astype', 'float32', 'int', 'shape', 'matchTemplate', 'TM_CCOEFF_NORMED', 'minMaxLoc')
+              0 MAKE_CELL                5 (AW)
+              2 MAKE_CELL                6 (AH)
+
+ 76           4 RESUME                   0
+
+ 78           6 LOAD_FAST                2 (start)
+              8 LOAD_CONST               1 ('bs')
+             10 BINARY_SUBSCR
+             14 STORE_FAST               7 (bs)
+
+ 79          16 LOAD_FAST                2 (start)
+             18 LOAD_CONST               2 ('c')
+             20 BINARY_SUBSCR
+             24 UNPACK_SEQUENCE          2
+             28 STORE_FAST               8 (cx)
+             30 STORE_FAST               9 (cy)
+
+ 80          32 LOAD_FAST                2 (start)
+             34 LOAD_CONST               3 ('face')
+             36 BINARY_SUBSCR
+             40 STORE_FAST              10 (face)
+
+ 81          42 LOAD_CONST               4 (None)
+             44 STORE_FAST              11 (off)
+
+ 82          46 LOAD_FAST               10 (face)
+             48 POP_JUMP_IF_FALSE       28 (to 106)
+
+ 83          50 LOAD_FAST                8 (cx)
+             52 LOAD_FAST               10 (face)
+             54 LOAD_CONST               5 (0)
+             56 BINARY_SUBSCR
+             60 BINARY_OP               10 (-)
+             64 LOAD_FAST               10 (face)
+             66 LOAD_CONST               6 (2)
+             68 BINARY_SUBSCR
+             72 BINARY_OP               11 (/)
+             76 LOAD_FAST                9 (cy)
+             78 LOAD_FAST               10 (face)
+             80 LOAD_CONST               7 (1)
+             82 BINARY_SUBSCR
+             86 BINARY_OP               10 (-)
+             90 LOAD_FAST               10 (face)
+             92 LOAD_CONST               8 (3)
+             94 BINARY_SUBSCR
+             98 BINARY_OP               11 (/)
+            102 BUILD_TUPLE              2
+            104 STORE_FAST              11 (off)
+
+ 84     >>  106 LOAD_CLOSURE             6 (AH)
+            108 LOAD_CLOSURE             5 (AW)
+            110 BUILD_TUPLE              2
+            112 LOAD_CONST               9 (<code object crop_t at 0x00000297850CDE30, file "track.py", line 84>)
+            114 MAKE_FUNCTION            8 (closure)
+            116 STORE_FAST              12 (crop_t)
+
+ 88         118 LOAD_GLOBAL              1 (NULL + cv2)
+            128 LOAD_ATTR                2 (cvtColor)
+            148 LOAD_FAST                0 (frames)
+            150 LOAD_FAST                1 (i0)
+            152 BINARY_SUBSCR
+            156 LOAD_GLOBAL              0 (cv2)
+            166 LOAD_ATTR                4 (COLOR_BGR2GRAY)
+            186 CALL                     2
+            194 STORE_FAST              13 (g0)
+
+ 89         196 PUSH_NULL
+            198 LOAD_FAST               12 (crop_t)
+            200 LOAD_FAST               13 (g0)
+            202 LOAD_FAST                8 (cx)
+            204 LOAD_FAST                9 (cy)
+            206 LOAD_FAST                7 (bs)
+            208 CALL                     4
+            216 UNPACK_SEQUENCE          3
+            220 STORE_FAST              14 (tmpl)
+            222 STORE_FAST              15 (tx)
+            224 STORE_FAST              16 (ty)
+
+ 90         226 LOAD_FAST               15 (tx)
+            228 LOAD_FAST                7 (bs)
+            230 LOAD_CONST               6 (2)
+            232 BINARY_OP               11 (/)
+            236 BINARY_OP                0 (+)
+            240 LOAD_FAST               16 (ty)
+            242 LOAD_FAST                7 (bs)
+            244 LOAD_CONST               6 (2)
+            246 BINARY_OP               11 (/)
+            250 BINARY_OP                0 (+)
+            254 BUILD_TUPLE              2
+            256 STORE_FAST              17 (tc)
+
+ 91         258 LOAD_FAST                8 (cx)
+            260 LOAD_FAST               17 (tc)
+            262 LOAD_CONST               5 (0)
+            264 BINARY_SUBSCR
+            268 BINARY_OP               10 (-)
+            272 LOAD_FAST                9 (cy)
+            274 LOAD_FAST               17 (tc)
+            276 LOAD_CONST               7 (1)
+            278 BINARY_SUBSCR
+            282 BINARY_OP               10 (-)
+            286 BUILD_TUPLE              2
+            288 STORE_FAST              18 (dpt)
+
+ 92         290 LOAD_FAST                1 (i0)
+            292 LOAD_FAST                8 (cx)
+            294 LOAD_FAST                9 (cy)
+            296 LOAD_CONST              10 (1.0)
+            298 LOAD_FAST               10 (face)
+            300 POP_JUMP_IF_FALSE        5 (to 312)
+            302 LOAD_FAST               10 (face)
+            304 LOAD_CONST               6 (2)
+            306 BINARY_SUBSCR
+            310 JUMP_FORWARD             1 (to 314)
+        >>  312 LOAD_CONST               4 (None)
+        >>  314 LOAD_CONST              11 (False)
+            316 BUILD_TUPLE              5
+            318 BUILD_MAP                1
+            320 STORE_FAST              19 (out)
+
+ 93         322 LOAD_CONST              12 (0.0)
+            324 COPY                     1
+            326 STORE_FAST              20 (vx)
+            328 STORE_FAST              21 (vy)
+
+ 94         330 LOAD_CONST               5 (0)
+            332 STORE_FAST              22 (miss)
+
+ 95         334 LOAD_FAST               10 (face)
+            336 POP_JUMP_IF_FALSE        5 (to 348)
+            338 LOAD_FAST               10 (face)
+            340 LOAD_CONST               6 (2)
+            342 BINARY_SUBSCR
+            346 JUMP_FORWARD             1 (to 350)
+        >>  348 LOAD_CONST               4 (None)
+        >>  350 STORE_FAST              23 (fw0)
+
+ 96         352 LOAD_CONST              13 (<code object <lambda> at 0x0000029785140310, file "track.py", line 96>)
+            354 MAKE_FUNCTION            0
+            356 STORE_FAST              24 (small)
+
+ 97         358 PUSH_NULL
+            360 LOAD_FAST               24 (small)
+            362 LOAD_FAST                0 (frames)
+            364 LOAD_FAST                1 (i0)
+            366 BINARY_SUBSCR
+            370 CALL                     1
+            378 STORE_FAST              25 (prev_s)
+
+ 98         380 LOAD_CONST              11 (False)
+            382 STORE_FAST              26 (gone)
+
+ 99         384 LOAD_FAST                1 (i0)
+            386 LOAD_FAST                3 (step)
+            388 BINARY_OP                0 (+)
+            392 STORE_FAST              27 (i)
+
+100     >>  394 LOAD_CONST               5 (0)
+            396 LOAD_FAST               27 (i)
+            398 SWAP                     2
+            400 COPY                     2
+            402 COMPARE_OP              26 (<=)
+            406 POP_JUMP_IF_FALSE       15 (to 438)
+            408 LOAD_GLOBAL              7 (NULL + len)
+            418 LOAD_FAST                0 (frames)
+            420 CALL                     1
+            428 COMPARE_OP               2 (<)
+            432 EXTENDED_ARG             5
+            434 POP_JUMP_IF_FALSE     1334 (to 3104)
+            436 JUMP_FORWARD             5 (to 448)
+        >>  438 POP_TOP
+
+172         440 LOAD_FAST               19 (out)
+            442 LOAD_FAST               23 (fw0)
+            444 BUILD_TUPLE              2
+            446 RETURN_VALUE
+
+101     >>  448 LOAD_FAST                0 (frames)
+            450 LOAD_FAST               27 (i)
+            452 BINARY_SUBSCR
+            456 STORE_FAST              28 (f)
+
+102         458 LOAD_FAST               28 (f)
+            460 POP_JUMP_IF_NOT_NONE    23 (to 508)
+
+103         462 LOAD_FAST                8 (cx)
+            464 LOAD_FAST                9 (cy)
+            466 LOAD_CONST              12 (0.0)
+            468 LOAD_FAST               10 (face)
+            470 POP_JUMP_IF_FALSE        5 (to 482)
+            472 LOAD_FAST               10 (face)
+            474 LOAD_CONST               6 (2)
+            476 BINARY_SUBSCR
+            480 JUMP_FORWARD             1 (to 484)
+        >>  482 LOAD_CONST               4 (None)
+        >>  484 LOAD_FAST               26 (gone)
+            486 BUILD_TUPLE              5
+            488 LOAD_FAST               19 (out)
+            490 LOAD_FAST               27 (i)
+            492 STORE_SUBSCR
+            496 LOAD_FAST               27 (i)
+            498 LOAD_FAST                3 (step)
+            500 BINARY_OP               13 (+=)
+            504 STORE_FAST              27 (i)
+            506 JUMP_BACKWARD           57 (to 394)
+
+104     >>  508 PUSH_NULL
+            510 LOAD_FAST               24 (small)
+            512 LOAD_FAST               28 (f)
+            514 CALL                     1
+            522 STORE_FAST              29 (cur_s)
+
+105         524 LOAD_GLOBAL              9 (NULL + float)
+            534 LOAD_GLOBAL             11 (NULL + np)
+            544 LOAD_ATTR               12 (mean)
+            564 LOAD_GLOBAL             11 (NULL + np)
+            574 LOAD_ATTR               14 (abs)
+            594 LOAD_FAST               29 (cur_s)
+            596 LOAD_FAST               25 (prev_s)
+            598 BINARY_OP               10 (-)
+            602 CALL                     1
+            610 CALL                     1
+            618 CALL                     1
+            626 LOAD_CONST              14 (28)
+            628 COMPARE_OP              68 (>)
+            632 POP_JUMP_IF_FALSE       18 (to 670)
+
+106         634 LOAD_CONST              15 (True)
+            636 STORE_FAST              26 (gone)
+            638 LOAD_GLOBAL             17 (NULL + max)
+            648 LOAD_FAST               22 (miss)
+            650 LOAD_CONST              16 (6)
+            652 CALL                     2
+            660 STORE_FAST              22 (miss)
+            662 LOAD_CONST              12 (0.0)
+            664 COPY                     1
+            666 STORE_FAST              20 (vx)
+            668 STORE_FAST              21 (vy)
+
+107     >>  670 LOAD_FAST               29 (cur_s)
+            672 STORE_FAST              25 (prev_s)
+
+108         674 LOAD_FAST               17 (tc)
+            676 LOAD_CONST               5 (0)
+            678 BINARY_SUBSCR
+            682 LOAD_FAST               20 (vx)
+            684 BINARY_OP                0 (+)
+            688 LOAD_FAST               17 (tc)
+            690 LOAD_CONST               7 (1)
+            692 BINARY_SUBSCR
+            696 LOAD_FAST               21 (vy)
+            698 BINARY_OP                0 (+)
+            702 STORE_FAST              31 (py)
+            704 STORE_FAST              30 (px)
+
+109         706 LOAD_CONST              11 (False)
+            708 STORE_FAST              32 (ok)
+
+111         710 LOAD_FAST               10 (face)
+            712 EXTENDED_ARG             1
+            714 POP_JUMP_IF_NONE       477 (to 1670)
+            716 LOAD_FAST                4 (ff)
+            718 LOAD_ATTR               18 (det)
+            738 EXTENDED_ARG             1
+            740 POP_JUMP_IF_NONE       464 (to 1670)
+
+112         742 LOAD_FAST               10 (face)
+            744 LOAD_CONST               6 (2)
+            746 BINARY_SUBSCR
+            750 LOAD_FAST               10 (face)
+            752 LOAD_CONST               8 (3)
+            754 BINARY_SUBSCR
+            758 STORE_FAST              34 (fh)
+            760 STORE_FAST              33 (fw)
+
+113         762 LOAD_GLOBAL             17 (NULL + max)
+            772 LOAD_FAST               33 (fw)
+            774 LOAD_FAST               34 (fh)
+            776 CALL                     2
+            784 LOAD_CONST              17 (1.8)
+            786 LOAD_GLOBAL             21 (NULL + min)
+            796 LOAD_FAST               22 (miss)
+            798 LOAD_CONST              18 (10)
+            800 CALL                     2
+            808 LOAD_CONST              19 (0.35)
+            810 BINARY_OP                5 (*)
+            814 BINARY_OP                0 (+)
+            818 BINARY_OP                5 (*)
+            822 STORE_FAST              35 (r)
+
+114         824 LOAD_FAST               30 (px)
+            826 LOAD_FAST               18 (dpt)
+            828 LOAD_CONST               5 (0)
+            830 BINARY_SUBSCR
+            834 BINARY_OP               10 (-)
+            838 LOAD_FAST               11 (off)
+            840 LOAD_CONST               5 (0)
+            842 BINARY_SUBSCR
+            846 LOAD_FAST               33 (fw)
+            848 BINARY_OP                5 (*)
+            852 BINARY_OP               10 (-)
+            856 LOAD_FAST               31 (py)
+            858 LOAD_FAST               18 (dpt)
+            860 LOAD_CONST               7 (1)
+            862 BINARY_SUBSCR
+            866 BINARY_OP               10 (-)
+            870 LOAD_FAST               11 (off)
+            872 LOAD_CONST               7 (1)
+            874 BINARY_SUBSCR
+            878 LOAD_FAST               34 (fh)
+            880 BINARY_OP                5 (*)
+            884 BINARY_OP               10 (-)
+            888 STORE_FAST              37 (fcy)
+            890 STORE_FAST              36 (fcx)
+
+115         892 LOAD_FAST               22 (miss)
+            894 POP_JUMP_IF_FALSE       14 (to 924)
+            896 LOAD_FAST               36 (fcx)
+            898 LOAD_FAST               10 (face)
+            900 LOAD_CONST               5 (0)
+            902 BINARY_SUBSCR
+            906 BINARY_OP                0 (+)
+            910 LOAD_FAST               20 (vx)
+            912 BINARY_OP                0 (+)
+            916 LOAD_CONST               6 (2)
+            918 BINARY_OP               11 (/)
+            922 JUMP_FORWARD             1 (to 926)
+        >>  924 LOAD_FAST               36 (fcx)
+        >>  926 LOAD_FAST               22 (miss)
+            928 POP_JUMP_IF_FALSE       14 (to 958)
+            930 LOAD_FAST               37 (fcy)
+            932 LOAD_FAST               10 (face)
+            934 LOAD_CONST               7 (1)
+            936 BINARY_SUBSCR
+            940 BINARY_OP                0 (+)
+            944 LOAD_FAST               21 (vy)
+            946 BINARY_OP                0 (+)
+            950 LOAD_CONST               6 (2)
+            952 BINARY_OP               11 (/)
+            956 JUMP_FORWARD             1 (to 960)
+        >>  958 LOAD_FAST               37 (fcy)
+        >>  960 STORE_FAST              37 (fcy)
+            962 STORE_FAST              36 (fcx)
+
+116         964 LOAD_FAST                4 (ff)
+            966 LOAD_ATTR               23 (NULL|self + find)
+            986 LOAD_FAST               28 (f)
+            988 LOAD_FAST               36 (fcx)
+            990 LOAD_FAST               35 (r)
+            992 BINARY_OP               10 (-)
+            996 LOAD_FAST               37 (fcy)
+            998 LOAD_FAST               35 (r)
+           1000 BINARY_OP               10 (-)
+           1004 LOAD_FAST               36 (fcx)
+           1006 LOAD_FAST               35 (r)
+           1008 BINARY_OP                0 (+)
+           1012 LOAD_FAST               37 (fcy)
+           1014 LOAD_FAST               35 (r)
+           1016 BINARY_OP                0 (+)
+           1020 CALL                     5
+           1028 STORE_FAST              38 (cands)
+
+117        1030 LOAD_CONST               4 (None)
+           1032 STORE_FAST              39 (best)
+
+118        1034 LOAD_FAST               38 (cands)
+           1036 GET_ITER
+        >> 1038 FOR_ITER               126 (to 1294)
+           1042 UNPACK_SEQUENCE          5
+           1046 STORE_FAST              40 (ccx)
+           1048 STORE_FAST              41 (ccy)
+           1050 STORE_FAST              42 (cw)
+           1052 STORE_FAST              43 (ch)
+           1054 STORE_FAST              44 (sc)
+
+119        1056 LOAD_FAST               42 (cw)
+           1058 LOAD_GLOBAL             17 (NULL + max)
+           1068 LOAD_CONST              20 (1e-06)
+           1070 LOAD_FAST               33 (fw)
+           1072 CALL                     2
+           1080 BINARY_OP               11 (/)
+           1084 STORE_FAST              45 (ratio)
+
+120        1086 LOAD_CONST              21 (0.55)
+           1088 LOAD_FAST               45 (ratio)
+           1090 SWAP                     2
+           1092 COPY                     2
+           1094 COMPARE_OP               2 (<)
+           1098 POP_JUMP_IF_FALSE        5 (to 1110)
+           1100 LOAD_CONST              17 (1.8)
+           1102 COMPARE_OP               2 (<)
+           1106 POP_JUMP_IF_TRUE         3 (to 1114)
+           1108 JUMP_FORWARD             1 (to 1112)
+        >> 1110 POP_TOP
+
+121     >> 1112 JUMP_BACKWARD           38 (to 1038)
+
+122     >> 1114 LOAD_GLOBAL             11 (NULL + np)
+           1124 LOAD_ATTR               24 (hypot)
+           1144 LOAD_FAST               40 (ccx)
+           1146 LOAD_FAST               36 (fcx)
+           1148 BINARY_OP               10 (-)
+           1152 LOAD_FAST               41 (ccy)
+           1154 LOAD_FAST               37 (fcy)
+           1156 BINARY_OP               10 (-)
+           1160 CALL                     2
+           1168 LOAD_GLOBAL             17 (NULL + max)
+           1178 LOAD_FAST               33 (fw)
+           1180 LOAD_FAST               34 (fh)
+           1182 CALL                     2
+           1190 BINARY_OP               11 (/)
+           1194 STORE_FAST              46 (d)
+
+123        1196 LOAD_FAST               46 (d)
+           1198 LOAD_CONST              22 (1.6)
+           1200 LOAD_GLOBAL             21 (NULL + min)
+           1210 LOAD_FAST               22 (miss)
+           1212 LOAD_CONST              18 (10)
+           1214 CALL                     2
+           1222 LOAD_CONST              23 (0.3)
+           1224 BINARY_OP                5 (*)
+           1228 BINARY_OP                0 (+)
+           1232 COMPARE_OP              68 (>)
+           1236 POP_JUMP_IF_FALSE        1 (to 1240)
+
+124        1238 JUMP_BACKWARD          101 (to 1038)
+
+125     >> 1240 LOAD_FAST               46 (d)
+           1242 LOAD_FAST               44 (sc)
+           1244 LOAD_CONST              24 (0.5)
+           1246 BINARY_OP                5 (*)
+           1250 BINARY_OP               10 (-)
+           1254 STORE_FAST              47 (key)
+
+126        1256 LOAD_FAST               39 (best)
+           1258 POP_JUMP_IF_NONE         9 (to 1278)
+           1260 LOAD_FAST               47 (key)
+           1262 LOAD_FAST               39 (best)
+           1264 LOAD_CONST               5 (0)
+           1266 BINARY_SUBSCR
+           1270 COMPARE_OP               2 (<)
+           1274 POP_JUMP_IF_TRUE         1 (to 1278)
+           1276 JUMP_BACKWARD          120 (to 1038)
+
+127     >> 1278 LOAD_FAST               47 (key)
+           1280 LOAD_FAST               40 (ccx)
+           1282 LOAD_FAST               41 (ccy)
+           1284 LOAD_FAST               42 (cw)
+           1286 LOAD_FAST               43 (ch)
+           1288 BUILD_TUPLE              5
+           1290 STORE_FAST              39 (best)
+           1292 JUMP_BACKWARD          128 (to 1038)
+
+118     >> 1294 END_FOR
+
+128        1296 LOAD_FAST               39 (best)
+           1298 POP_JUMP_IF_FALSE      185 (to 1670)
+
+129        1300 LOAD_FAST               39 (best)
+           1302 UNPACK_SEQUENCE          5
+           1306 STORE_FAST              48 (_)
+           1308 STORE_FAST              40 (ccx)
+           1310 STORE_FAST              41 (ccy)
+           1312 STORE_FAST              42 (cw)
+           1314 STORE_FAST              43 (ch)
+
+130        1316 LOAD_FAST               33 (fw)
+           1318 LOAD_CONST              25 (0.6)
+           1320 BINARY_OP                5 (*)
+           1324 LOAD_FAST               42 (cw)
+           1326 LOAD_CONST              26 (0.4)
+           1328 BINARY_OP                5 (*)
+           1332 BINARY_OP                0 (+)
+           1336 LOAD_FAST               34 (fh)
+           1338 LOAD_CONST              25 (0.6)
+           1340 BINARY_OP                5 (*)
+           1344 LOAD_FAST               43 (ch)
+           1346 LOAD_CONST              26 (0.4)
+           1348 BINARY_OP                5 (*)
+           1352 BINARY_OP                0 (+)
+           1356 STORE_FAST              50 (nfh)
+           1358 STORE_FAST              49 (nfw)
+
+131        1360 LOAD_FAST               40 (ccx)
+           1362 LOAD_FAST               11 (off)
+           1364 LOAD_CONST               5 (0)
+           1366 BINARY_SUBSCR
+           1370 LOAD_FAST               49 (nfw)
+           1372 BINARY_OP                5 (*)
+           1376 BINARY_OP                0 (+)
+           1380 LOAD_FAST               41 (ccy)
+           1382 LOAD_FAST               11 (off)
+           1384 LOAD_CONST               7 (1)
+           1386 BINARY_SUBSCR
+           1390 LOAD_FAST               50 (nfh)
+           1392 BINARY_OP                5 (*)
+           1396 BINARY_OP                0 (+)
+           1400 STORE_FAST              52 (ny)
+           1402 STORE_FAST              51 (nx)
+
+132        1404 LOAD_CONST              25 (0.6)
+           1406 LOAD_FAST               20 (vx)
+           1408 BINARY_OP                5 (*)
+           1412 LOAD_CONST              26 (0.4)
+           1414 LOAD_FAST               51 (nx)
+           1416 LOAD_FAST                8 (cx)
+           1418 BINARY_OP               10 (-)
+           1422 BINARY_OP                5 (*)
+           1426 BINARY_OP                0 (+)
+           1430 LOAD_CONST              25 (0.6)
+           1432 LOAD_FAST               21 (vy)
+           1434 BINARY_OP                5 (*)
+           1438 LOAD_CONST              26 (0.4)
+           1440 LOAD_FAST               52 (ny)
+           1442 LOAD_FAST                9 (cy)
+           1444 BINARY_OP               10 (-)
+           1448 BINARY_OP                5 (*)
+           1452 BINARY_OP                0 (+)
+           1456 STORE_FAST              21 (vy)
+           1458 STORE_FAST              20 (vx)
+
+133        1460 LOAD_FAST               51 (nx)
+           1462 LOAD_FAST               52 (ny)
+           1464 STORE_FAST               9 (cy)
+           1466 STORE_FAST               8 (cx)
+
+134        1468 LOAD_FAST               40 (ccx)
+           1470 LOAD_FAST               41 (ccy)
+           1472 LOAD_FAST               49 (nfw)
+           1474 LOAD_FAST               50 (nfh)
+           1476 BUILD_TUPLE              4
+           1478 STORE_FAST              10 (face)
+
+135        1480 LOAD_GLOBAL              1 (NULL + cv2)
+           1490 LOAD_ATTR                2 (cvtColor)
+           1510 LOAD_FAST               28 (f)
+           1512 LOAD_GLOBAL              0 (cv2)
+           1522 LOAD_ATTR                4 (COLOR_BGR2GRAY)
+           1542 CALL                     2
+           1550 STORE_FAST              53 (g)
+
+136        1552 PUSH_NULL
+           1554 LOAD_FAST               12 (crop_t)
+           1556 LOAD_FAST               53 (g)
+           1558 LOAD_FAST                8 (cx)
+           1560 LOAD_FAST               18 (dpt)
+           1562 LOAD_CONST               5 (0)
+           1564 BINARY_SUBSCR
+           1568 BINARY_OP               10 (-)
+           1572 LOAD_FAST                9 (cy)
+           1574 LOAD_FAST               18 (dpt)
+           1576 LOAD_CONST               7 (1)
+           1578 BINARY_SUBSCR
+           1582 BINARY_OP               10 (-)
+           1586 LOAD_FAST                7 (bs)
+           1588 CALL                     4
+           1596 UNPACK_SEQUENCE          3
+           1600 STORE_FAST              14 (tmpl)
+           1602 STORE_FAST              15 (tx)
+           1604 STORE_FAST              16 (ty)
+
+137        1606 LOAD_FAST               15 (tx)
+           1608 LOAD_FAST                7 (bs)
+           1610 LOAD_CONST               6 (2)
+           1612 BINARY_OP               11 (/)
+           1616 BINARY_OP                0 (+)
+           1620 LOAD_FAST               16 (ty)
+           1622 LOAD_FAST                7 (bs)
+           1624 LOAD_CONST               6 (2)
+           1626 BINARY_OP               11 (/)
+           1630 BINARY_OP                0 (+)
+           1634 BUILD_TUPLE              2
+           1636 STORE_FAST              17 (tc)
+
+138        1638 LOAD_FAST                8 (cx)
+           1640 LOAD_FAST                9 (cy)
+           1642 LOAD_CONST              10 (1.0)
+           1644 LOAD_FAST               49 (nfw)
+           1646 LOAD_CONST              11 (False)
+           1648 BUILD_TUPLE              5
+           1650 LOAD_FAST               19 (out)
+           1652 LOAD_FAST               27 (i)
+           1654 STORE_SUBSCR
+
+139        1658 LOAD_CONST               5 (0)
+           1660 STORE_FAST              22 (miss)
+
+140        1662 LOAD_CONST              11 (False)
+           1664 STORE_FAST              26 (gone)
+
+141        1666 LOAD_CONST              15 (True)
+           1668 STORE_FAST              32 (ok)
+
+142     >> 1670 LOAD_FAST               32 (ok)
+           1672 EXTENDED_ARG             2
+           1674 POP_JUMP_IF_TRUE       682 (to 3040)
+
+144        1676 LOAD_GLOBAL              1 (NULL + cv2)
+           1686 LOAD_ATTR                2 (cvtColor)
+           1706 LOAD_FAST               28 (f)
+           1708 LOAD_GLOBAL              0 (cv2)
+           1718 LOAD_ATTR                4 (COLOR_BGR2GRAY)
+           1738 CALL                     2
+           1746 LOAD_ATTR               27 (NULL|self + astype)
+           1766 LOAD_GLOBAL             10 (np)
+           1776 LOAD_ATTR               28 (float32)
+           1796 CALL                     1
+           1804 STORE_FAST              53 (g)
+
+145        1806 LOAD_GLOBAL             31 (NULL + int)
+           1816 LOAD_GLOBAL             17 (NULL + max)
+           1826 LOAD_DEREF               5 (AW)
+           1828 LOAD_DEREF               6 (AH)
+           1830 CALL                     2
+           1838 LOAD_CONST              27 (0.08)
+           1840 BINARY_OP                5 (*)
+           1844 LOAD_GLOBAL             15 (NULL + abs)
+           1854 LOAD_FAST               20 (vx)
+           1856 CALL                     1
+           1864 BINARY_OP                0 (+)
+           1868 LOAD_GLOBAL             15 (NULL + abs)
+           1878 LOAD_FAST               21 (vy)
+           1880 CALL                     1
+           1888 BINARY_OP                0 (+)
+           1892 LOAD_GLOBAL             21 (NULL + min)
+           1902 LOAD_FAST               22 (miss)
+           1904 LOAD_CONST              28 (15)
+           1906 CALL                     2
+           1914 LOAD_CONST              16 (6)
+           1916 BINARY_OP                5 (*)
+           1920 BINARY_OP                0 (+)
+           1924 CALL                     1
+           1932 STORE_FAST              54 (search)
+
+146        1934 LOAD_GLOBAL             31 (NULL + int)
+           1944 LOAD_FAST               30 (px)
+           1946 LOAD_FAST                7 (bs)
+           1948 LOAD_CONST               6 (2)
+           1950 BINARY_OP               11 (/)
+           1954 BINARY_OP               10 (-)
+           1958 CALL                     1
+           1966 STORE_FAST              55 (x0)
+
+147        1968 LOAD_GLOBAL             31 (NULL + int)
+           1978 LOAD_FAST               31 (py)
+           1980 LOAD_FAST                7 (bs)
+           1982 LOAD_CONST               6 (2)
+           1984 BINARY_OP               11 (/)
+           1988 BINARY_OP               10 (-)
+           1992 CALL                     1
+           2000 STORE_FAST              56 (y0)
+
+148        2002 LOAD_GLOBAL             17 (NULL + max)
+           2012 LOAD_CONST               5 (0)
+           2014 LOAD_FAST               55 (x0)
+           2016 LOAD_FAST               54 (search)
+           2018 BINARY_OP               10 (-)
+           2022 CALL                     2
+           2030 LOAD_GLOBAL             17 (NULL + max)
+           2040 LOAD_CONST               5 (0)
+           2042 LOAD_FAST               56 (y0)
+           2044 LOAD_FAST               54 (search)
+           2046 BINARY_OP               10 (-)
+           2050 CALL                     2
+           2058 STORE_FAST              58 (sy0)
+           2060 STORE_FAST              57 (sx0)
+
+149        2062 LOAD_GLOBAL             21 (NULL + min)
+           2072 LOAD_DEREF               5 (AW)
+           2074 LOAD_FAST               55 (x0)
+           2076 LOAD_FAST                7 (bs)
+           2078 BINARY_OP                0 (+)
+           2082 LOAD_FAST               54 (search)
+           2084 BINARY_OP                0 (+)
+           2088 CALL                     2
+           2096 LOAD_GLOBAL             21 (NULL + min)
+           2106 LOAD_DEREF               6 (AH)
+           2108 LOAD_FAST               56 (y0)
+           2110 LOAD_FAST                7 (bs)
+           2112 BINARY_OP                0 (+)
+           2116 LOAD_FAST               54 (search)
+           2118 BINARY_OP                0 (+)
+           2122 CALL                     2
+           2130 STORE_FAST              60 (sy1)
+           2132 STORE_FAST              59 (sx1)
+
+150        2134 LOAD_FAST               53 (g)
+           2136 LOAD_FAST               58 (sy0)
+           2138 LOAD_FAST               60 (sy1)
+           2140 BUILD_SLICE              2
+           2142 LOAD_FAST               57 (sx0)
+           2144 LOAD_FAST               59 (sx1)
+           2146 BUILD_SLICE              2
+           2148 BUILD_TUPLE              2
+           2150 BINARY_SUBSCR
+           2154 STORE_FAST              61 (win)
+
+151        2156 LOAD_CONST              12 (0.0)
+           2158 STORE_FAST              62 (score)
+
+152        2160 LOAD_FAST               61 (win)
+           2162 LOAD_ATTR               32 (shape)
+           2182 LOAD_CONST               5 (0)
+           2184 BINARY_SUBSCR
+           2188 LOAD_FAST                7 (bs)
+           2190 COMPARE_OP              92 (>=)
+           2194 EXTENDED_ARG             1
+           2196 POP_JUMP_IF_FALSE      383 (to 2964)
+           2198 LOAD_FAST               61 (win)
+           2200 LOAD_ATTR               32 (shape)
+           2220 LOAD_CONST               7 (1)
+           2222 BINARY_SUBSCR
+           2226 LOAD_FAST                7 (bs)
+           2228 COMPARE_OP              92 (>=)
+           2232 EXTENDED_ARG             1
+           2234 POP_JUMP_IF_FALSE      364 (to 2964)
+           2236 LOAD_FAST               14 (tmpl)
+           2238 LOAD_ATTR               32 (shape)
+           2258 LOAD_FAST                7 (bs)
+           2260 LOAD_FAST                7 (bs)
+           2262 BUILD_TUPLE              2
+           2264 COMPARE_OP              40 (==)
+           2268 EXTENDED_ARG             1
+           2270 POP_JUMP_IF_FALSE      346 (to 2964)
+
+153        2272 LOAD_GLOBAL              1 (NULL + cv2)
+           2282 LOAD_ATTR               34 (matchTemplate)
+           2302 LOAD_FAST               61 (win)
+           2304 LOAD_FAST               14 (tmpl)
+           2306 LOAD_GLOBAL              0 (cv2)
+           2316 LOAD_ATTR               36 (TM_CCOEFF_NORMED)
+           2336 CALL                     3
+           2344 STORE_FAST              63 (rr)
+
+154        2346 LOAD_GLOBAL              1 (NULL + cv2)
+           2356 LOAD_ATTR               38 (minMaxLoc)
+           2376 LOAD_FAST               63 (rr)
+           2378 CALL                     1
+           2386 UNPACK_SEQUENCE          4
+           2390 STORE_FAST              48 (_)
+           2392 STORE_FAST              62 (score)
+           2394 STORE_FAST              48 (_)
+           2396 STORE_FAST              64 (loc)
+
+155        2398 LOAD_FAST               62 (score)
+           2400 LOAD_FAST               26 (gone)
+           2402 POP_JUMP_IF_FALSE        2 (to 2408)
+           2404 LOAD_CONST              25 (0.6)
+           2406 JUMP_FORWARD             1 (to 2410)
+        >> 2408 LOAD_CONST              26 (0.4)
+        >> 2410 COMPARE_OP              68 (>)
+           2414 EXTENDED_ARG             1
+           2416 POP_JUMP_IF_FALSE      263 (to 2944)
+
+156        2418 LOAD_FAST               57 (sx0)
+           2420 LOAD_FAST_CHECK         64 (loc)
+           2422 LOAD_CONST               5 (0)
+           2424 BINARY_SUBSCR
+           2428 BINARY_OP                0 (+)
+           2432 LOAD_FAST                7 (bs)
+           2434 LOAD_CONST               6 (2)
+           2436 BINARY_OP               11 (/)
+           2440 BINARY_OP                0 (+)
+           2444 LOAD_FAST               58 (sy0)
+           2446 LOAD_FAST               64 (loc)
+           2448 LOAD_CONST               7 (1)
+           2450 BINARY_SUBSCR
+           2454 BINARY_OP                0 (+)
+           2458 LOAD_FAST                7 (bs)
+           2460 LOAD_CONST               6 (2)
+           2462 BINARY_OP               11 (/)
+           2466 BINARY_OP                0 (+)
+           2470 BUILD_TUPLE              2
+           2472 STORE_FAST              65 (ntc)
+
+157        2474 LOAD_CONST              25 (0.6)
+           2476 LOAD_FAST               20 (vx)
+           2478 BINARY_OP                5 (*)
+           2482 LOAD_CONST              26 (0.4)
+           2484 LOAD_FAST               65 (ntc)
+           2486 LOAD_CONST               5 (0)
+           2488 BINARY_SUBSCR
+           2492 LOAD_FAST               17 (tc)
+           2494 LOAD_CONST               5 (0)
+           2496 BINARY_SUBSCR
+           2500 BINARY_OP               10 (-)
+           2504 BINARY_OP                5 (*)
+           2508 BINARY_OP                0 (+)
+           2512 LOAD_CONST              25 (0.6)
+           2514 LOAD_FAST               21 (vy)
+           2516 BINARY_OP                5 (*)
+           2520 LOAD_CONST              26 (0.4)
+           2522 LOAD_FAST               65 (ntc)
+           2524 LOAD_CONST               7 (1)
+           2526 BINARY_SUBSCR
+           2530 LOAD_FAST               17 (tc)
+           2532 LOAD_CONST               7 (1)
+           2534 BINARY_SUBSCR
+           2538 BINARY_OP               10 (-)
+           2542 BINARY_OP                5 (*)
+           2546 BINARY_OP                0 (+)
+           2550 STORE_FAST              21 (vy)
+           2552 STORE_FAST              20 (vx)
+
+158        2554 LOAD_FAST               65 (ntc)
+           2556 STORE_FAST              17 (tc)
+
+159        2558 LOAD_FAST               17 (tc)
+           2560 LOAD_CONST               5 (0)
+           2562 BINARY_SUBSCR
+           2566 LOAD_FAST               18 (dpt)
+           2568 LOAD_CONST               5 (0)
+           2570 BINARY_SUBSCR
+           2574 BINARY_OP                0 (+)
+           2578 LOAD_FAST               17 (tc)
+           2580 LOAD_CONST               7 (1)
+           2582 BINARY_SUBSCR
+           2586 LOAD_FAST               18 (dpt)
+           2588 LOAD_CONST               7 (1)
+           2590 BINARY_SUBSCR
+           2594 BINARY_OP                0 (+)
+           2598 STORE_FAST               9 (cy)
+           2600 STORE_FAST               8 (cx)
+
+160        2602 LOAD_FAST               10 (face)
+           2604 POP_JUMP_IF_NONE        36 (to 2678)
+
+161        2606 LOAD_FAST                8 (cx)
+           2608 LOAD_FAST               11 (off)
+           2610 LOAD_CONST               5 (0)
+           2612 BINARY_SUBSCR
+           2616 LOAD_FAST               10 (face)
+           2618 LOAD_CONST               6 (2)
+           2620 BINARY_SUBSCR
+           2624 BINARY_OP                5 (*)
+           2628 BINARY_OP               10 (-)
+           2632 LOAD_FAST                9 (cy)
+           2634 LOAD_FAST               11 (off)
+           2636 LOAD_CONST               7 (1)
+           2638 BINARY_SUBSCR
+           2642 LOAD_FAST               10 (face)
+           2644 LOAD_CONST               8 (3)
+           2646 BINARY_SUBSCR
+           2650 BINARY_OP                5 (*)
+           2654 BINARY_OP               10 (-)
+           2658 LOAD_FAST               10 (face)
+           2660 LOAD_CONST               6 (2)
+           2662 BINARY_SUBSCR
+           2666 LOAD_FAST               10 (face)
+           2668 LOAD_CONST               8 (3)
+           2670 BINARY_SUBSCR
+           2674 BUILD_TUPLE              4
+           2676 STORE_FAST              10 (face)
+
+162     >> 2678 LOAD_CONST              11 (False)
+           2680 STORE_FAST              26 (gone)
+
+163        2682 LOAD_FAST               62 (score)
+           2684 LOAD_CONST              25 (0.6)
+           2686 COMPARE_OP              68 (>)
+           2690 POP_JUMP_IF_FALSE      136 (to 2964)
+
+164        2692 LOAD_FAST               53 (g)
+           2694 LOAD_GLOBAL             31 (NULL + int)
+           2704 LOAD_FAST               17 (tc)
+           2706 LOAD_CONST               7 (1)
+           2708 BINARY_SUBSCR
+           2712 LOAD_FAST                7 (bs)
+           2714 LOAD_CONST               6 (2)
+           2716 BINARY_OP               11 (/)
+           2720 BINARY_OP               10 (-)
+           2724 CALL                     1
+           2732 LOAD_GLOBAL             31 (NULL + int)
+           2742 LOAD_FAST               17 (tc)
+           2744 LOAD_CONST               7 (1)
+           2746 BINARY_SUBSCR
+           2750 LOAD_FAST                7 (bs)
+           2752 LOAD_CONST               6 (2)
+           2754 BINARY_OP               11 (/)
+           2758 BINARY_OP               10 (-)
+           2762 CALL                     1
+           2770 LOAD_FAST                7 (bs)
+           2772 BINARY_OP                0 (+)
+           2776 BUILD_SLICE              2
+           2778 LOAD_GLOBAL             31 (NULL + int)
+           2788 LOAD_FAST               17 (tc)
+           2790 LOAD_CONST               5 (0)
+           2792 BINARY_SUBSCR
+           2796 LOAD_FAST                7 (bs)
+           2798 LOAD_CONST               6 (2)
+           2800 BINARY_OP               11 (/)
+           2804 BINARY_OP               10 (-)
+           2808 CALL                     1
+           2816 LOAD_GLOBAL             31 (NULL + int)
+           2826 LOAD_FAST               17 (tc)
+           2828 LOAD_CONST               5 (0)
+           2830 BINARY_SUBSCR
+           2834 LOAD_FAST                7 (bs)
+           2836 LOAD_CONST               6 (2)
+           2838 BINARY_OP               11 (/)
+           2842 BINARY_OP               10 (-)
+           2846 CALL                     1
+           2854 LOAD_FAST                7 (bs)
+           2856 BINARY_OP                0 (+)
+           2860 BUILD_SLICE              2
+           2862 BUILD_TUPLE              2
+           2864 BINARY_SUBSCR
+           2868 STORE_FAST              66 (cur)
+
+165        2870 LOAD_FAST               66 (cur)
+           2872 LOAD_ATTR               32 (shape)
+           2892 LOAD_FAST               14 (tmpl)
+           2894 LOAD_ATTR               32 (shape)
+           2914 COMPARE_OP              40 (==)
+           2918 POP_JUMP_IF_FALSE       22 (to 2964)
+
+166        2920 LOAD_CONST              29 (0.85)
+           2922 LOAD_FAST               14 (tmpl)
+           2924 BINARY_OP                5 (*)
+           2928 LOAD_CONST              30 (0.15)
+           2930 LOAD_FAST_CHECK         66 (cur)
+           2932 BINARY_OP                5 (*)
+           2936 BINARY_OP                0 (+)
+           2940 STORE_FAST              14 (tmpl)
+           2942 JUMP_FORWARD            10 (to 2964)
+
+168     >> 2944 LOAD_FAST               20 (vx)
+           2946 LOAD_CONST              31 (0.7)
+           2948 BINARY_OP                5 (*)
+           2952 LOAD_FAST               21 (vy)
+           2954 LOAD_CONST              31 (0.7)
+           2956 BINARY_OP                5 (*)
+           2960 STORE_FAST              21 (vy)
+           2962 STORE_FAST              20 (vx)
+
+169     >> 2964 LOAD_FAST               22 (miss)
+           2966 LOAD_CONST               7 (1)
+           2968 BINARY_OP               13 (+=)
+           2972 STORE_FAST              22 (miss)
+
+170        2974 LOAD_FAST                8 (cx)
+           2976 LOAD_FAST                9 (cy)
+           2978 LOAD_GLOBAL              9 (NULL + float)
+           2988 LOAD_FAST               62 (score)
+           2990 CALL                     1
+           2998 LOAD_FAST               10 (face)
+           3000 POP_JUMP_IF_NONE         2 (to 3006)
+           3002 LOAD_CONST              32 (0.8)
+           3004 JUMP_FORWARD             1 (to 3008)
+        >> 3006 LOAD_CONST              10 (1.0)
+        >> 3008 BINARY_OP                5 (*)
+           3012 LOAD_FAST               10 (face)
+           3014 POP_JUMP_IF_FALSE        5 (to 3026)
+           3016 LOAD_FAST               10 (face)
+           3018 LOAD_CONST               6 (2)
+           3020 BINARY_SUBSCR
+           3024 JUMP_FORWARD             1 (to 3028)
+        >> 3026 LOAD_CONST               4 (None)
+        >> 3028 LOAD_FAST               26 (gone)
+           3030 BUILD_TUPLE              5
+           3032 LOAD_FAST               19 (out)
+           3034 LOAD_FAST               27 (i)
+           3036 STORE_SUBSCR
+
+171     >> 3040 LOAD_FAST               27 (i)
+           3042 LOAD_FAST                3 (step)
+           3044 BINARY_OP               13 (+=)
+           3048 STORE_FAST              27 (i)
+
+100        3050 LOAD_CONST               5 (0)
+           3052 LOAD_FAST               27 (i)
+           3054 SWAP                     2
+           3056 COPY                     2
+           3058 COMPARE_OP              26 (<=)
+           3062 POP_JUMP_IF_FALSE       19 (to 3102)
+           3064 LOAD_GLOBAL              7 (NULL + len)
+           3074 LOAD_FAST                0 (frames)
+           3076 CALL                     1
+           3084 COMPARE_OP               2 (<)
+           3088 POP_JUMP_IF_FALSE        2 (to 3094)
+           3090 EXTENDED_ARG             5
+           3092 JUMP_BACKWARD         1323 (to 448)
+
+172     >> 3094 LOAD_FAST               19 (out)
+           3096 LOAD_FAST               23 (fw0)
+           3098 BUILD_TUPLE              2
+           3100 RETURN_VALUE
+
+100     >> 3102 POP_TOP
+
+172     >> 3104 LOAD_FAST               19 (out)
+           3106 LOAD_FAST               23 (fw0)
+           3108 BUILD_TUPLE              2
+           3110 RETURN_VALUE
+
+#### <module>.track_dir.crop_t  args=('f', 'x', 'y', 's') line=84
+CONSTS: [None, 2, 0]
+NAMES : ('int', 'round', 'min', 'max', 'astype', 'np', 'float32')
+              0 COPY_FREE_VARS           2
+
+ 84           2 RESUME                   0
+
+ 85           4 LOAD_GLOBAL              1 (NULL + int)
+             14 LOAD_GLOBAL              3 (NULL + round)
+             24 LOAD_FAST                1 (x)
+             26 LOAD_FAST                3 (s)
+             28 LOAD_CONST               1 (2)
+             30 BINARY_OP               11 (/)
+             34 BINARY_OP               10 (-)
+             38 CALL                     1
+             46 CALL                     1
+             54 LOAD_GLOBAL              1 (NULL + int)
+             64 LOAD_GLOBAL              3 (NULL + round)
+             74 LOAD_FAST                2 (y)
+             76 LOAD_FAST                3 (s)
+             78 LOAD_CONST               1 (2)
+             80 BINARY_OP               11 (/)
+             84 BINARY_OP               10 (-)
+             88 CALL                     1
+             96 CALL                     1
+            104 STORE_FAST               5 (y0)
+            106 STORE_FAST               4 (x0)
+
+ 86         108 LOAD_GLOBAL              5 (NULL + min)
+            118 LOAD_GLOBAL              7 (NULL + max)
+            128 LOAD_CONST               2 (0)
+            130 LOAD_FAST                4 (x0)
+            132 CALL                     2
+            140 LOAD_DEREF               7 (AW)
+            142 LOAD_FAST                3 (s)
+            144 BINARY_OP               10 (-)
+            148 CALL                     2
+            156 LOAD_GLOBAL              5 (NULL + min)
+            166 LOAD_GLOBAL              7 (NULL + max)
+            176 LOAD_CONST               2 (0)
+            178 LOAD_FAST                5 (y0)
+            180 CALL                     2
+            188 LOAD_DEREF               6 (AH)
+            190 LOAD_FAST                3 (s)
+            192 BINARY_OP               10 (-)
+            196 CALL                     2
+            204 STORE_FAST               5 (y0)
+            206 STORE_FAST               4 (x0)
+
+ 87         208 LOAD_FAST                0 (f)
+            210 LOAD_FAST                5 (y0)
+            212 LOAD_FAST                5 (y0)
+            214 LOAD_FAST                3 (s)
+            216 BINARY_OP                0 (+)
+            220 BUILD_SLICE              2
+            222 LOAD_FAST                4 (x0)
+            224 LOAD_FAST                4 (x0)
+            226 LOAD_FAST                3 (s)
+            228 BINARY_OP                0 (+)
+            232 BUILD_SLICE              2
+            234 BUILD_TUPLE              2
+            236 BINARY_SUBSCR
+            240 LOAD_ATTR                9 (NULL|self + astype)
+            260 LOAD_GLOBAL             10 (np)
+            270 LOAD_ATTR               12 (float32)
+            290 CALL                     1
+            298 LOAD_FAST                4 (x0)
+            300 LOAD_FAST                5 (y0)
+            302 BUILD_TUPLE              3
+            304 RETURN_VALUE
+
+#### <module>.track_dir.<lambda>  args=('fr',) line=96
+CONSTS: [None, (64, 36)]
+NAMES : ('cv2', 'resize', 'cvtColor', 'COLOR_BGR2GRAY', 'astype', 'np', 'float32')
+ 96           0 RESUME                   0
+              2 LOAD_GLOBAL              1 (NULL + cv2)
+             12 LOAD_ATTR                2 (resize)
+             32 LOAD_GLOBAL              1 (NULL + cv2)
+             42 LOAD_ATTR                4 (cvtColor)
+             62 LOAD_FAST                0 (fr)
+             64 LOAD_GLOBAL              0 (cv2)
+             74 LOAD_ATTR                6 (COLOR_BGR2GRAY)
+             94 CALL                     2
+            102 LOAD_CONST               1 ((64, 36))
+            104 CALL                     2
+            112 LOAD_ATTR                9 (NULL|self + astype)
+            132 LOAD_GLOBAL             10 (np)
+            142 LOAD_ATTR               12 (float32)
+            162 CALL                     1
+            170 RETURN_VALUE
+
+#### <module>.main  args=() line=175
+CONSTS: [None, 'segs', '<code <lambda>>', ('key',), 'start', 'end', 'at', 1, 'video', 2, 'bgr24', ('pix',), '<code <lambda>>', '这个时间点没有画面', 'anchor', 0, 'models', 'EDIGENT_MODELS', '', 0.45, ('thr',), 1.3, 0.7, 'box', 0.13, 1.7777777777777777, 16, 3, 1.2, 0.4, ('c', 'face', 'bs'), -1, 1.0, 5, (0, 0), 'edge', ('mode',), 'valid', 4, 12, False, 0.35, 'result', ('anchor', 'at', 'pts', 'lost', 'face', 'scale'), True, ('flush',)]
+NAMES : ('json', 'loads', 'sys', 'stdin', 'readline', 'sorted', 'float', 'min', 'max', 'FPS', 'video_size', 'LONG', 'int', 'round', 'range', 'len', 'TMP', 'FrameReader', 'enumerate', 'src_at', 'get', 'close', 'RuntimeError', 'FaceFinder', 'face_detector', 'os', 'environ', 'find', 'abs', 'bool', 'track_dir', 'np', 'array', 'float64', 'pad', 'column_stack', 'stack', 'convolve', 'ones', 'index', 'any', 'mean', 'print', 'dumps')
+              0 MAKE_CELL               50 (at)
+              2 MAKE_CELL               51 (times)
+
+175           4 RESUME                   0
+
+176           6 LOAD_GLOBAL              1 (NULL + json)
+             16 LOAD_ATTR                2 (loads)
+             36 LOAD_GLOBAL              4 (sys)
+             46 LOAD_ATTR                6 (stdin)
+             66 LOAD_ATTR                9 (NULL|self + readline)
+             86 CALL                     0
+             94 CALL                     1
+            102 STORE_FAST               0 (a)
+
+177         104 LOAD_GLOBAL             11 (NULL + sorted)
+            114 LOAD_FAST                0 (a)
+            116 LOAD_CONST               1 ('segs')
+            118 BINARY_SUBSCR
+            122 LOAD_CONST               2 (<code object <lambda> at 0x00000297850ABAB0, file "track.py", line 177>)
+            124 MAKE_FUNCTION            0
+            126 KW_NAMES                 3 (('key',))
+            128 CALL                     2
+            136 STORE_FAST               1 (segs)
+
+178         138 LOAD_GLOBAL             13 (NULL + float)
+            148 LOAD_FAST                0 (a)
+            150 LOAD_CONST               4 ('start')
+            152 BINARY_SUBSCR
+            156 CALL                     1
+            164 LOAD_GLOBAL             13 (NULL + float)
+            174 LOAD_FAST                0 (a)
+            176 LOAD_CONST               5 ('end')
+            178 BINARY_SUBSCR
+            182 CALL                     1
+            190 LOAD_GLOBAL             13 (NULL + float)
+            200 LOAD_FAST                0 (a)
+            202 LOAD_CONST               6 ('at')
+            204 BINARY_SUBSCR
+            208 CALL                     1
+            216 SWAP                     3
+            218 STORE_FAST               2 (t0)
+            220 STORE_FAST               3 (t1)
+            222 STORE_DEREF             50 (at)
+
+179         224 LOAD_GLOBAL             15 (NULL + min)
+            234 LOAD_GLOBAL             17 (NULL + max)
+            244 LOAD_DEREF              50 (at)
+            246 LOAD_FAST                2 (t0)
+            248 CALL                     2
+            256 LOAD_FAST                3 (t1)
+            258 LOAD_CONST               7 (1)
+            260 LOAD_GLOBAL             18 (FPS)
+            270 BINARY_OP               11 (/)
+            274 BINARY_OP               10 (-)
+            278 CALL                     2
+            286 STORE_DEREF             50 (at)
+
+180         288 LOAD_GLOBAL             21 (NULL + video_size)
+            298 LOAD_FAST                0 (a)
+            300 LOAD_CONST               8 ('video')
+            302 BINARY_SUBSCR
+            306 CALL                     1
+            314 UNPACK_SEQUENCE          2
+            318 STORE_FAST               4 (vw)
+            320 STORE_FAST               5 (vh)
+
+181         322 LOAD_GLOBAL             22 (LONG)
+            332 LOAD_GLOBAL             17 (NULL + max)
+            342 LOAD_FAST                4 (vw)
+            344 LOAD_FAST                5 (vh)
+            346 CALL                     2
+            354 BINARY_OP               11 (/)
+            358 STORE_FAST               6 (k)
+
+182         360 LOAD_GLOBAL             25 (NULL + int)
+            370 LOAD_GLOBAL             27 (NULL + round)
+            380 LOAD_FAST                4 (vw)
+            382 LOAD_FAST                6 (k)
+            384 BINARY_OP                5 (*)
+            388 LOAD_CONST               9 (2)
+            390 BINARY_OP               11 (/)
+            394 CALL                     1
+            402 CALL                     1
+            410 LOAD_CONST               9 (2)
+            412 BINARY_OP                5 (*)
+            416 LOAD_GLOBAL             25 (NULL + int)
+            426 LOAD_GLOBAL             27 (NULL + round)
+            436 LOAD_FAST                5 (vh)
+            438 LOAD_FAST                6 (k)
+            440 BINARY_OP                5 (*)
+            444 LOAD_CONST               9 (2)
+            446 BINARY_OP               11 (/)
+            450 CALL                     1
+            458 CALL                     1
+            466 LOAD_CONST               9 (2)
+            468 BINARY_OP                5 (*)
+            472 STORE_FAST               8 (AH)
+            474 STORE_FAST               7 (AW)
+
+183         476 LOAD_GLOBAL             29 (NULL + range)
+            486 LOAD_GLOBAL             17 (NULL + max)
+            496 LOAD_CONST               7 (1)
+            498 LOAD_GLOBAL             25 (NULL + int)
+            508 LOAD_GLOBAL             27 (NULL + round)
+            518 LOAD_FAST                3 (t1)
+            520 LOAD_FAST                2 (t0)
+            522 BINARY_OP               10 (-)
+            526 LOAD_GLOBAL             18 (FPS)
+            536 BINARY_OP                5 (*)
+            540 CALL                     1
+            548 CALL                     1
+            556 CALL                     2
+            564 CALL                     1
+            572 GET_ITER
+            574 LOAD_FAST_AND_CLEAR      9 (i)
+            576 SWAP                     2
+            578 BUILD_LIST               0
+            580 SWAP                     2
+        >>  582 FOR_ITER                14 (to 614)
+            586 STORE_FAST               9 (i)
+            588 LOAD_FAST                2 (t0)
+            590 LOAD_FAST                9 (i)
+            592 LOAD_GLOBAL             18 (FPS)
+            602 BINARY_OP               11 (/)
+            606 BINARY_OP                0 (+)
+            610 LIST_APPEND              2
+            612 JUMP_BACKWARD           16 (to 582)
+        >>  614 END_FOR
+            616 SWAP                     2
+            618 STORE_FAST               9 (i)
+            620 STORE_DEREF             51 (times)
+
+184         622 LOAD_CONST               0 (None)
+            624 BUILD_LIST               1
+            626 LOAD_GLOBAL             31 (NULL + len)
+            636 LOAD_DEREF              51 (times)
+            638 CALL                     1
+            646 BINARY_OP                5 (*)
+            650 STORE_FAST              10 (frames)
+
+186         652 LOAD_GLOBAL             33 (NULL + TMP)
+            662 LOAD_ATTR               34 (FrameReader)
+            682 LOAD_FAST                0 (a)
+            684 LOAD_CONST               8 ('video')
+            686 BINARY_SUBSCR
+            690 LOAD_FAST                7 (AW)
+            692 LOAD_FAST                8 (AH)
+            694 LOAD_GLOBAL             18 (FPS)
+            704 LOAD_CONST              10 ('bgr24')
+            706 KW_NAMES                11 (('pix',))
+            708 CALL                     5
+            716 STORE_FAST              11 (rd)
+
+187         718 NOP
+
+188         720 LOAD_GLOBAL             37 (NULL + enumerate)
+            730 LOAD_DEREF              51 (times)
+            732 CALL                     1
+            740 GET_ITER
+        >>  742 FOR_ITER                54 (to 854)
+            746 UNPACK_SEQUENCE          2
+            750 STORE_FAST               9 (i)
+            752 STORE_FAST              12 (t)
+
+189         754 LOAD_GLOBAL             33 (NULL + TMP)
+            764 LOAD_ATTR               38 (src_at)
+            784 LOAD_FAST                1 (segs)
+            786 LOAD_FAST               12 (t)
+            788 CALL                     2
+            796 UNPACK_SEQUENCE          2
+            800 STORE_FAST              13 (seg)
+            802 STORE_FAST              14 (st)
+
+190         804 LOAD_FAST               13 (seg)
+            806 POP_JUMP_IF_NOT_NONE     1 (to 810)
+            808 JUMP_BACKWARD           34 (to 742)
+
+191     >>  810 LOAD_FAST               11 (rd)
+            812 LOAD_ATTR               41 (NULL|self + get)
+            832 LOAD_FAST               13 (seg)
+            834 LOAD_FAST               14 (st)
+            836 CALL                     2
+            844 LOAD_FAST               10 (frames)
+            846 LOAD_FAST                9 (i)
+            848 STORE_SUBSCR
+            852 JUMP_BACKWARD           56 (to 742)
+
+188     >>  854 END_FOR
+            856 NOP
+
+193         858 LOAD_FAST               11 (rd)
+            860 LOAD_ATTR               43 (NULL|self + close)
+            880 CALL                     0
+            888 POP_TOP
+
+194         890 LOAD_GLOBAL             15 (NULL + min)
+            900 LOAD_GLOBAL             29 (NULL + range)
+            910 LOAD_GLOBAL             31 (NULL + len)
+            920 LOAD_DEREF              51 (times)
+            922 CALL                     1
+            930 CALL                     1
+            938 LOAD_CLOSURE            50 (at)
+            940 LOAD_CLOSURE            51 (times)
+            942 BUILD_TUPLE              2
+            944 LOAD_CONST              12 (<code object <lambda> at 0x000002978512AA60, file "track.py", line 194>)
+            946 MAKE_FUNCTION            8 (closure)
+            948 KW_NAMES                 3 (('key',))
+            950 CALL                     2
+            958 STORE_FAST              15 (i0)
+
+195         960 LOAD_FAST               10 (frames)
+            962 LOAD_FAST               15 (i0)
+            964 BINARY_SUBSCR
+            968 POP_JUMP_IF_NOT_NONE    11 (to 992)
+
+196         970 LOAD_GLOBAL             45 (NULL + RuntimeError)
+            980 LOAD_CONST              13 ('这个时间点没有画面')
+            982 CALL                     1
+            990 RAISE_VARARGS            1
+
+197     >>  992 LOAD_FAST                0 (a)
+            994 LOAD_CONST              14 ('anchor')
+            996 BINARY_SUBSCR
+           1000 LOAD_CONST              15 (0)
+           1002 BINARY_SUBSCR
+           1006 LOAD_FAST                7 (AW)
+           1008 BINARY_OP                5 (*)
+           1012 LOAD_FAST                0 (a)
+           1014 LOAD_CONST              14 ('anchor')
+           1016 BINARY_SUBSCR
+           1020 LOAD_CONST               7 (1)
+           1022 BINARY_SUBSCR
+           1026 LOAD_FAST                8 (AH)
+           1028 BINARY_OP                5 (*)
+           1032 STORE_FAST              17 (cy)
+           1034 STORE_FAST              16 (cx)
+
+198        1036 LOAD_GLOBAL             47 (NULL + FaceFinder)
+           1046 LOAD_GLOBAL             49 (NULL + face_detector)
+           1056 LOAD_FAST                0 (a)
+           1058 LOAD_ATTR               41 (NULL|self + get)
+           1078 LOAD_CONST              16 ('models')
+           1080 CALL                     1
+           1088 COPY                     1
+           1090 POP_JUMP_IF_TRUE        35 (to 1162)
+           1092 POP_TOP
+           1094 LOAD_GLOBAL             50 (os)
+           1104 LOAD_ATTR               52 (environ)
+           1124 LOAD_ATTR               41 (NULL|self + get)
+           1144 LOAD_CONST              17 ('EDIGENT_MODELS')
+           1146 CALL                     1
+           1154 COPY                     1
+           1156 POP_JUMP_IF_TRUE         2 (to 1162)
+           1158 POP_TOP
+           1160 LOAD_CONST              18 ('')
+        >> 1162 CALL                     1
+           1170 CALL                     1
+           1178 STORE_FAST              18 (ff)
+
+200        1180 LOAD_CONST               0 (None)
+           1182 STORE_FAST              19 (face)
+
+201        1184 LOAD_CONST               0 (None)
+           1186 STORE_FAST              20 (best)
+
+202        1188 LOAD_FAST               18 (ff)
+           1190 LOAD_ATTR               55 (NULL|self + find)
+           1210 LOAD_FAST               10 (frames)
+           1212 LOAD_FAST               15 (i0)
+           1214 BINARY_SUBSCR
+           1218 LOAD_CONST              15 (0)
+           1220 LOAD_CONST              15 (0)
+           1222 LOAD_FAST                7 (AW)
+           1224 LOAD_FAST                8 (AH)
+           1226 LOAD_CONST              19 (0.45)
+           1228 KW_NAMES                20 (('thr',))
+           1230 CALL                     6
+           1238 GET_ITER
+        >> 1240 FOR_ITER                75 (to 1394)
+           1244 UNPACK_SEQUENCE          5
+           1248 STORE_FAST              21 (fx)
+           1250 STORE_FAST              22 (fy)
+           1252 STORE_FAST              23 (fw)
+           1254 STORE_FAST              24 (fh)
+           1256 STORE_FAST              25 (sc)
+
+203        1258 LOAD_GLOBAL             17 (NULL + max)
+           1268 LOAD_GLOBAL             57 (NULL + abs)
+           1278 LOAD_FAST               16 (cx)
+           1280 LOAD_FAST               21 (fx)
+           1282 BINARY_OP               10 (-)
+           1286 CALL                     1
+           1294 LOAD_FAST               23 (fw)
+           1296 BINARY_OP               11 (/)
+           1300 LOAD_GLOBAL             57 (NULL + abs)
+           1310 LOAD_FAST               17 (cy)
+           1312 LOAD_FAST               22 (fy)
+           1314 BINARY_OP               10 (-)
+           1318 CALL                     1
+           1326 LOAD_FAST               24 (fh)
+           1328 BINARY_OP               11 (/)
+           1332 CALL                     2
+           1340 STORE_FAST              26 (d)
+
+204        1342 LOAD_FAST               26 (d)
+           1344 LOAD_CONST              21 (1.3)
+           1346 COMPARE_OP               2 (<)
+           1350 POP_JUMP_IF_TRUE         1 (to 1354)
+           1352 JUMP_BACKWARD           57 (to 1240)
+        >> 1354 LOAD_FAST               20 (best)
+           1356 POP_JUMP_IF_NONE         9 (to 1376)
+           1358 LOAD_FAST               26 (d)
+           1360 LOAD_FAST               20 (best)
+           1362 LOAD_CONST              15 (0)
+           1364 BINARY_SUBSCR
+           1368 COMPARE_OP               2 (<)
+           1372 POP_JUMP_IF_TRUE         1 (to 1376)
+           1374 JUMP_BACKWARD           68 (to 1240)
+
+205     >> 1376 LOAD_FAST               26 (d)
+           1378 LOAD_FAST               21 (fx)
+           1380 LOAD_FAST               22 (fy)
+           1382 LOAD_FAST               23 (fw)
+           1384 LOAD_FAST               24 (fh)
+           1386 BUILD_TUPLE              4
+           1388 BUILD_TUPLE              2
+           1390 STORE_FAST              20 (best)
+           1392 JUMP_BACKWARD           77 (to 1240)
+
+202     >> 1394 END_FOR
+
+206        1396 LOAD_FAST               20 (best)
+           1398 POP_JUMP_IF_FALSE        5 (to 1410)
+
+207        1400 LOAD_FAST               20 (best)
+           1402 LOAD_CONST               7 (1)
+           1404 BINARY_SUBSCR
+           1408 STORE_FAST              19 (face)
+
+208     >> 1410 LOAD_GLOBAL             59 (NULL + bool)
+           1420 LOAD_FAST               20 (best)
+           1422 COPY                     1
+           1424 POP_JUMP_IF_FALSE        8 (to 1442)
+           1426 POP_TOP
+           1428 LOAD_FAST               20 (best)
+           1430 LOAD_CONST              15 (0)
+           1432 BINARY_SUBSCR
+           1436 LOAD_CONST              22 (0.7)
+           1438 COMPARE_OP               2 (<)
+        >> 1442 CALL                     1
+           1450 STORE_FAST              27 (on_face)
+
+209        1452 LOAD_GLOBAL             25 (NULL + int)
+           1462 LOAD_GLOBAL             15 (NULL + min)
+           1472 LOAD_FAST                7 (AW)
+           1474 LOAD_FAST                8 (AH)
+           1476 CALL                     2
+           1484 LOAD_GLOBAL             13 (NULL + float)
+           1494 LOAD_FAST                0 (a)
+           1496 LOAD_ATTR               41 (NULL|self + get)
+           1516 LOAD_CONST              23 ('box')
+           1518 CALL                     1
+           1526 COPY                     1
+           1528 POP_JUMP_IF_TRUE         2 (to 1534)
+           1530 POP_TOP
+           1532 LOAD_CONST              24 (0.13)
+        >> 1534 CALL                     1
+           1542 BINARY_OP                5 (*)
+           1546 LOAD_FAST                8 (AH)
+           1548 LOAD_FAST                7 (AW)
+           1550 COMPARE_OP              68 (>)
+           1554 POP_JUMP_IF_FALSE        2 (to 1560)
+           1556 LOAD_CONST              25 (1.7777777777777777)
+           1558 JUMP_FORWARD             1 (to 1562)
+        >> 1560 LOAD_CONST               7 (1)
+        >> 1562 BINARY_OP                5 (*)
+           1566 CALL                     1
+           1574 STORE_FAST              28 (bs)
+
+210        1576 LOAD_FAST               19 (face)
+           1578 POP_JUMP_IF_FALSE       63 (to 1706)
+
+211        1580 LOAD_GLOBAL             25 (NULL + int)
+           1590 LOAD_GLOBAL             17 (NULL + max)
+           1600 LOAD_CONST              26 (16)
+           1602 LOAD_GLOBAL             15 (NULL + min)
+           1612 LOAD_GLOBAL             17 (NULL + max)
+           1622 LOAD_FAST               19 (face)
+           1624 LOAD_CONST               9 (2)
+           1626 BINARY_SUBSCR
+           1630 LOAD_FAST               19 (face)
+           1632 LOAD_CONST              27 (3)
+           1634 BINARY_SUBSCR
+           1638 CALL                     2
+           1646 LOAD_CONST              28 (1.2)
+           1648 BINARY_OP                5 (*)
+           1652 LOAD_GLOBAL             15 (NULL + min)
+           1662 LOAD_FAST                7 (AW)
+           1664 LOAD_FAST                8 (AH)
+           1666 CALL                     2
+           1674 LOAD_CONST              29 (0.4)
+           1676 BINARY_OP                5 (*)
+           1680 CALL                     2
+           1688 CALL                     2
+           1696 CALL                     1
+           1704 STORE_FAST              28 (bs)
+
+212     >> 1706 LOAD_GLOBAL             17 (NULL + max)
+           1716 LOAD_CONST              26 (16)
+           1718 LOAD_GLOBAL             15 (NULL + min)
+           1728 LOAD_FAST               28 (bs)
+           1730 LOAD_GLOBAL             15 (NULL + min)
+           1740 LOAD_FAST                7 (AW)
+           1742 LOAD_FAST                8 (AH)
+           1744 CALL                     2
+           1752 LOAD_CONST               9 (2)
+           1754 BINARY_OP               10 (-)
+           1758 CALL                     2
+           1766 CALL                     2
+           1774 STORE_FAST              28 (bs)
+
+213        1776 LOAD_FAST               16 (cx)
+           1778 LOAD_FAST               17 (cy)
+           1780 BUILD_TUPLE              2
+           1782 LOAD_FAST               19 (face)
+           1784 LOAD_FAST               28 (bs)
+           1786 LOAD_CONST              30 (('c', 'face', 'bs'))
+           1788 BUILD_CONST_KEY_MAP      3
+           1790 STORE_FAST              14 (st)
+
+214        1792 LOAD_GLOBAL             61 (NULL + track_dir)
+           1802 LOAD_FAST               10 (frames)
+           1804 LOAD_FAST               15 (i0)
+           1806 LOAD_FAST               14 (st)
+           1808 LOAD_CONST               7 (1)
+           1810 LOAD_FAST               18 (ff)
+           1812 LOAD_FAST                7 (AW)
+           1814 LOAD_FAST                8 (AH)
+           1816 CALL                     7
+           1824 UNPACK_SEQUENCE          2
+           1828 STORE_FAST              29 (fw_)
+           1830 STORE_FAST              30 (fw0)
+
+215        1832 LOAD_GLOBAL             61 (NULL + track_dir)
+           1842 LOAD_FAST               10 (frames)
+           1844 LOAD_FAST               15 (i0)
+           1846 LOAD_FAST               14 (st)
+           1848 LOAD_CONST              31 (-1)
+           1850 LOAD_FAST               18 (ff)
+           1852 LOAD_FAST                7 (AW)
+           1854 LOAD_FAST                8 (AH)
+           1856 CALL                     7
+           1864 UNPACK_SEQUENCE          2
+           1868 STORE_FAST              31 (bw_)
+           1870 STORE_FAST              32 (_)
+
+216        1872 BUILD_MAP                0
+           1874 LOAD_FAST               31 (bw_)
+           1876 DICT_UPDATE              1
+           1878 LOAD_FAST               29 (fw_)
+           1880 DICT_UPDATE              1
+           1882 STORE_FAST              33 (allp)
+
+217        1884 LOAD_GLOBAL             11 (NULL + sorted)
+           1894 LOAD_FAST               33 (allp)
+           1896 CALL                     1
+           1904 STORE_FAST              34 (idx)
+
+218        1906 LOAD_GLOBAL             63 (NULL + np)
+           1916 LOAD_ATTR               64 (array)
+           1936 LOAD_FAST               34 (idx)
+           1938 GET_ITER
+           1940 LOAD_FAST_AND_CLEAR     35 (q)
+           1942 SWAP                     2
+           1944 BUILD_LIST               0
+           1946 SWAP                     2
+        >> 1948 FOR_ITER                18 (to 1988)
+           1952 STORE_FAST              35 (q)
+           1954 LOAD_FAST               33 (allp)
+           1956 LOAD_FAST               35 (q)
+           1958 BINARY_SUBSCR
+           1962 LOAD_CONST              15 (0)
+           1964 BINARY_SUBSCR
+           1968 LOAD_FAST               33 (allp)
+           1970 LOAD_FAST               35 (q)
+           1972 BINARY_SUBSCR
+           1976 LOAD_CONST               7 (1)
+           1978 BINARY_SUBSCR
+           1982 BUILD_LIST               2
+           1984 LIST_APPEND              2
+           1986 JUMP_BACKWARD           20 (to 1948)
+        >> 1988 END_FOR
+           1990 SWAP                     2
+           1992 STORE_FAST              35 (q)
+           1994 LOAD_GLOBAL             62 (np)
+           2004 LOAD_ATTR               66 (float64)
+           2024 CALL                     2
+           2032 STORE_FAST              36 (pts)
+
+219        2034 LOAD_GLOBAL             63 (NULL + np)
+           2044 LOAD_ATTR               64 (array)
+           2064 LOAD_FAST               34 (idx)
+           2066 GET_ITER
+           2068 LOAD_FAST_AND_CLEAR     35 (q)
+           2070 SWAP                     2
+           2072 BUILD_LIST               0
+           2074 SWAP                     2
+        >> 2076 FOR_ITER                10 (to 2100)
+           2080 STORE_FAST              35 (q)
+           2082 LOAD_FAST               33 (allp)
+           2084 LOAD_FAST               35 (q)
+           2086 BINARY_SUBSCR
+           2090 LOAD_CONST               9 (2)
+           2092 BINARY_SUBSCR
+           2096 LIST_APPEND              2
+           2098 JUMP_BACKWARD           12 (to 2076)
+        >> 2100 END_FOR
+           2102 SWAP                     2
+           2104 STORE_FAST              35 (q)
+           2106 CALL                     1
+           2114 STORE_FAST              25 (sc)
+
+220        2116 LOAD_GLOBAL             63 (NULL + np)
+           2126 LOAD_ATTR               64 (array)
+           2146 LOAD_FAST               34 (idx)
+           2148 GET_ITER
+           2150 LOAD_FAST_AND_CLEAR     35 (q)
+           2152 SWAP                     2
+           2154 BUILD_LIST               0
+           2156 SWAP                     2
+        >> 2158 FOR_ITER                25 (to 2212)
+           2162 STORE_FAST              35 (q)
+           2164 LOAD_FAST               30 (fw0)
+           2166 POP_JUMP_IF_FALSE       19 (to 2206)
+           2168 LOAD_FAST               33 (allp)
+           2170 LOAD_FAST               35 (q)
+           2172 BINARY_SUBSCR
+           2176 LOAD_CONST              27 (3)
+           2178 BINARY_SUBSCR
+           2182 POP_JUMP_IF_FALSE       11 (to 2206)
+           2184 LOAD_FAST               33 (allp)
+           2186 LOAD_FAST               35 (q)
+           2188 BINARY_SUBSCR
+           2192 LOAD_CONST              27 (3)
+           2194 BINARY_SUBSCR
+           2198 LOAD_FAST               30 (fw0)
+           2200 BINARY_OP               11 (/)
+           2204 JUMP_FORWARD             1 (to 2208)
+        >> 2206 LOAD_CONST              32 (1.0)
+        >> 2208 LIST_APPEND              2
+           2210 JUMP_BACKWARD           27 (to 2158)
+        >> 2212 END_FOR
+           2214 SWAP                     2
+           2216 STORE_FAST              35 (q)
+           2218 CALL                     1
+           2226 STORE_FAST              37 (sz)
+
+222        2228 LOAD_FAST               19 (face)
+           2230 POP_JUMP_IF_FALSE        2 (to 2236)
+           2232 LOAD_CONST              27 (3)
+           2234 JUMP_FORWARD             1 (to 2238)
+        >> 2236 LOAD_CONST              33 (5)
+        >> 2238 STORE_FAST              38 (kk)
+           2240 LOAD_FAST               38 (kk)
+           2242 LOAD_CONST               9 (2)
+           2244 BINARY_OP                2 (//)
+           2248 STORE_FAST              39 (pad)
+
+223        2250 LOAD_GLOBAL             63 (NULL + np)
+           2260 LOAD_ATTR               68 (pad)
+           2280 LOAD_GLOBAL             63 (NULL + np)
+           2290 LOAD_ATTR               70 (column_stack)
+           2310 LOAD_FAST               36 (pts)
+           2312 LOAD_FAST               37 (sz)
+           2314 BUILD_LIST               2
+           2316 CALL                     1
+           2324 LOAD_FAST               39 (pad)
+           2326 LOAD_FAST               39 (pad)
+           2328 BUILD_TUPLE              2
+           2330 LOAD_CONST              34 ((0, 0))
+           2332 BUILD_TUPLE              2
+           2334 LOAD_CONST              35 ('edge')
+           2336 KW_NAMES                36 (('mode',))
+           2338 CALL                     3
+           2346 STORE_FAST              40 (ap)
+
+224        2348 LOAD_GLOBAL             63 (NULL + np)
+           2358 LOAD_ATTR               72 (stack)
+           2378 LOAD_GLOBAL             29 (NULL + range)
+           2388 LOAD_CONST              27 (3)
+           2390 CALL                     1
+           2398 GET_ITER
+           2400 LOAD_FAST_AND_CLEAR     41 (c)
+           2402 SWAP                     2
+           2404 BUILD_LIST               0
+           2406 SWAP                     2
+        >> 2408 FOR_ITER                55 (to 2522)
+           2412 STORE_FAST              41 (c)
+           2414 LOAD_GLOBAL             63 (NULL + np)
+           2424 LOAD_ATTR               74 (convolve)
+           2444 LOAD_FAST               40 (ap)
+           2446 LOAD_CONST               0 (None)
+           2448 LOAD_CONST               0 (None)
+           2450 BUILD_SLICE              2
+           2452 LOAD_FAST               41 (c)
+           2454 BUILD_TUPLE              2
+           2456 BINARY_SUBSCR
+           2460 LOAD_GLOBAL             63 (NULL + np)
+           2470 LOAD_ATTR               76 (ones)
+           2490 LOAD_FAST               38 (kk)
+           2492 CALL                     1
+           2500 LOAD_FAST               38 (kk)
+           2502 BINARY_OP               11 (/)
+           2506 LOAD_CONST              37 ('valid')
+           2508 KW_NAMES                36 (('mode',))
+           2510 CALL                     3
+           2518 LIST_APPEND              2
+           2520 JUMP_BACKWARD           57 (to 2408)
+        >> 2522 END_FOR
+           2524 SWAP                     2
+           2526 STORE_FAST              41 (c)
+           2528 LOAD_CONST               7 (1)
+           2530 CALL                     2
+           2538 STORE_FAST              42 (sm)
+
+226        2540 LOAD_GLOBAL             63 (NULL + np)
+           2550 LOAD_ATTR               64 (array)
+           2570 LOAD_FAST               16 (cx)
+           2572 LOAD_FAST               17 (cy)
+           2574 BUILD_LIST               2
+           2576 CALL                     1
+           2584 LOAD_FAST               42 (sm)
+           2586 LOAD_FAST               34 (idx)
+           2588 LOAD_ATTR               79 (NULL|self + index)
+           2608 LOAD_FAST               15 (i0)
+           2610 CALL                     1
+           2618 BINARY_SUBSCR
+           2622 LOAD_CONST               0 (None)
+           2624 LOAD_CONST               9 (2)
+           2626 BINARY_SLICE
+           2628 BINARY_OP               10 (-)
+           2632 STORE_FAST              43 (o)
+
+227        2634 LOAD_FAST               34 (idx)
+           2636 GET_ITER
+           2638 LOAD_FAST_AND_CLEAR     35 (q)
+           2640 SWAP                     2
+           2642 BUILD_LIST               0
+           2644 SWAP                     2
+        >> 2646 FOR_ITER                19 (to 2688)
+           2650 STORE_FAST              35 (q)
+           2652 LOAD_GLOBAL             59 (NULL + bool)
+           2662 LOAD_FAST               33 (allp)
+           2664 LOAD_FAST               35 (q)
+           2666 BINARY_SUBSCR
+           2670 LOAD_CONST              38 (4)
+           2672 BINARY_SUBSCR
+           2676 CALL                     1
+           2684 LIST_APPEND              2
+           2686 JUMP_BACKWARD           21 (to 2646)
+        >> 2688 END_FOR
+           2690 STORE_FAST              44 (gn)
+           2692 STORE_FAST              35 (q)
+
+229        2694 LOAD_CONST              15 (0)
+           2696 STORE_FAST              45 (j)
+
+230        2698 LOAD_FAST               45 (j)
+           2700 LOAD_GLOBAL             31 (NULL + len)
+           2710 LOAD_FAST               44 (gn)
+           2712 CALL                     1
+           2720 COMPARE_OP               2 (<)
+           2724 POP_JUMP_IF_FALSE      104 (to 2934)
+
+231     >> 2726 LOAD_FAST               44 (gn)
+           2728 LOAD_FAST               45 (j)
+           2730 BINARY_SUBSCR
+           2734 POP_JUMP_IF_FALSE       79 (to 2894)
+
+232        2736 LOAD_FAST               45 (j)
+           2738 STORE_FAST              46 (k2)
+
+233        2740 LOAD_FAST               46 (k2)
+           2742 LOAD_GLOBAL             31 (NULL + len)
+           2752 LOAD_FAST               44 (gn)
+           2754 CALL                     1
+           2762 COMPARE_OP               2 (<)
+           2766 POP_JUMP_IF_FALSE       30 (to 2828)
+           2768 LOAD_FAST               44 (gn)
+           2770 LOAD_FAST               46 (k2)
+           2772 BINARY_SUBSCR
+           2776 POP_JUMP_IF_FALSE       25 (to 2828)
+
+234     >> 2778 LOAD_FAST               46 (k2)
+           2780 LOAD_CONST               7 (1)
+           2782 BINARY_OP               13 (+=)
+           2786 STORE_FAST              46 (k2)
+
+233        2788 LOAD_FAST               46 (k2)
+           2790 LOAD_GLOBAL             31 (NULL + len)
+           2800 LOAD_FAST               44 (gn)
+           2802 CALL                     1
+           2810 COMPARE_OP               2 (<)
+           2814 POP_JUMP_IF_FALSE        6 (to 2828)
+           2816 LOAD_FAST               44 (gn)
+           2818 LOAD_FAST               46 (k2)
+           2820 BINARY_SUBSCR
+           2824 POP_JUMP_IF_FALSE        1 (to 2828)
+           2826 JUMP_BACKWARD           25 (to 2778)
+
+235     >> 2828 LOAD_FAST               46 (k2)
+           2830 LOAD_FAST               45 (j)
+           2832 BINARY_OP               10 (-)
+           2836 LOAD_CONST              39 (12)
+           2838 COMPARE_OP               2 (<)
+           2842 POP_JUMP_IF_FALSE       22 (to 2888)
+
+236        2844 LOAD_GLOBAL             29 (NULL + range)
+           2854 LOAD_FAST               45 (j)
+           2856 LOAD_FAST               46 (k2)
+           2858 CALL                     2
+           2866 GET_ITER
+        >> 2868 FOR_ITER                 7 (to 2886)
+           2872 STORE_FAST              35 (q)
+
+237        2874 LOAD_CONST              40 (False)
+           2876 LOAD_FAST               44 (gn)
+           2878 LOAD_FAST               35 (q)
+           2880 STORE_SUBSCR
+           2884 JUMP_BACKWARD            9 (to 2868)
+
+236     >> 2886 END_FOR
+
+238     >> 2888 LOAD_FAST               46 (k2)
+           2890 STORE_FAST              45 (j)
+           2892 JUMP_FORWARD             5 (to 2904)
+
+240     >> 2894 LOAD_FAST               45 (j)
+           2896 LOAD_CONST               7 (1)
+           2898 BINARY_OP               13 (+=)
+           2902 STORE_FAST              45 (j)
+
+230     >> 2904 LOAD_FAST               45 (j)
+           2906 LOAD_GLOBAL             31 (NULL + len)
+           2916 LOAD_FAST               44 (gn)
+           2918 CALL                     1
+           2926 COMPARE_OP               2 (<)
+           2930 POP_JUMP_IF_FALSE        1 (to 2934)
+           2932 JUMP_BACKWARD          104 (to 2726)
+
+241     >> 2934 LOAD_GLOBAL             37 (NULL + enumerate)
+           2944 LOAD_FAST               34 (idx)
+           2946 CALL                     1
+           2954 GET_ITER
+           2956 LOAD_FAST_AND_CLEAR     47 (n)
+           2958 LOAD_FAST_AND_CLEAR     35 (q)
+           2960 SWAP                     3
+           2962 BUILD_LIST               0
+           2964 SWAP                     2
+        >> 2966 FOR_ITER               123 (to 3216)
+           2970 UNPACK_SEQUENCE          2
+           2974 STORE_FAST              47 (n)
+           2976 STORE_FAST              35 (q)
+           2978 LOAD_GLOBAL             27 (NULL + round)
+           2988 LOAD_DEREF              51 (times)
+           2990 LOAD_FAST               35 (q)
+           2992 BINARY_SUBSCR
+           2996 LOAD_CONST              27 (3)
+           2998 CALL                     2
+           3006 LOAD_GLOBAL             27 (NULL + round)
+           3016 LOAD_FAST               42 (sm)
+           3018 LOAD_FAST               47 (n)
+           3020 BINARY_SUBSCR
+           3024 LOAD_CONST              15 (0)
+           3026 BINARY_SUBSCR
+           3030 LOAD_FAST               43 (o)
+           3032 LOAD_CONST              15 (0)
+           3034 BINARY_SUBSCR
+           3038 BINARY_OP                0 (+)
+           3042 LOAD_FAST                7 (AW)
+           3044 BINARY_OP               11 (/)
+           3048 LOAD_CONST              38 (4)
+           3050 CALL                     2
+           3058 LOAD_GLOBAL             27 (NULL + round)
+           3068 LOAD_FAST               42 (sm)
+           3070 LOAD_FAST               47 (n)
+           3072 BINARY_SUBSCR
+           3076 LOAD_CONST               7 (1)
+           3078 BINARY_SUBSCR
+           3082 LOAD_FAST               43 (o)
+           3084 LOAD_CONST               7 (1)
+           3086 BINARY_SUBSCR
+           3090 BINARY_OP                0 (+)
+           3094 LOAD_FAST                8 (AH)
+           3096 BINARY_OP               11 (/)
+           3100 LOAD_CONST              38 (4)
+           3102 CALL                     2
+           3110 LOAD_GLOBAL             27 (NULL + round)
+           3120 LOAD_GLOBAL             13 (NULL + float)
+           3130 LOAD_FAST               42 (sm)
+           3132 LOAD_FAST               47 (n)
+           3134 BINARY_SUBSCR
+           3138 LOAD_CONST               9 (2)
+           3140 BINARY_SUBSCR
+           3144 CALL                     1
+           3152 LOAD_CONST              27 (3)
+           3154 CALL                     2
+           3162 BUILD_LIST               4
+           3164 LOAD_GLOBAL             81 (NULL + any)
+           3174 LOAD_FAST               44 (gn)
+           3176 CALL                     1
+           3184 POP_JUMP_IF_FALSE       10 (to 3206)
+           3186 LOAD_FAST               44 (gn)
+           3188 LOAD_FAST               47 (n)
+           3190 BINARY_SUBSCR
+           3194 POP_JUMP_IF_FALSE        2 (to 3200)
+           3196 LOAD_CONST               7 (1)
+           3198 JUMP_FORWARD             1 (to 3202)
+        >> 3200 LOAD_CONST              15 (0)
+        >> 3202 BUILD_LIST               1
+           3204 JUMP_FORWARD             1 (to 3208)
+        >> 3206 BUILD_LIST               0
+        >> 3208 BINARY_OP                0 (+)
+           3212 LIST_APPEND              2
+           3214 JUMP_BACKWARD          125 (to 2966)
+        >> 3216 END_FOR
+           3218 STORE_FAST              48 (out)
+           3220 STORE_FAST              47 (n)
+           3222 STORE_FAST              35 (q)
+
+242        3224 LOAD_GLOBAL             13 (NULL + float)
+           3234 LOAD_GLOBAL             63 (NULL + np)
+           3244 LOAD_ATTR               82 (mean)
+           3264 LOAD_FAST               25 (sc)
+           3266 LOAD_CONST              41 (0.35)
+           3268 COMPARE_OP               2 (<)
+           3272 CALL                     1
+           3280 CALL                     1
+           3288 STORE_FAST              49 (lost)
+
+243        3290 LOAD_GLOBAL             85 (NULL + print)
+           3300 LOAD_GLOBAL              1 (NULL + json)
+           3310 LOAD_ATTR               86 (dumps)
+           3330 LOAD_CONST              42 ('result')
+           3332 LOAD_GLOBAL             27 (NULL + round)
+           3342 LOAD_FAST                0 (a)
+           3344 LOAD_CONST              14 ('anchor')
+           3346 BINARY_SUBSCR
+           3350 LOAD_CONST              15 (0)
+           3352 BINARY_SUBSCR
+           3356 LOAD_CONST              38 (4)
+           3358 CALL                     2
+           3366 LOAD_GLOBAL             27 (NULL + round)
+           3376 LOAD_FAST                0 (a)
+           3378 LOAD_CONST              14 ('anchor')
+           3380 BINARY_SUBSCR
+           3384 LOAD_CONST               7 (1)
+           3386 BINARY_SUBSCR
+           3390 LOAD_CONST              38 (4)
+           3392 CALL                     2
+           3400 BUILD_LIST               2
+           3402 LOAD_GLOBAL             27 (NULL + round)
+           3412 LOAD_DEREF              51 (times)
+           3414 LOAD_FAST               15 (i0)
+           3416 BINARY_SUBSCR
+           3420 LOAD_CONST              27 (3)
+           3422 CALL                     2
+           3430 LOAD_FAST               48 (out)
+           3432 LOAD_GLOBAL             27 (NULL + round)
+           3442 LOAD_FAST               49 (lost)
+           3444 LOAD_CONST              27 (3)
+           3446 CALL                     2
+           3454 LOAD_GLOBAL             59 (NULL + bool)
+           3464 LOAD_FAST               19 (face)
+           3466 CALL                     1
+           3474 LOAD_FAST               27 (on_face)
+           3476 LOAD_CONST              43 (('anchor', 'at', 'pts', 'lost', 'face', 'scale'))
+           3478 BUILD_CONST_KEY_MAP      6
+           3480 BUILD_MAP                1
+           3482 CALL                     1
+           3490 LOAD_CONST              44 (True)
+           3492 KW_NAMES                45 (('flush',))
+           3494 CALL                     2
+           3502 POP_TOP
+           3504 RETURN_CONST             0 (None)
+        >> 3506 SWAP                     2
+           3508 POP_TOP
+
+183        3510 SWAP                     2
+           3512 STORE_FAST               9 (i)
+           3514 RERAISE                  0
+        >> 3516 PUSH_EXC_INFO
+
+193        3518 LOAD_FAST               11 (rd)
+           3520 LOAD_ATTR               43 (NULL|self + close)
+           3540 CALL                     0
+           3548 POP_TOP
+           3550 RERAISE                  0
+        >> 3552 COPY                     3
+           3554 POP_EXCEPT
+           3556 RERAISE                  1
+        >> 3558 SWAP                     2
+           3560 POP_TOP
+
+218        3562 SWAP                     2
+           3564 STORE_FAST              35 (q)
+           3566 RERAISE                  0
+        >> 3568 SWAP                     2
+           3570 POP_TOP
+
+219        3572 SWAP                     2
+           3574 STORE_FAST              35 (q)
+           3576 RERAISE                  0
+        >> 3578 SWAP                     2
+           3580 POP_TOP
+
+220        3582 SWAP                     2
+           3584 STORE_FAST              35 (q)
+           3586 RERAISE                  0
+        >> 3588 SWAP                     2
+           3590 POP_TOP
+
+224        3592 SWAP                     2
+           3594 STORE_FAST              41 (c)
+           3596 RERAISE                  0
+        >> 3598 SWAP                     2
+           3600 POP_TOP
+
+227        3602 SWAP                     2
+           3604 STORE_FAST              35 (q)
+           3606 RERAISE                  0
+        >> 3608 SWAP                     2
+           3610 POP_TOP
+
+241        3612 SWAP                     3
+           3614 STORE_FAST              35 (q)
+           3616 STORE_FAST              47 (n)
+           3618 RERAISE                  0
+ExceptionTable:
+  578 to 614 -> 3506 [2]
+  720 to 806 -> 3516 [0]
+  810 to 854 -> 3516 [0]
+  1944 to 1988 -> 3558 [4]
+  2072 to 2100 -> 3568 [4]
+  2154 to 2212 -> 3578 [4]
+  2404 to 2522 -> 3588 [4]
+  2642 to 2688 -> 3598 [2]
+  2962 to 3216 -> 3608 [3]
+  3516 to 3550 -> 3552 [1] lasti
+
+#### <module>.main.<lambda>  args=('s',) line=177
+CONSTS: [None, 'start']
+NAMES : ()
+177           0 RESUME                   0
+              2 LOAD_FAST                0 (s)
+              4 LOAD_CONST               1 ('start')
+              6 BINARY_SUBSCR
+             10 RETURN_VALUE
+
+#### <module>.main.<lambda>  args=('q',) line=194
+CONSTS: [None]
+NAMES : ('abs',)
+              0 COPY_FREE_VARS           2
+
+194           2 RESUME                   0
+              4 LOAD_GLOBAL              1 (NULL + abs)
+             14 LOAD_DEREF               2 (times)
+             16 LOAD_FAST                0 (q)
+             18 BINARY_SUBSCR
+             22 LOAD_DEREF               1 (at)
+             24 BINARY_OP               10 (-)
+             28 CALL                     1
+             36 RETURN_VALUE

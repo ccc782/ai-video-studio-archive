@@ -1,0 +1,9 @@
+[ WARN:0@0.073] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+[ WARN:0@0.133] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+{"progress": 0.173, "msg": "������ 21%"}
+{"progress": 0.351, "msg": "������ 43%"}
+{"progress": 0.529, "msg": "������ 66%"}
+{"progress": 0.707, "msg": "������ 88%"}
+{"progress": 0.82, "msg": "������"}
+{"progress": 0.88, "msg": "����˭��˵��"}
+{"result": {"out": "D:\\edigent-206\\runtest\\arch90.json", "shots": 9, "faces": 186, "voices": 1}}

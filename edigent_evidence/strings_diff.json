@@ -1,0 +1,38 @@
+{
+ "v100": 26,
+ "v103": 52,
+ "added": 27,
+ "removed": 1,
+ "added_strings": [
+  "[\"'](https?:\\/\\/[^\"'\\s]+?\\.(?:mp3|wav|ogg|m4a)(?:\\?[^\"'\\s]*)?)[\"']",
+  "\\/(apps\\/)?(anthropic|compatible|coding)$",
+  "^\\/api\\/projects\\/([\\w-]+)\\/(refs|assets|package|export|rename|remove|matte|afx|sublines|versions|retranscribe|assetinfo|setsource|mediafx)$",
+  "^https?:",
+  "^https?:$",
+  "add_layers",
+  "claudeProblem",
+  "export",
+  "export\\s+default",
+  "export_range",
+  "layer_id",
+  "maintrack_adsorbD",
+  "max_completion_tokens",
+  "output_tokens_details",
+  "render_index_track_mode_on",
+  "subtitle_keywords",
+  "subtitle_keywords_configB",
+  "subtitle_recognition_id",
+  "subtitle_sync",
+  "subtitle_taskinfo",
+  "thinking_tokens",
+  "track_attribute",
+  "track_layer",
+  "track_render_index",
+  "tracks",
+  "x-edigent-build",
+  "皿覨"
+ ],
+ "removed_strings": [
+  "^\\/api\\/projects\\/([\\w-]+)\\/(refs|assets|package|export|rename|remove|matte|afx|sublines|versions|retranscribe|assetinfo|setsource)$"
+ ]
+}

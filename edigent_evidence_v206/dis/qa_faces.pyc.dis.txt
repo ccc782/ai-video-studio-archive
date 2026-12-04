@@ -1,0 +1,490 @@
+FILE: qa_faces.pyc
+
+#### <module>  args=() line=1
+CONSTS: ['Edigent 找脸（11-27 大更新）：给几张图，返回每张图里的人脸框（比例坐标 0–1）。\n用 OpenCV 自带的 YuNet 找脸模型（models\\face\\face_detection_yunet_2023mar.onnx，MIT 许可，可商用）。\n一行 JSON 进：{"imgs": [图片路径…], "min": 0.6}\n一行 JSON 出：{"result": {"faces": [[[x, y, w, h, 分数], …], …]}}', 0, None, '<code detector>', '<code load_yunet>', '<code load_sface>', '<code faces_in>', '<code main>', '__main__', 'error', False, ('ensure_ascii',), True, ('flush',), (0.6, 0.3, 5000)]
+NAMES : ('__doc__', 'json', 'os', 'sys', 'cv2', 'numpy', 'np', 'detector', 'load_yunet', 'load_sface', 'faces_in', 'main', '__name__', 'Exception', 'e', 'print', 'dumps', 'str')
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('Edigent 找脸（11-27 大更新）：给几张图，返回每张图里的人脸框（比例坐标 0–1）。\n用 OpenCV 自带的 YuNet 找脸模型（models\\face\\face_detection_yunet_2023mar.onnx，MIT 许可，可商用）。\n一行 JSON 进：{"imgs": [图片路径…], "min": 0.6}\n一行 JSON 出：{"result": {"faces": [[[x, y, w, h, 分数], …], …]}}')
+              4 STORE_NAME               0 (__doc__)
+
+  5           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (json)
+             12 STORE_NAME               1 (json)
+
+  6          14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               2 (None)
+             18 IMPORT_NAME              2 (os)
+             20 STORE_NAME               2 (os)
+
+  7          22 LOAD_CONST               1 (0)
+             24 LOAD_CONST               2 (None)
+             26 IMPORT_NAME              3 (sys)
+             28 STORE_NAME               3 (sys)
+
+  9          30 LOAD_CONST               1 (0)
+             32 LOAD_CONST               2 (None)
+             34 IMPORT_NAME              4 (cv2)
+             36 STORE_NAME               4 (cv2)
+
+ 10          38 LOAD_CONST               1 (0)
+             40 LOAD_CONST               2 (None)
+             42 IMPORT_NAME              5 (numpy)
+             44 STORE_NAME               6 (np)
+
+ 13          46 LOAD_CONST               3 (<code object detector at 0x0000029784DE3030, file "qa_faces.py", line 13>)
+             48 MAKE_FUNCTION            0
+             50 STORE_NAME               7 (detector)
+
+ 21          52 LOAD_CONST              14 ((0.6, 0.3, 5000))
+             54 LOAD_CONST               4 (<code object load_yunet at 0x00000297851586B0, file "qa_faces.py", line 21>)
+             56 MAKE_FUNCTION            1 (defaults)
+             58 STORE_NAME               8 (load_yunet)
+
+ 25          60 LOAD_CONST               5 (<code object load_sface at 0x00000297850FF6E0, file "qa_faces.py", line 25>)
+             62 MAKE_FUNCTION            0
+             64 STORE_NAME               9 (load_sface)
+
+ 29          66 LOAD_CONST               6 (<code object faces_in at 0x000002978527B1F0, file "qa_faces.py", line 29>)
+             68 MAKE_FUNCTION            0
+             70 STORE_NAME              10 (faces_in)
+
+ 44          72 LOAD_CONST               7 (<code object main at 0x0000029785241340, file "qa_faces.py", line 44>)
+             74 MAKE_FUNCTION            0
+             76 STORE_NAME              11 (main)
+
+ 54          78 LOAD_NAME               12 (__name__)
+             80 LOAD_CONST               8 ('__main__')
+             82 COMPARE_OP              40 (==)
+             86 POP_JUMP_IF_FALSE        9 (to 106)
+
+ 55          88 NOP
+
+ 56          90 PUSH_NULL
+             92 LOAD_NAME               11 (main)
+             94 CALL                     0
+            102 POP_TOP
+            104 RETURN_CONST             2 (None)
+
+ 54     >>  106 RETURN_CONST             2 (None)
+        >>  108 PUSH_EXC_INFO
+
+ 57         110 LOAD_NAME               13 (Exception)
+            112 CHECK_EXC_MATCH
+            114 POP_JUMP_IF_FALSE       46 (to 208)
+            116 STORE_NAME              14 (e)
+
+ 58         118 PUSH_NULL
+            120 LOAD_NAME               15 (print)
+            122 PUSH_NULL
+            124 LOAD_NAME                1 (json)
+            126 LOAD_ATTR               32 (dumps)
+            146 LOAD_CONST               9 ('error')
+            148 PUSH_NULL
+            150 LOAD_NAME               17 (str)
+            152 LOAD_NAME               14 (e)
+            154 CALL                     1
+            162 BUILD_MAP                1
+            164 LOAD_CONST              10 (False)
+            166 KW_NAMES                11 (('ensure_ascii',))
+            168 CALL                     2
+            176 LOAD_CONST              12 (True)
+            178 KW_NAMES                13 (('flush',))
+            180 CALL                     2
+            188 POP_TOP
+            190 POP_EXCEPT
+            192 LOAD_CONST               2 (None)
+            194 STORE_NAME              14 (e)
+            196 DELETE_NAME             14 (e)
+            198 RETURN_CONST             2 (None)
+        >>  200 LOAD_CONST               2 (None)
+            202 STORE_NAME              14 (e)
+            204 DELETE_NAME             14 (e)
+            206 RERAISE                  1
+
+ 57     >>  208 RERAISE                  0
+        >>  210 COPY                     3
+            212 POP_EXCEPT
+            214 RERAISE                  1
+ExceptionTable:
+  90 to 102 -> 108 [0]
+  108 to 116 -> 210 [1] lasti
+  118 to 188 -> 200 [1] lasti
+  200 to 208 -> 210 [1] lasti
+
+#### <module>.detector  args=('models',) line=13
+CONSTS: [None, 'face', 'face_detection_yunet_2023mar.onnx', '缺少找脸模型 models/face/face_detection_yunet_2023mar.onnx', (320, 320), 0.6, 0.3, 5000]
+NAMES : ('os', 'path', 'join', 'isfile', 'RuntimeError', 'load_yunet')
+ 13           0 RESUME                   0
+
+ 14           2 LOAD_GLOBAL              0 (os)
+             12 LOAD_ATTR                2 (path)
+             32 LOAD_ATTR                5 (NULL|self + join)
+             52 LOAD_FAST                0 (models)
+             54 LOAD_CONST               1 ('face')
+             56 LOAD_CONST               2 ('face_detection_yunet_2023mar.onnx')
+             58 CALL                     3
+             66 STORE_FAST               1 (path)
+
+ 15          68 LOAD_GLOBAL              0 (os)
+             78 LOAD_ATTR                2 (path)
+             98 LOAD_ATTR                7 (NULL|self + isfile)
+            118 LOAD_FAST                1 (path)
+            120 CALL                     1
+            128 POP_JUMP_IF_TRUE        11 (to 152)
+
+ 16         130 LOAD_GLOBAL              9 (NULL + RuntimeError)
+            140 LOAD_CONST               3 ('缺少找脸模型 models/face/face_detection_yunet_2023mar.onnx')
+            142 CALL                     1
+            150 RAISE_VARARGS            1
+
+ 17     >>  152 LOAD_GLOBAL             11 (NULL + load_yunet)
+            162 LOAD_FAST                1 (path)
+            164 LOAD_CONST               4 ((320, 320))
+            166 LOAD_CONST               5 (0.6)
+            168 LOAD_CONST               6 (0.3)
+            170 LOAD_CONST               7 (5000)
+            172 CALL                     5
+            180 RETURN_VALUE
+
+#### <module>.load_yunet  args=('path', 'size', 'score', 'nms', 'top') line=21
+CONSTS: [None, 'onnx', 0]
+NAMES : ('cv2', 'FaceDetectorYN', 'create', 'np', 'fromfile', 'uint8', 'empty')
+ 21           0 RESUME                   0
+
+ 22           2 LOAD_GLOBAL              0 (cv2)
+             12 LOAD_ATTR                2 (FaceDetectorYN)
+             32 LOAD_ATTR                5 (NULL|self + create)
+             52 LOAD_CONST               1 ('onnx')
+             54 LOAD_GLOBAL              7 (NULL + np)
+             64 LOAD_ATTR                8 (fromfile)
+             84 LOAD_FAST                0 (path)
+             86 LOAD_GLOBAL              6 (np)
+             96 LOAD_ATTR               10 (uint8)
+            116 CALL                     2
+            124 LOAD_GLOBAL              7 (NULL + np)
+            134 LOAD_ATTR               12 (empty)
+            154 LOAD_CONST               2 (0)
+            156 LOAD_GLOBAL              6 (np)
+            166 LOAD_ATTR               10 (uint8)
+            186 CALL                     2
+            194 LOAD_FAST                1 (size)
+            196 LOAD_FAST                2 (score)
+            198 LOAD_FAST                3 (nms)
+            200 LOAD_FAST                4 (top)
+            202 CALL                     7
+            210 RETURN_VALUE
+
+#### <module>.load_sface  args=('path',) line=25
+CONSTS: [None, 'onnx', 0]
+NAMES : ('cv2', 'FaceRecognizerSF', 'create', 'np', 'fromfile', 'uint8', 'empty')
+ 25           0 RESUME                   0
+
+ 26           2 LOAD_GLOBAL              0 (cv2)
+             12 LOAD_ATTR                2 (FaceRecognizerSF)
+             32 LOAD_ATTR                5 (NULL|self + create)
+             52 LOAD_CONST               1 ('onnx')
+             54 LOAD_GLOBAL              7 (NULL + np)
+             64 LOAD_ATTR                8 (fromfile)
+             84 LOAD_FAST                0 (path)
+             86 LOAD_GLOBAL              6 (np)
+             96 LOAD_ATTR               10 (uint8)
+            116 CALL                     2
+            124 LOAD_GLOBAL              7 (NULL + np)
+            134 LOAD_ATTR               12 (empty)
+            154 LOAD_CONST               2 (0)
+            156 LOAD_GLOBAL              6 (np)
+            166 LOAD_ATTR               10 (uint8)
+            186 CALL                     2
+            194 CALL                     3
+            202 RETURN_VALUE
+
+#### <module>.faces_in  args=('det', 'img', 'thr') line=29
+CONSTS: [None, 2, 640, 1.0, 1, 0, 3, -1, 4]
+NAMES : ('shape', 'max', 'cv2', 'resize', 'int', 'setInputSize', 'setScoreThreshold', 'detect', 'float', 'append', 'round')
+ 29           0 RESUME                   0
+
+ 30           2 LOAD_FAST                1 (img)
+              4 LOAD_ATTR                0 (shape)
+             24 LOAD_CONST               0 (None)
+             26 LOAD_CONST               1 (2)
+             28 BINARY_SLICE
+             30 UNPACK_SEQUENCE          2
+             34 STORE_FAST               3 (h)
+             36 STORE_FAST               4 (w)
+
+ 31          38 LOAD_GLOBAL              3 (NULL + max)
+             48 LOAD_FAST                3 (h)
+             50 LOAD_FAST                4 (w)
+             52 CALL                     2
+             60 LOAD_CONST               2 (640)
+             62 COMPARE_OP              68 (>)
+             66 POP_JUMP_IF_FALSE       15 (to 98)
+             68 LOAD_CONST               2 (640)
+             70 LOAD_GLOBAL              3 (NULL + max)
+             80 LOAD_FAST                3 (h)
+             82 LOAD_FAST                4 (w)
+             84 CALL                     2
+             92 BINARY_OP               11 (/)
+             96 JUMP_FORWARD             1 (to 100)
+        >>   98 LOAD_CONST               3 (1.0)
+        >>  100 STORE_FAST               5 (k)
+
+ 32         102 LOAD_FAST                5 (k)
+            104 LOAD_CONST               4 (1)
+            106 COMPARE_OP               2 (<)
+            110 POP_JUMP_IF_FALSE       48 (to 208)
+            112 LOAD_GLOBAL              5 (NULL + cv2)
+            122 LOAD_ATTR                6 (resize)
+            142 LOAD_FAST                1 (img)
+            144 LOAD_GLOBAL              9 (NULL + int)
+            154 LOAD_FAST                4 (w)
+            156 LOAD_FAST                5 (k)
+            158 BINARY_OP                5 (*)
+            162 CALL                     1
+            170 LOAD_GLOBAL              9 (NULL + int)
+            180 LOAD_FAST                3 (h)
+            182 LOAD_FAST                5 (k)
+            184 BINARY_OP                5 (*)
+            188 CALL                     1
+            196 BUILD_TUPLE              2
+            198 CALL                     2
+            206 JUMP_FORWARD             1 (to 210)
+        >>  208 LOAD_FAST                1 (img)
+        >>  210 STORE_FAST               6 (im)
+
+ 33         212 LOAD_FAST                0 (det)
+            214 LOAD_ATTR               11 (NULL|self + setInputSize)
+            234 LOAD_FAST                6 (im)
+            236 LOAD_ATTR                0 (shape)
+            256 LOAD_CONST               4 (1)
+            258 BINARY_SUBSCR
+            262 LOAD_FAST                6 (im)
+            264 LOAD_ATTR                0 (shape)
+            284 LOAD_CONST               5 (0)
+            286 BINARY_SUBSCR
+            290 BUILD_TUPLE              2
+            292 CALL                     1
+            300 POP_TOP
+
+ 34         302 LOAD_FAST                0 (det)
+            304 LOAD_ATTR               13 (NULL|self + setScoreThreshold)
+            324 LOAD_FAST                2 (thr)
+            326 CALL                     1
+            334 POP_TOP
+
+ 35         336 LOAD_FAST                0 (det)
+            338 LOAD_ATTR               15 (NULL|self + detect)
+            358 LOAD_FAST                6 (im)
+            360 CALL                     1
+            368 UNPACK_SEQUENCE          2
+            372 STORE_FAST               7 (_)
+            374 STORE_FAST               8 (out)
+
+ 36         376 BUILD_LIST               0
+            378 STORE_FAST               9 (res)
+
+ 37         380 LOAD_FAST                8 (out)
+            382 POP_JUMP_IF_NONE       176 (to 736)
+
+ 38         384 LOAD_FAST                8 (out)
+            386 GET_ITER
+        >>  388 FOR_ITER               171 (to 734)
+            392 STORE_FAST              10 (f)
+
+ 39         394 LOAD_GLOBAL             17 (NULL + float)
+            404 LOAD_FAST               10 (f)
+            406 LOAD_CONST               5 (0)
+            408 BINARY_SUBSCR
+            412 CALL                     1
+            420 LOAD_FAST                5 (k)
+            422 BINARY_OP               11 (/)
+            426 LOAD_GLOBAL             17 (NULL + float)
+            436 LOAD_FAST               10 (f)
+            438 LOAD_CONST               4 (1)
+            440 BINARY_SUBSCR
+            444 CALL                     1
+            452 LOAD_FAST                5 (k)
+            454 BINARY_OP               11 (/)
+            458 LOAD_GLOBAL             17 (NULL + float)
+            468 LOAD_FAST               10 (f)
+            470 LOAD_CONST               1 (2)
+            472 BINARY_SUBSCR
+            476 CALL                     1
+            484 LOAD_FAST                5 (k)
+            486 BINARY_OP               11 (/)
+            490 LOAD_GLOBAL             17 (NULL + float)
+            500 LOAD_FAST               10 (f)
+            502 LOAD_CONST               6 (3)
+            504 BINARY_SUBSCR
+            508 CALL                     1
+            516 LOAD_FAST                5 (k)
+            518 BINARY_OP               11 (/)
+            522 LOAD_GLOBAL             17 (NULL + float)
+            532 LOAD_FAST               10 (f)
+            534 LOAD_CONST               7 (-1)
+            536 BINARY_SUBSCR
+            540 CALL                     1
+            548 BUILD_TUPLE              5
+            550 UNPACK_SEQUENCE          5
+            554 STORE_FAST              11 (x)
+            556 STORE_FAST              12 (y)
+            558 STORE_FAST              13 (fw)
+            560 STORE_FAST              14 (fh)
+            562 STORE_FAST              15 (s)
+
+ 40         564 LOAD_FAST                9 (res)
+            566 LOAD_ATTR               19 (NULL|self + append)
+            586 LOAD_GLOBAL             21 (NULL + round)
+            596 LOAD_FAST               11 (x)
+            598 LOAD_FAST                4 (w)
+            600 BINARY_OP               11 (/)
+            604 LOAD_CONST               8 (4)
+            606 CALL                     2
+            614 LOAD_GLOBAL             21 (NULL + round)
+            624 LOAD_FAST               12 (y)
+            626 LOAD_FAST                3 (h)
+            628 BINARY_OP               11 (/)
+            632 LOAD_CONST               8 (4)
+            634 CALL                     2
+            642 LOAD_GLOBAL             21 (NULL + round)
+            652 LOAD_FAST               13 (fw)
+            654 LOAD_FAST                4 (w)
+            656 BINARY_OP               11 (/)
+            660 LOAD_CONST               8 (4)
+            662 CALL                     2
+            670 LOAD_GLOBAL             21 (NULL + round)
+            680 LOAD_FAST               14 (fh)
+            682 LOAD_FAST                3 (h)
+            684 BINARY_OP               11 (/)
+            688 LOAD_CONST               8 (4)
+            690 CALL                     2
+            698 LOAD_GLOBAL             21 (NULL + round)
+            708 LOAD_FAST               15 (s)
+            710 LOAD_CONST               6 (3)
+            712 CALL                     2
+            720 BUILD_LIST               5
+            722 CALL                     1
+            730 POP_TOP
+            732 JUMP_BACKWARD          173 (to 388)
+
+ 38     >>  734 END_FOR
+
+ 41     >>  736 LOAD_FAST                9 (res)
+            738 RETURN_VALUE
+
+#### <module>.main  args=() line=44
+CONSTS: [None, '{}', 'models', 'EDIGENT_MODELS', '', 'imgs', 'min', 0.6, 'result', 'faces', True, ('flush',)]
+NAMES : ('json', 'loads', 'sys', 'stdin', 'read', 'detector', 'get', 'os', 'environ', 'path', 'isfile', 'cv2', 'imdecode', 'np', 'fromfile', 'uint8', 'IMREAD_COLOR', 'append', 'faces_in', 'float', 'print', 'dumps')
+ 44           0 RESUME                   0
+
+ 45           2 LOAD_GLOBAL              1 (NULL + json)
+             12 LOAD_ATTR                2 (loads)
+             32 LOAD_GLOBAL              4 (sys)
+             42 LOAD_ATTR                6 (stdin)
+             62 LOAD_ATTR                9 (NULL|self + read)
+             82 CALL                     0
+             90 COPY                     1
+             92 POP_JUMP_IF_TRUE         2 (to 98)
+             94 POP_TOP
+             96 LOAD_CONST               1 ('{}')
+        >>   98 CALL                     1
+            106 STORE_FAST               0 (a)
+
+ 46         108 LOAD_GLOBAL             11 (NULL + detector)
+            118 LOAD_FAST                0 (a)
+            120 LOAD_ATTR               13 (NULL|self + get)
+            140 LOAD_CONST               2 ('models')
+            142 CALL                     1
+            150 COPY                     1
+            152 POP_JUMP_IF_TRUE        35 (to 224)
+            154 POP_TOP
+            156 LOAD_GLOBAL             14 (os)
+            166 LOAD_ATTR               16 (environ)
+            186 LOAD_ATTR               13 (NULL|self + get)
+            206 LOAD_CONST               3 ('EDIGENT_MODELS')
+            208 CALL                     1
+            216 COPY                     1
+            218 POP_JUMP_IF_TRUE         2 (to 224)
+            220 POP_TOP
+            222 LOAD_CONST               4 ('')
+        >>  224 CALL                     1
+            232 STORE_FAST               1 (det)
+
+ 47         234 BUILD_LIST               0
+            236 STORE_FAST               2 (out)
+
+ 48         238 LOAD_FAST                0 (a)
+            240 LOAD_ATTR               13 (NULL|self + get)
+            260 LOAD_CONST               5 ('imgs')
+            262 CALL                     1
+            270 COPY                     1
+            272 POP_JUMP_IF_TRUE         2 (to 278)
+            274 POP_TOP
+            276 BUILD_LIST               0
+        >>  278 GET_ITER
+        >>  280 FOR_ITER               165 (to 614)
+            284 STORE_FAST               3 (p)
+
+ 49         286 LOAD_GLOBAL             14 (os)
+            296 LOAD_ATTR               18 (path)
+            316 LOAD_ATTR               21 (NULL|self + isfile)
+            336 LOAD_FAST                3 (p)
+            338 CALL                     1
+            346 POP_JUMP_IF_FALSE       70 (to 488)
+            348 LOAD_GLOBAL             23 (NULL + cv2)
+            358 LOAD_ATTR               24 (imdecode)
+            378 LOAD_GLOBAL             27 (NULL + np)
+            388 LOAD_ATTR               28 (fromfile)
+            408 LOAD_FAST                3 (p)
+            410 LOAD_GLOBAL             26 (np)
+            420 LOAD_ATTR               30 (uint8)
+            440 CALL                     2
+            448 LOAD_GLOBAL             22 (cv2)
+            458 LOAD_ATTR               32 (IMREAD_COLOR)
+            478 CALL                     2
+            486 JUMP_FORWARD             1 (to 490)
+        >>  488 LOAD_CONST               0 (None)
+        >>  490 STORE_FAST               4 (img)
+
+ 50         492 LOAD_FAST                2 (out)
+            494 LOAD_ATTR               35 (NULL|self + append)
+            514 LOAD_FAST                4 (img)
+            516 POP_JUMP_IF_NONE        41 (to 600)
+            518 LOAD_GLOBAL             37 (NULL + faces_in)
+            528 LOAD_FAST                1 (det)
+            530 LOAD_FAST                4 (img)
+            532 LOAD_GLOBAL             39 (NULL + float)
+            542 LOAD_FAST                0 (a)
+            544 LOAD_ATTR               13 (NULL|self + get)
+            564 LOAD_CONST               6 ('min')
+            566 CALL                     1
+            574 COPY                     1
+            576 POP_JUMP_IF_TRUE         2 (to 582)
+            578 POP_TOP
+            580 LOAD_CONST               7 (0.6)
+        >>  582 CALL                     1
+            590 CALL                     3
+            598 JUMP_FORWARD             1 (to 602)
+        >>  600 BUILD_LIST               0
+        >>  602 CALL                     1
+            610 POP_TOP
+            612 JUMP_BACKWARD          167 (to 280)
+
+ 48     >>  614 END_FOR
+
+ 51         616 LOAD_GLOBAL             41 (NULL + print)
+            626 LOAD_GLOBAL              1 (NULL + json)
+            636 LOAD_ATTR               42 (dumps)
+            656 LOAD_CONST               8 ('result')
+            658 LOAD_CONST               9 ('faces')
+            660 LOAD_FAST                2 (out)
+            662 BUILD_MAP                1
+            664 BUILD_MAP                1
+            666 CALL                     1
+            674 LOAD_CONST              10 (True)
+            676 KW_NAMES                11 (('flush',))
+            678 CALL                     2
+            686 POP_TOP
+            688 RETURN_CONST             0 (None)

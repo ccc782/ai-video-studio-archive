@@ -1,0 +1,1109 @@
+FILE: fixnames.pyc
+
+#### <module>  args=() line=1
+CONSTS: ['Edigent 人名 / 节目名清单校对（11-27 大更新）。\n识别模型不认识「宋亚轩」「赵太阳」这种名字，常写成读音相近的别的字。按拼音比：读音一样（或几乎一样）、字不一样的，换成清单里的写法。\n一行 JSON 进：\n  {"mode": "transcript", "files": [transcript.json 路径…], "names": [...]}   改台词文件（逐字时间不动，只换字）\n  {"mode": "tr", "tr": [台词段…], "names": [...]}                            直接改一份台词（素材库的台词在工程文件里）\n  {"mode": "check", "texts": [{"id":…, "text":…}], "names": [...]}         只查不改：字幕 / 花字里哪些像是名字写错了\n一行 JSON 出：{"result": {...}}', 0, None, ('lazy_pinyin', 'Style'), '[㐀-鿿]', '<code py>', '<code close>', '<code find>', '<code fix_text>', '<code fix_tr>', '<code main>', '__main__', 'error', False, ('ensure_ascii',), True, ('flush',)]
+NAMES : ('__doc__', 'json', 're', 'sys', 'pypinyin', 'lazy_pinyin', 'Style', 'compile', 'HAN', 'py', 'close', 'find', 'fix_text', 'fix_tr', 'main', '__name__', 'Exception', 'e', 'print', 'dumps', 'str')
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('Edigent 人名 / 节目名清单校对（11-27 大更新）。\n识别模型不认识「宋亚轩」「赵太阳」这种名字，常写成读音相近的别的字。按拼音比：读音一样（或几乎一样）、字不一样的，换成清单里的写法。\n一行 JSON 进：\n  {"mode": "transcript", "files": [transcript.json 路径…], "names": [...]}   改台词文件（逐字时间不动，只换字）\n  {"mode": "tr", "tr": [台词段…], "names": [...]}                            直接改一份台词（素材库的台词在工程文件里）\n  {"mode": "check", "texts": [{"id":…, "text":…}], "names": [...]}         只查不改：字幕 / 花字里哪些像是名字写错了\n一行 JSON 出：{"result": {...}}')
+              4 STORE_NAME               0 (__doc__)
+
+  8           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (json)
+             12 STORE_NAME               1 (json)
+
+  9          14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               2 (None)
+             18 IMPORT_NAME              2 (re)
+             20 STORE_NAME               2 (re)
+
+ 10          22 LOAD_CONST               1 (0)
+             24 LOAD_CONST               2 (None)
+             26 IMPORT_NAME              3 (sys)
+             28 STORE_NAME               3 (sys)
+
+ 12          30 LOAD_CONST               1 (0)
+             32 LOAD_CONST               3 (('lazy_pinyin', 'Style'))
+             34 IMPORT_NAME              4 (pypinyin)
+             36 IMPORT_FROM              5 (lazy_pinyin)
+             38 STORE_NAME               5 (lazy_pinyin)
+             40 IMPORT_FROM              6 (Style)
+             42 STORE_NAME               6 (Style)
+             44 POP_TOP
+
+ 14          46 PUSH_NULL
+             48 LOAD_NAME                2 (re)
+             50 LOAD_ATTR               14 (compile)
+             70 LOAD_CONST               4 ('[㐀-鿿]')
+             72 CALL                     1
+             80 STORE_NAME               8 (HAN)
+
+ 17          82 LOAD_CONST               5 (<code object py at 0x000002978511D3E0, file "fixnames.py", line 17>)
+             84 MAKE_FUNCTION            0
+             86 STORE_NAME               9 (py)
+
+ 21          88 LOAD_CONST               6 (<code object close at 0x0000029785155330, file "fixnames.py", line 21>)
+             90 MAKE_FUNCTION            0
+             92 STORE_NAME              10 (close)
+
+ 29          94 LOAD_CONST               7 (<code object find at 0x0000029784FC2100, file "fixnames.py", line 29>)
+             96 MAKE_FUNCTION            0
+             98 STORE_NAME              11 (find)
+
+ 50         100 LOAD_CONST               8 (<code object fix_text at 0x0000029784E226F0, file "fixnames.py", line 50>)
+            102 MAKE_FUNCTION            0
+            104 STORE_NAME              12 (fix_text)
+
+ 61         106 LOAD_CONST               9 (<code object fix_tr at 0x0000029785241340, file "fixnames.py", line 61>)
+            108 MAKE_FUNCTION            0
+            110 STORE_NAME              13 (fix_tr)
+
+ 79         112 LOAD_CONST              10 (<code object main at 0x0000029785237D10, file "fixnames.py", line 79>)
+            114 MAKE_FUNCTION            0
+            116 STORE_NAME              14 (main)
+
+108         118 LOAD_NAME               15 (__name__)
+            120 LOAD_CONST              11 ('__main__')
+            122 COMPARE_OP              40 (==)
+            126 POP_JUMP_IF_FALSE        9 (to 146)
+
+109         128 NOP
+
+110         130 PUSH_NULL
+            132 LOAD_NAME               14 (main)
+            134 CALL                     0
+            142 POP_TOP
+            144 RETURN_CONST             2 (None)
+
+108     >>  146 RETURN_CONST             2 (None)
+        >>  148 PUSH_EXC_INFO
+
+111         150 LOAD_NAME               16 (Exception)
+            152 CHECK_EXC_MATCH
+            154 POP_JUMP_IF_FALSE       46 (to 248)
+            156 STORE_NAME              17 (e)
+
+112         158 PUSH_NULL
+            160 LOAD_NAME               18 (print)
+            162 PUSH_NULL
+            164 LOAD_NAME                1 (json)
+            166 LOAD_ATTR               38 (dumps)
+            186 LOAD_CONST              12 ('error')
+            188 PUSH_NULL
+            190 LOAD_NAME               20 (str)
+            192 LOAD_NAME               17 (e)
+            194 CALL                     1
+            202 BUILD_MAP                1
+            204 LOAD_CONST              13 (False)
+            206 KW_NAMES                14 (('ensure_ascii',))
+            208 CALL                     2
+            216 LOAD_CONST              15 (True)
+            218 KW_NAMES                16 (('flush',))
+            220 CALL                     2
+            228 POP_TOP
+            230 POP_EXCEPT
+            232 LOAD_CONST               2 (None)
+            234 STORE_NAME              17 (e)
+            236 DELETE_NAME             17 (e)
+            238 RETURN_CONST             2 (None)
+        >>  240 LOAD_CONST               2 (None)
+            242 STORE_NAME              17 (e)
+            244 DELETE_NAME             17 (e)
+            246 RERAISE                  1
+
+111     >>  248 RERAISE                  0
+        >>  250 COPY                     3
+            252 POP_EXCEPT
+            254 RERAISE                  1
+ExceptionTable:
+  130 to 142 -> 148 [0]
+  148 to 156 -> 250 [1] lasti
+  158 to 228 -> 240 [1] lasti
+  240 to 248 -> 250 [1] lasti
+
+#### <module>.py  args=('c',) line=17
+CONSTS: [None, 'ignore', ('style', 'errors'), 0]
+NAMES : ('HAN', 'match', 'lazy_pinyin', 'Style', 'NORMAL', 'lower')
+ 17           0 RESUME                   0
+
+ 18           2 LOAD_GLOBAL              0 (HAN)
+             12 LOAD_ATTR                3 (NULL|self + match)
+             32 LOAD_FAST                0 (c)
+             34 CALL                     1
+             42 POP_JUMP_IF_FALSE       31 (to 106)
+             44 LOAD_GLOBAL              5 (NULL + lazy_pinyin)
+             54 LOAD_FAST                0 (c)
+             56 LOAD_GLOBAL              6 (Style)
+             66 LOAD_ATTR                8 (NORMAL)
+             86 LOAD_CONST               1 ('ignore')
+             88 KW_NAMES                 2 (('style', 'errors'))
+             90 CALL                     3
+             98 LOAD_CONST               3 (0)
+            100 BINARY_SUBSCR
+            104 RETURN_VALUE
+        >>  106 LOAD_FAST                0 (c)
+            108 LOAD_ATTR               11 (NULL|self + lower)
+            128 CALL                     0
+            136 RETURN_VALUE
+
+#### <module>.close  args=('a', 'b') line=21
+CONSTS: ['两个拼音算不算读音相近：一样；或者只差前后鼻音、平翘舌、n/l、f/h 这种口音差别', True, '<code <lambda>>']
+NAMES : ()
+ 21           0 RESUME                   0
+
+ 23           2 LOAD_FAST                0 (a)
+              4 LOAD_FAST                1 (b)
+              6 COMPARE_OP              40 (==)
+             10 POP_JUMP_IF_FALSE        1 (to 14)
+
+ 24          12 RETURN_CONST             1 (True)
+
+ 25     >>   14 LOAD_CONST               2 (<code object <lambda> at 0x00000297850FF6E0, file "fixnames.py", line 25>)
+             16 MAKE_FUNCTION            0
+             18 STORE_FAST               2 (norm)
+
+ 26          20 PUSH_NULL
+             22 LOAD_FAST                2 (norm)
+             24 LOAD_FAST                0 (a)
+             26 CALL                     1
+             34 PUSH_NULL
+             36 LOAD_FAST                2 (norm)
+             38 LOAD_FAST                1 (b)
+             40 CALL                     1
+             48 COMPARE_OP              40 (==)
+             52 RETURN_VALUE
+
+#### <module>.close.<lambda>  args=('s',) line=25
+CONSTS: [None, 'zh', 'z', 'ch', 'c', 'sh', 's', 'ng', 'n', 'l', 'hu', 'f']
+NAMES : ('replace',)
+ 25           0 RESUME                   0
+              2 LOAD_FAST                0 (s)
+              4 LOAD_ATTR                1 (NULL|self + replace)
+             24 LOAD_CONST               1 ('zh')
+             26 LOAD_CONST               2 ('z')
+             28 CALL                     2
+             36 LOAD_ATTR                1 (NULL|self + replace)
+             56 LOAD_CONST               3 ('ch')
+             58 LOAD_CONST               4 ('c')
+             60 CALL                     2
+             68 LOAD_ATTR                1 (NULL|self + replace)
+             88 LOAD_CONST               5 ('sh')
+             90 LOAD_CONST               6 ('s')
+             92 CALL                     2
+            100 LOAD_ATTR                1 (NULL|self + replace)
+            120 LOAD_CONST               7 ('ng')
+            122 LOAD_CONST               8 ('n')
+            124 CALL                     2
+            132 LOAD_ATTR                1 (NULL|self + replace)
+            152 LOAD_CONST               9 ('l')
+            154 LOAD_CONST               8 ('n')
+            156 CALL                     2
+            164 LOAD_ATTR                1 (NULL|self + replace)
+            184 LOAD_CONST              10 ('hu')
+            186 LOAD_CONST              11 ('f')
+            188 CALL                     2
+            196 RETURN_VALUE
+
+#### <module>.find  args=('chars', 'name') line=29
+CONSTS: ['在一串字里找读音像 name、字却不一样的位置', 2, 0, '', '<code <genexpr>>', '<code <genexpr>>', '<code <genexpr>>', 1, 3, '<code <genexpr>>']
+NAMES : ('len', 'py', 'join', 'all', 'sum', 'range', 'append')
+              0 MAKE_CELL                1 (name)
+              2 MAKE_CELL                7 (i)
+              4 MAKE_CELL                8 (pys)
+              6 MAKE_CELL                9 (seg)
+              8 MAKE_CELL               10 (want)
+
+ 29          10 RESUME                   0
+
+ 31          12 LOAD_GLOBAL              1 (NULL + len)
+             22 LOAD_DEREF               1 (name)
+             24 CALL                     1
+             32 STORE_FAST               2 (n)
+
+ 32          34 LOAD_FAST                2 (n)
+             36 LOAD_CONST               1 (2)
+             38 COMPARE_OP               2 (<)
+             42 POP_JUMP_IF_FALSE        2 (to 48)
+
+ 33          44 BUILD_LIST               0
+             46 RETURN_VALUE
+
+ 34     >>   48 LOAD_DEREF               1 (name)
+             50 GET_ITER
+             52 LOAD_FAST_AND_CLEAR      3 (c)
+             54 SWAP                     2
+             56 BUILD_LIST               0
+             58 SWAP                     2
+        >>   60 FOR_ITER                13 (to 90)
+             64 STORE_FAST               3 (c)
+             66 LOAD_GLOBAL              3 (NULL + py)
+             76 LOAD_FAST                3 (c)
+             78 CALL                     1
+             86 LIST_APPEND              2
+             88 JUMP_BACKWARD           15 (to 60)
+        >>   90 END_FOR
+             92 SWAP                     2
+             94 STORE_FAST               3 (c)
+             96 STORE_DEREF             10 (want)
+
+ 35          98 LOAD_FAST                0 (chars)
+            100 GET_ITER
+            102 LOAD_FAST_AND_CLEAR      3 (c)
+            104 SWAP                     2
+            106 BUILD_LIST               0
+            108 SWAP                     2
+        >>  110 FOR_ITER                13 (to 140)
+            114 STORE_FAST               3 (c)
+            116 LOAD_GLOBAL              3 (NULL + py)
+            126 LOAD_FAST                3 (c)
+            128 CALL                     1
+            136 LIST_APPEND              2
+            138 JUMP_BACKWARD           15 (to 110)
+        >>  140 END_FOR
+            142 SWAP                     2
+            144 STORE_FAST               3 (c)
+            146 STORE_DEREF              8 (pys)
+
+ 36         148 BUILD_LIST               0
+            150 LOAD_CONST               2 (0)
+            152 SWAP                     2
+            154 STORE_FAST               4 (out)
+            156 STORE_DEREF              7 (i)
+
+ 37     >>  158 LOAD_DEREF               7 (i)
+            160 LOAD_FAST                2 (n)
+            162 BINARY_OP                0 (+)
+            166 LOAD_GLOBAL              1 (NULL + len)
+            176 LOAD_FAST                0 (chars)
+            178 CALL                     1
+            186 COMPARE_OP              26 (<=)
+            190 POP_JUMP_IF_FALSE      205 (to 602)
+
+ 38     >>  192 LOAD_FAST                0 (chars)
+            194 LOAD_DEREF               7 (i)
+            196 LOAD_DEREF               7 (i)
+            198 LOAD_FAST                2 (n)
+            200 BINARY_OP                0 (+)
+            204 BINARY_SLICE
+            206 STORE_DEREF              9 (seg)
+
+ 39         208 LOAD_CONST               3 ('')
+            210 LOAD_ATTR                5 (NULL|self + join)
+            230 LOAD_DEREF               9 (seg)
+            232 CALL                     1
+            240 LOAD_DEREF               1 (name)
+            242 COMPARE_OP              55 (!=)
+            246 POP_JUMP_IF_FALSE      154 (to 556)
+            248 LOAD_GLOBAL              7 (NULL + all)
+            258 LOAD_CONST               4 (<code object <genexpr> at 0x0000029785146010, file "fixnames.py", line 39>)
+            260 MAKE_FUNCTION            0
+            262 LOAD_DEREF               9 (seg)
+            264 GET_ITER
+            266 CALL                     0
+            274 CALL                     1
+            282 POP_JUMP_IF_FALSE      136 (to 556)
+
+ 40         284 LOAD_GLOBAL              9 (NULL + sum)
+            294 LOAD_CLOSURE             7 (i)
+            296 LOAD_CLOSURE             8 (pys)
+            298 LOAD_CLOSURE            10 (want)
+            300 BUILD_TUPLE              3
+            302 LOAD_CONST               5 (<code object <genexpr> at 0x0000029785145F00, file "fixnames.py", line 40>)
+            304 MAKE_FUNCTION            8 (closure)
+            306 LOAD_GLOBAL             11 (NULL + range)
+            316 LOAD_FAST                2 (n)
+            318 CALL                     1
+            326 GET_ITER
+            328 CALL                     0
+            336 CALL                     1
+            344 STORE_FAST               5 (same)
+
+ 41         346 LOAD_GLOBAL              9 (NULL + sum)
+            356 LOAD_CLOSURE             7 (i)
+            358 LOAD_CLOSURE             8 (pys)
+            360 LOAD_CLOSURE            10 (want)
+            362 BUILD_TUPLE              3
+            364 LOAD_CONST               6 (<code object <genexpr> at 0x0000029785154930, file "fixnames.py", line 41>)
+            366 MAKE_FUNCTION            8 (closure)
+            368 LOAD_GLOBAL             11 (NULL + range)
+            378 LOAD_FAST                2 (n)
+            380 CALL                     1
+            388 GET_ITER
+            390 CALL                     0
+            398 CALL                     1
+            406 STORE_FAST               6 (exact)
+
+ 42         408 LOAD_FAST                5 (same)
+            410 LOAD_FAST                2 (n)
+            412 COMPARE_OP              40 (==)
+            416 POP_JUMP_IF_FALSE       69 (to 556)
+            418 LOAD_FAST                6 (exact)
+            420 LOAD_FAST                2 (n)
+            422 LOAD_CONST               7 (1)
+            424 BINARY_OP               10 (-)
+            428 COMPARE_OP              92 (>=)
+            432 POP_JUMP_IF_TRUE         5 (to 444)
+            434 LOAD_FAST                2 (n)
+            436 LOAD_CONST               8 (3)
+            438 COMPARE_OP              92 (>=)
+            442 POP_JUMP_IF_FALSE       56 (to 556)
+        >>  444 LOAD_GLOBAL              9 (NULL + sum)
+            454 LOAD_CLOSURE             1 (name)
+            456 LOAD_CLOSURE             9 (seg)
+            458 BUILD_TUPLE              2
+            460 LOAD_CONST               9 (<code object <genexpr> at 0x0000029785155430, file "fixnames.py", line 42>)
+            462 MAKE_FUNCTION            8 (closure)
+            464 LOAD_GLOBAL             11 (NULL + range)
+            474 LOAD_FAST                2 (n)
+            476 CALL                     1
+            484 GET_ITER
+            486 CALL                     0
+            494 CALL                     1
+            502 LOAD_FAST                2 (n)
+            504 COMPARE_OP               2 (<)
+            508 POP_JUMP_IF_FALSE       23 (to 556)
+
+ 43         510 LOAD_FAST                4 (out)
+            512 LOAD_ATTR               13 (NULL|self + append)
+            532 LOAD_DEREF               7 (i)
+            534 CALL                     1
+            542 POP_TOP
+
+ 44         544 LOAD_DEREF               7 (i)
+            546 LOAD_FAST                2 (n)
+            548 BINARY_OP               13 (+=)
+            552 STORE_DEREF              7 (i)
+
+ 45         554 JUMP_BACKWARD          199 (to 158)
+
+ 46     >>  556 LOAD_DEREF               7 (i)
+            558 LOAD_CONST               7 (1)
+            560 BINARY_OP               13 (+=)
+            564 STORE_DEREF              7 (i)
+
+ 37         566 LOAD_DEREF               7 (i)
+            568 LOAD_FAST                2 (n)
+            570 BINARY_OP                0 (+)
+            574 LOAD_GLOBAL              1 (NULL + len)
+            584 LOAD_FAST                0 (chars)
+            586 CALL                     1
+            594 COMPARE_OP              26 (<=)
+            598 POP_JUMP_IF_FALSE        1 (to 602)
+            600 JUMP_BACKWARD          205 (to 192)
+
+ 47     >>  602 LOAD_FAST                4 (out)
+            604 RETURN_VALUE
+        >>  606 SWAP                     2
+            608 POP_TOP
+
+ 34         610 SWAP                     2
+            612 STORE_FAST               3 (c)
+            614 RERAISE                  0
+        >>  616 SWAP                     2
+            618 POP_TOP
+
+ 35         620 SWAP                     2
+            622 STORE_FAST               3 (c)
+            624 RERAISE                  0
+ExceptionTable:
+  56 to 90 -> 606 [2]
+  106 to 140 -> 616 [2]
+
+#### <module>.find.<genexpr>  args=('.0',) line=39
+CONSTS: [None]
+NAMES : ('HAN', 'match')
+ 39           0 RETURN_GENERATOR
+              2 POP_TOP
+              4 RESUME                   0
+              6 LOAD_FAST                0 (.0)
+        >>    8 FOR_ITER                25 (to 62)
+             12 STORE_FAST               1 (c)
+             14 LOAD_GLOBAL              0 (HAN)
+             24 LOAD_ATTR                3 (NULL|self + match)
+             44 LOAD_FAST                1 (c)
+             46 CALL                     1
+             54 YIELD_VALUE              1
+             56 RESUME                   1
+             58 POP_TOP
+             60 JUMP_BACKWARD           27 (to 8)
+        >>   62 END_FOR
+             64 RETURN_CONST             0 (None)
+        >>   66 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+             68 RERAISE                  1
+ExceptionTable:
+  4 to 64 -> 66 [0] lasti
+
+#### <module>.find.<genexpr>  args=('.0',) line=40
+CONSTS: [1, None]
+NAMES : ('close',)
+              0 COPY_FREE_VARS           3
+
+ 40           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+              8 LOAD_FAST                0 (.0)
+        >>   10 FOR_ITER                28 (to 70)
+             14 STORE_FAST               1 (k)
+             16 LOAD_GLOBAL              1 (NULL + close)
+             26 LOAD_DEREF               3 (pys)
+             28 LOAD_DEREF               2 (i)
+             30 LOAD_FAST                1 (k)
+             32 BINARY_OP                0 (+)
+             36 BINARY_SUBSCR
+             40 LOAD_DEREF               4 (want)
+             42 LOAD_FAST                1 (k)
+             44 BINARY_SUBSCR
+             48 CALL                     2
+             56 POP_JUMP_IF_TRUE         1 (to 60)
+             58 JUMP_BACKWARD           25 (to 10)
+        >>   60 LOAD_CONST               0 (1)
+             62 YIELD_VALUE              1
+             64 RESUME                   1
+             66 POP_TOP
+             68 JUMP_BACKWARD           30 (to 10)
+        >>   70 END_FOR
+             72 RETURN_CONST             1 (None)
+        >>   74 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+             76 RERAISE                  1
+ExceptionTable:
+  6 to 56 -> 74 [0] lasti
+  60 to 72 -> 74 [0] lasti
+
+#### <module>.find.<genexpr>  args=('.0',) line=41
+CONSTS: [1, None]
+NAMES : ()
+              0 COPY_FREE_VARS           3
+
+ 41           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+              8 LOAD_FAST                0 (.0)
+        >>   10 FOR_ITER                21 (to 56)
+             14 STORE_FAST               1 (k)
+             16 LOAD_DEREF               3 (pys)
+             18 LOAD_DEREF               2 (i)
+             20 LOAD_FAST                1 (k)
+             22 BINARY_OP                0 (+)
+             26 BINARY_SUBSCR
+             30 LOAD_DEREF               4 (want)
+             32 LOAD_FAST                1 (k)
+             34 BINARY_SUBSCR
+             38 COMPARE_OP              40 (==)
+             42 POP_JUMP_IF_TRUE         1 (to 46)
+             44 JUMP_BACKWARD           18 (to 10)
+        >>   46 LOAD_CONST               0 (1)
+             48 YIELD_VALUE              1
+             50 RESUME                   1
+             52 POP_TOP
+             54 JUMP_BACKWARD           23 (to 10)
+        >>   56 END_FOR
+             58 RETURN_CONST             1 (None)
+        >>   60 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+             62 RERAISE                  1
+ExceptionTable:
+  6 to 42 -> 60 [0] lasti
+  46 to 58 -> 60 [0] lasti
+
+#### <module>.find.<genexpr>  args=('.0',) line=42
+CONSTS: [None]
+NAMES : ()
+              0 COPY_FREE_VARS           2
+
+ 42           2 RETURN_GENERATOR
+              4 POP_TOP
+              6 RESUME                   0
+              8 LOAD_FAST                0 (.0)
+        >>   10 FOR_ITER                15 (to 44)
+             14 STORE_FAST               1 (k)
+             16 LOAD_DEREF               3 (seg)
+             18 LOAD_FAST                1 (k)
+             20 BINARY_SUBSCR
+             24 LOAD_DEREF               2 (name)
+             26 LOAD_FAST                1 (k)
+             28 BINARY_SUBSCR
+             32 COMPARE_OP              40 (==)
+             36 YIELD_VALUE              1
+             38 RESUME                   1
+             40 POP_TOP
+             42 JUMP_BACKWARD           17 (to 10)
+        >>   44 END_FOR
+             46 RETURN_CONST             0 (None)
+        >>   48 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+             50 RERAISE                  1
+ExceptionTable:
+  6 to 46 -> 48 [0] lasti
+
+#### <module>.fix_text  args=('text', 'names') line=50
+CONSTS: [None, True, ('key', 'reverse'), '']
+NAMES : ('list', 'sorted', 'len', 'find', 'join', 'append')
+ 50           0 RESUME                   0
+
+ 51           2 LOAD_GLOBAL              1 (NULL + list)
+             12 LOAD_FAST                0 (text)
+             14 CALL                     1
+             22 STORE_FAST               2 (chars)
+
+ 52          24 BUILD_LIST               0
+             26 STORE_FAST               3 (hits)
+
+ 53          28 LOAD_GLOBAL              3 (NULL + sorted)
+             38 LOAD_FAST                1 (names)
+             40 LOAD_GLOBAL              4 (len)
+             50 LOAD_CONST               1 (True)
+             52 KW_NAMES                 2 (('key', 'reverse'))
+             54 CALL                     3
+             62 GET_ITER
+        >>   64 FOR_ITER                96 (to 260)
+             68 STORE_FAST               4 (nm)
+
+ 54          70 LOAD_GLOBAL              7 (NULL + find)
+             80 LOAD_FAST                2 (chars)
+             82 LOAD_FAST                4 (nm)
+             84 CALL                     2
+             92 GET_ITER
+        >>   94 FOR_ITER                79 (to 256)
+             98 STORE_FAST               5 (i)
+
+ 55         100 LOAD_CONST               3 ('')
+            102 LOAD_ATTR                9 (NULL|self + join)
+            122 LOAD_FAST                2 (chars)
+            124 LOAD_FAST                5 (i)
+            126 LOAD_FAST                5 (i)
+            128 LOAD_GLOBAL              5 (NULL + len)
+            138 LOAD_FAST                4 (nm)
+            140 CALL                     1
+            148 BINARY_OP                0 (+)
+            152 BINARY_SLICE
+            154 CALL                     1
+            162 STORE_FAST               6 (old)
+
+ 56         164 LOAD_GLOBAL              1 (NULL + list)
+            174 LOAD_FAST                4 (nm)
+            176 CALL                     1
+            184 LOAD_FAST                2 (chars)
+            186 LOAD_FAST                5 (i)
+            188 LOAD_FAST                5 (i)
+            190 LOAD_GLOBAL              5 (NULL + len)
+            200 LOAD_FAST                4 (nm)
+            202 CALL                     1
+            210 BINARY_OP                0 (+)
+            214 STORE_SLICE
+
+ 57         216 LOAD_FAST                3 (hits)
+            218 LOAD_ATTR               11 (NULL|self + append)
+            238 LOAD_FAST                6 (old)
+            240 LOAD_FAST                4 (nm)
+            242 BUILD_LIST               2
+            244 CALL                     1
+            252 POP_TOP
+            254 JUMP_BACKWARD           81 (to 94)
+
+ 54     >>  256 END_FOR
+            258 JUMP_BACKWARD           98 (to 64)
+
+ 53     >>  260 END_FOR
+
+ 58         262 LOAD_CONST               3 ('')
+            264 LOAD_ATTR                9 (NULL|self + join)
+            284 LOAD_FAST                2 (chars)
+            286 CALL                     1
+            294 LOAD_FAST                3 (hits)
+            296 BUILD_TUPLE              2
+            298 RETURN_VALUE
+
+#### <module>.fix_tr  args=('tr', 'names') line=61
+CONSTS: [None, 'text', '', 'words', 2]
+NAMES : ('fix_text', 'get', 'enumerate', 'range', 'len', 'str', 'join', 'list', 'zip')
+ 61           0 RESUME                   0
+
+ 62           2 BUILD_LIST               0
+              4 STORE_FAST               2 (hits)
+
+ 63           6 LOAD_FAST                0 (tr)
+              8 GET_ITER
+        >>   10 EXTENDED_ARG             1
+             12 FOR_ITER               313 (to 642)
+             16 STORE_FAST               3 (s)
+
+ 64          18 LOAD_GLOBAL              1 (NULL + fix_text)
+             28 LOAD_FAST                3 (s)
+             30 LOAD_ATTR                3 (NULL|self + get)
+             50 LOAD_CONST               1 ('text')
+             52 LOAD_CONST               2 ('')
+             54 CALL                     2
+             62 LOAD_FAST                1 (names)
+             64 CALL                     2
+             72 UNPACK_SEQUENCE          2
+             76 LOAD_FAST                3 (s)
+             78 LOAD_CONST               1 ('text')
+             80 STORE_SUBSCR
+             84 STORE_FAST               4 (h)
+
+ 65          86 LOAD_FAST                2 (hits)
+             88 LOAD_FAST                4 (h)
+             90 BINARY_OP               13 (+=)
+             94 STORE_FAST               2 (hits)
+
+ 66          96 LOAD_FAST                3 (s)
+             98 LOAD_ATTR                3 (NULL|self + get)
+            118 LOAD_CONST               3 ('words')
+            120 CALL                     1
+            128 COPY                     1
+            130 POP_JUMP_IF_TRUE         2 (to 136)
+            132 POP_TOP
+            134 BUILD_LIST               0
+        >>  136 STORE_FAST               5 (ws)
+
+ 67         138 LOAD_GLOBAL              5 (NULL + enumerate)
+            148 LOAD_FAST                5 (ws)
+            150 CALL                     1
+            158 GET_ITER
+            160 LOAD_FAST_AND_CLEAR      6 (wi)
+            162 LOAD_FAST_AND_CLEAR      7 (w)
+            164 LOAD_FAST_AND_CLEAR      8 (k)
+            166 SWAP                     4
+            168 BUILD_LIST               0
+            170 SWAP                     2
+        >>  172 FOR_ITER                46 (to 268)
+            176 UNPACK_SEQUENCE          2
+            180 STORE_FAST               6 (wi)
+            182 STORE_FAST               7 (w)
+            184 LOAD_GLOBAL              7 (NULL + range)
+            194 LOAD_GLOBAL              9 (NULL + len)
+            204 LOAD_GLOBAL             11 (NULL + str)
+            214 LOAD_FAST                7 (w)
+            216 LOAD_CONST               4 (2)
+            218 BINARY_SUBSCR
+            222 CALL                     1
+            230 CALL                     1
+            238 CALL                     1
+            246 GET_ITER
+        >>  248 FOR_ITER                 6 (to 264)
+            252 STORE_FAST               8 (k)
+            254 LOAD_FAST                6 (wi)
+            256 LOAD_FAST                8 (k)
+            258 BUILD_TUPLE              2
+            260 LIST_APPEND              3
+            262 JUMP_BACKWARD            8 (to 248)
+        >>  264 END_FOR
+            266 JUMP_BACKWARD           48 (to 172)
+        >>  268 END_FOR
+            270 STORE_FAST               9 (flat)
+            272 STORE_FAST               7 (w)
+            274 STORE_FAST               6 (wi)
+            276 STORE_FAST               8 (k)
+
+ 68         278 LOAD_FAST                9 (flat)
+            280 GET_ITER
+            282 LOAD_FAST_AND_CLEAR      6 (wi)
+            284 LOAD_FAST_AND_CLEAR      8 (k)
+            286 SWAP                     3
+            288 BUILD_LIST               0
+            290 SWAP                     2
+        >>  292 FOR_ITER                25 (to 346)
+            296 UNPACK_SEQUENCE          2
+            300 STORE_FAST               6 (wi)
+            302 STORE_FAST               8 (k)
+            304 LOAD_GLOBAL             11 (NULL + str)
+            314 LOAD_FAST                5 (ws)
+            316 LOAD_FAST                6 (wi)
+            318 BINARY_SUBSCR
+            322 LOAD_CONST               4 (2)
+            324 BINARY_SUBSCR
+            328 CALL                     1
+            336 LOAD_FAST                8 (k)
+            338 BINARY_SUBSCR
+            342 LIST_APPEND              2
+            344 JUMP_BACKWARD           27 (to 292)
+        >>  346 END_FOR
+            348 STORE_FAST              10 (chars)
+            350 STORE_FAST               6 (wi)
+            352 STORE_FAST               8 (k)
+
+ 69         354 LOAD_GLOBAL              1 (NULL + fix_text)
+            364 LOAD_CONST               2 ('')
+            366 LOAD_ATTR               13 (NULL|self + join)
+            386 LOAD_FAST               10 (chars)
+            388 CALL                     1
+            396 LOAD_FAST                1 (names)
+            398 CALL                     2
+            406 UNPACK_SEQUENCE          2
+            410 STORE_FAST              11 (new)
+            412 STORE_FAST              12 (h2)
+
+ 70         414 LOAD_FAST               12 (h2)
+            416 POP_JUMP_IF_TRUE         1 (to 420)
+            418 JUMP_BACKWARD          205 (to 10)
+
+ 71     >>  420 LOAD_FAST                5 (ws)
+            422 GET_ITER
+            424 LOAD_FAST_AND_CLEAR      7 (w)
+            426 SWAP                     2
+            428 BUILD_LIST               0
+            430 SWAP                     2
+        >>  432 FOR_ITER                25 (to 486)
+            436 STORE_FAST               7 (w)
+            438 LOAD_GLOBAL             15 (NULL + list)
+            448 LOAD_GLOBAL             11 (NULL + str)
+            458 LOAD_FAST                7 (w)
+            460 LOAD_CONST               4 (2)
+            462 BINARY_SUBSCR
+            466 CALL                     1
+            474 CALL                     1
+            482 LIST_APPEND              2
+            484 JUMP_BACKWARD           27 (to 432)
+        >>  486 END_FOR
+            488 STORE_FAST              13 (parts)
+            490 STORE_FAST               7 (w)
+
+ 72         492 LOAD_GLOBAL             17 (NULL + zip)
+            502 LOAD_FAST                9 (flat)
+            504 LOAD_FAST               11 (new)
+            506 CALL                     2
+            514 GET_ITER
+        >>  516 FOR_ITER                16 (to 552)
+            520 UNPACK_SEQUENCE          2
+            524 UNPACK_SEQUENCE          2
+            528 STORE_FAST               6 (wi)
+            530 STORE_FAST               8 (k)
+            532 STORE_FAST              14 (c)
+
+ 73         534 LOAD_FAST               14 (c)
+            536 LOAD_FAST               13 (parts)
+            538 LOAD_FAST                6 (wi)
+            540 BINARY_SUBSCR
+            544 LOAD_FAST                8 (k)
+            546 STORE_SUBSCR
+            550 JUMP_BACKWARD           18 (to 516)
+
+ 72     >>  552 END_FOR
+
+ 74         554 LOAD_GLOBAL              5 (NULL + enumerate)
+            564 LOAD_FAST                5 (ws)
+            566 CALL                     1
+            574 GET_ITER
+        >>  576 FOR_ITER                28 (to 636)
+            580 UNPACK_SEQUENCE          2
+            584 STORE_FAST               6 (wi)
+            586 STORE_FAST               7 (w)
+
+ 75         588 LOAD_CONST               2 ('')
+            590 LOAD_ATTR               13 (NULL|self + join)
+            610 LOAD_FAST               13 (parts)
+            612 LOAD_FAST                6 (wi)
+            614 BINARY_SUBSCR
+            618 CALL                     1
+            626 LOAD_FAST                7 (w)
+            628 LOAD_CONST               4 (2)
+            630 STORE_SUBSCR
+            634 JUMP_BACKWARD           30 (to 576)
+
+ 74     >>  636 END_FOR
+            638 EXTENDED_ARG             1
+            640 JUMP_BACKWARD          316 (to 10)
+
+ 63     >>  642 END_FOR
+
+ 76         644 LOAD_FAST                2 (hits)
+            646 RETURN_VALUE
+        >>  648 SWAP                     2
+            650 POP_TOP
+
+ 67         652 SWAP                     4
+            654 STORE_FAST               8 (k)
+            656 STORE_FAST               7 (w)
+            658 STORE_FAST               6 (wi)
+            660 RERAISE                  0
+        >>  662 SWAP                     2
+            664 POP_TOP
+
+ 68         666 SWAP                     3
+            668 STORE_FAST               8 (k)
+            670 STORE_FAST               6 (wi)
+            672 RERAISE                  0
+        >>  674 SWAP                     2
+            676 POP_TOP
+
+ 71         678 SWAP                     2
+            680 STORE_FAST               7 (w)
+            682 RERAISE                  0
+ExceptionTable:
+  168 to 268 -> 648 [5]
+  288 to 346 -> 662 [4]
+  428 to 486 -> 674 [3]
+
+#### <module>.main  args=() line=79
+CONSTS: [None, '{}', 'names', 2, 'mode', 'transcript', 'files', 'utf-8', ('encoding',), 'w', False, ('ensure_ascii',), 'result', 'hits', True, ('flush',), 'tr', ('tr', 'hits'), 'texts', 'text', '', 'id', ('id', 'hits'), 'found']
+NAMES : ('json', 'loads', 'sys', 'stdin', 'read', 'get', 'len', 'strip', 'load', 'open', 'Exception', 'fix_tr', 'dump', 'print', 'dumps', 'fix_text', 'str', 'append')
+ 79           0 RESUME                   0
+
+ 80           2 LOAD_GLOBAL              1 (NULL + json)
+             12 LOAD_ATTR                2 (loads)
+             32 LOAD_GLOBAL              4 (sys)
+             42 LOAD_ATTR                6 (stdin)
+             62 LOAD_ATTR                9 (NULL|self + read)
+             82 CALL                     0
+             90 COPY                     1
+             92 POP_JUMP_IF_TRUE         2 (to 98)
+             94 POP_TOP
+             96 LOAD_CONST               1 ('{}')
+        >>   98 CALL                     1
+            106 STORE_FAST               0 (a)
+
+ 81         108 LOAD_FAST                0 (a)
+            110 LOAD_ATTR               11 (NULL|self + get)
+            130 LOAD_CONST               2 ('names')
+            132 CALL                     1
+            140 COPY                     1
+            142 POP_JUMP_IF_TRUE         2 (to 148)
+            144 POP_TOP
+            146 BUILD_LIST               0
+        >>  148 GET_ITER
+            150 LOAD_FAST_AND_CLEAR      1 (n)
+            152 SWAP                     2
+            154 BUILD_LIST               0
+            156 SWAP                     2
+        >>  158 FOR_ITER                50 (to 262)
+            162 STORE_FAST               1 (n)
+            164 LOAD_FAST                1 (n)
+            166 POP_JUMP_IF_TRUE         1 (to 170)
+            168 JUMP_BACKWARD            6 (to 158)
+        >>  170 LOAD_GLOBAL             13 (NULL + len)
+            180 LOAD_FAST                1 (n)
+            182 LOAD_ATTR               15 (NULL|self + strip)
+            202 CALL                     0
+            210 CALL                     1
+            218 LOAD_CONST               3 (2)
+            220 COMPARE_OP              92 (>=)
+            224 POP_JUMP_IF_TRUE         1 (to 228)
+            226 JUMP_BACKWARD           35 (to 158)
+        >>  228 LOAD_FAST                1 (n)
+            230 LOAD_ATTR               15 (NULL|self + strip)
+            250 CALL                     0
+            258 LIST_APPEND              2
+            260 JUMP_BACKWARD           52 (to 158)
+        >>  262 END_FOR
+            264 STORE_FAST               2 (names)
+            266 STORE_FAST               1 (n)
+
+ 82         268 LOAD_FAST                0 (a)
+            270 LOAD_ATTR               11 (NULL|self + get)
+            290 LOAD_CONST               4 ('mode')
+            292 CALL                     1
+            300 STORE_FAST               3 (mode)
+
+ 83         302 LOAD_FAST                3 (mode)
+            304 LOAD_CONST               5 ('transcript')
+            306 COMPARE_OP              40 (==)
+            310 POP_JUMP_IF_FALSE      155 (to 622)
+
+ 84         312 BUILD_LIST               0
+            314 STORE_FAST               4 (total)
+
+ 85         316 LOAD_FAST                0 (a)
+            318 LOAD_ATTR               11 (NULL|self + get)
+            338 LOAD_CONST               6 ('files')
+            340 CALL                     1
+            348 COPY                     1
+            350 POP_JUMP_IF_TRUE         2 (to 356)
+            352 POP_TOP
+            354 BUILD_LIST               0
+        >>  356 GET_ITER
+        >>  358 FOR_ITER                90 (to 542)
+            362 STORE_FAST               5 (f)
+
+ 86         364 NOP
+
+ 87         366 LOAD_GLOBAL              1 (NULL + json)
+            376 LOAD_ATTR               16 (load)
+            396 LOAD_GLOBAL             19 (NULL + open)
+            406 LOAD_FAST                5 (f)
+            408 LOAD_CONST               7 ('utf-8')
+            410 KW_NAMES                 8 (('encoding',))
+            412 CALL                     2
+            420 CALL                     1
+            428 STORE_FAST               6 (tr)
+
+ 90         430 LOAD_GLOBAL             23 (NULL + fix_tr)
+            440 LOAD_FAST                6 (tr)
+            442 LOAD_FAST                2 (names)
+            444 CALL                     2
+            452 STORE_FAST               7 (h)
+
+ 91         454 LOAD_FAST                7 (h)
+            456 POP_JUMP_IF_FALSE       36 (to 530)
+
+ 92         458 LOAD_GLOBAL              1 (NULL + json)
+            468 LOAD_ATTR               24 (dump)
+            488 LOAD_FAST                6 (tr)
+            490 LOAD_GLOBAL             19 (NULL + open)
+            500 LOAD_FAST                5 (f)
+            502 LOAD_CONST               9 ('w')
+            504 LOAD_CONST               7 ('utf-8')
+            506 KW_NAMES                 8 (('encoding',))
+            508 CALL                     3
+            516 LOAD_CONST              10 (False)
+            518 KW_NAMES                11 (('ensure_ascii',))
+            520 CALL                     3
+            528 POP_TOP
+
+ 93     >>  530 LOAD_FAST                4 (total)
+            532 LOAD_FAST                7 (h)
+            534 BINARY_OP               13 (+=)
+            538 STORE_FAST               4 (total)
+            540 JUMP_BACKWARD           92 (to 358)
+
+ 85     >>  542 END_FOR
+
+ 94         544 LOAD_GLOBAL             27 (NULL + print)
+            554 LOAD_GLOBAL              1 (NULL + json)
+            564 LOAD_ATTR               28 (dumps)
+            584 LOAD_CONST              12 ('result')
+            586 LOAD_CONST              13 ('hits')
+            588 LOAD_FAST                4 (total)
+            590 BUILD_MAP                1
+            592 BUILD_MAP                1
+            594 LOAD_CONST              10 (False)
+            596 KW_NAMES                11 (('ensure_ascii',))
+            598 CALL                     2
+            606 LOAD_CONST              14 (True)
+            608 KW_NAMES                15 (('flush',))
+            610 CALL                     2
+            618 POP_TOP
+            620 RETURN_CONST             0 (None)
+
+ 95     >>  622 LOAD_FAST                3 (mode)
+            624 LOAD_CONST              16 ('tr')
+            626 COMPARE_OP              40 (==)
+            630 POP_JUMP_IF_FALSE       73 (to 778)
+
+ 96         632 LOAD_FAST                0 (a)
+            634 LOAD_ATTR               11 (NULL|self + get)
+            654 LOAD_CONST              16 ('tr')
+            656 CALL                     1
+            664 COPY                     1
+            666 POP_JUMP_IF_TRUE         2 (to 672)
+            668 POP_TOP
+            670 BUILD_LIST               0
+        >>  672 STORE_FAST               6 (tr)
+
+ 97         674 LOAD_GLOBAL             23 (NULL + fix_tr)
+            684 LOAD_FAST                6 (tr)
+            686 LOAD_FAST                2 (names)
+            688 CALL                     2
+            696 STORE_FAST               7 (h)
+
+ 98         698 LOAD_GLOBAL             27 (NULL + print)
+            708 LOAD_GLOBAL              1 (NULL + json)
+            718 LOAD_ATTR               28 (dumps)
+            738 LOAD_CONST              12 ('result')
+            740 LOAD_FAST                6 (tr)
+            742 LOAD_FAST                7 (h)
+            744 LOAD_CONST              17 (('tr', 'hits'))
+            746 BUILD_CONST_KEY_MAP      2
+            748 BUILD_MAP                1
+            750 LOAD_CONST              10 (False)
+            752 KW_NAMES                11 (('ensure_ascii',))
+            754 CALL                     2
+            762 LOAD_CONST              14 (True)
+            764 KW_NAMES                15 (('flush',))
+            766 CALL                     2
+            774 POP_TOP
+            776 RETURN_CONST             0 (None)
+
+100     >>  778 BUILD_LIST               0
+            780 STORE_FAST               8 (out)
+
+101         782 LOAD_FAST                0 (a)
+            784 LOAD_ATTR               11 (NULL|self + get)
+            804 LOAD_CONST              18 ('texts')
+            806 CALL                     1
+            814 COPY                     1
+            816 POP_JUMP_IF_TRUE         2 (to 822)
+            818 POP_TOP
+            820 BUILD_LIST               0
+        >>  822 GET_ITER
+        >>  824 FOR_ITER                83 (to 994)
+            828 STORE_FAST               9 (t)
+
+102         830 LOAD_GLOBAL             31 (NULL + fix_text)
+            840 LOAD_GLOBAL             33 (NULL + str)
+            850 LOAD_FAST                9 (t)
+            852 LOAD_ATTR               11 (NULL|self + get)
+            872 LOAD_CONST              19 ('text')
+            874 CALL                     1
+            882 COPY                     1
+            884 POP_JUMP_IF_TRUE         2 (to 890)
+            886 POP_TOP
+            888 LOAD_CONST              20 ('')
+        >>  890 CALL                     1
+            898 LOAD_FAST                2 (names)
+            900 CALL                     2
+            908 UNPACK_SEQUENCE          2
+            912 STORE_FAST              10 (_)
+            914 STORE_FAST               7 (h)
+
+103         916 LOAD_FAST                7 (h)
+            918 POP_JUMP_IF_TRUE         1 (to 922)
+            920 JUMP_BACKWARD           49 (to 824)
+
+104     >>  922 LOAD_FAST                8 (out)
+            924 LOAD_ATTR               35 (NULL|self + append)
+            944 LOAD_FAST                9 (t)
+            946 LOAD_ATTR               11 (NULL|self + get)
+            966 LOAD_CONST              21 ('id')
+            968 CALL                     1
+            976 LOAD_FAST                7 (h)
+            978 LOAD_CONST              22 (('id', 'hits'))
+            980 BUILD_CONST_KEY_MAP      2
+            982 CALL                     1
+            990 POP_TOP
+            992 JUMP_BACKWARD           85 (to 824)
+
+101     >>  994 END_FOR
+
+105         996 LOAD_GLOBAL             27 (NULL + print)
+           1006 LOAD_GLOBAL              1 (NULL + json)
+           1016 LOAD_ATTR               28 (dumps)
+           1036 LOAD_CONST              12 ('result')
+           1038 LOAD_CONST              23 ('found')
+           1040 LOAD_FAST                8 (out)
+           1042 BUILD_MAP                1
+           1044 BUILD_MAP                1
+           1046 LOAD_CONST              10 (False)
+           1048 KW_NAMES                11 (('ensure_ascii',))
+           1050 CALL                     2
+           1058 LOAD_CONST              14 (True)
+           1060 KW_NAMES                15 (('flush',))
+           1062 CALL                     2
+           1070 POP_TOP
+           1072 RETURN_CONST             0 (None)
+        >> 1074 SWAP                     2
+           1076 POP_TOP
+
+ 81        1078 SWAP                     2
+           1080 STORE_FAST               1 (n)
+           1082 RERAISE                  0
+        >> 1084 PUSH_EXC_INFO
+
+ 88        1086 LOAD_GLOBAL             20 (Exception)
+           1096 CHECK_EXC_MATCH
+           1098 POP_JUMP_IF_FALSE        4 (to 1108)
+           1100 POP_TOP
+
+ 89        1102 POP_EXCEPT
+           1104 EXTENDED_ARG             1
+           1106 JUMP_BACKWARD          375 (to 358)
+
+ 88     >> 1108 RERAISE                  0
+        >> 1110 COPY                     3
+           1112 POP_EXCEPT
+           1114 RERAISE                  1
+ExceptionTable:
+  154 to 166 -> 1074 [2]
+  170 to 224 -> 1074 [2]
+  228 to 262 -> 1074 [2]
+  366 to 428 -> 1084 [1]
+  1084 to 1100 -> 1110 [2] lasti
+  1108 to 1108 -> 1110 [2] lasti

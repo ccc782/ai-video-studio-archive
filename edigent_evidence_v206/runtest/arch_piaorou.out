@@ -1,0 +1,6 @@
+{
+  "rc": 0,
+  "elapsed": 63.12,
+  "stdout": "{\"progress\": 0.071, \"msg\": \"看画面 8%\"}\r\n{\"progress\": 0.143, \"msg\": \"看画面 17%\"}\r\n{\"progress\": 0.216, \"msg\": \"看画面 26%\"}\r\n{\"progress\": 0.289, \"msg\": \"看画面 36%\"}\r\n{\"progress\": 0.361, \"msg\": \"看画面 45%\"}\r\n{\"progress\": 0.434, \"msg\": \"看画面 54%\"}\r\n{\"progress\": 0.506, \"msg\": \"看画面 63%\"}\r\n{\"progress\": 0.579, \"msg\": \"看画面 72%\"}\r\n{\"progress\": 0.651, \"msg\": \"看画面 81%\"}\r\n{\"progress\": 0.724, \"msg\": \"看画面 90%\"}\r\n{\"progress\": 0.797, \"msg\": \"看画面 99%\"}\r\n{\"progress\": 0.82, \"msg\": \"听声音\"}\r\n{\"result\": {\"out\": \"D:\\\\edigent-206\\\\runtest\\\\arch_piaorou.json\", \"shots\": 22, \"faces\": 456, \"voices\": 0}}\r\n",
+  "stderr": "[ WARN:0@0.071] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now\r\n[ WARN:0@0.149] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now\r\n"
+}

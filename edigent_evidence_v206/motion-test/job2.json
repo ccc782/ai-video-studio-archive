@@ -1,0 +1,11 @@
+{
+  "work": "D:/edigent-206/motion-test/work2",
+  "ffmpeg": "D:/edigent-206/install/runtime/ffmpeg/ffmpeg.exe",
+  "w": 1280, "h": 720, "fps": 30, "frames": 90,
+  "comp": "D:/edigent-206/motion-test/Comp2.tsx",
+  "deps": "D:/edigent-206/install/runtime/motion",
+  "browser": "D:/edigent-206/install/runtime/motion/browser/chrome-headless-shell-win64/chrome-headless-shell.exe",
+  "publicDir": "D:/edigent-206/install/public",
+  "assets": {}, "transparent": false, "concurrency": 4, "gl": true,
+  "out": "D:/edigent-206/motion-test/out2.mp4"
+}

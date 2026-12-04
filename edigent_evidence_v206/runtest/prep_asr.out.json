@@ -1,0 +1,6 @@
+{
+  "rc": 0,
+  "elapsed": 8.99,
+  "stdout": "{\"progress\": 0.05, \"msg\": \"重新识别台词\"}\r\n{\"progress\": 0.676, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.693, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.71, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.726, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.743, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.759, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.776, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.792, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.808, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.825, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.842, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.858, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.875, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.891, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.907, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.924, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.941, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.957, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.974, \"msg\": \"识别台词\"}\r\n{\"progress\": 0.99, \"msg\": \"识别台词\"}\r\n{\"result\": {\"lines\": 19}}\r\n",
+  "stderr": ""
+}

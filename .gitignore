@@ -19,3 +19,7 @@ _rea_out/runtime.evidence.json
 node_modules/
 __pycache__/
 *.pyc
+
+# 例外：TraeAccountCreator 是 PyInstaller 解包产物，pyc 即逆向证据，必须入库
+!_bin/TraeAccountCreator/**/*.pyc
+!_bin/TraeAccountCreator/*.pyc

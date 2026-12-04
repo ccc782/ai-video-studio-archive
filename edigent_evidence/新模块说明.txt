@@ -1,0 +1,53 @@
+=== cutsnap.pyc ===
+修剪口：把「人说话的片段」的头和尾挪到干净的位置——不吞自己的字，不带上一句的尾巴 / 下一句的开头。
+铭仔 2026-11-26：AI 剪的口播「每一句都把前一句的声音剪掉、后一句的声音也剪掉，要不然就留点儿」。
+原因：① 贴着语音识别给的字的时间切，那个时间能偏 0.3–0.5 秒；② 一点余量不留；③ 没有淡入淡出。
+
+做法（不靠大模型，换什么模型都一样）：
+  每一刀在原位置前后试一排候选点 →
+  ① 用本机语音识别「听」从这个点开始 / 到这个点结束的那几秒，看有没有多出来的字、有没有少字（合格区）；
+  ② 合格区里挑声音最低的地方（两个字之间的低谷）；头：离原位置最近的低谷，尾：最早的那个低谷；
+     话连着说、没有低谷：头取「前一句的尾巴刚好没了」的地方，尾取「最后一个字刚好听全」再晚一点；
+     原位置本来就在停顿里：不折腾，只按留白微调；
+  ③ 低谷是一段真的停顿：头留 0.08 秒进气，尾留 0.12 秒收音。
+没有语音识别 / 识别判断不了（唱歌、方言、太吵）：只按音量低谷就近取。
+
+一行 JSON 进（stdin），进度一行一行出，最后一行 {"result": {...}}。调优见 开发者文档「修剪口」和 D:\AI-Cache\edigent\cuttune。
+
+=== export.pyc ===
+Edigent 导出：原片（按时间线拼好）→ 镜头推拉/震屏 → 人后面的特效（抠人压住）→ 花字等图层 → 编码；音效按时间混进原声。
+图层画面由界面同一套画法（render.js）在无界面浏览器里画成透明 PNG，这里只负责叠加和编码，保证和预览一模一样。
+输入：stdin 一行 JSON {"job": job.json 路径}；输出：一行行 {"progress","msg"}，最后 {"result": {"file": ...}}
+
+=== mediafx.pyc ===
+Edigent 处理素材（2026-11-25 铭仔：抠像、描边这些本事，素材库里的图片、视频，网上下的、粘贴的，全都要能用，不能只认时间线上的原片）。
+把一张图片、一段视频（或视频某一秒的画面）按 ops 一步步处理，存成一个新文件（图片存 PNG，视频存带透明的 WebM），由后台放进素材库。
+输入：stdin 一行 JSON {src: 文件, kind: image|video, at?: 只要视频第几秒那一帧（变成图片）, ops: [...], out: 输出路径（不带扩展名）, u2net, max_sec?: 视频最多处理多少秒}
+ops 每项一个 {op, …}，按顺序做：
+  · cutout  抠出来：what = person（人，默认）| subject（画面主体，不一定是人：古装画像、产品、动物、卡通）| color（去掉纯色背景：白底、绿幕）
+             x, y（0–1）：画面里有好几个时，只要这一点上（或离它最近）的那个；box [x0,y0,x1,y1]（0–1）：主体大概在这个框里（subject 用）
+             color：要去掉的颜色（'auto' 取四个角）、tol 容差 0–100
+  · trim    裁到有东西的地方（透明边去掉），pad 留边比例
+  · crop    box [x0,y0,x1,y1]（0–1）裁一块
+  · stroke  描边：color（默认白）、width（按 1080 高算的像素，默认 12）、soft 羽化
+  · shadow  投影：color、opacity 0–100、blur、dx、dy（像素）
+  · flip    水平镜像（v: true 上下翻）
+  · resize  max：长边不超过多少像素
+输出：最后一行 {"result": {file, kind, w, h, dur?, box?}}
+
+=== replay_sfx.pyc ===
+
+
+=== userpy.pyc ===
+Edigent AI 自己写代码处理素材（2026-11-25 铭仔：权限拉满，跟在 Claude Code 里一样——没有现成按钮的处理，AI 自己写一段 Python 做）。
+后台把 AI 写的代码存成文件，交给这里跑。代码里直接能用：
+  INPUTS  {素材编号: 文件路径}（AI 指定要用的素材）
+  OUT     输出文件夹：存在这里的图片 / 视频 / 音频，跑完自动放进素材库（文件名就是素材名）
+  WORK    临时文件夹（跑完不管）
+  FFMPEG、FFPROBE、U2NET   ffmpeg、ffprobe、抠人模型的路径
+  mfx     处理素材的工具箱（mediafx.py）：mfx.u2net_mask(bgr, U2NET) 人像遮罩、mfx.read_image(路径)、mfx.grab_frame(视频, 秒)、
+          mfx.apply_ops(图, [{op:'cutout'}, {op:'stroke'}…], U2NET, 高度)、mfx.save_png(bgra, 路径)、mfx.probe(视频)
+  装好的库：numpy、cv2（OpenCV）、PIL（Pillow）、onnxruntime
+输入：stdin 一行 JSON {code_file, inputs, out, work}
+输出：最后一行 {"result": {stdout, files: [输出文件…]}} 或 {"error": 报错（带最后几行调用栈）}
+

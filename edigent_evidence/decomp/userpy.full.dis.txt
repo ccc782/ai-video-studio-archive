@@ -1,0 +1,632 @@
+
+# ===== <module>  args=()  stack=7 flags=0x0
+# consts: 'Edigent AI 自己写代码处理素材（2026-11-25 铭仔：权限拉满，跟在 Claude Code 里一样——没有现成按钮的处理，AI 自己写一段 Python 做）。\n后台把 AI 写的代码存成文件，交给这里跑。代码里直接能用：\n  INPUTS  {素材编号: 文件路径}（AI 指定要用的素材）\n  OUT     输出文件夹：存在这里的图片 / 视频 / 音频，跑完自动放进素材库（文件名就是素材名）\n  WORK    临时文件夹（跑完不管）\n  FFMPEG、FFPROBE、U2NET   ffmpeg、ffprobe、抠人模型的路径\n  mfx     处理素材的工具箱（mediafx.py）：mfx.u2net_mask(bgr, U2NET) 人像遮罩、mfx.read_image(路径)、mfx.grab_frame(视频, 秒)、\n          mfx.apply_ops(图, [{op:\'cutout\'}, {op:\'stroke\'}…], U2NET, 高度)、mfx.save_png(bgra, 路径)、mfx.probe(视频)\n  装好的库：numpy、cv2（OpenCV）、PIL（Pillow）、onnxruntime\n输入：stdin 一行 JSON {code_file, inputs, out, work}\n输出：最后一行 {"result": {stdout, files: [输出文件…]}} 或 {"error": 报错（带最后几行调用栈）}', 0, None, <code _safe_cv2>, <code main>, '__main__', 'error', False, ('ensure_ascii',), True, ('flush',)
+# names: ('__doc__', 'io', 'json', 'os', 'sys', 'traceback', 'contextlib', 'path', 'dirname', 'abspath', '__file__', 'HERE', 'insert', '_safe_cv2', 'main', '__name__', 'Exception', 'e', 'print', 'dumps')
+# varnames: ()
+# freevars: ()  cellvars: ()
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('Edigent AI 自己写代码处理素材（2026-11-25 铭仔：权限拉满，跟在 Claude Code 里一样——没有现成按钮的处理，AI 自己写一段 Python 做）。\n后台把 AI 写的代码存成文件，交给这里跑。代码里直接能用：\n  INPUTS  {素材编号: 文件路径}（AI 指定要用的素材）\n  OUT     输出文件夹：存在这里的图片 / 视频 / 音频，跑完自动放进素材库（文件名就是素材名）\n  WORK    临时文件夹（跑完不管）\n  FFMPEG、FFPROBE、U2NET   ffmpeg、ffprobe、抠人模型的路径\n  mfx     处理素材的工具箱（mediafx.py）：mfx.u2net_mask(bgr, U2NET) 人像遮罩、mfx.read_image(路径)、mfx.grab_frame(视频, 秒)、\n          mfx.apply_ops(图, [{op:\'cutout\'}, {op:\'stroke\'}…], U2NET, 高度)、mfx.save_png(bgra, 路径)、mfx.probe(视频)\n  装好的库：numpy、cv2（OpenCV）、PIL（Pillow）、onnxruntime\n输入：stdin 一行 JSON {code_file, inputs, out, work}\n输出：最后一行 {"result": {stdout, files: [输出文件…]}} 或 {"error": 报错（带最后几行调用栈）}')
+              4 STORE_NAME               0 (__doc__)
+
+ 12           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (io)
+             12 STORE_NAME               1 (io)
+             14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               2 (None)
+             18 IMPORT_NAME              2 (json)
+             20 STORE_NAME               2 (json)
+             22 LOAD_CONST               1 (0)
+             24 LOAD_CONST               2 (None)
+             26 IMPORT_NAME              3 (os)
+             28 STORE_NAME               3 (os)
+             30 LOAD_CONST               1 (0)
+             32 LOAD_CONST               2 (None)
+             34 IMPORT_NAME              4 (sys)
+             36 STORE_NAME               4 (sys)
+             38 LOAD_CONST               1 (0)
+             40 LOAD_CONST               2 (None)
+             42 IMPORT_NAME              5 (traceback)
+             44 STORE_NAME               5 (traceback)
+             46 LOAD_CONST               1 (0)
+             48 LOAD_CONST               2 (None)
+             50 IMPORT_NAME              6 (contextlib)
+             52 STORE_NAME               6 (contextlib)
+
+ 14          54 LOAD_NAME                3 (os)
+             56 LOAD_ATTR               14 (path)
+             76 LOAD_ATTR               17 (NULL|self + dirname)
+             96 LOAD_NAME                3 (os)
+             98 LOAD_ATTR               14 (path)
+            118 LOAD_ATTR               19 (NULL|self + abspath)
+            138 LOAD_NAME               10 (__file__)
+            140 CALL                     1
+            148 CALL                     1
+            156 STORE_NAME              11 (HERE)
+
+ 15         158 LOAD_NAME                4 (sys)
+            160 LOAD_ATTR               14 (path)
+            180 LOAD_ATTR               25 (NULL|self + insert)
+            200 LOAD_CONST               1 (0)
+            202 LOAD_NAME               11 (HERE)
+            204 CALL                     2
+            212 POP_TOP
+
+ 18         214 LOAD_CONST               3 (<code object _safe_cv2 at 0x000002D0013A31B0, file "userpy.py", line 18>)
+            216 MAKE_FUNCTION            0
+            218 STORE_NAME              13 (_safe_cv2)
+
+ 46         220 LOAD_CONST               4 (<code object main at 0x000002D001826B90, file "userpy.py", line 46>)
+            222 MAKE_FUNCTION            0
+            224 STORE_NAME              14 (main)
+
+ 73         226 LOAD_NAME               15 (__name__)
+            228 LOAD_CONST               5 ('__main__')
+            230 COMPARE_OP              40 (==)
+            234 POP_JUMP_IF_FALSE        9 (to 254)
+
+ 74         236 NOP
+
+ 75         238 PUSH_NULL
+            240 LOAD_NAME               14 (main)
+            242 CALL                     0
+            250 POP_TOP
+            252 RETURN_CONST             2 (None)
+
+ 73     >>  254 RETURN_CONST             2 (None)
+        >>  256 PUSH_EXC_INFO
+
+ 76         258 LOAD_NAME               16 (Exception)
+            260 CHECK_EXC_MATCH
+            262 POP_JUMP_IF_FALSE       41 (to 346)
+            264 STORE_NAME              17 (e)
+
+ 77         266 PUSH_NULL
+            268 LOAD_NAME               18 (print)
+            270 PUSH_NULL
+            272 LOAD_NAME                2 (json)
+            274 LOAD_ATTR               38 (dumps)
+            294 LOAD_CONST               6 ('error')
+            296 LOAD_NAME               17 (e)
+            298 FORMAT_VALUE             0
+            300 BUILD_MAP                1
+            302 LOAD_CONST               7 (False)
+            304 KW_NAMES                 8 (('ensure_ascii',))
+            306 CALL                     2
+            314 LOAD_CONST               9 (True)
+            316 KW_NAMES                10 (('flush',))
+            318 CALL                     2
+            326 POP_TOP
+            328 POP_EXCEPT
+            330 LOAD_CONST               2 (None)
+            332 STORE_NAME              17 (e)
+            334 DELETE_NAME             17 (e)
+            336 RETURN_CONST             2 (None)
+        >>  338 LOAD_CONST               2 (None)
+            340 STORE_NAME              17 (e)
+            342 DELETE_NAME             17 (e)
+            344 RERAISE                  1
+
+ 76     >>  346 RERAISE                  0
+        >>  348 COPY                     3
+            350 POP_EXCEPT
+            352 RERAISE                  1
+ExceptionTable:
+  238 to 250 -> 256 [0]
+  256 to 264 -> 348 [1] lasti
+  266 to 326 -> 338 [1] lasti
+  338 to 346 -> 348 [1] lasti
+
+  # ===== <module>._safe_cv2  args=()  stack=4 flags=0x3
+  # consts: '11-27：OpenCV 在 Windows 上读写中文路径会出乱码文件名（「方案A」存成「鏂规A」）。AI 写的代码直接 cv2.imwrite / imread 也不出错', 0, None, <code imwrite>, <code imread>, (None,)
+  # names: ('cv2', 'numpy', 'Exception', 'imwrite', 'imread', 'IMREAD_COLOR')
+  # varnames: ('imwrite', 'imread')
+  # freevars: ()  cellvars: ('cv2', 'np', 'r0', 'w0')
+                0 MAKE_CELL                2 (cv2)
+                2 MAKE_CELL                3 (np)
+                4 MAKE_CELL                4 (r0)
+                6 MAKE_CELL                5 (w0)
+  
+   18           8 RESUME                   0
+  
+   20          10 NOP
+  
+   21          12 LOAD_CONST               1 (0)
+               14 LOAD_CONST               2 (None)
+               16 IMPORT_NAME              0 (cv2)
+               18 STORE_DEREF              2 (cv2)
+               20 LOAD_CONST               1 (0)
+               22 LOAD_CONST               2 (None)
+               24 IMPORT_NAME              1 (numpy)
+               26 STORE_DEREF              3 (np)
+  
+   24          28 LOAD_DEREF               2 (cv2)
+               30 LOAD_ATTR                6 (imwrite)
+               50 LOAD_DEREF               2 (cv2)
+               52 LOAD_ATTR                8 (imread)
+               72 SWAP                     2
+               74 STORE_DEREF              5 (w0)
+               76 STORE_DEREF              4 (r0)
+  
+   26          78 LOAD_CONST               5 ((None,))
+               80 LOAD_CLOSURE             2 (cv2)
+               82 LOAD_CLOSURE             5 (w0)
+               84 BUILD_TUPLE              2
+               86 LOAD_CONST               3 (<code object imwrite at 0x000002D0013AAB50, file "userpy.py", line 26>)
+               88 MAKE_FUNCTION            9 (defaults, closure)
+               90 STORE_FAST               0 (imwrite)
+  
+   35          92 LOAD_DEREF               2 (cv2)
+               94 LOAD_ATTR               10 (IMREAD_COLOR)
+              114 BUILD_TUPLE              1
+              116 LOAD_CLOSURE             2 (cv2)
+              118 LOAD_CLOSURE             3 (np)
+              120 LOAD_CLOSURE             4 (r0)
+              122 BUILD_TUPLE              3
+              124 LOAD_CONST               4 (<code object imread at 0x000002D001718510, file "userpy.py", line 35>)
+              126 MAKE_FUNCTION            9 (defaults, closure)
+              128 STORE_FAST               1 (imread)
+  
+   43         130 LOAD_FAST                0 (imwrite)
+              132 LOAD_FAST                1 (imread)
+              134 SWAP                     2
+              136 LOAD_DEREF               2 (cv2)
+              138 STORE_ATTR               3 (imwrite)
+              148 LOAD_DEREF               2 (cv2)
+              150 STORE_ATTR               4 (imread)
+              160 RETURN_CONST             2 (None)
+          >>  162 PUSH_EXC_INFO
+  
+   22         164 LOAD_GLOBAL              4 (Exception)
+              174 CHECK_EXC_MATCH
+              176 POP_JUMP_IF_FALSE        3 (to 184)
+              178 POP_TOP
+  
+   23         180 POP_EXCEPT
+              182 RETURN_CONST             2 (None)
+  
+   22     >>  184 RERAISE                  0
+          >>  186 COPY                     3
+              188 POP_EXCEPT
+              190 RERAISE                  1
+  ExceptionTable:
+    12 to 26 -> 162 [0]
+    162 to 178 -> 186 [1] lasti
+    184 to 184 -> 186 [1] lasti
+
+    # ===== <module>._safe_cv2.imwrite  args=('path', 'img', 'params')  stack=5 flags=0x13
+    # consts: None, 1, '.png'
+    # names: ('os', 'fspath', 'isascii', 'imencode', 'path', 'splitext', 'tofile')
+    # varnames: ('path', 'img', 'params', 'p', 'ok', 'buf')
+    # freevars: ('cv2', 'w0')  cellvars: ()
+                  0 COPY_FREE_VARS           2
+    
+     26           2 RESUME                   0
+    
+     27           4 LOAD_GLOBAL              1 (NULL + os)
+                 14 LOAD_ATTR                2 (fspath)
+                 34 LOAD_FAST                0 (path)
+                 36 CALL                     1
+                 44 STORE_FAST               3 (p)
+    
+     28          46 LOAD_FAST                3 (p)
+                 48 LOAD_ATTR                5 (NULL|self + isascii)
+                 68 CALL                     0
+                 76 POP_JUMP_IF_FALSE       21 (to 120)
+    
+     29          78 LOAD_FAST                2 (params)
+                 80 POP_JUMP_IF_NONE        10 (to 102)
+                 82 PUSH_NULL
+                 84 LOAD_DEREF               7 (w0)
+                 86 LOAD_FAST                3 (p)
+                 88 LOAD_FAST                1 (img)
+                 90 LOAD_FAST                2 (params)
+                 92 CALL                     3
+                100 RETURN_VALUE
+            >>  102 PUSH_NULL
+                104 LOAD_DEREF               7 (w0)
+                106 LOAD_FAST                3 (p)
+                108 LOAD_FAST                1 (img)
+                110 CALL                     2
+                118 RETURN_VALUE
+    
+     30     >>  120 LOAD_DEREF               6 (cv2)
+                122 LOAD_ATTR                7 (NULL|self + imencode)
+                142 LOAD_GLOBAL              0 (os)
+                152 LOAD_ATTR                8 (path)
+                172 LOAD_ATTR               11 (NULL|self + splitext)
+                192 LOAD_FAST                3 (p)
+                194 CALL                     1
+                202 LOAD_CONST               1 (1)
+                204 BINARY_SUBSCR
+                208 COPY                     1
+                210 POP_JUMP_IF_TRUE         2 (to 216)
+                212 POP_TOP
+                214 LOAD_CONST               2 ('.png')
+            >>  216 LOAD_FAST                1 (img)
+                218 LOAD_FAST                2 (params)
+                220 POP_JUMP_IF_NONE         2 (to 226)
+                222 LOAD_FAST                2 (params)
+                224 JUMP_FORWARD             1 (to 228)
+            >>  226 BUILD_LIST               0
+            >>  228 CALL                     3
+                236 UNPACK_SEQUENCE          2
+                240 STORE_FAST               4 (ok)
+                242 STORE_FAST               5 (buf)
+    
+     31         244 LOAD_FAST                4 (ok)
+                246 POP_JUMP_IF_FALSE       17 (to 282)
+    
+     32         248 LOAD_FAST                5 (buf)
+                250 LOAD_ATTR               13 (NULL|self + tofile)
+                270 LOAD_FAST                3 (p)
+                272 CALL                     1
+                280 POP_TOP
+    
+     33     >>  282 LOAD_FAST                4 (ok)
+                284 RETURN_VALUE
+
+    # ===== <module>._safe_cv2.imread  args=('path', 'flags')  stack=6 flags=0x13
+    # consts: None
+    # names: ('os', 'fspath', 'isascii', 'imdecode', 'fromfile', 'uint8', 'Exception')
+    # varnames: ('path', 'flags', 'p')
+    # freevars: ('cv2', 'np', 'r0')  cellvars: ()
+                  0 COPY_FREE_VARS           3
+    
+     35           2 RESUME                   0
+    
+     36           4 LOAD_GLOBAL              1 (NULL + os)
+                 14 LOAD_ATTR                2 (fspath)
+                 34 LOAD_FAST                0 (path)
+                 36 CALL                     1
+                 44 STORE_FAST               2 (p)
+    
+     37          46 LOAD_FAST                2 (p)
+                 48 LOAD_ATTR                5 (NULL|self + isascii)
+                 68 CALL                     0
+                 76 POP_JUMP_IF_FALSE        9 (to 96)
+    
+     38          78 PUSH_NULL
+                 80 LOAD_DEREF               5 (r0)
+                 82 LOAD_FAST                2 (p)
+                 84 LOAD_FAST                1 (flags)
+                 86 CALL                     2
+                 94 RETURN_VALUE
+    
+     39     >>   96 NOP
+    
+     40          98 LOAD_DEREF               3 (cv2)
+                100 LOAD_ATTR                7 (NULL|self + imdecode)
+                120 LOAD_DEREF               4 (np)
+                122 LOAD_ATTR                9 (NULL|self + fromfile)
+                142 LOAD_FAST                2 (p)
+                144 LOAD_DEREF               4 (np)
+                146 LOAD_ATTR               10 (uint8)
+                166 CALL                     2
+                174 LOAD_FAST                1 (flags)
+                176 CALL                     2
+                184 RETURN_VALUE
+            >>  186 PUSH_EXC_INFO
+    
+     41         188 LOAD_GLOBAL             12 (Exception)
+                198 CHECK_EXC_MATCH
+                200 POP_JUMP_IF_FALSE        3 (to 208)
+                202 POP_TOP
+    
+     42         204 POP_EXCEPT
+                206 RETURN_CONST             0 (None)
+    
+     41     >>  208 RERAISE                  0
+            >>  210 COPY                     3
+                212 POP_EXCEPT
+                214 RERAISE                  1
+    ExceptionTable:
+      98 to 182 -> 186 [0]
+      186 to 202 -> 210 [1] lasti
+      208 to 208 -> 210 [1] lasti
+
+  # ===== <module>.main  args=()  stack=10 flags=0x3
+  # consts: None, 'out', 'work', True, ('exist_ok',), 0, '__main__', 'inputs', 'EDIGENT_FFMPEG', 'ffmpeg', 'EDIGENT_FFPROBE', 'ffprobe', 'EDIGENT_U2NET', '', ('__name__', 'INPUTS', 'OUT', 'WORK', 'mfx', 'FFMPEG', 'FFPROBE', 'U2NET'), 'code_file', 'utf-8', ('encoding',), 'AI写的代码.py', 'exec', 6, ('limit',), <code <genexpr>>, 'error', -1500, '\n', -2500, False, ('ensure_ascii',), ('flush',), 'result', -3000, ('stdout', 'files')
+  # names: ('json', 'loads', 'sys', 'stdin', 'readline', 'os', 'makedirs', 'chdir', 'mediafx', '_safe_cv2', 'get', 'environ', 'open', 'read', 'io', 'StringIO', 'contextlib', 'redirect_stdout', 'exec', 'compile', 'BaseException', 'traceback', 'format_exc', 'getvalue', 'sorted', 'listdir', 'print', 'dumps')
+  # varnames: ('a', 'work', 'mfx', 'g', 'code', 'buf', 'err', 'text', 'files')
+  # freevars: ()  cellvars: ('out',)
+                0 MAKE_CELL                9 (out)
+  
+   46           2 RESUME                   0
+  
+   47           4 LOAD_GLOBAL              1 (NULL + json)
+               14 LOAD_ATTR                2 (loads)
+               34 LOAD_GLOBAL              4 (sys)
+               44 LOAD_ATTR                6 (stdin)
+               64 LOAD_ATTR                9 (NULL|self + readline)
+               84 CALL                     0
+               92 CALL                     1
+              100 STORE_FAST               0 (a)
+  
+   48         102 LOAD_FAST                0 (a)
+              104 LOAD_CONST               1 ('out')
+              106 BINARY_SUBSCR
+              110 LOAD_FAST                0 (a)
+              112 LOAD_CONST               2 ('work')
+              114 BINARY_SUBSCR
+              118 SWAP                     2
+              120 STORE_DEREF              9 (out)
+              122 STORE_FAST               1 (work)
+  
+   49         124 LOAD_GLOBAL             11 (NULL + os)
+              134 LOAD_ATTR               12 (makedirs)
+              154 LOAD_DEREF               9 (out)
+              156 LOAD_CONST               3 (True)
+              158 KW_NAMES                 4 (('exist_ok',))
+              160 CALL                     2
+              168 POP_TOP
+  
+   50         170 LOAD_GLOBAL             11 (NULL + os)
+              180 LOAD_ATTR               12 (makedirs)
+              200 LOAD_FAST                1 (work)
+              202 LOAD_CONST               3 (True)
+              204 KW_NAMES                 4 (('exist_ok',))
+              206 CALL                     2
+              214 POP_TOP
+  
+   51         216 LOAD_GLOBAL             11 (NULL + os)
+              226 LOAD_ATTR               14 (chdir)
+              246 LOAD_FAST                1 (work)
+              248 CALL                     1
+              256 POP_TOP
+  
+   52         258 LOAD_CONST               5 (0)
+              260 LOAD_CONST               0 (None)
+              262 IMPORT_NAME              8 (mediafx)
+              264 STORE_FAST               2 (mfx)
+  
+   53         266 LOAD_GLOBAL             19 (NULL + _safe_cv2)
+              276 CALL                     0
+              284 POP_TOP
+  
+   54         286 LOAD_CONST               6 ('__main__')
+              288 LOAD_FAST                0 (a)
+              290 LOAD_ATTR               21 (NULL|self + get)
+              310 LOAD_CONST               7 ('inputs')
+              312 CALL                     1
+              320 COPY                     1
+              322 POP_JUMP_IF_TRUE         2 (to 328)
+              324 POP_TOP
+              326 BUILD_MAP                0
+          >>  328 LOAD_DEREF               9 (out)
+              330 LOAD_FAST                1 (work)
+              332 LOAD_FAST                2 (mfx)
+  
+   55         334 LOAD_GLOBAL             10 (os)
+              344 LOAD_ATTR               22 (environ)
+              364 LOAD_ATTR               21 (NULL|self + get)
+              384 LOAD_CONST               8 ('EDIGENT_FFMPEG')
+              386 CALL                     1
+              394 COPY                     1
+              396 POP_JUMP_IF_TRUE         2 (to 402)
+              398 POP_TOP
+              400 LOAD_CONST               9 ('ffmpeg')
+          >>  402 LOAD_GLOBAL             10 (os)
+              412 LOAD_ATTR               22 (environ)
+              432 LOAD_ATTR               21 (NULL|self + get)
+              452 LOAD_CONST              10 ('EDIGENT_FFPROBE')
+              454 CALL                     1
+              462 COPY                     1
+              464 POP_JUMP_IF_TRUE         2 (to 470)
+              466 POP_TOP
+              468 LOAD_CONST              11 ('ffprobe')
+  
+   56     >>  470 LOAD_GLOBAL             10 (os)
+              480 LOAD_ATTR               22 (environ)
+              500 LOAD_ATTR               21 (NULL|self + get)
+              520 LOAD_CONST              12 ('EDIGENT_U2NET')
+              522 CALL                     1
+              530 COPY                     1
+              532 POP_JUMP_IF_TRUE         2 (to 538)
+              534 POP_TOP
+              536 LOAD_CONST              13 ('')
+  
+   54     >>  538 LOAD_CONST              14 (('__name__', 'INPUTS', 'OUT', 'WORK', 'mfx', 'FFMPEG', 'FFPROBE', 'U2NET'))
+              540 BUILD_CONST_KEY_MAP      8
+              542 STORE_FAST               3 (g)
+  
+   57         544 LOAD_GLOBAL             25 (NULL + open)
+              554 LOAD_FAST                0 (a)
+              556 LOAD_CONST              15 ('code_file')
+              558 BINARY_SUBSCR
+              562 LOAD_CONST              16 ('utf-8')
+              564 KW_NAMES                17 (('encoding',))
+              566 CALL                     2
+              574 LOAD_ATTR               27 (NULL|self + read)
+              594 CALL                     0
+              602 STORE_FAST               4 (code)
+  
+   58         604 LOAD_GLOBAL             29 (NULL + io)
+              614 LOAD_ATTR               30 (StringIO)
+              634 CALL                     0
+              642 STORE_FAST               5 (buf)
+  
+   59         644 LOAD_CONST               0 (None)
+              646 STORE_FAST               6 (err)
+  
+   60         648 LOAD_GLOBAL             33 (NULL + contextlib)
+              658 LOAD_ATTR               34 (redirect_stdout)
+              678 LOAD_FAST                5 (buf)
+              680 CALL                     1
+              688 BEFORE_WITH
+              690 POP_TOP
+  
+   61         692 NOP
+  
+   62         694 LOAD_GLOBAL             37 (NULL + exec)
+              704 LOAD_GLOBAL             39 (NULL + compile)
+              714 LOAD_FAST                4 (code)
+              716 LOAD_CONST              18 ('AI写的代码.py')
+              718 LOAD_CONST              19 ('exec')
+              720 CALL                     3
+              728 LOAD_FAST                3 (g)
+              730 CALL                     2
+              738 POP_TOP
+  
+   60     >>  740 LOAD_CONST               0 (None)
+              742 LOAD_CONST               0 (None)
+              744 LOAD_CONST               0 (None)
+              746 CALL                     2
+              754 POP_TOP
+  
+   65     >>  756 LOAD_FAST                5 (buf)
+              758 LOAD_ATTR               47 (NULL|self + getvalue)
+              778 CALL                     0
+              786 STORE_FAST               7 (text)
+  
+   66         788 LOAD_GLOBAL             49 (NULL + sorted)
+              798 LOAD_CLOSURE             9 (out)
+              800 BUILD_TUPLE              1
+              802 LOAD_CONST              22 (<code object <genexpr> at 0x000002D001718850, file "userpy.py", line 66>)
+              804 MAKE_FUNCTION            8 (closure)
+              806 LOAD_GLOBAL             11 (NULL + os)
+              816 LOAD_ATTR               50 (listdir)
+              836 LOAD_DEREF               9 (out)
+              838 CALL                     1
+              846 GET_ITER
+              848 CALL                     0
+              856 CALL                     1
+              864 STORE_FAST               8 (files)
+  
+   67         866 LOAD_FAST                6 (err)
+              868 POP_JUMP_IF_FALSE       53 (to 976)
+  
+   68         870 LOAD_GLOBAL             53 (NULL + print)
+              880 LOAD_GLOBAL              1 (NULL + json)
+              890 LOAD_ATTR               54 (dumps)
+              910 LOAD_CONST              23 ('error')
+              912 LOAD_FAST                7 (text)
+              914 POP_JUMP_IF_FALSE        8 (to 932)
+              916 LOAD_FAST                7 (text)
+              918 LOAD_CONST              24 (-1500)
+              920 LOAD_CONST               0 (None)
+              922 BINARY_SLICE
+              924 LOAD_CONST              25 ('\n')
+              926 BINARY_OP                0 (+)
+              930 JUMP_FORWARD             1 (to 934)
+          >>  932 LOAD_CONST              13 ('')
+          >>  934 LOAD_FAST                6 (err)
+              936 LOAD_CONST              26 (-2500)
+              938 LOAD_CONST               0 (None)
+              940 BINARY_SLICE
+              942 BINARY_OP                0 (+)
+              946 BUILD_MAP                1
+              948 LOAD_CONST              27 (False)
+              950 KW_NAMES                28 (('ensure_ascii',))
+              952 CALL                     2
+              960 LOAD_CONST               3 (True)
+              962 KW_NAMES                29 (('flush',))
+              964 CALL                     2
+              972 POP_TOP
+              974 RETURN_CONST             0 (None)
+  
+   70     >>  976 LOAD_GLOBAL             53 (NULL + print)
+              986 LOAD_GLOBAL              1 (NULL + json)
+              996 LOAD_ATTR               54 (dumps)
+             1016 LOAD_CONST              30 ('result')
+             1018 LOAD_FAST                7 (text)
+             1020 LOAD_CONST              31 (-3000)
+             1022 LOAD_CONST               0 (None)
+             1024 BINARY_SLICE
+             1026 LOAD_FAST                8 (files)
+             1028 LOAD_CONST              32 (('stdout', 'files'))
+             1030 BUILD_CONST_KEY_MAP      2
+             1032 BUILD_MAP                1
+             1034 LOAD_CONST              27 (False)
+             1036 KW_NAMES                28 (('ensure_ascii',))
+             1038 CALL                     2
+             1046 LOAD_CONST               3 (True)
+             1048 KW_NAMES                29 (('flush',))
+             1050 CALL                     2
+             1058 POP_TOP
+             1060 RETURN_CONST             0 (None)
+          >> 1062 PUSH_EXC_INFO
+  
+   63        1064 LOAD_GLOBAL             40 (BaseException)
+             1074 CHECK_EXC_MATCH
+             1076 POP_JUMP_IF_FALSE       25 (to 1128)
+             1078 POP_TOP
+  
+   64        1080 LOAD_GLOBAL             43 (NULL + traceback)
+             1090 LOAD_ATTR               44 (format_exc)
+             1110 LOAD_CONST              20 (6)
+             1112 KW_NAMES                21 (('limit',))
+             1114 CALL                     1
+             1122 STORE_FAST               6 (err)
+             1124 POP_EXCEPT
+             1126 JUMP_BACKWARD          194 (to 740)
+  
+   63     >> 1128 RERAISE                  0
+          >> 1130 COPY                     3
+             1132 POP_EXCEPT
+             1134 RERAISE                  1
+  
+   60     >> 1136 PUSH_EXC_INFO
+             1138 WITH_EXCEPT_START
+             1140 POP_JUMP_IF_TRUE         1 (to 1144)
+             1142 RERAISE                  2
+          >> 1144 POP_TOP
+             1146 POP_EXCEPT
+             1148 POP_TOP
+             1150 POP_TOP
+             1152 JUMP_BACKWARD          199 (to 756)
+          >> 1154 COPY                     3
+             1156 POP_EXCEPT
+             1158 RERAISE                  1
+  ExceptionTable:
+    690 to 690 -> 1136 [1] lasti
+    694 to 738 -> 1062 [1]
+    1062 to 1122 -> 1130 [2] lasti
+    1124 to 1126 -> 1136 [1] lasti
+    1128 to 1128 -> 1130 [2] lasti
+    1130 to 1134 -> 1136 [1] lasti
+    1136 to 1144 -> 1154 [3] lasti
+
+    # ===== <module>.main.<genexpr>  args=('.0',)  stack=7 flags=0x33
+    # consts: None
+    # names: ('os', 'path', 'isfile', 'join')
+    # varnames: ('.0', 'f')
+    # freevars: ('out',)  cellvars: ()
+                  0 COPY_FREE_VARS           1
+    
+     66           2 RETURN_GENERATOR
+                  4 POP_TOP
+                  6 RESUME                   0
+                  8 LOAD_FAST                0 (.0)
+            >>   10 FOR_ITER                98 (to 210)
+                 14 STORE_FAST               1 (f)
+                 16 LOAD_GLOBAL              0 (os)
+                 26 LOAD_ATTR                2 (path)
+                 46 LOAD_ATTR                5 (NULL|self + isfile)
+                 66 LOAD_GLOBAL              0 (os)
+                 76 LOAD_ATTR                2 (path)
+                 96 LOAD_ATTR                7 (NULL|self + join)
+                116 LOAD_DEREF               2 (out)
+                118 LOAD_FAST                1 (f)
+                120 CALL                     2
+                128 CALL                     1
+                136 POP_JUMP_IF_TRUE         1 (to 140)
+                138 JUMP_BACKWARD           65 (to 10)
+            >>  140 LOAD_GLOBAL              0 (os)
+                150 LOAD_ATTR                2 (path)
+                170 LOAD_ATTR                7 (NULL|self + join)
+                190 LOAD_DEREF               2 (out)
+                192 LOAD_FAST                1 (f)
+                194 CALL                     2
+                202 YIELD_VALUE              1
+                204 RESUME                   1
+                206 POP_TOP
+                208 JUMP_BACKWARD          100 (to 10)
+            >>  210 END_FOR
+                212 RETURN_CONST             0 (None)
+            >>  214 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                216 RERAISE                  1
+    ExceptionTable:
+      6 to 136 -> 214 [0] lasti
+      140 to 212 -> 214 [0] lasti

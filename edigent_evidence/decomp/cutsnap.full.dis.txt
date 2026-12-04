@@ -1,0 +1,3089 @@
+
+# ===== <module>  args=()  stack=16 flags=0x0
+# consts: '修剪口：把「人说话的片段」的头和尾挪到干净的位置——不吞自己的字，不带上一句的尾巴 / 下一句的开头。\n铭仔 2026-11-26：AI 剪的口播「每一句都把前一句的声音剪掉、后一句的声音也剪掉，要不然就留点儿」。\n原因：① 贴着语音识别给的字的时间切，那个时间能偏 0.3–0.5 秒；② 一点余量不留；③ 没有淡入淡出。\n\n做法（不靠大模型，换什么模型都一样）：\n  每一刀在原位置前后试一排候选点 →\n  ① 用本机语音识别「听」从这个点开始 / 到这个点结束的那几秒，看有没有多出来的字、有没有少字（合格区）；\n  ② 合格区里挑声音最低的地方（两个字之间的低谷）；头：离原位置最近的低谷，尾：最早的那个低谷；\n     话连着说、没有低谷：头取「前一句的尾巴刚好没了」的地方，尾取「最后一个字刚好听全」再晚一点；\n     原位置本来就在停顿里：不折腾，只按留白微调；\n  ③ 低谷是一段真的停顿：头留 0.08 秒进气，尾留 0.12 秒收音。\n没有语音识别 / 识别判断不了（唱歌、方言、太吵）：只按音量低谷就近取。\n\n一行 JSON 进（stdin），进度一行一行出，最后一行 {"result": {...}}。调优见 开发者文档「修剪口」和 D:\\AI-Cache\\edigent\\cuttune。\n', 0, None, 'EDIGENT_FFMPEG', 'ffmpeg', 'EDIGENT_MODELS', '..', 'models', 'CREATE_NO_WINDOW', 16000, 0.36, 0.6, 0.45, 0.03, 2.6, 4.0, -33.0, -28.0, 0.06, 3, -30.0, 0.08, 0.12, 30.0, 0.25, ('back', 'fwd_head', 'fwd_tail', 'step', 'listen', 'near_deep', 'deep_floor', 'valley', 'flat_tail', 'min_zone', 'silence', 'lead', 'hold', 'free_pull', 'free_range'), '对嗯啊哦诶哎欸那', '啊哦哈呢吧嘛呀哟啦哇嗯', '0123456789', '零一二三四五六七八九', ('lazy_pinyin',), <code say>, <code num_cn>, <code units>, <code edge>, <code Ear>, 'Ear', <code decode>, <code Clip>, 'Clip', <code pick_side>, True, <code run>, '__main__', 'result', False, ('ensure_ascii',), ('flush',), 'error', (None, None, True)
+# names: ('__doc__', 'json', 'os', 're', 'subprocess', 'sys', 'numpy', 'np', 'environ', 'get', 'FFMPEG', 'path', 'join', 'dirname', 'abspath', '__file__', 'MODELS', 'getattr', 'NOWIN', 'SR', 'CFG', 'set', 'FILL_HEAD', 'FILL_TAIL', 'dict', 'zip', 'NUM', 'pypinyin', 'lazy_pinyin', 'Exception', 'say', 'num_cn', 'units', 'edge', 'Ear', 'decode', 'Clip', 'pick_side', 'run', '__name__', 'print', 'dumps', 'loads', 'stdin', 'readline', 'e', 'str')
+# varnames: ()
+# freevars: ()  cellvars: ()
+  0           0 RESUME                   0
+
+  1           2 LOAD_CONST               0 ('修剪口：把「人说话的片段」的头和尾挪到干净的位置——不吞自己的字，不带上一句的尾巴 / 下一句的开头。\n铭仔 2026-11-26：AI 剪的口播「每一句都把前一句的声音剪掉、后一句的声音也剪掉，要不然就留点儿」。\n原因：① 贴着语音识别给的字的时间切，那个时间能偏 0.3–0.5 秒；② 一点余量不留；③ 没有淡入淡出。\n\n做法（不靠大模型，换什么模型都一样）：\n  每一刀在原位置前后试一排候选点 →\n  ① 用本机语音识别「听」从这个点开始 / 到这个点结束的那几秒，看有没有多出来的字、有没有少字（合格区）；\n  ② 合格区里挑声音最低的地方（两个字之间的低谷）；头：离原位置最近的低谷，尾：最早的那个低谷；\n     话连着说、没有低谷：头取「前一句的尾巴刚好没了」的地方，尾取「最后一个字刚好听全」再晚一点；\n     原位置本来就在停顿里：不折腾，只按留白微调；\n  ③ 低谷是一段真的停顿：头留 0.08 秒进气，尾留 0.12 秒收音。\n没有语音识别 / 识别判断不了（唱歌、方言、太吵）：只按音量低谷就近取。\n\n一行 JSON 进（stdin），进度一行一行出，最后一行 {"result": {...}}。调优见 开发者文档「修剪口」和 D:\\AI-Cache\\edigent\\cuttune。\n')
+              4 STORE_NAME               0 (__doc__)
+
+ 16           6 LOAD_CONST               1 (0)
+              8 LOAD_CONST               2 (None)
+             10 IMPORT_NAME              1 (json)
+             12 STORE_NAME               1 (json)
+
+ 17          14 LOAD_CONST               1 (0)
+             16 LOAD_CONST               2 (None)
+             18 IMPORT_NAME              2 (os)
+             20 STORE_NAME               2 (os)
+
+ 18          22 LOAD_CONST               1 (0)
+             24 LOAD_CONST               2 (None)
+             26 IMPORT_NAME              3 (re)
+             28 STORE_NAME               3 (re)
+
+ 19          30 LOAD_CONST               1 (0)
+             32 LOAD_CONST               2 (None)
+             34 IMPORT_NAME              4 (subprocess)
+             36 STORE_NAME               4 (subprocess)
+
+ 20          38 LOAD_CONST               1 (0)
+             40 LOAD_CONST               2 (None)
+             42 IMPORT_NAME              5 (sys)
+             44 STORE_NAME               5 (sys)
+
+ 22          46 LOAD_CONST               1 (0)
+             48 LOAD_CONST               2 (None)
+             50 IMPORT_NAME              6 (numpy)
+             52 STORE_NAME               7 (np)
+
+ 24          54 LOAD_NAME                2 (os)
+             56 LOAD_ATTR               16 (environ)
+             76 LOAD_ATTR               19 (NULL|self + get)
+             96 LOAD_CONST               3 ('EDIGENT_FFMPEG')
+             98 CALL                     1
+            106 COPY                     1
+            108 POP_JUMP_IF_TRUE         2 (to 114)
+            110 POP_TOP
+            112 LOAD_CONST               4 ('ffmpeg')
+        >>  114 STORE_NAME              10 (FFMPEG)
+
+ 25         116 LOAD_NAME                2 (os)
+            118 LOAD_ATTR               16 (environ)
+            138 LOAD_ATTR               19 (NULL|self + get)
+            158 LOAD_CONST               5 ('EDIGENT_MODELS')
+            160 CALL                     1
+            168 COPY                     1
+            170 POP_JUMP_IF_TRUE        79 (to 330)
+            172 POP_TOP
+            174 LOAD_NAME                2 (os)
+            176 LOAD_ATTR               22 (path)
+            196 LOAD_ATTR               25 (NULL|self + join)
+            216 LOAD_NAME                2 (os)
+            218 LOAD_ATTR               22 (path)
+            238 LOAD_ATTR               27 (NULL|self + dirname)
+            258 LOAD_NAME                2 (os)
+            260 LOAD_ATTR               22 (path)
+            280 LOAD_ATTR               29 (NULL|self + abspath)
+            300 LOAD_NAME               15 (__file__)
+            302 CALL                     1
+            310 CALL                     1
+            318 LOAD_CONST               6 ('..')
+            320 LOAD_CONST               7 ('models')
+            322 CALL                     3
+        >>  330 STORE_NAME              16 (MODELS)
+
+ 26         332 PUSH_NULL
+            334 LOAD_NAME               17 (getattr)
+            336 LOAD_NAME                4 (subprocess)
+            338 LOAD_CONST               8 ('CREATE_NO_WINDOW')
+            340 LOAD_CONST               1 (0)
+            342 CALL                     3
+            350 STORE_NAME              18 (NOWIN)
+
+ 27         352 LOAD_CONST               9 (16000)
+            354 STORE_NAME              19 (SR)
+
+ 31         356 LOAD_CONST              10 (0.36)
+
+ 32         358 LOAD_CONST              11 (0.6)
+
+ 33         360 LOAD_CONST              12 (0.45)
+
+ 34         362 LOAD_CONST              13 (0.03)
+
+ 35         364 LOAD_CONST              14 (2.6)
+
+ 36         366 LOAD_CONST              15 (4.0)
+
+ 37         368 LOAD_CONST              16 (-33.0)
+
+ 38         370 LOAD_CONST              17 (-28.0)
+
+ 39         372 LOAD_CONST              18 (0.06)
+
+ 40         374 LOAD_CONST              19 (3)
+
+ 41         376 LOAD_CONST              20 (-30.0)
+
+ 42         378 LOAD_CONST              21 (0.08)
+
+ 43         380 LOAD_CONST              22 (0.12)
+
+ 44         382 LOAD_CONST              23 (30.0)
+
+ 45         384 LOAD_CONST              24 (0.25)
+
+ 30         386 LOAD_CONST              25 (('back', 'fwd_head', 'fwd_tail', 'step', 'listen', 'near_deep', 'deep_floor', 'valley', 'flat_tail', 'min_zone', 'silence', 'lead', 'hold', 'free_pull', 'free_range'))
+            388 BUILD_CONST_KEY_MAP     15
+            390 STORE_NAME              20 (CFG)
+
+ 47         392 PUSH_NULL
+            394 LOAD_NAME               21 (set)
+            396 LOAD_CONST              26 ('对嗯啊哦诶哎欸那')
+            398 CALL                     1
+            406 STORE_NAME              22 (FILL_HEAD)
+
+ 48         408 PUSH_NULL
+            410 LOAD_NAME               21 (set)
+            412 LOAD_CONST              27 ('啊哦哈呢吧嘛呀哟啦哇嗯')
+            414 CALL                     1
+            422 STORE_NAME              23 (FILL_TAIL)
+
+ 50         424 PUSH_NULL
+            426 LOAD_NAME               24 (dict)
+            428 PUSH_NULL
+            430 LOAD_NAME               25 (zip)
+            432 LOAD_CONST              28 ('0123456789')
+            434 LOAD_CONST              29 ('零一二三四五六七八九')
+            436 CALL                     2
+            444 CALL                     1
+            452 STORE_NAME              26 (NUM)
+
+ 51         454 NOP
+
+ 52         456 LOAD_CONST               1 (0)
+            458 LOAD_CONST              30 (('lazy_pinyin',))
+            460 IMPORT_NAME             27 (pypinyin)
+            462 IMPORT_FROM             28 (lazy_pinyin)
+            464 STORE_NAME              28 (lazy_pinyin)
+            466 POP_TOP
+
+ 57     >>  468 LOAD_CONST              31 (<code object say at 0x0000022670F56120, file "cutsnap.py", line 57>)
+            470 MAKE_FUNCTION            0
+            472 STORE_NAME              30 (say)
+
+ 61         474 LOAD_CONST              32 (<code object num_cn at 0x0000022670F64E30, file "cutsnap.py", line 61>)
+            476 MAKE_FUNCTION            0
+            478 STORE_NAME              31 (num_cn)
+
+ 78         480 LOAD_CONST              33 (<code object units at 0x0000022670BDF2F0, file "cutsnap.py", line 78>)
+            482 MAKE_FUNCTION            0
+            484 STORE_NAME              32 (units)
+
+ 87         486 LOAD_CONST              34 (<code object edge at 0x0000022670E09AD0, file "cutsnap.py", line 87>)
+            488 MAKE_FUNCTION            0
+            490 STORE_NAME              33 (edge)
+
+113         492 PUSH_NULL
+            494 LOAD_BUILD_CLASS
+            496 LOAD_CONST              35 (<code object Ear at 0x0000022670F2A790, file "cutsnap.py", line 113>)
+            498 MAKE_FUNCTION            0
+            500 LOAD_CONST              36 ('Ear')
+            502 CALL                     2
+            510 STORE_NAME              34 (Ear)
+
+148         512 LOAD_CONST              37 (<code object decode at 0x0000022670DB6C30, file "cutsnap.py", line 148>)
+            514 MAKE_FUNCTION            0
+            516 STORE_NAME              35 (decode)
+
+156         518 PUSH_NULL
+            520 LOAD_BUILD_CLASS
+            522 LOAD_CONST              38 (<code object Clip at 0x0000022670F3A4C0, file "cutsnap.py", line 156>)
+            524 MAKE_FUNCTION            0
+            526 LOAD_CONST              39 ('Clip')
+            528 CALL                     2
+            536 STORE_NAME              36 (Clip)
+
+175         538 LOAD_CONST              40 (<code object pick_side at 0x00000226710660F0, file "cutsnap.py", line 175>)
+            540 MAKE_FUNCTION            0
+            542 STORE_NAME              37 (pick_side)
+
+268         544 LOAD_CONST              49 ((None, None, True))
+            546 LOAD_CONST              42 (<code object run at 0x0000022670DC91C0, file "cutsnap.py", line 268>)
+            548 MAKE_FUNCTION            1 (defaults)
+            550 STORE_NAME              38 (run)
+
+291         552 LOAD_NAME               39 (__name__)
+            554 LOAD_CONST              43 ('__main__')
+            556 COMPARE_OP              40 (==)
+            560 POP_JUMP_IF_FALSE       78 (to 718)
+
+292         562 NOP
+
+293         564 PUSH_NULL
+            566 LOAD_NAME               40 (print)
+            568 PUSH_NULL
+            570 LOAD_NAME                1 (json)
+            572 LOAD_ATTR               82 (dumps)
+            592 LOAD_CONST              44 ('result')
+            594 PUSH_NULL
+            596 LOAD_NAME               38 (run)
+            598 PUSH_NULL
+            600 LOAD_NAME                1 (json)
+            602 LOAD_ATTR               84 (loads)
+            622 LOAD_NAME                5 (sys)
+            624 LOAD_ATTR               86 (stdin)
+            644 LOAD_ATTR               89 (NULL|self + readline)
+            664 CALL                     0
+            672 CALL                     1
+            680 CALL                     1
+            688 BUILD_MAP                1
+            690 LOAD_CONST              45 (False)
+            692 KW_NAMES                46 (('ensure_ascii',))
+            694 CALL                     2
+            702 LOAD_CONST              41 (True)
+            704 KW_NAMES                47 (('flush',))
+            706 CALL                     2
+            714 POP_TOP
+            716 RETURN_CONST             2 (None)
+
+291     >>  718 RETURN_CONST             2 (None)
+        >>  720 PUSH_EXC_INFO
+
+ 53         722 LOAD_NAME               29 (Exception)
+            724 CHECK_EXC_MATCH
+            726 POP_JUMP_IF_FALSE        5 (to 738)
+            728 POP_TOP
+
+ 54         730 LOAD_CONST               2 (None)
+            732 STORE_NAME              28 (lazy_pinyin)
+            734 POP_EXCEPT
+            736 JUMP_BACKWARD          135 (to 468)
+
+ 53     >>  738 RERAISE                  0
+        >>  740 COPY                     3
+            742 POP_EXCEPT
+            744 RERAISE                  1
+        >>  746 PUSH_EXC_INFO
+
+294         748 LOAD_NAME               29 (Exception)
+            750 CHECK_EXC_MATCH
+            752 POP_JUMP_IF_FALSE       46 (to 846)
+            754 STORE_NAME              45 (e)
+
+295         756 PUSH_NULL
+            758 LOAD_NAME               40 (print)
+            760 PUSH_NULL
+            762 LOAD_NAME                1 (json)
+            764 LOAD_ATTR               82 (dumps)
+            784 LOAD_CONST              48 ('error')
+            786 PUSH_NULL
+            788 LOAD_NAME               46 (str)
+            790 LOAD_NAME               45 (e)
+            792 CALL                     1
+            800 BUILD_MAP                1
+            802 LOAD_CONST              45 (False)
+            804 KW_NAMES                46 (('ensure_ascii',))
+            806 CALL                     2
+            814 LOAD_CONST              41 (True)
+            816 KW_NAMES                47 (('flush',))
+            818 CALL                     2
+            826 POP_TOP
+            828 POP_EXCEPT
+            830 LOAD_CONST               2 (None)
+            832 STORE_NAME              45 (e)
+            834 DELETE_NAME             45 (e)
+            836 RETURN_CONST             2 (None)
+        >>  838 LOAD_CONST               2 (None)
+            840 STORE_NAME              45 (e)
+            842 DELETE_NAME             45 (e)
+            844 RERAISE                  1
+
+294     >>  846 RERAISE                  0
+        >>  848 COPY                     3
+            850 POP_EXCEPT
+            852 RERAISE                  1
+ExceptionTable:
+  456 to 466 -> 720 [0]
+  564 to 714 -> 746 [0]
+  720 to 732 -> 740 [1] lasti
+  738 to 738 -> 740 [1] lasti
+  746 to 754 -> 848 [1] lasti
+  756 to 826 -> 838 [1] lasti
+  838 to 846 -> 848 [1] lasti
+
+  # ===== <module>.say  args=()  stack=6 flags=0xb
+  # consts: None, False, ('ensure_ascii',), True, ('flush',)
+  # names: ('print', 'json', 'dumps')
+  # varnames: ('k',)
+  # freevars: ()  cellvars: ()
+   57           0 RESUME                   0
+  
+   58           2 LOAD_GLOBAL              1 (NULL + print)
+               12 LOAD_GLOBAL              3 (NULL + json)
+               22 LOAD_ATTR                4 (dumps)
+               42 LOAD_FAST                0 (k)
+               44 LOAD_CONST               1 (False)
+               46 KW_NAMES                 2 (('ensure_ascii',))
+               48 CALL                     2
+               56 LOAD_CONST               3 (True)
+               58 KW_NAMES                 4 (('flush',))
+               60 CALL                     2
+               68 POP_TOP
+               70 RETURN_CONST             0 (None)
+
+  # ===== <module>.num_cn  args=('s',)  stack=5 flags=0x3
+  # consts: None, <code rd>, '\\d+'
+  # names: ('re', 'sub')
+  # varnames: ('s', 'rd')
+  # freevars: ()  cellvars: ()
+   61           0 RESUME                   0
+  
+   62           2 LOAD_CONST               1 (<code object rd at 0x0000022671048630, file "cutsnap.py", line 62>)
+                4 MAKE_FUNCTION            0
+                6 STORE_FAST               1 (rd)
+  
+   75           8 LOAD_GLOBAL              1 (NULL + re)
+               18 LOAD_ATTR                2 (sub)
+               38 LOAD_CONST               2 ('\\d+')
+               40 LOAD_FAST                1 (rd)
+               42 LOAD_FAST                0 (s)
+               44 CALL                     3
+               52 RETURN_VALUE
+
+    # ===== <module>.num_cn.rd  args=('m',)  stack=6 flags=0x13
+    # consts: None, 0, 10000, 1, '0', '', <code <genexpr>>, ('', '十', '百', '千'), '十', '零'
+    # names: ('int', 'group', 'len', 'join', 'str', 'enumerate', 'NUM', 'endswith', 'any')
+    # varnames: ('m', 'n', 'out', 'units', 'c', 'ds', 'i', 'd', 'u')
+    # freevars: ()  cellvars: ()
+     62           0 RESUME                   0
+    
+     63           2 LOAD_GLOBAL              1 (NULL + int)
+                 12 LOAD_FAST                0 (m)
+                 14 LOAD_ATTR                3 (NULL|self + group)
+                 34 LOAD_CONST               1 (0)
+                 36 CALL                     1
+                 44 CALL                     1
+                 52 STORE_FAST               1 (n)
+    
+     64          54 LOAD_FAST                1 (n)
+                 56 LOAD_CONST               2 (10000)
+                 58 COMPARE_OP              92 (>=)
+                 62 POP_JUMP_IF_TRUE        52 (to 168)
+                 64 LOAD_GLOBAL              5 (NULL + len)
+                 74 LOAD_FAST                0 (m)
+                 76 LOAD_ATTR                3 (NULL|self + group)
+                 96 LOAD_CONST               1 (0)
+                 98 CALL                     1
+                106 CALL                     1
+                114 LOAD_CONST               3 (1)
+                116 COMPARE_OP              68 (>)
+                120 POP_JUMP_IF_FALSE       62 (to 246)
+                122 LOAD_FAST                0 (m)
+                124 LOAD_ATTR                3 (NULL|self + group)
+                144 LOAD_CONST               1 (0)
+                146 CALL                     1
+                154 LOAD_CONST               1 (0)
+                156 BINARY_SUBSCR
+                160 LOAD_CONST               4 ('0')
+                162 COMPARE_OP              40 (==)
+                166 POP_JUMP_IF_FALSE       39 (to 246)
+    
+     65     >>  168 LOAD_CONST               5 ('')
+                170 LOAD_ATTR                7 (NULL|self + join)
+                190 LOAD_CONST               6 (<code object <genexpr> at 0x0000022670F3A1F0, file "cutsnap.py", line 65>)
+                192 MAKE_FUNCTION            0
+                194 LOAD_FAST                0 (m)
+                196 LOAD_ATTR                3 (NULL|self + group)
+                216 LOAD_CONST               1 (0)
+                218 CALL                     1
+                226 GET_ITER
+                228 CALL                     0
+                236 CALL                     1
+                244 RETURN_VALUE
+    
+     66     >>  246 LOAD_CONST               5 ('')
+                248 BUILD_LIST               0
+                250 LOAD_CONST               7 (('', '十', '百', '千'))
+                252 LIST_EXTEND              1
+                254 STORE_FAST               3 (units)
+                256 STORE_FAST               2 (out)
+    
+     67         258 LOAD_GLOBAL              9 (NULL + str)
+                268 LOAD_FAST                1 (n)
+                270 CALL                     1
+                278 GET_ITER
+                280 LOAD_FAST_AND_CLEAR      4 (c)
+                282 SWAP                     2
+                284 BUILD_LIST               0
+                286 SWAP                     2
+            >>  288 FOR_ITER                13 (to 318)
+                292 STORE_FAST               4 (c)
+                294 LOAD_GLOBAL              1 (NULL + int)
+                304 LOAD_FAST                4 (c)
+                306 CALL                     1
+                314 LIST_APPEND              2
+                316 JUMP_BACKWARD           15 (to 288)
+            >>  318 END_FOR
+                320 STORE_FAST               5 (ds)
+                322 STORE_FAST               4 (c)
+    
+     68         324 LOAD_GLOBAL             11 (NULL + enumerate)
+                334 LOAD_FAST                5 (ds)
+                336 CALL                     1
+                344 GET_ITER
+            >>  346 FOR_ITER               113 (to 576)
+                350 UNPACK_SEQUENCE          2
+                354 STORE_FAST               6 (i)
+                356 STORE_FAST               7 (d)
+    
+     69         358 LOAD_FAST                3 (units)
+                360 LOAD_GLOBAL              5 (NULL + len)
+                370 LOAD_FAST                5 (ds)
+                372 CALL                     1
+                380 LOAD_CONST               3 (1)
+                382 BINARY_OP               10 (-)
+                386 LOAD_FAST                6 (i)
+                388 BINARY_OP               10 (-)
+                392 BINARY_SUBSCR
+                396 STORE_FAST               8 (u)
+    
+     70         398 LOAD_FAST                7 (d)
+                400 POP_JUMP_IF_FALSE       42 (to 486)
+    
+     71         402 LOAD_FAST                2 (out)
+                404 LOAD_FAST                7 (d)
+                406 LOAD_CONST               3 (1)
+                408 COMPARE_OP              40 (==)
+                412 POP_JUMP_IF_FALSE       12 (to 438)
+                414 LOAD_FAST                8 (u)
+                416 LOAD_CONST               8 ('十')
+                418 COMPARE_OP              40 (==)
+                422 POP_JUMP_IF_FALSE        7 (to 438)
+                424 LOAD_FAST                6 (i)
+                426 LOAD_CONST               1 (0)
+                428 COMPARE_OP              40 (==)
+                432 POP_JUMP_IF_FALSE        2 (to 438)
+                434 LOAD_CONST               5 ('')
+                436 JUMP_FORWARD            17 (to 472)
+            >>  438 LOAD_GLOBAL             12 (NUM)
+                448 LOAD_GLOBAL              9 (NULL + str)
+                458 LOAD_FAST                7 (d)
+                460 CALL                     1
+                468 BINARY_SUBSCR
+            >>  472 LOAD_FAST                8 (u)
+                474 BINARY_OP                0 (+)
+                478 BINARY_OP               13 (+=)
+                482 STORE_FAST               2 (out)
+                484 JUMP_BACKWARD           70 (to 346)
+    
+     72     >>  486 LOAD_FAST                2 (out)
+                488 POP_JUMP_IF_TRUE         1 (to 492)
+                490 JUMP_BACKWARD           73 (to 346)
+            >>  492 LOAD_FAST                2 (out)
+                494 LOAD_ATTR               15 (NULL|self + endswith)
+                514 LOAD_CONST               9 ('零')
+                516 CALL                     1
+                524 POP_JUMP_IF_FALSE        1 (to 528)
+                526 JUMP_BACKWARD           91 (to 346)
+            >>  528 LOAD_GLOBAL             17 (NULL + any)
+                538 LOAD_FAST                5 (ds)
+                540 LOAD_FAST                6 (i)
+                542 LOAD_CONST               3 (1)
+                544 BINARY_OP                0 (+)
+                548 LOAD_CONST               0 (None)
+                550 BINARY_SLICE
+                552 CALL                     1
+                560 POP_JUMP_IF_TRUE         1 (to 564)
+                562 JUMP_BACKWARD          109 (to 346)
+    
+     73     >>  564 LOAD_FAST                2 (out)
+                566 LOAD_CONST               9 ('零')
+                568 BINARY_OP               13 (+=)
+                572 STORE_FAST               2 (out)
+                574 JUMP_BACKWARD          115 (to 346)
+    
+     68     >>  576 END_FOR
+    
+     74         578 LOAD_FAST                2 (out)
+                580 COPY                     1
+                582 POP_JUMP_IF_TRUE         2 (to 588)
+                584 POP_TOP
+                586 LOAD_CONST               9 ('零')
+            >>  588 RETURN_VALUE
+            >>  590 SWAP                     2
+                592 POP_TOP
+    
+     67         594 SWAP                     2
+                596 STORE_FAST               4 (c)
+                598 RERAISE                  0
+    ExceptionTable:
+      284 to 318 -> 590 [2]
+
+      # ===== <module>.num_cn.rd.<genexpr>  args=('.0',)  stack=3 flags=0x33
+      # consts: None
+      # names: ('NUM',)
+      # varnames: ('.0', 'c')
+      # freevars: ()  cellvars: ()
+       65           0 RETURN_GENERATOR
+                    2 POP_TOP
+                    4 RESUME                   0
+                    6 LOAD_FAST                0 (.0)
+              >>    8 FOR_ITER                13 (to 38)
+                   12 STORE_FAST               1 (c)
+                   14 LOAD_GLOBAL              0 (NUM)
+                   24 LOAD_FAST                1 (c)
+                   26 BINARY_SUBSCR
+                   30 YIELD_VALUE              1
+                   32 RESUME                   1
+                   34 POP_TOP
+                   36 JUMP_BACKWARD           15 (to 8)
+              >>   38 END_FOR
+                   40 RETURN_CONST             0 (None)
+              >>   42 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                   44 RERAISE                  1
+      ExceptionTable:
+        4 to 40 -> 42 [0] lasti
+
+  # ===== <module>.units  args=('s',)  stack=6 flags=0x3
+  # consts: '比对用的单位：有拼音库就按不带声调的拼音（前后鼻音不分），没有就按字。', '[^\\u4e00-\\u9fff0-9a-zA-Z]', '', 'g'
+  # names: ('re', 'sub', 'num_cn', 'lazy_pinyin', 'rstrip', 'list')
+  # varnames: ('s', 'x')
+  # freevars: ()  cellvars: ()
+   78           0 RESUME                   0
+  
+   80           2 LOAD_GLOBAL              1 (NULL + re)
+               12 LOAD_ATTR                2 (sub)
+               32 LOAD_CONST               1 ('[^\\u4e00-\\u9fff0-9a-zA-Z]')
+               34 LOAD_CONST               2 ('')
+               36 LOAD_FAST                0 (s)
+               38 COPY                     1
+               40 POP_JUMP_IF_TRUE         2 (to 46)
+               42 POP_TOP
+               44 LOAD_CONST               2 ('')
+          >>   46 CALL                     3
+               54 STORE_FAST               0 (s)
+  
+   81          56 LOAD_GLOBAL              5 (NULL + num_cn)
+               66 LOAD_FAST                0 (s)
+               68 CALL                     1
+               76 STORE_FAST               0 (s)
+  
+   82          78 LOAD_GLOBAL              6 (lazy_pinyin)
+               88 POP_JUMP_IF_FALSE       51 (to 192)
+  
+   83          90 LOAD_GLOBAL              7 (NULL + lazy_pinyin)
+              100 LOAD_FAST                0 (s)
+              102 CALL                     1
+              110 GET_ITER
+              112 LOAD_FAST_AND_CLEAR      1 (x)
+              114 SWAP                     2
+              116 BUILD_LIST               0
+              118 SWAP                     2
+          >>  120 FOR_ITER                19 (to 162)
+              124 STORE_FAST               1 (x)
+              126 LOAD_FAST                1 (x)
+              128 LOAD_ATTR                9 (NULL|self + rstrip)
+              148 LOAD_CONST               3 ('g')
+              150 CALL                     1
+              158 LIST_APPEND              2
+              160 JUMP_BACKWARD           21 (to 120)
+          >>  162 END_FOR
+              164 SWAP                     2
+              166 STORE_FAST               1 (x)
+              168 LOAD_GLOBAL             11 (NULL + list)
+              178 LOAD_FAST                0 (s)
+              180 CALL                     1
+              188 BUILD_TUPLE              2
+              190 RETURN_VALUE
+  
+   84     >>  192 LOAD_GLOBAL             11 (NULL + list)
+              202 LOAD_FAST                0 (s)
+              204 CALL                     1
+              212 LOAD_GLOBAL             11 (NULL + list)
+              222 LOAD_FAST                0 (s)
+              224 CALL                     1
+              232 BUILD_TUPLE              2
+              234 RETURN_VALUE
+          >>  236 SWAP                     2
+              238 POP_TOP
+  
+   83         240 SWAP                     2
+              242 STORE_FAST               1 (x)
+              244 RERAISE                  0
+  ExceptionTable:
+    116 to 162 -> 236 [2]
+
+  # ===== <module>.edge  args=('heard', 'want', 'head')  stack=11 flags=0x3
+  # consts: '听到的 heard 和想要的 want 在开头（head）或结尾对不对得上。返回 (多了几个字, 少了几个字)；对不上返回 (99, 99)。', (99, 99), None, -1, 0, 2, 1, 4, 6, <code <genexpr>>, 0.75
+  # names: ('units', 'FILL_HEAD', 'FILL_TAIL', 'len', 'min', 'range', 'sum')
+  # varnames: ('heard', 'want', 'head', 'a', 'ac', 'b', '_', 'fill', 'skip', 'best', 'n', 'sk', 'aa', 'extra', 'miss', 'r')
+  # freevars: ()  cellvars: ('x', 'y')
+                0 MAKE_CELL               16 (x)
+                2 MAKE_CELL               17 (y)
+  
+   87           4 RESUME                   0
+  
+   89           6 LOAD_GLOBAL              1 (NULL + units)
+               16 LOAD_FAST                0 (heard)
+               18 CALL                     1
+               26 LOAD_GLOBAL              1 (NULL + units)
+               36 LOAD_FAST                1 (want)
+               38 CALL                     1
+               46 SWAP                     2
+               48 UNPACK_SEQUENCE          2
+               52 STORE_FAST               3 (a)
+               54 STORE_FAST               4 (ac)
+               56 UNPACK_SEQUENCE          2
+               60 STORE_FAST               5 (b)
+               62 STORE_FAST               6 (_)
+  
+   90          64 LOAD_FAST                5 (b)
+               66 POP_JUMP_IF_TRUE         1 (to 70)
+  
+   91          68 RETURN_CONST             1 ((99, 99))
+  
+   92     >>   70 LOAD_FAST                2 (head)
+               72 POP_JUMP_IF_TRUE        24 (to 122)
+  
+   93          74 LOAD_FAST                3 (a)
+               76 LOAD_CONST               2 (None)
+               78 LOAD_CONST               2 (None)
+               80 LOAD_CONST               3 (-1)
+               82 BUILD_SLICE              3
+               84 BINARY_SUBSCR
+               88 LOAD_FAST                4 (ac)
+               90 LOAD_CONST               2 (None)
+               92 LOAD_CONST               2 (None)
+               94 LOAD_CONST               3 (-1)
+               96 BUILD_SLICE              3
+               98 BINARY_SUBSCR
+              102 LOAD_FAST                5 (b)
+              104 LOAD_CONST               2 (None)
+              106 LOAD_CONST               2 (None)
+              108 LOAD_CONST               3 (-1)
+              110 BUILD_SLICE              3
+              112 BINARY_SUBSCR
+              116 STORE_FAST               5 (b)
+              118 STORE_FAST               4 (ac)
+              120 STORE_FAST               3 (a)
+  
+   94     >>  122 LOAD_FAST                2 (head)
+              124 POP_JUMP_IF_FALSE        6 (to 138)
+              126 LOAD_GLOBAL              2 (FILL_HEAD)
+              136 JUMP_FORWARD             5 (to 148)
+          >>  138 LOAD_GLOBAL              4 (FILL_TAIL)
+          >>  148 STORE_FAST               7 (fill)
+  
+   95         150 LOAD_CONST               4 (0)
+              152 STORE_FAST               8 (skip)
+  
+   96         154 LOAD_FAST                8 (skip)
+              156 LOAD_GLOBAL              7 (NULL + len)
+              166 LOAD_FAST                4 (ac)
+              168 CALL                     1
+              176 COMPARE_OP               2 (<)
+              180 POP_JUMP_IF_FALSE       95 (to 372)
+              182 LOAD_FAST                8 (skip)
+              184 LOAD_CONST               5 (2)
+              186 COMPARE_OP               2 (<)
+              190 POP_JUMP_IF_FALSE       90 (to 372)
+              192 LOAD_FAST                4 (ac)
+              194 LOAD_FAST                8 (skip)
+              196 BINARY_SUBSCR
+              200 LOAD_FAST                7 (fill)
+              202 CONTAINS_OP              0
+              204 POP_JUMP_IF_FALSE       83 (to 372)
+              206 LOAD_FAST                8 (skip)
+              208 LOAD_GLOBAL              7 (NULL + len)
+              218 LOAD_FAST                5 (b)
+              220 CALL                     1
+              228 COMPARE_OP              92 (>=)
+              232 POP_JUMP_IF_TRUE        11 (to 256)
+              234 LOAD_FAST                3 (a)
+              236 LOAD_FAST                8 (skip)
+              238 BINARY_SUBSCR
+              242 LOAD_FAST                5 (b)
+              244 LOAD_CONST               4 (0)
+              246 BINARY_SUBSCR
+              250 COMPARE_OP              55 (!=)
+              254 POP_JUMP_IF_FALSE       58 (to 372)
+  
+   97     >>  256 LOAD_FAST                8 (skip)
+              258 LOAD_CONST               6 (1)
+              260 BINARY_OP               13 (+=)
+              264 STORE_FAST               8 (skip)
+  
+   96         266 LOAD_FAST                8 (skip)
+              268 LOAD_GLOBAL              7 (NULL + len)
+              278 LOAD_FAST                4 (ac)
+              280 CALL                     1
+              288 COMPARE_OP               2 (<)
+              292 POP_JUMP_IF_FALSE       39 (to 372)
+              294 LOAD_FAST                8 (skip)
+              296 LOAD_CONST               5 (2)
+              298 COMPARE_OP               2 (<)
+              302 POP_JUMP_IF_FALSE       34 (to 372)
+              304 LOAD_FAST                4 (ac)
+              306 LOAD_FAST                8 (skip)
+              308 BINARY_SUBSCR
+              312 LOAD_FAST                7 (fill)
+              314 CONTAINS_OP              0
+              316 POP_JUMP_IF_FALSE       27 (to 372)
+              318 LOAD_FAST                8 (skip)
+              320 LOAD_GLOBAL              7 (NULL + len)
+              330 LOAD_FAST                5 (b)
+              332 CALL                     1
+              340 COMPARE_OP              92 (>=)
+              344 POP_JUMP_IF_FALSE        1 (to 348)
+              346 JUMP_BACKWARD           46 (to 256)
+          >>  348 LOAD_FAST                3 (a)
+              350 LOAD_FAST                8 (skip)
+              352 BINARY_SUBSCR
+              356 LOAD_FAST                5 (b)
+              358 LOAD_CONST               4 (0)
+              360 BINARY_SUBSCR
+              364 COMPARE_OP              55 (!=)
+              368 POP_JUMP_IF_FALSE        1 (to 372)
+              370 JUMP_BACKWARD           58 (to 256)
+  
+   98     >>  372 LOAD_CONST               1 ((99, 99))
+              374 STORE_FAST               9 (best)
+  
+   99         376 LOAD_GLOBAL              9 (NULL + min)
+              386 LOAD_GLOBAL              7 (NULL + len)
+              396 LOAD_FAST                5 (b)
+              398 CALL                     1
+              406 LOAD_CONST               7 (4)
+              408 CALL                     2
+              416 STORE_FAST              10 (n)
+  
+  100         418 LOAD_GLOBAL             11 (NULL + range)
+              428 LOAD_FAST                8 (skip)
+              430 LOAD_CONST               6 (1)
+              432 BINARY_OP                0 (+)
+              436 CALL                     1
+              444 GET_ITER
+          >>  446 FOR_ITER               163 (to 776)
+              450 STORE_FAST              11 (sk)
+  
+  101         452 LOAD_FAST                3 (a)
+              454 LOAD_FAST               11 (sk)
+              456 LOAD_CONST               2 (None)
+              458 BINARY_SLICE
+              460 STORE_FAST              12 (aa)
+  
+  102         462 LOAD_GLOBAL             11 (NULL + range)
+              472 LOAD_CONST               4 (0)
+              474 LOAD_CONST               8 (6)
+              476 CALL                     2
+              484 GET_ITER
+          >>  486 FOR_ITER               141 (to 772)
+              490 STORE_FAST              13 (extra)
+  
+  103         492 LOAD_GLOBAL             11 (NULL + range)
+              502 LOAD_CONST               4 (0)
+              504 LOAD_CONST               7 (4)
+              506 CALL                     2
+              514 GET_ITER
+          >>  516 FOR_ITER               124 (to 768)
+              520 STORE_FAST              14 (miss)
+  
+  104         522 LOAD_FAST               12 (aa)
+              524 LOAD_FAST               13 (extra)
+              526 LOAD_FAST               13 (extra)
+              528 LOAD_FAST               10 (n)
+              530 BINARY_OP                0 (+)
+              534 LOAD_FAST               14 (miss)
+              536 BINARY_OP               10 (-)
+              540 BINARY_SLICE
+              542 LOAD_FAST                5 (b)
+              544 LOAD_FAST               14 (miss)
+              546 LOAD_FAST               10 (n)
+              548 BINARY_SLICE
+              550 SWAP                     2
+              552 STORE_DEREF             16 (x)
+              554 STORE_DEREF             17 (y)
+  
+  105         556 LOAD_DEREF              17 (y)
+              558 POP_JUMP_IF_FALSE       23 (to 606)
+              560 LOAD_GLOBAL              7 (NULL + len)
+              570 LOAD_DEREF              16 (x)
+              572 CALL                     1
+              580 LOAD_GLOBAL              7 (NULL + len)
+              590 LOAD_DEREF              17 (y)
+              592 CALL                     1
+              600 COMPARE_OP               2 (<)
+              604 POP_JUMP_IF_FALSE        1 (to 608)
+  
+  106     >>  606 JUMP_BACKWARD           46 (to 516)
+  
+  107     >>  608 LOAD_GLOBAL             13 (NULL + sum)
+              618 LOAD_CLOSURE            16 (x)
+              620 LOAD_CLOSURE            17 (y)
+              622 BUILD_TUPLE              2
+              624 LOAD_CONST               9 (<code object <genexpr> at 0x0000022670F65030, file "cutsnap.py", line 107>)
+              626 MAKE_FUNCTION            8 (closure)
+              628 LOAD_GLOBAL             11 (NULL + range)
+              638 LOAD_GLOBAL              7 (NULL + len)
+              648 LOAD_DEREF              17 (y)
+              650 CALL                     1
+              658 CALL                     1
+              666 GET_ITER
+              668 CALL                     0
+              676 CALL                     1
+              684 LOAD_GLOBAL              7 (NULL + len)
+              694 LOAD_DEREF              17 (y)
+              696 CALL                     1
+              704 BINARY_OP               11 (/)
+              708 STORE_FAST              15 (r)
+  
+  108         710 LOAD_FAST               15 (r)
+              712 LOAD_CONST              10 (0.75)
+              714 COMPARE_OP              92 (>=)
+              718 POP_JUMP_IF_TRUE         1 (to 722)
+              720 JUMP_BACKWARD          103 (to 516)
+          >>  722 LOAD_FAST               13 (extra)
+              724 LOAD_FAST               14 (miss)
+              726 BINARY_OP                0 (+)
+              730 LOAD_GLOBAL             13 (NULL + sum)
+              740 LOAD_FAST                9 (best)
+              742 CALL                     1
+              750 COMPARE_OP               2 (<)
+              754 POP_JUMP_IF_TRUE         1 (to 758)
+              756 JUMP_BACKWARD          121 (to 516)
+  
+  109     >>  758 LOAD_FAST               13 (extra)
+              760 LOAD_FAST               14 (miss)
+              762 BUILD_TUPLE              2
+              764 STORE_FAST               9 (best)
+              766 JUMP_BACKWARD          126 (to 516)
+  
+  103     >>  768 END_FOR
+              770 JUMP_BACKWARD          143 (to 486)
+  
+  102     >>  772 END_FOR
+              774 JUMP_BACKWARD          165 (to 446)
+  
+  100     >>  776 END_FOR
+  
+  110         778 LOAD_FAST                9 (best)
+              780 RETURN_VALUE
+
+    # ===== <module>.edge.<genexpr>  args=('.0',)  stack=4 flags=0x33
+    # consts: 1, None
+    # names: ()
+    # varnames: ('.0', 'i')
+    # freevars: ('x', 'y')  cellvars: ()
+                  0 COPY_FREE_VARS           2
+    
+    107           2 RETURN_GENERATOR
+                  4 POP_TOP
+                  6 RESUME                   0
+                  8 LOAD_FAST                0 (.0)
+            >>   10 FOR_ITER                18 (to 50)
+                 14 STORE_FAST               1 (i)
+                 16 LOAD_DEREF               2 (x)
+                 18 LOAD_FAST                1 (i)
+                 20 BINARY_SUBSCR
+                 24 LOAD_DEREF               3 (y)
+                 26 LOAD_FAST                1 (i)
+                 28 BINARY_SUBSCR
+                 32 COMPARE_OP              40 (==)
+                 36 POP_JUMP_IF_TRUE         1 (to 40)
+                 38 JUMP_BACKWARD           15 (to 10)
+            >>   40 LOAD_CONST               0 (1)
+                 42 YIELD_VALUE              1
+                 44 RESUME                   1
+                 46 POP_TOP
+                 48 JUMP_BACKWARD           20 (to 10)
+            >>   50 END_FOR
+                 52 RETURN_CONST             1 (None)
+            >>   54 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                 56 RERAISE                  1
+    ExceptionTable:
+      6 to 36 -> 54 [0] lasti
+      40 to 52 -> 54 [0] lasti
+
+  # ===== <module>.Ear  args=()  stack=2 flags=0x0
+  # consts: 'Ear', '本机语音识别当「耳朵」。默认用安装包自带的 SenseVoice：它是听到什么写什么；Whisper 会按语感把没说完的字补全（切掉半个字它也说是完整的），\n    当裁判反而不准（11-26 实测：同一套考题 SenseVoice 27/34，Whisper 25/34）。都没有就是 None（只按音量）。', None, <code __init__>, <code hear>, (None,)
+  # names: ('__name__', '__module__', '__qualname__', '__doc__', '__init__', 'hear')
+  # varnames: ()
+  # freevars: ()  cellvars: ()
+  113           0 RESUME                   0
+                2 LOAD_NAME                0 (__name__)
+                4 STORE_NAME               1 (__module__)
+                6 LOAD_CONST               0 ('Ear')
+                8 STORE_NAME               2 (__qualname__)
+  
+  114          10 LOAD_CONST               1 ('本机语音识别当「耳朵」。默认用安装包自带的 SenseVoice：它是听到什么写什么；Whisper 会按语感把没说完的字补全（切掉半个字它也说是完整的），\n    当裁判反而不准（11-26 实测：同一套考题 SenseVoice 27/34，Whisper 25/34）。都没有就是 None（只按音量）。')
+               12 STORE_NAME               3 (__doc__)
+  
+  117          14 LOAD_CONST               5 ((None,))
+               16 LOAD_CONST               3 (<code object __init__ at 0x0000022670D6F720, file "cutsnap.py", line 117>)
+               18 MAKE_FUNCTION            1 (defaults)
+               20 STORE_NAME               4 (__init__)
+  
+  139          22 LOAD_CONST               4 (<code object hear at 0x0000022671049AC0, file "cutsnap.py", line 139>)
+               24 MAKE_FUNCTION            0
+               26 STORE_NAME               5 (hear)
+               28 RETURN_CONST             2 (None)
+
+    # ===== <module>.Ear.__init__  args=('self', 'prefer')  stack=7 flags=0x3
+    # consts: None, (None, None), 'whisper', ('faster-whisper-large-v3', 'faster-whisper-medium'), 'model.bin', 0, ('WhisperModel',), 'cuda', 'float16', ('device', 'compute_type'), 'sensevoice-small', 'model.int8.onnx', 'tokens.txt', False, 4, 'auto', ('model', 'tokens', 'use_itn', 'num_threads', 'language'), 'sensevoice'
+    # names: ('kind', 'm', 'os', 'path', 'join', 'MODELS', 'isfile', 'faster_whisper', 'WhisperModel', 'Exception', 'sherpa_onnx', 'OfflineRecognizer', 'from_sense_voice')
+    # varnames: ('self', 'prefer', 'name', 'p', 'WhisperModel', 'sherpa_onnx', 'sv')
+    # freevars: ()  cellvars: ()
+    117           0 RESUME                   0
+    
+    118           2 LOAD_CONST               1 ((None, None))
+                  4 UNPACK_SEQUENCE          2
+                  8 LOAD_FAST                0 (self)
+                 10 STORE_ATTR               0 (kind)
+                 20 LOAD_FAST                0 (self)
+                 22 STORE_ATTR               1 (m)
+    
+    119          32 LOAD_FAST                1 (prefer)
+                 34 LOAD_CONST               2 ('whisper')
+                 36 COMPARE_OP              40 (==)
+                 40 POP_JUMP_IF_FALSE      136 (to 314)
+    
+    120          42 LOAD_CONST               3 (('faster-whisper-large-v3', 'faster-whisper-medium'))
+                 44 GET_ITER
+            >>   46 FOR_ITER               131 (to 312)
+                 50 STORE_FAST               2 (name)
+    
+    121          52 LOAD_GLOBAL              4 (os)
+                 62 LOAD_ATTR                6 (path)
+                 82 LOAD_ATTR                9 (NULL|self + join)
+                102 LOAD_GLOBAL             10 (MODELS)
+                112 LOAD_FAST                2 (name)
+                114 CALL                     2
+                122 STORE_FAST               3 (p)
+    
+    122         124 LOAD_GLOBAL              4 (os)
+                134 LOAD_ATTR                6 (path)
+                154 LOAD_ATTR               13 (NULL|self + isfile)
+                174 LOAD_GLOBAL              4 (os)
+                184 LOAD_ATTR                6 (path)
+                204 LOAD_ATTR                9 (NULL|self + join)
+                224 LOAD_FAST                3 (p)
+                226 LOAD_CONST               4 ('model.bin')
+                228 CALL                     2
+                236 CALL                     1
+                244 POP_JUMP_IF_TRUE         1 (to 248)
+                246 JUMP_BACKWARD          101 (to 46)
+    
+    123     >>  248 NOP
+    
+    124         250 LOAD_CONST               5 (0)
+                252 LOAD_CONST               6 (('WhisperModel',))
+                254 IMPORT_NAME              7 (faster_whisper)
+                256 IMPORT_FROM              8 (WhisperModel)
+                258 STORE_FAST               4 (WhisperModel)
+                260 POP_TOP
+    
+    125         262 PUSH_NULL
+                264 LOAD_FAST                4 (WhisperModel)
+                266 LOAD_FAST                3 (p)
+                268 LOAD_CONST               7 ('cuda')
+                270 LOAD_CONST               8 ('float16')
+                272 KW_NAMES                 9 (('device', 'compute_type'))
+                274 CALL                     3
+                282 LOAD_FAST                0 (self)
+                284 STORE_ATTR               1 (m)
+                294 LOAD_CONST               2 ('whisper')
+                296 LOAD_FAST                0 (self)
+                298 STORE_ATTR               0 (kind)
+    
+    126         308 POP_TOP
+                310 RETURN_CONST             0 (None)
+    
+    120     >>  312 END_FOR
+    
+    129     >>  314 LOAD_FAST                1 (prefer)
+                316 LOAD_CONST               2 ('whisper')
+                318 COMPARE_OP              55 (!=)
+                322 POP_JUMP_IF_FALSE      146 (to 616)
+    
+    130         324 NOP
+    
+    131         326 LOAD_CONST               5 (0)
+                328 LOAD_CONST               0 (None)
+                330 IMPORT_NAME             10 (sherpa_onnx)
+                332 STORE_FAST               5 (sherpa_onnx)
+    
+    132         334 LOAD_GLOBAL              4 (os)
+                344 LOAD_ATTR                6 (path)
+                364 LOAD_ATTR                9 (NULL|self + join)
+                384 LOAD_GLOBAL             10 (MODELS)
+                394 LOAD_CONST              10 ('sensevoice-small')
+                396 CALL                     2
+                404 STORE_FAST               6 (sv)
+    
+    133         406 LOAD_FAST                5 (sherpa_onnx)
+                408 LOAD_ATTR               22 (OfflineRecognizer)
+                428 LOAD_ATTR               25 (NULL|self + from_sense_voice)
+                448 LOAD_GLOBAL              4 (os)
+                458 LOAD_ATTR                6 (path)
+                478 LOAD_ATTR                9 (NULL|self + join)
+                498 LOAD_FAST                6 (sv)
+                500 LOAD_CONST              11 ('model.int8.onnx')
+                502 CALL                     2
+                510 LOAD_GLOBAL              4 (os)
+                520 LOAD_ATTR                6 (path)
+                540 LOAD_ATTR                9 (NULL|self + join)
+                560 LOAD_FAST                6 (sv)
+                562 LOAD_CONST              12 ('tokens.txt')
+                564 CALL                     2
+    
+    134         572 LOAD_CONST              13 (False)
+                574 LOAD_CONST              14 (4)
+                576 LOAD_CONST              15 ('auto')
+    
+    133         578 KW_NAMES                16 (('model', 'tokens', 'use_itn', 'num_threads', 'language'))
+                580 CALL                     5
+                588 LOAD_FAST                0 (self)
+                590 STORE_ATTR               1 (m)
+    
+    135         600 LOAD_CONST              17 ('sensevoice')
+                602 LOAD_FAST                0 (self)
+                604 STORE_ATTR               0 (kind)
+                614 RETURN_CONST             0 (None)
+    
+    129     >>  616 RETURN_CONST             0 (None)
+            >>  618 PUSH_EXC_INFO
+    
+    127         620 LOAD_GLOBAL             18 (Exception)
+                630 CHECK_EXC_MATCH
+                632 POP_JUMP_IF_FALSE        4 (to 642)
+                634 POP_TOP
+    
+    128         636 POP_EXCEPT
+                638 EXTENDED_ARG             1
+                640 JUMP_BACKWARD          298 (to 46)
+    
+    127     >>  642 RERAISE                  0
+            >>  644 COPY                     3
+                646 POP_EXCEPT
+                648 RERAISE                  1
+            >>  650 PUSH_EXC_INFO
+    
+    136         652 LOAD_GLOBAL             18 (Exception)
+                662 CHECK_EXC_MATCH
+                664 POP_JUMP_IF_FALSE        3 (to 672)
+                666 POP_TOP
+    
+    137         668 POP_EXCEPT
+                670 RETURN_CONST             0 (None)
+    
+    136     >>  672 RERAISE                  0
+            >>  674 COPY                     3
+                676 POP_EXCEPT
+                678 RERAISE                  1
+    ExceptionTable:
+      250 to 306 -> 618 [1]
+      326 to 612 -> 650 [0]
+      618 to 634 -> 644 [2] lasti
+      642 to 642 -> 644 [2] lasti
+      650 to 666 -> 674 [1] lasti
+      672 to 672 -> 674 [1] lasti
+
+    # ===== <module>.Ear.hear  args=('self', 'x')  stack=8 flags=0x3
+    # consts: None, 2, 'whisper', 'zh', 3, False, '以下是普通话的句子。', ('language', 'beam_size', 'condition_on_previous_text', 'initial_prompt'), '', <code <genexpr>>, '<\\|[^|]*\\|>'
+    # names: ('np', 'concatenate', 'zeros', 'SR', 'float32', 'kind', 'm', 'transcribe', 'join', 'create_stream', 'accept_waveform', 'decode_stream', 're', 'sub', 'result', 'text')
+    # varnames: ('self', 'x', 'segs', '_', 'st')
+    # freevars: ()  cellvars: ()
+    139           0 RESUME                   0
+    
+    140           2 LOAD_GLOBAL              1 (NULL + np)
+                 12 LOAD_ATTR                2 (concatenate)
+                 32 LOAD_GLOBAL              1 (NULL + np)
+                 42 LOAD_ATTR                4 (zeros)
+                 62 LOAD_GLOBAL              6 (SR)
+                 72 LOAD_CONST               1 (2)
+                 74 BINARY_OP                2 (//)
+                 78 LOAD_GLOBAL              0 (np)
+                 88 LOAD_ATTR                8 (float32)
+                108 CALL                     2
+                116 LOAD_FAST                1 (x)
+                118 LOAD_GLOBAL              1 (NULL + np)
+                128 LOAD_ATTR                4 (zeros)
+                148 LOAD_GLOBAL              6 (SR)
+                158 LOAD_CONST               1 (2)
+                160 BINARY_OP                2 (//)
+                164 LOAD_GLOBAL              0 (np)
+                174 LOAD_ATTR                8 (float32)
+                194 CALL                     2
+                202 BUILD_LIST               3
+                204 CALL                     1
+                212 STORE_FAST               1 (x)
+    
+    141         214 LOAD_FAST                0 (self)
+                216 LOAD_ATTR               10 (kind)
+                236 LOAD_CONST               2 ('whisper')
+                238 COMPARE_OP              40 (==)
+                242 POP_JUMP_IF_FALSE       59 (to 362)
+    
+    142         244 LOAD_FAST                0 (self)
+                246 LOAD_ATTR               12 (m)
+                266 LOAD_ATTR               15 (NULL|self + transcribe)
+                286 LOAD_FAST                1 (x)
+                288 LOAD_CONST               3 ('zh')
+                290 LOAD_CONST               4 (3)
+                292 LOAD_CONST               5 (False)
+                294 LOAD_CONST               6 ('以下是普通话的句子。')
+                296 KW_NAMES                 7 (('language', 'beam_size', 'condition_on_previous_text', 'initial_prompt'))
+                298 CALL                     5
+                306 UNPACK_SEQUENCE          2
+                310 STORE_FAST               2 (segs)
+                312 STORE_FAST               3 (_)
+    
+    143         314 LOAD_CONST               8 ('')
+                316 LOAD_ATTR               17 (NULL|self + join)
+                336 LOAD_CONST               9 (<code object <genexpr> at 0x0000022670F65130, file "cutsnap.py", line 143>)
+                338 MAKE_FUNCTION            0
+                340 LOAD_FAST                2 (segs)
+                342 GET_ITER
+                344 CALL                     0
+                352 CALL                     1
+                360 RETURN_VALUE
+    
+    144     >>  362 LOAD_FAST                0 (self)
+                364 LOAD_ATTR               12 (m)
+                384 LOAD_ATTR               19 (NULL|self + create_stream)
+                404 CALL                     0
+                412 STORE_FAST               4 (st)
+                414 LOAD_FAST                4 (st)
+                416 LOAD_ATTR               21 (NULL|self + accept_waveform)
+                436 LOAD_GLOBAL              6 (SR)
+                446 LOAD_FAST                1 (x)
+                448 CALL                     2
+                456 POP_TOP
+                458 LOAD_FAST                0 (self)
+                460 LOAD_ATTR               12 (m)
+                480 LOAD_ATTR               23 (NULL|self + decode_stream)
+                500 LOAD_FAST                4 (st)
+                502 CALL                     1
+                510 POP_TOP
+    
+    145         512 LOAD_GLOBAL             25 (NULL + re)
+                522 LOAD_ATTR               26 (sub)
+                542 LOAD_CONST              10 ('<\\|[^|]*\\|>')
+                544 LOAD_CONST               8 ('')
+                546 LOAD_FAST                4 (st)
+                548 LOAD_ATTR               28 (result)
+                568 LOAD_ATTR               30 (text)
+                588 CALL                     3
+                596 RETURN_VALUE
+
+      # ===== <module>.Ear.hear.<genexpr>  args=('.0',)  stack=2 flags=0x33
+      # consts: None
+      # names: ('text',)
+      # varnames: ('.0', 's')
+      # freevars: ()  cellvars: ()
+      143           0 RETURN_GENERATOR
+                    2 POP_TOP
+                    4 RESUME                   0
+                    6 LOAD_FAST                0 (.0)
+              >>    8 FOR_ITER                16 (to 44)
+                   12 STORE_FAST               1 (s)
+                   14 LOAD_FAST                1 (s)
+                   16 LOAD_ATTR                0 (text)
+                   36 YIELD_VALUE              1
+                   38 RESUME                   1
+                   40 POP_TOP
+                   42 JUMP_BACKWARD           18 (to 8)
+              >>   44 END_FOR
+                   46 RETURN_CONST             0 (None)
+              >>   48 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                   50 RERAISE                  1
+      ExceptionTable:
+        4 to 46 -> 48 [0] lasti
+
+  # ===== <module>.decode  args=('path', 'a', 'b')  stack=21 flags=0x3
+  # consts: None, 0.0, '-nostdin', '-loglevel', 'error', '-ss', '.3f', '-t', '-i', '-vn', '-f', 's16le', '-ac', '1', '-ar', '-', True, 120, ('capture_output', 'creationflags', 'stdin', 'timeout'), 2, 32768.0
+  # names: ('max', 'subprocess', 'run', 'FFMPEG', 'str', 'SR', 'NOWIN', 'DEVNULL', 'stdout', 'len', 'np', 'frombuffer', 'int16', 'astype', 'float32')
+  # varnames: ('path', 'a', 'b', 'r', 'out')
+  # freevars: ()  cellvars: ()
+  148           0 RESUME                   0
+  
+  149           2 LOAD_GLOBAL              1 (NULL + max)
+               12 LOAD_CONST               1 (0.0)
+               14 LOAD_FAST                1 (a)
+               16 CALL                     2
+               24 STORE_FAST               1 (a)
+  
+  150          26 LOAD_GLOBAL              3 (NULL + subprocess)
+               36 LOAD_ATTR                4 (run)
+               56 LOAD_GLOBAL              6 (FFMPEG)
+               66 LOAD_CONST               2 ('-nostdin')
+               68 LOAD_CONST               3 ('-loglevel')
+               70 LOAD_CONST               4 ('error')
+               72 LOAD_CONST               5 ('-ss')
+               74 LOAD_FAST                1 (a)
+               76 LOAD_CONST               6 ('.3f')
+               78 FORMAT_VALUE             4 (with format)
+               80 LOAD_CONST               7 ('-t')
+               82 LOAD_FAST                2 (b)
+               84 LOAD_FAST                1 (a)
+               86 BINARY_OP               10 (-)
+               90 LOAD_CONST               6 ('.3f')
+               92 FORMAT_VALUE             4 (with format)
+               94 LOAD_CONST               8 ('-i')
+               96 LOAD_FAST                0 (path)
+               98 LOAD_CONST               9 ('-vn')
+              100 LOAD_CONST              10 ('-f')
+              102 LOAD_CONST              11 ('s16le')
+              104 LOAD_CONST              12 ('-ac')
+              106 LOAD_CONST              13 ('1')
+              108 LOAD_CONST              14 ('-ar')
+              110 LOAD_GLOBAL              9 (NULL + str)
+              120 LOAD_GLOBAL             10 (SR)
+              130 CALL                     1
+              138 LOAD_CONST              15 ('-')
+              140 BUILD_LIST              18
+  
+  151         142 LOAD_CONST              16 (True)
+              144 LOAD_GLOBAL             12 (NOWIN)
+              154 LOAD_GLOBAL              2 (subprocess)
+              164 LOAD_ATTR               14 (DEVNULL)
+              184 LOAD_CONST              17 (120)
+  
+  150         186 KW_NAMES                18 (('capture_output', 'creationflags', 'stdin', 'timeout'))
+              188 CALL                     5
+              196 STORE_FAST               3 (r)
+  
+  152         198 LOAD_FAST                3 (r)
+              200 LOAD_ATTR               16 (stdout)
+              220 LOAD_CONST               0 (None)
+              222 LOAD_GLOBAL             19 (NULL + len)
+              232 LOAD_FAST                3 (r)
+              234 LOAD_ATTR               16 (stdout)
+              254 CALL                     1
+              262 LOAD_CONST              19 (2)
+              264 BINARY_OP                2 (//)
+              268 LOAD_CONST              19 (2)
+              270 BINARY_OP                5 (*)
+              274 BINARY_SLICE
+              276 STORE_FAST               4 (out)
+  
+  153         278 LOAD_GLOBAL             21 (NULL + np)
+              288 LOAD_ATTR               22 (frombuffer)
+              308 LOAD_FAST                4 (out)
+              310 LOAD_GLOBAL             20 (np)
+              320 LOAD_ATTR               24 (int16)
+              340 CALL                     2
+              348 LOAD_ATTR               27 (NULL|self + astype)
+              368 LOAD_GLOBAL             20 (np)
+              378 LOAD_ATTR               28 (float32)
+              398 CALL                     1
+              406 LOAD_CONST              20 (32768.0)
+              408 BINARY_OP               11 (/)
+              412 LOAD_FAST                1 (a)
+              414 BUILD_TUPLE              2
+              416 RETURN_VALUE
+
+  # ===== <module>.Clip  args=()  stack=2 flags=0x0
+  # consts: 'Clip', <code __init__>, <code cut>, <code db>, None, (1.6,), (0.015,)
+  # names: ('__name__', '__module__', '__qualname__', '__init__', 'cut', 'db')
+  # varnames: ()
+  # freevars: ()  cellvars: ()
+  156           0 RESUME                   0
+                2 LOAD_NAME                0 (__name__)
+                4 STORE_NAME               1 (__module__)
+                6 LOAD_CONST               0 ('Clip')
+                8 STORE_NAME               2 (__qualname__)
+  
+  157          10 LOAD_CONST               5 ((1.6,))
+               12 LOAD_CONST               1 (<code object __init__ at 0x0000022670D70170, file "cutsnap.py", line 157>)
+               14 MAKE_FUNCTION            1 (defaults)
+               16 STORE_NAME               3 (__init__)
+  
+  167          18 LOAD_CONST               2 (<code object cut at 0x0000022670BC3030, file "cutsnap.py", line 167>)
+               20 MAKE_FUNCTION            0
+               22 STORE_NAME               4 (cut)
+  
+  170          24 LOAD_CONST               6 ((0.015,))
+               26 LOAD_CONST               3 (<code object db at 0x0000022670BC2EB0, file "cutsnap.py", line 170>)
+               28 MAKE_FUNCTION            1 (defaults)
+               30 STORE_NAME               5 (db)
+               32 RETURN_CONST             4 (None)
+
+    # ===== <module>.Clip.__init__  args=('self', 'c', 'pad')  stack=7 flags=0x3
+    # consts: None, 'src', 'end', 'file', 'words', 0.03, 0, 1, 2, 'text', '', <code <genexpr>>, -1
+    # names: ('c', 'float', 'src', 'end', 'decode', 'pcm', 't0', 'len', 'SR', 't1', 'get', 'join', 'strip', 'want', 'last_word_end')
+    # varnames: ('self', 'c', 'pad', 'ws', 'w', 'mid')
+    # freevars: ()  cellvars: ()
+    157           0 RESUME                   0
+    
+    158           2 LOAD_FAST                1 (c)
+                  4 LOAD_FAST                0 (self)
+                  6 STORE_ATTR               0 (c)
+    
+    159          16 LOAD_GLOBAL              3 (NULL + float)
+                 26 LOAD_FAST                1 (c)
+                 28 LOAD_CONST               1 ('src')
+                 30 BINARY_SUBSCR
+                 34 CALL                     1
+                 42 LOAD_GLOBAL              3 (NULL + float)
+                 52 LOAD_FAST                1 (c)
+                 54 LOAD_CONST               2 ('end')
+                 56 BINARY_SUBSCR
+                 60 CALL                     1
+                 68 SWAP                     2
+                 70 LOAD_FAST                0 (self)
+                 72 STORE_ATTR               2 (src)
+                 82 LOAD_FAST                0 (self)
+                 84 STORE_ATTR               3 (end)
+    
+    160          94 LOAD_GLOBAL              9 (NULL + decode)
+                104 LOAD_FAST                1 (c)
+                106 LOAD_CONST               3 ('file')
+                108 BINARY_SUBSCR
+                112 LOAD_FAST                0 (self)
+                114 LOAD_ATTR                4 (src)
+                134 LOAD_FAST                2 (pad)
+                136 BINARY_OP               10 (-)
+                140 LOAD_FAST                0 (self)
+                142 LOAD_ATTR                6 (end)
+                162 LOAD_FAST                2 (pad)
+                164 BINARY_OP                0 (+)
+                168 CALL                     3
+                176 UNPACK_SEQUENCE          2
+                180 LOAD_FAST                0 (self)
+                182 STORE_ATTR               5 (pcm)
+                192 LOAD_FAST                0 (self)
+                194 STORE_ATTR               6 (t0)
+    
+    161         204 LOAD_FAST                0 (self)
+                206 LOAD_ATTR               12 (t0)
+                226 LOAD_GLOBAL             15 (NULL + len)
+                236 LOAD_FAST                0 (self)
+                238 LOAD_ATTR               10 (pcm)
+                258 CALL                     1
+                266 LOAD_GLOBAL             16 (SR)
+                276 BINARY_OP               11 (/)
+                280 BINARY_OP                0 (+)
+                284 LOAD_FAST                0 (self)
+                286 STORE_ATTR               9 (t1)
+    
+    162         296 LOAD_FAST                1 (c)
+                298 LOAD_ATTR               21 (NULL|self + get)
+                318 LOAD_CONST               4 ('words')
+                320 CALL                     1
+                328 COPY                     1
+                330 POP_JUMP_IF_TRUE         2 (to 336)
+                332 POP_TOP
+                334 BUILD_LIST               0
+            >>  336 STORE_FAST               3 (ws)
+    
+    163         338 LOAD_FAST                3 (ws)
+                340 GET_ITER
+                342 LOAD_FAST_AND_CLEAR      4 (w)
+                344 SWAP                     2
+                346 BUILD_LIST               0
+                348 SWAP                     2
+            >>  350 FOR_ITER                57 (to 468)
+                354 STORE_FAST               4 (w)
+                356 LOAD_FAST                0 (self)
+                358 LOAD_ATTR                4 (src)
+                378 LOAD_CONST               5 (0.03)
+                380 BINARY_OP               10 (-)
+                384 LOAD_FAST                4 (w)
+                386 LOAD_CONST               6 (0)
+                388 BINARY_SUBSCR
+                392 LOAD_FAST                4 (w)
+                394 LOAD_CONST               7 (1)
+                396 BINARY_SUBSCR
+                400 BINARY_OP                0 (+)
+                404 LOAD_CONST               8 (2)
+                406 BINARY_OP               11 (/)
+                410 SWAP                     2
+                412 COPY                     2
+                414 COMPARE_OP              26 (<=)
+                418 POP_JUMP_IF_FALSE       19 (to 458)
+                420 LOAD_FAST                0 (self)
+                422 LOAD_ATTR                6 (end)
+                442 LOAD_CONST               5 (0.03)
+                444 BINARY_OP                0 (+)
+                448 COMPARE_OP              26 (<=)
+                452 POP_JUMP_IF_TRUE         1 (to 456)
+                454 JUMP_BACKWARD           53 (to 350)
+            >>  456 JUMP_FORWARD             2 (to 462)
+            >>  458 POP_TOP
+                460 JUMP_FORWARD             2 (to 466)
+            >>  462 LOAD_FAST                4 (w)
+                464 LIST_APPEND              2
+            >>  466 JUMP_BACKWARD           59 (to 350)
+            >>  468 END_FOR
+                470 STORE_FAST               5 (mid)
+                472 STORE_FAST               4 (w)
+    
+    164         474 LOAD_FAST                1 (c)
+                476 LOAD_ATTR               21 (NULL|self + get)
+                496 LOAD_CONST               9 ('text')
+                498 CALL                     1
+                506 COPY                     1
+                508 POP_JUMP_IF_TRUE        24 (to 558)
+                510 POP_TOP
+                512 LOAD_CONST              10 ('')
+                514 LOAD_ATTR               23 (NULL|self + join)
+                534 LOAD_CONST              11 (<code object <genexpr> at 0x0000022670F3A3D0, file "cutsnap.py", line 164>)
+                536 MAKE_FUNCTION            0
+                538 LOAD_FAST                5 (mid)
+                540 GET_ITER
+                542 CALL                     0
+                550 CALL                     1
+            >>  558 LOAD_ATTR               25 (NULL|self + strip)
+                578 CALL                     0
+                586 LOAD_FAST                0 (self)
+                588 STORE_ATTR              13 (want)
+    
+    165         598 LOAD_FAST                5 (mid)
+                600 POP_JUMP_IF_FALSE       14 (to 630)
+                602 LOAD_FAST                5 (mid)
+                604 LOAD_CONST              12 (-1)
+                606 BINARY_SUBSCR
+                610 LOAD_CONST               7 (1)
+                612 BINARY_SUBSCR
+                616 LOAD_FAST                0 (self)
+                618 STORE_ATTR              14 (last_word_end)
+                628 RETURN_CONST             0 (None)
+            >>  630 LOAD_FAST                0 (self)
+                632 LOAD_ATTR                6 (end)
+                652 LOAD_FAST                0 (self)
+                654 STORE_ATTR              14 (last_word_end)
+                664 RETURN_CONST             0 (None)
+            >>  666 SWAP                     2
+                668 POP_TOP
+    
+    163         670 SWAP                     2
+                672 STORE_FAST               4 (w)
+                674 RERAISE                  0
+    ExceptionTable:
+      346 to 452 -> 666 [2]
+      456 to 468 -> 666 [2]
+
+      # ===== <module>.Clip.__init__.<genexpr>  args=('.0',)  stack=3 flags=0x33
+      # consts: 2, None
+      # names: ()
+      # varnames: ('.0', 'w')
+      # freevars: ()  cellvars: ()
+      164           0 RETURN_GENERATOR
+                    2 POP_TOP
+                    4 RESUME                   0
+                    6 LOAD_FAST                0 (.0)
+              >>    8 FOR_ITER                 9 (to 30)
+                   12 STORE_FAST               1 (w)
+                   14 LOAD_FAST                1 (w)
+                   16 LOAD_CONST               0 (2)
+                   18 BINARY_SUBSCR
+                   22 YIELD_VALUE              1
+                   24 RESUME                   1
+                   26 POP_TOP
+                   28 JUMP_BACKWARD           11 (to 8)
+              >>   30 END_FOR
+                   32 RETURN_CONST             1 (None)
+              >>   34 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                   36 RERAISE                  1
+      ExceptionTable:
+        4 to 32 -> 34 [0] lasti
+
+    # ===== <module>.Clip.cut  args=('self', 'a', 'b')  stack=9 flags=0x3
+    # consts: None, 0
+    # names: ('pcm', 'max', 'int', 't0', 'SR')
+    # varnames: ('self', 'a', 'b')
+    # freevars: ()  cellvars: ()
+    167           0 RESUME                   0
+    
+    168           2 LOAD_FAST                0 (self)
+                  4 LOAD_ATTR                0 (pcm)
+                 24 LOAD_GLOBAL              3 (NULL + max)
+                 34 LOAD_CONST               1 (0)
+                 36 LOAD_GLOBAL              5 (NULL + int)
+                 46 LOAD_FAST                1 (a)
+                 48 LOAD_FAST                0 (self)
+                 50 LOAD_ATTR                6 (t0)
+                 70 BINARY_OP               10 (-)
+                 74 LOAD_GLOBAL              8 (SR)
+                 84 BINARY_OP                5 (*)
+                 88 CALL                     1
+                 96 CALL                     2
+                104 LOAD_GLOBAL              3 (NULL + max)
+                114 LOAD_CONST               1 (0)
+                116 LOAD_GLOBAL              5 (NULL + int)
+                126 LOAD_FAST                2 (b)
+                128 LOAD_FAST                0 (self)
+                130 LOAD_ATTR                6 (t0)
+                150 BINARY_OP               10 (-)
+                154 LOAD_GLOBAL              8 (SR)
+                164 BINARY_OP                5 (*)
+                168 CALL                     1
+                176 CALL                     2
+                184 BINARY_SLICE
+                186 RETURN_VALUE
+
+    # ===== <module>.Clip.db  args=('self', 't', 'half')  stack=7 flags=0x3
+    # consts: None, 10, 2, 1e-09, -90.0
+    # names: ('cut', 'len', 'float', 'np', 'log10', 'mean')
+    # varnames: ('self', 't', 'half', 'x')
+    # freevars: ()  cellvars: ()
+    170           0 RESUME                   0
+    
+    171           2 LOAD_FAST                0 (self)
+                  4 LOAD_ATTR                1 (NULL|self + cut)
+                 24 LOAD_FAST                1 (t)
+                 26 LOAD_FAST                2 (half)
+                 28 BINARY_OP               10 (-)
+                 32 LOAD_FAST                1 (t)
+                 34 LOAD_FAST                2 (half)
+                 36 BINARY_OP                0 (+)
+                 40 CALL                     2
+                 48 STORE_FAST               3 (x)
+    
+    172          50 LOAD_GLOBAL              3 (NULL + len)
+                 60 LOAD_FAST                3 (x)
+                 62 CALL                     1
+                 70 POP_JUMP_IF_FALSE       53 (to 178)
+                 72 LOAD_GLOBAL              5 (NULL + float)
+                 82 LOAD_CONST               1 (10)
+                 84 LOAD_GLOBAL              7 (NULL + np)
+                 94 LOAD_ATTR                8 (log10)
+                114 LOAD_FAST                3 (x)
+                116 LOAD_CONST               2 (2)
+                118 BINARY_OP                8 (**)
+                122 LOAD_ATTR               11 (NULL|self + mean)
+                142 CALL                     0
+                150 LOAD_CONST               3 (1e-09)
+                152 BINARY_OP                0 (+)
+                156 CALL                     1
+                164 BINARY_OP                5 (*)
+                168 CALL                     1
+                176 RETURN_VALUE
+            >>  178 LOAD_CONST               4 (-90.0)
+                180 RETURN_VALUE
+
+  # ===== <module>.pick_side  args=('k', 'head', 'ear', 'cfg')  stack=10 flags=0x3
+  # consts: '给片段 k 的头（head=True）或尾找一个干净的切点。返回 dict：t 新位置、db 那里的音量、how 怎么定的、zone 合格区。', 'back', 0.05, 'fwd_head', 'fwd_tail', 0.3, 'step', 1, 3, 'keep', None, ('t', 'db', 'how', 'zone'), 'silence', 0.03, 0, 2, <code judge>, 0.15, <code <genexpr>>, (98, 98), (0, 0), -1, 0.005, 'min_zone', <code <lambda>>, ('key',), 1e-06, 'valley', 'near_deep', 'deep_floor', <code <lambda>>, 0.119999, 'flat_tail', 'asr', 0.12, 'free_range', <code <lambda>>, 'calm', 'energy', -6, 7, <code <lambda>>, 6, <code reach>, 0.01, 'lead', 'hold', 0.0
+  # names: ('src', 'end', 'max', 't0', 'min', 't1', 'range', 'int', 'round', 'db', 'kind', 'len', 'units', 'want', 'enumerate', 'abs', 'any', 'setdefault', 'append', 'zip')
+  # varnames: ('k', 'head', 'ear', 'cfg', 'lo', 'hi', 'step', 'i', 'zone', 'calm', 'judge', 't', 'ok', 'runs', 'cur', 'r', 'run', 'ts', 'es', 'deep', 'e', 'low', 'x', 'q', 'runq', 'how', 'rng', 'd', 'fine', 'e0', 'reach', 'a', 'b')
+  # freevars: ()  cellvars: ('k', 'head', 'ear', 'cfg', 't', 'grid', 'judged', 'ref', 'thr')
+                0 MAKE_CELL                0 (k)
+                2 MAKE_CELL                1 (head)
+                4 MAKE_CELL                2 (ear)
+                6 MAKE_CELL                3 (cfg)
+                8 MAKE_CELL               11 (t)
+               10 MAKE_CELL               33 (grid)
+               12 MAKE_CELL               34 (judged)
+               14 MAKE_CELL               35 (ref)
+               16 MAKE_CELL               36 (thr)
+  
+  175          18 RESUME                   0
+  
+  177          20 LOAD_DEREF               1 (head)
+               22 POP_JUMP_IF_FALSE       12 (to 48)
+               24 LOAD_DEREF               0 (k)
+               26 LOAD_ATTR                0 (src)
+               46 JUMP_FORWARD            11 (to 70)
+          >>   48 LOAD_DEREF               0 (k)
+               50 LOAD_ATTR                2 (end)
+          >>   70 STORE_DEREF             35 (ref)
+  
+  178          72 LOAD_GLOBAL              5 (NULL + max)
+               82 LOAD_DEREF               0 (k)
+               84 LOAD_ATTR                6 (t0)
+              104 LOAD_DEREF              35 (ref)
+              106 LOAD_DEREF               3 (cfg)
+              108 LOAD_CONST               1 ('back')
+              110 BINARY_SUBSCR
+              114 BINARY_OP               10 (-)
+              118 CALL                     2
+              126 LOAD_GLOBAL              9 (NULL + min)
+              136 LOAD_DEREF               0 (k)
+              138 LOAD_ATTR               10 (t1)
+              158 LOAD_CONST               2 (0.05)
+              160 BINARY_OP               10 (-)
+              164 LOAD_DEREF              35 (ref)
+              166 LOAD_DEREF               1 (head)
+              168 POP_JUMP_IF_FALSE        5 (to 180)
+              170 LOAD_DEREF               3 (cfg)
+              172 LOAD_CONST               3 ('fwd_head')
+              174 BINARY_SUBSCR
+              178 JUMP_FORWARD             4 (to 188)
+          >>  180 LOAD_DEREF               3 (cfg)
+              182 LOAD_CONST               4 ('fwd_tail')
+              184 BINARY_SUBSCR
+          >>  188 BINARY_OP                0 (+)
+              192 CALL                     2
+              200 STORE_FAST               5 (hi)
+              202 STORE_FAST               4 (lo)
+  
+  179         204 LOAD_DEREF               1 (head)
+              206 POP_JUMP_IF_FALSE       26 (to 260)
+  
+  180         208 LOAD_GLOBAL              9 (NULL + min)
+              218 LOAD_FAST                5 (hi)
+              220 LOAD_DEREF               0 (k)
+              222 LOAD_ATTR                2 (end)
+              242 LOAD_CONST               5 (0.3)
+              244 BINARY_OP               10 (-)
+              248 CALL                     2
+              256 STORE_FAST               5 (hi)
+              258 JUMP_FORWARD            25 (to 310)
+  
+  182     >>  260 LOAD_GLOBAL              5 (NULL + max)
+              270 LOAD_FAST                4 (lo)
+              272 LOAD_DEREF               0 (k)
+              274 LOAD_ATTR                0 (src)
+              294 LOAD_CONST               5 (0.3)
+              296 BINARY_OP                0 (+)
+              300 CALL                     2
+              308 STORE_FAST               4 (lo)
+  
+  183     >>  310 LOAD_DEREF               3 (cfg)
+              312 LOAD_CONST               6 ('step')
+              314 BINARY_SUBSCR
+              318 STORE_FAST               6 (step)
+  
+  184         320 LOAD_GLOBAL             13 (NULL + range)
+              330 LOAD_GLOBAL             15 (NULL + int)
+              340 LOAD_FAST                5 (hi)
+              342 LOAD_FAST                4 (lo)
+              344 BINARY_OP               10 (-)
+              348 LOAD_FAST                6 (step)
+              350 BINARY_OP               11 (/)
+              354 CALL                     1
+              362 LOAD_CONST               7 (1)
+              364 BINARY_OP                0 (+)
+              368 CALL                     1
+              376 GET_ITER
+              378 LOAD_FAST_AND_CLEAR      7 (i)
+              380 SWAP                     2
+              382 BUILD_LIST               0
+              384 SWAP                     2
+          >>  386 FOR_ITER                20 (to 430)
+              390 STORE_FAST               7 (i)
+              392 LOAD_GLOBAL             17 (NULL + round)
+              402 LOAD_FAST                4 (lo)
+              404 LOAD_FAST                7 (i)
+              406 LOAD_FAST                6 (step)
+              408 BINARY_OP                5 (*)
+              412 BINARY_OP                0 (+)
+              416 LOAD_CONST               8 (3)
+              418 CALL                     2
+              426 LIST_APPEND              2
+              428 JUMP_BACKWARD           22 (to 386)
+          >>  430 END_FOR
+              432 SWAP                     2
+              434 STORE_FAST               7 (i)
+              436 STORE_DEREF             33 (grid)
+  
+  185         438 LOAD_DEREF              33 (grid)
+              440 POP_JUMP_IF_TRUE        22 (to 486)
+  
+  186         442 LOAD_DEREF              35 (ref)
+              444 LOAD_DEREF               0 (k)
+              446 LOAD_ATTR               19 (NULL|self + db)
+              466 LOAD_DEREF              35 (ref)
+              468 CALL                     1
+              476 LOAD_CONST               9 ('keep')
+              478 LOAD_CONST              10 (None)
+              480 LOAD_CONST              11 (('t', 'db', 'how', 'zone'))
+              482 BUILD_CONST_KEY_MAP      4
+              484 RETURN_VALUE
+  
+  187     >>  486 BUILD_MAP                0
+              488 STORE_DEREF             34 (judged)
+  
+  188         490 LOAD_CONST              10 (None)
+              492 STORE_FAST               8 (zone)
+  
+  189         494 LOAD_DEREF               0 (k)
+              496 LOAD_ATTR               19 (NULL|self + db)
+              516 LOAD_DEREF              35 (ref)
+              518 CALL                     1
+              526 LOAD_DEREF               3 (cfg)
+              528 LOAD_CONST              12 ('silence')
+              530 BINARY_SUBSCR
+              534 COMPARE_OP               2 (<)
+              538 COPY                     1
+              540 POP_JUMP_IF_FALSE       54 (to 650)
+              542 POP_TOP
+              544 LOAD_DEREF               0 (k)
+              546 LOAD_ATTR               19 (NULL|self + db)
+              566 LOAD_DEREF              35 (ref)
+              568 LOAD_CONST              13 (0.03)
+              570 BINARY_OP               10 (-)
+              574 CALL                     1
+              582 LOAD_DEREF               3 (cfg)
+              584 LOAD_CONST              12 ('silence')
+              586 BINARY_SUBSCR
+              590 COMPARE_OP               2 (<)
+              594 COPY                     1
+              596 POP_JUMP_IF_TRUE        26 (to 650)
+              598 POP_TOP
+              600 LOAD_DEREF               0 (k)
+              602 LOAD_ATTR               19 (NULL|self + db)
+              622 LOAD_DEREF              35 (ref)
+              624 LOAD_CONST              13 (0.03)
+              626 BINARY_OP                0 (+)
+              630 CALL                     1
+              638 LOAD_DEREF               3 (cfg)
+              640 LOAD_CONST              12 ('silence')
+              642 BINARY_SUBSCR
+              646 COMPARE_OP               2 (<)
+          >>  650 STORE_FAST               9 (calm)
+  
+  190         652 LOAD_FAST                9 (calm)
+              654 EXTENDED_ARG             1
+              656 POP_JUMP_IF_TRUE       369 (to 1396)
+              658 LOAD_DEREF               2 (ear)
+              660 EXTENDED_ARG             1
+              662 POP_JUMP_IF_FALSE      366 (to 1396)
+              664 LOAD_DEREF               2 (ear)
+              666 LOAD_ATTR               20 (kind)
+              686 EXTENDED_ARG             1
+              688 POP_JUMP_IF_FALSE      353 (to 1396)
+              690 LOAD_GLOBAL             23 (NULL + len)
+              700 LOAD_GLOBAL             25 (NULL + units)
+              710 LOAD_DEREF               0 (k)
+              712 LOAD_ATTR               26 (want)
+              732 CALL                     1
+              740 LOAD_CONST              14 (0)
+              742 BINARY_SUBSCR
+              746 CALL                     1
+              754 LOAD_CONST              15 (2)
+              756 COMPARE_OP              92 (>=)
+              760 EXTENDED_ARG             1
+              762 POP_JUMP_IF_FALSE      316 (to 1396)
+  
+  191         764 LOAD_CLOSURE             3 (cfg)
+              766 LOAD_CLOSURE             2 (ear)
+              768 LOAD_CLOSURE             1 (head)
+              770 LOAD_CLOSURE            34 (judged)
+              772 LOAD_CLOSURE             0 (k)
+              774 BUILD_TUPLE              5
+              776 LOAD_CONST              16 (<code object judge at 0x0000022670D6F410, file "cutsnap.py", line 191>)
+              778 MAKE_FUNCTION            8 (closure)
+              780 STORE_FAST              10 (judge)
+  
+  197         782 LOAD_GLOBAL             29 (NULL + enumerate)
+              792 LOAD_DEREF              33 (grid)
+              794 CALL                     1
+              802 GET_ITER
+          >>  804 FOR_ITER                39 (to 886)
+              808 UNPACK_SEQUENCE          2
+              812 STORE_FAST               7 (i)
+              814 STORE_DEREF             11 (t)
+  
+  198         816 LOAD_FAST                7 (i)
+              818 LOAD_CONST              15 (2)
+              820 BINARY_OP                6 (%)
+              824 LOAD_CONST              14 (0)
+              826 COMPARE_OP              40 (==)
+              830 POP_JUMP_IF_TRUE        18 (to 868)
+              832 LOAD_GLOBAL             31 (NULL + abs)
+              842 LOAD_DEREF              11 (t)
+              844 LOAD_DEREF              35 (ref)
+              846 BINARY_OP               10 (-)
+              850 CALL                     1
+              858 LOAD_CONST              17 (0.15)
+              860 COMPARE_OP              26 (<=)
+              864 POP_JUMP_IF_TRUE         1 (to 868)
+              866 JUMP_BACKWARD           32 (to 804)
+  
+  199     >>  868 PUSH_NULL
+              870 LOAD_FAST               10 (judge)
+              872 LOAD_DEREF              11 (t)
+              874 CALL                     1
+              882 POP_TOP
+              884 JUMP_BACKWARD           41 (to 804)
+  
+  197     >>  886 END_FOR
+  
+  200         888 LOAD_GLOBAL             29 (NULL + enumerate)
+              898 LOAD_DEREF              33 (grid)
+              900 CALL                     1
+              908 GET_ITER
+          >>  910 FOR_ITER                48 (to 1010)
+              914 UNPACK_SEQUENCE          2
+              918 STORE_FAST               7 (i)
+              920 STORE_DEREF             11 (t)
+  
+  201         922 LOAD_DEREF              11 (t)
+              924 LOAD_DEREF              34 (judged)
+              926 CONTAINS_OP              1
+              928 POP_JUMP_IF_TRUE         1 (to 932)
+              930 JUMP_BACKWARD           11 (to 910)
+          >>  932 LOAD_GLOBAL             33 (NULL + any)
+              942 LOAD_CLOSURE            33 (grid)
+              944 LOAD_CLOSURE            34 (judged)
+              946 BUILD_TUPLE              2
+              948 LOAD_CONST              18 (<code object <genexpr> at 0x0000022670ED5E30, file "cutsnap.py", line 201>)
+              950 MAKE_FUNCTION            8 (closure)
+              952 LOAD_FAST                7 (i)
+              954 LOAD_CONST               7 (1)
+              956 BINARY_OP               10 (-)
+              960 LOAD_FAST                7 (i)
+              962 LOAD_CONST               7 (1)
+              964 BINARY_OP                0 (+)
+              968 BUILD_TUPLE              2
+              970 GET_ITER
+              972 CALL                     0
+              980 CALL                     1
+              988 POP_JUMP_IF_TRUE         1 (to 992)
+              990 JUMP_BACKWARD           41 (to 910)
+  
+  202     >>  992 PUSH_NULL
+              994 LOAD_FAST               10 (judge)
+              996 LOAD_DEREF              11 (t)
+              998 CALL                     1
+             1006 POP_TOP
+             1008 JUMP_BACKWARD           50 (to 910)
+  
+  200     >> 1010 END_FOR
+  
+  203        1012 LOAD_DEREF              33 (grid)
+             1014 GET_ITER
+          >> 1016 FOR_ITER                20 (to 1060)
+             1020 STORE_DEREF             11 (t)
+  
+  204        1022 LOAD_DEREF              34 (judged)
+             1024 LOAD_ATTR               35 (NULL|self + setdefault)
+             1044 LOAD_DEREF              11 (t)
+             1046 LOAD_CONST              19 ((98, 98))
+             1048 CALL                     2
+             1056 POP_TOP
+             1058 JUMP_BACKWARD           22 (to 1016)
+  
+  203     >> 1060 END_FOR
+  
+  205        1062 LOAD_DEREF              33 (grid)
+             1064 GET_ITER
+             1066 LOAD_FAST_AND_CLEAR     11 (t)
+             1068 SWAP                     2
+             1070 BUILD_LIST               0
+             1072 SWAP                     2
+          >> 1074 FOR_ITER                13 (to 1104)
+             1078 STORE_FAST              11 (t)
+             1080 LOAD_DEREF              34 (judged)
+             1082 LOAD_FAST               11 (t)
+             1084 BINARY_SUBSCR
+             1088 LOAD_CONST              20 ((0, 0))
+             1090 COMPARE_OP              40 (==)
+             1094 POP_JUMP_IF_TRUE         1 (to 1098)
+             1096 JUMP_BACKWARD           12 (to 1074)
+          >> 1098 LOAD_FAST               11 (t)
+             1100 LIST_APPEND              2
+             1102 JUMP_BACKWARD           15 (to 1074)
+          >> 1104 END_FOR
+             1106 STORE_FAST              12 (ok)
+             1108 STORE_FAST              11 (t)
+  
+  206        1110 BUILD_LIST               0
+             1112 BUILD_LIST               0
+             1114 STORE_FAST              14 (cur)
+             1116 STORE_FAST              13 (runs)
+  
+  207        1118 LOAD_FAST               12 (ok)
+             1120 GET_ITER
+          >> 1122 FOR_ITER                54 (to 1234)
+             1126 STORE_DEREF             11 (t)
+  
+  208        1128 LOAD_FAST               14 (cur)
+             1130 POP_JUMP_IF_FALSE       33 (to 1198)
+             1132 LOAD_DEREF              11 (t)
+             1134 LOAD_FAST               14 (cur)
+             1136 LOAD_CONST              21 (-1)
+             1138 BINARY_SUBSCR
+             1142 BINARY_OP               10 (-)
+             1146 LOAD_FAST                6 (step)
+             1148 LOAD_CONST              22 (0.005)
+             1150 BINARY_OP                0 (+)
+             1154 COMPARE_OP              68 (>)
+             1158 POP_JUMP_IF_FALSE       19 (to 1198)
+  
+  209        1160 LOAD_FAST               13 (runs)
+             1162 LOAD_ATTR               37 (NULL|self + append)
+             1182 LOAD_FAST               14 (cur)
+             1184 CALL                     1
+             1192 POP_TOP
+             1194 BUILD_LIST               0
+             1196 STORE_FAST              14 (cur)
+  
+  210     >> 1198 LOAD_FAST               14 (cur)
+             1200 LOAD_ATTR               37 (NULL|self + append)
+             1220 LOAD_DEREF              11 (t)
+             1222 CALL                     1
+             1230 POP_TOP
+             1232 JUMP_BACKWARD           56 (to 1122)
+  
+  207     >> 1234 END_FOR
+  
+  211        1236 LOAD_FAST               14 (cur)
+             1238 POP_JUMP_IF_FALSE       17 (to 1274)
+  
+  212        1240 LOAD_FAST               13 (runs)
+             1242 LOAD_ATTR               37 (NULL|self + append)
+             1262 LOAD_FAST               14 (cur)
+             1264 CALL                     1
+             1272 POP_TOP
+  
+  213     >> 1274 LOAD_FAST               13 (runs)
+             1276 GET_ITER
+             1278 LOAD_FAST_AND_CLEAR     15 (r)
+             1280 SWAP                     2
+             1282 BUILD_LIST               0
+             1284 SWAP                     2
+          >> 1286 FOR_ITER                22 (to 1334)
+             1290 STORE_FAST              15 (r)
+             1292 LOAD_GLOBAL             23 (NULL + len)
+             1302 LOAD_FAST               15 (r)
+             1304 CALL                     1
+             1312 LOAD_DEREF               3 (cfg)
+             1314 LOAD_CONST              23 ('min_zone')
+             1316 BINARY_SUBSCR
+             1320 COMPARE_OP              92 (>=)
+             1324 POP_JUMP_IF_TRUE         1 (to 1328)
+             1326 JUMP_BACKWARD           21 (to 1286)
+          >> 1328 LOAD_FAST               15 (r)
+             1330 LIST_APPEND              2
+             1332 JUMP_BACKWARD           24 (to 1286)
+          >> 1334 END_FOR
+             1336 STORE_FAST              13 (runs)
+             1338 STORE_FAST              15 (r)
+  
+  214        1340 LOAD_FAST               13 (runs)
+             1342 POP_JUMP_IF_FALSE       26 (to 1396)
+  
+  215        1344 LOAD_GLOBAL              9 (NULL + min)
+             1354 LOAD_FAST               13 (runs)
+             1356 LOAD_CLOSURE            35 (ref)
+             1358 BUILD_TUPLE              1
+             1360 LOAD_CONST              24 (<code object <lambda> at 0x0000022670F56340, file "cutsnap.py", line 215>)
+             1362 MAKE_FUNCTION            8 (closure)
+             1364 KW_NAMES                25 (('key',))
+             1366 CALL                     2
+             1374 STORE_FAST              16 (run)
+  
+  216        1376 LOAD_FAST               16 (run)
+             1378 LOAD_CONST              14 (0)
+             1380 BINARY_SUBSCR
+             1384 LOAD_FAST               16 (run)
+             1386 LOAD_CONST              21 (-1)
+             1388 BINARY_SUBSCR
+             1392 BUILD_TUPLE              2
+             1394 STORE_FAST               8 (zone)
+  
+  217     >> 1396 LOAD_FAST                8 (zone)
+             1398 EXTENDED_ARG             1
+             1400 POP_JUMP_IF_FALSE      355 (to 2112)
+  
+  218        1402 LOAD_DEREF              33 (grid)
+             1404 GET_ITER
+             1406 LOAD_FAST_AND_CLEAR     11 (t)
+             1408 SWAP                     2
+             1410 BUILD_LIST               0
+             1412 SWAP                     2
+          >> 1414 FOR_ITER                31 (to 1480)
+             1418 STORE_FAST              11 (t)
+             1420 LOAD_FAST                8 (zone)
+             1422 LOAD_CONST              14 (0)
+             1424 BINARY_SUBSCR
+             1428 LOAD_CONST              26 (1e-06)
+             1430 BINARY_OP               10 (-)
+             1434 LOAD_FAST               11 (t)
+             1436 SWAP                     2
+             1438 COPY                     2
+             1440 COMPARE_OP              26 (<=)
+             1444 POP_JUMP_IF_FALSE       12 (to 1470)
+             1446 LOAD_FAST                8 (zone)
+             1448 LOAD_CONST               7 (1)
+             1450 BINARY_SUBSCR
+             1454 LOAD_CONST              26 (1e-06)
+             1456 BINARY_OP                0 (+)
+             1460 COMPARE_OP              26 (<=)
+             1464 POP_JUMP_IF_TRUE         1 (to 1468)
+             1466 JUMP_BACKWARD           27 (to 1414)
+          >> 1468 JUMP_FORWARD             2 (to 1474)
+          >> 1470 POP_TOP
+             1472 JUMP_FORWARD             2 (to 1478)
+          >> 1474 LOAD_FAST               11 (t)
+             1476 LIST_APPEND              2
+          >> 1478 JUMP_BACKWARD           33 (to 1414)
+          >> 1480 END_FOR
+             1482 STORE_FAST              17 (ts)
+             1484 STORE_FAST              11 (t)
+  
+  219        1486 LOAD_FAST               17 (ts)
+             1488 GET_ITER
+             1490 LOAD_FAST_AND_CLEAR     11 (t)
+             1492 SWAP                     2
+             1494 BUILD_LIST               0
+             1496 SWAP                     2
+          >> 1498 FOR_ITER                19 (to 1540)
+             1502 STORE_FAST              11 (t)
+             1504 LOAD_DEREF               0 (k)
+             1506 LOAD_ATTR               19 (NULL|self + db)
+             1526 LOAD_FAST               11 (t)
+             1528 CALL                     1
+             1536 LIST_APPEND              2
+             1538 JUMP_BACKWARD           21 (to 1498)
+          >> 1540 END_FOR
+             1542 STORE_FAST              18 (es)
+             1544 STORE_FAST              11 (t)
+  
+  220        1546 LOAD_GLOBAL              9 (NULL + min)
+             1556 LOAD_FAST               18 (es)
+             1558 CALL                     1
+             1566 STORE_FAST              19 (deep)
+  
+  221        1568 LOAD_FAST               19 (deep)
+             1570 LOAD_DEREF               3 (cfg)
+             1572 LOAD_CONST              27 ('valley')
+             1574 BINARY_SUBSCR
+             1578 COMPARE_OP              26 (<=)
+             1582 POP_JUMP_IF_FALSE      207 (to 1998)
+  
+  222        1584 LOAD_GLOBAL             39 (NULL + zip)
+             1594 LOAD_FAST               17 (ts)
+             1596 LOAD_FAST               18 (es)
+             1598 CALL                     2
+             1606 GET_ITER
+             1608 LOAD_FAST_AND_CLEAR     11 (t)
+             1610 LOAD_FAST_AND_CLEAR     20 (e)
+             1612 SWAP                     3
+             1614 BUILD_LIST               0
+             1616 SWAP                     2
+          >> 1618 FOR_ITER                37 (to 1696)
+             1622 UNPACK_SEQUENCE          2
+             1626 STORE_FAST              11 (t)
+             1628 STORE_FAST              20 (e)
+             1630 LOAD_FAST               20 (e)
+             1632 LOAD_GLOBAL              5 (NULL + max)
+             1642 LOAD_FAST               19 (deep)
+             1644 LOAD_DEREF               3 (cfg)
+             1646 LOAD_CONST              28 ('near_deep')
+             1648 BINARY_SUBSCR
+             1652 BINARY_OP                0 (+)
+             1656 LOAD_DEREF               3 (cfg)
+             1658 LOAD_CONST              29 ('deep_floor')
+             1660 BINARY_SUBSCR
+             1664 CALL                     2
+             1672 COMPARE_OP              26 (<=)
+             1676 POP_JUMP_IF_TRUE         6 (to 1690)
+             1678 LOAD_FAST               20 (e)
+             1680 LOAD_FAST               19 (deep)
+             1682 COMPARE_OP              40 (==)
+             1686 POP_JUMP_IF_TRUE         1 (to 1690)
+             1688 JUMP_BACKWARD           36 (to 1618)
+          >> 1690 LOAD_FAST               11 (t)
+             1692 LIST_APPEND              2
+             1694 JUMP_BACKWARD           39 (to 1618)
+          >> 1696 END_FOR
+             1698 STORE_FAST              21 (low)
+             1700 STORE_FAST              11 (t)
+             1702 STORE_FAST              20 (e)
+  
+  223        1704 LOAD_DEREF               1 (head)
+             1706 POP_JUMP_IF_FALSE       16 (to 1740)
+             1708 LOAD_GLOBAL              9 (NULL + min)
+             1718 LOAD_FAST               21 (low)
+             1720 LOAD_CLOSURE            35 (ref)
+             1722 BUILD_TUPLE              1
+             1724 LOAD_CONST              30 (<code object <lambda> at 0x0000022670F2ADB0, file "cutsnap.py", line 223>)
+             1726 MAKE_FUNCTION            8 (closure)
+             1728 KW_NAMES                25 (('key',))
+             1730 CALL                     2
+             1738 JUMP_FORWARD             4 (to 1748)
+          >> 1740 LOAD_FAST               21 (low)
+             1742 LOAD_CONST              14 (0)
+             1744 BINARY_SUBSCR
+          >> 1748 STORE_DEREF             11 (t)
+  
+  224        1750 LOAD_DEREF               1 (head)
+             1752 POP_JUMP_IF_TRUE       176 (to 2106)
+  
+  225        1754 LOAD_GLOBAL             39 (NULL + zip)
+             1764 LOAD_FAST               17 (ts)
+             1766 LOAD_FAST               18 (es)
+             1768 CALL                     2
+             1776 GET_ITER
+             1778 LOAD_FAST_AND_CLEAR     22 (x)
+             1780 LOAD_FAST_AND_CLEAR     20 (e)
+             1782 SWAP                     3
+             1784 BUILD_LIST               0
+             1786 SWAP                     2
+          >> 1788 FOR_ITER                16 (to 1824)
+             1792 UNPACK_SEQUENCE          2
+             1796 STORE_FAST              22 (x)
+             1798 STORE_FAST              20 (e)
+             1800 LOAD_FAST               20 (e)
+             1802 LOAD_DEREF               3 (cfg)
+             1804 LOAD_CONST              12 ('silence')
+             1806 BINARY_SUBSCR
+             1810 COMPARE_OP               2 (<)
+             1814 POP_JUMP_IF_TRUE         1 (to 1818)
+             1816 JUMP_BACKWARD           15 (to 1788)
+          >> 1818 LOAD_FAST               22 (x)
+             1820 LIST_APPEND              2
+             1822 JUMP_BACKWARD           18 (to 1788)
+          >> 1824 END_FOR
+             1826 SWAP                     3
+             1828 STORE_FAST              20 (e)
+             1830 STORE_FAST              22 (x)
+             1832 BUILD_LIST               0
+             1834 STORE_FAST              24 (runq)
+             1836 STORE_FAST              23 (q)
+  
+  226        1838 LOAD_FAST               23 (q)
+             1840 GET_ITER
+          >> 1842 FOR_ITER                53 (to 1952)
+             1846 STORE_FAST              22 (x)
+  
+  227        1848 LOAD_FAST               24 (runq)
+             1850 POP_JUMP_IF_FALSE       32 (to 1916)
+             1852 LOAD_FAST               22 (x)
+             1854 LOAD_FAST               24 (runq)
+             1856 LOAD_CONST              21 (-1)
+             1858 BINARY_SUBSCR
+             1862 BINARY_OP               10 (-)
+             1866 LOAD_FAST                6 (step)
+             1868 LOAD_CONST              22 (0.005)
+             1870 BINARY_OP                0 (+)
+             1874 COMPARE_OP              68 (>)
+             1878 POP_JUMP_IF_FALSE       18 (to 1916)
+  
+  228        1880 LOAD_FAST               24 (runq)
+             1882 LOAD_CONST              21 (-1)
+             1884 BINARY_SUBSCR
+             1888 LOAD_FAST               24 (runq)
+             1890 LOAD_CONST              14 (0)
+             1892 BINARY_SUBSCR
+             1896 BINARY_OP               10 (-)
+             1900 LOAD_CONST              31 (0.119999)
+             1902 COMPARE_OP              92 (>=)
+             1906 POP_JUMP_IF_FALSE        2 (to 1912)
+  
+  229        1908 POP_TOP
+             1910 JUMP_FORWARD            21 (to 1954)
+  
+  230     >> 1912 BUILD_LIST               0
+             1914 STORE_FAST              24 (runq)
+  
+  231     >> 1916 LOAD_FAST               24 (runq)
+             1918 LOAD_ATTR               37 (NULL|self + append)
+             1938 LOAD_FAST               22 (x)
+             1940 CALL                     1
+             1948 POP_TOP
+             1950 JUMP_BACKWARD           55 (to 1842)
+  
+  226     >> 1952 END_FOR
+  
+  232     >> 1954 LOAD_FAST               24 (runq)
+             1956 POP_JUMP_IF_FALSE       74 (to 2106)
+             1958 LOAD_FAST               24 (runq)
+             1960 LOAD_CONST              21 (-1)
+             1962 BINARY_SUBSCR
+             1966 LOAD_FAST               24 (runq)
+             1968 LOAD_CONST              14 (0)
+             1970 BINARY_SUBSCR
+             1974 BINARY_OP               10 (-)
+             1978 LOAD_CONST              31 (0.119999)
+             1980 COMPARE_OP              92 (>=)
+             1984 POP_JUMP_IF_FALSE       60 (to 2106)
+  
+  233        1986 LOAD_FAST               24 (runq)
+             1988 LOAD_CONST              14 (0)
+             1990 BINARY_SUBSCR
+             1994 STORE_DEREF             11 (t)
+             1996 JUMP_FORWARD            54 (to 2106)
+  
+  235     >> 1998 LOAD_DEREF               1 (head)
+             2000 POP_JUMP_IF_FALSE       28 (to 2058)
+             2002 LOAD_GLOBAL              9 (NULL + min)
+             2012 LOAD_GLOBAL              5 (NULL + max)
+             2022 LOAD_DEREF              35 (ref)
+             2024 LOAD_FAST                8 (zone)
+             2026 LOAD_CONST              14 (0)
+             2028 BINARY_SUBSCR
+             2032 CALL                     2
+             2040 LOAD_FAST                8 (zone)
+             2042 LOAD_CONST               7 (1)
+             2044 BINARY_SUBSCR
+             2048 CALL                     2
+             2056 JUMP_FORWARD            23 (to 2104)
+          >> 2058 LOAD_GLOBAL              9 (NULL + min)
+             2068 LOAD_FAST                8 (zone)
+             2070 LOAD_CONST              14 (0)
+             2072 BINARY_SUBSCR
+             2076 LOAD_DEREF               3 (cfg)
+             2078 LOAD_CONST              32 ('flat_tail')
+             2080 BINARY_SUBSCR
+             2084 BINARY_OP                0 (+)
+             2088 LOAD_FAST                8 (zone)
+             2090 LOAD_CONST               7 (1)
+             2092 BINARY_SUBSCR
+             2096 CALL                     2
+          >> 2104 STORE_DEREF             11 (t)
+  
+  236     >> 2106 LOAD_CONST              33 ('asr')
+             2108 STORE_FAST              25 (how)
+             2110 JUMP_FORWARD            75 (to 2262)
+  
+  238     >> 2112 LOAD_FAST                9 (calm)
+             2114 POP_JUMP_IF_FALSE        2 (to 2120)
+             2116 LOAD_CONST              34 (0.12)
+             2118 JUMP_FORWARD             4 (to 2128)
+          >> 2120 LOAD_DEREF               3 (cfg)
+             2122 LOAD_CONST              35 ('free_range')
+             2124 BINARY_SUBSCR
+          >> 2128 STORE_FAST              26 (rng)
+  
+  239        2130 LOAD_DEREF              33 (grid)
+             2132 GET_ITER
+             2134 LOAD_FAST_AND_CLEAR     11 (t)
+             2136 SWAP                     2
+             2138 BUILD_LIST               0
+             2140 SWAP                     2
+          >> 2142 FOR_ITER                25 (to 2196)
+             2146 STORE_FAST              11 (t)
+             2148 LOAD_GLOBAL             31 (NULL + abs)
+             2158 LOAD_FAST               11 (t)
+             2160 LOAD_DEREF              35 (ref)
+             2162 BINARY_OP               10 (-)
+             2166 CALL                     1
+             2174 LOAD_FAST               26 (rng)
+             2176 LOAD_CONST              26 (1e-06)
+             2178 BINARY_OP                0 (+)
+             2182 COMPARE_OP              26 (<=)
+             2186 POP_JUMP_IF_TRUE         1 (to 2190)
+             2188 JUMP_BACKWARD           24 (to 2142)
+          >> 2190 LOAD_FAST               11 (t)
+             2192 LIST_APPEND              2
+             2194 JUMP_BACKWARD           27 (to 2142)
+          >> 2196 END_FOR
+             2198 SWAP                     2
+             2200 STORE_FAST              11 (t)
+             2202 COPY                     1
+             2204 POP_JUMP_IF_TRUE         3 (to 2212)
+             2206 POP_TOP
+             2208 LOAD_DEREF              35 (ref)
+             2210 BUILD_LIST               1
+          >> 2212 STORE_FAST              17 (ts)
+  
+  240        2214 LOAD_GLOBAL              9 (NULL + min)
+             2224 LOAD_FAST               17 (ts)
+             2226 LOAD_CLOSURE             3 (cfg)
+             2228 LOAD_CLOSURE             0 (k)
+             2230 LOAD_CLOSURE            35 (ref)
+             2232 BUILD_TUPLE              3
+             2234 LOAD_CONST              36 (<code object <lambda> at 0x0000022670F56450, file "cutsnap.py", line 240>)
+             2236 MAKE_FUNCTION            8 (closure)
+             2238 KW_NAMES                25 (('key',))
+             2240 CALL                     2
+             2248 STORE_DEREF             11 (t)
+  
+  241        2250 LOAD_FAST                9 (calm)
+             2252 POP_JUMP_IF_FALSE        2 (to 2258)
+             2254 LOAD_CONST              37 ('calm')
+             2256 JUMP_FORWARD             1 (to 2260)
+          >> 2258 LOAD_CONST              38 ('energy')
+          >> 2260 STORE_FAST              25 (how)
+  
+  243     >> 2262 LOAD_GLOBAL             13 (NULL + range)
+             2272 LOAD_CONST              39 (-6)
+             2274 LOAD_CONST              40 (7)
+             2276 CALL                     2
+             2284 GET_ITER
+             2286 LOAD_FAST_AND_CLEAR     27 (d)
+             2288 SWAP                     2
+             2290 BUILD_LIST               0
+             2292 SWAP                     2
+          >> 2294 FOR_ITER                10 (to 2318)
+             2298 STORE_FAST              27 (d)
+             2300 LOAD_DEREF              11 (t)
+             2302 LOAD_FAST               27 (d)
+             2304 LOAD_CONST              22 (0.005)
+             2306 BINARY_OP                5 (*)
+             2310 BINARY_OP                0 (+)
+             2314 LIST_APPEND              2
+             2316 JUMP_BACKWARD           12 (to 2294)
+          >> 2318 END_FOR
+             2320 STORE_FAST              28 (fine)
+             2322 STORE_FAST              27 (d)
+  
+  244        2324 LOAD_GLOBAL              9 (NULL + min)
+             2334 LOAD_FAST               28 (fine)
+             2336 LOAD_CLOSURE             0 (k)
+             2338 BUILD_TUPLE              1
+             2340 LOAD_CONST              41 (<code object <lambda> at 0x0000022670F3A5B0, file "cutsnap.py", line 244>)
+             2342 MAKE_FUNCTION            8 (closure)
+             2344 KW_NAMES                25 (('key',))
+             2346 CALL                     2
+             2354 STORE_DEREF             11 (t)
+             2356 LOAD_DEREF               0 (k)
+             2358 LOAD_ATTR               19 (NULL|self + db)
+             2378 LOAD_DEREF              11 (t)
+             2380 CALL                     1
+             2388 STORE_FAST              29 (e0)
+  
+  245        2390 LOAD_FAST               29 (e0)
+             2392 LOAD_DEREF               3 (cfg)
+             2394 LOAD_CONST              12 ('silence')
+             2396 BINARY_SUBSCR
+             2400 COMPARE_OP               2 (<)
+             2404 POP_JUMP_IF_FALSE       93 (to 2592)
+  
+  246        2406 LOAD_GLOBAL              9 (NULL + min)
+             2416 LOAD_FAST               29 (e0)
+             2418 LOAD_CONST              42 (6)
+             2420 BINARY_OP                0 (+)
+             2424 LOAD_DEREF               3 (cfg)
+             2426 LOAD_CONST              12 ('silence')
+             2428 BINARY_SUBSCR
+             2432 CALL                     2
+             2440 STORE_DEREF             36 (thr)
+  
+  248        2442 LOAD_CLOSURE             0 (k)
+             2444 LOAD_CLOSURE            11 (t)
+             2446 LOAD_CLOSURE            36 (thr)
+             2448 BUILD_TUPLE              3
+             2450 LOAD_CONST              43 (<code object reach at 0x0000022670F0F3C0, file "cutsnap.py", line 248>)
+             2452 MAKE_FUNCTION            8 (closure)
+             2454 STORE_FAST              30 (reach)
+  
+  259        2456 PUSH_NULL
+             2458 LOAD_FAST               30 (reach)
+             2460 LOAD_CONST              21 (-1)
+             2462 CALL                     1
+             2470 PUSH_NULL
+             2472 LOAD_FAST               30 (reach)
+             2474 LOAD_CONST               7 (1)
+             2476 CALL                     1
+             2484 STORE_FAST              32 (b)
+             2486 STORE_FAST              31 (a)
+  
+  260        2488 LOAD_FAST               32 (b)
+             2490 LOAD_FAST               31 (a)
+             2492 BINARY_OP               10 (-)
+             2496 LOAD_CONST              34 (0.12)
+             2498 COMPARE_OP              92 (>=)
+             2502 POP_JUMP_IF_FALSE       44 (to 2592)
+  
+  261        2504 LOAD_DEREF               1 (head)
+             2506 POP_JUMP_IF_FALSE       21 (to 2550)
+             2508 LOAD_GLOBAL              5 (NULL + max)
+             2518 LOAD_FAST               31 (a)
+             2520 LOAD_CONST              44 (0.01)
+             2522 BINARY_OP                0 (+)
+             2526 LOAD_FAST               32 (b)
+             2528 LOAD_DEREF               3 (cfg)
+             2530 LOAD_CONST              45 ('lead')
+             2532 BINARY_SUBSCR
+             2536 BINARY_OP               10 (-)
+             2540 CALL                     2
+             2548 JUMP_FORWARD            20 (to 2590)
+          >> 2550 LOAD_GLOBAL              9 (NULL + min)
+             2560 LOAD_FAST               32 (b)
+             2562 LOAD_CONST              44 (0.01)
+             2564 BINARY_OP               10 (-)
+             2568 LOAD_FAST               31 (a)
+             2570 LOAD_DEREF               3 (cfg)
+             2572 LOAD_CONST              46 ('hold')
+             2574 BINARY_SUBSCR
+             2578 BINARY_OP                0 (+)
+             2582 CALL                     2
+          >> 2590 STORE_DEREF             11 (t)
+  
+  262     >> 2592 LOAD_FAST                8 (zone)
+             2594 POP_JUMP_IF_FALSE       28 (to 2652)
+  
+  263        2596 LOAD_GLOBAL              9 (NULL + min)
+             2606 LOAD_GLOBAL              5 (NULL + max)
+             2616 LOAD_DEREF              11 (t)
+             2618 LOAD_FAST                8 (zone)
+             2620 LOAD_CONST              14 (0)
+             2622 BINARY_SUBSCR
+             2626 CALL                     2
+             2634 LOAD_FAST                8 (zone)
+             2636 LOAD_CONST               7 (1)
+             2638 BINARY_SUBSCR
+             2642 CALL                     2
+             2650 STORE_DEREF             11 (t)
+  
+  264     >> 2652 LOAD_GLOBAL              5 (NULL + max)
+             2662 LOAD_CONST              47 (0.0)
+             2664 LOAD_GLOBAL              9 (NULL + min)
+             2674 LOAD_DEREF              11 (t)
+             2676 LOAD_DEREF               0 (k)
+             2678 LOAD_ATTR               10 (t1)
+             2698 CALL                     2
+             2706 CALL                     2
+             2714 STORE_DEREF             11 (t)
+  
+  265        2716 LOAD_GLOBAL             17 (NULL + round)
+             2726 LOAD_DEREF              11 (t)
+             2728 LOAD_CONST               8 (3)
+             2730 CALL                     2
+             2738 LOAD_GLOBAL             17 (NULL + round)
+             2748 LOAD_DEREF               0 (k)
+             2750 LOAD_ATTR               19 (NULL|self + db)
+             2770 LOAD_DEREF              11 (t)
+             2772 CALL                     1
+             2780 LOAD_CONST               7 (1)
+             2782 CALL                     2
+             2790 LOAD_FAST               25 (how)
+             2792 LOAD_FAST                8 (zone)
+             2794 LOAD_CONST              11 (('t', 'db', 'how', 'zone'))
+             2796 BUILD_CONST_KEY_MAP      4
+             2798 RETURN_VALUE
+          >> 2800 SWAP                     2
+             2802 POP_TOP
+  
+  184        2804 SWAP                     2
+             2806 STORE_FAST               7 (i)
+             2808 RERAISE                  0
+          >> 2810 SWAP                     2
+             2812 POP_TOP
+  
+  205        2814 SWAP                     2
+             2816 STORE_FAST              11 (t)
+             2818 RERAISE                  0
+          >> 2820 SWAP                     2
+             2822 POP_TOP
+  
+  213        2824 SWAP                     2
+             2826 STORE_FAST              15 (r)
+             2828 RERAISE                  0
+          >> 2830 SWAP                     2
+             2832 POP_TOP
+  
+  218        2834 SWAP                     2
+             2836 STORE_FAST              11 (t)
+             2838 RERAISE                  0
+          >> 2840 SWAP                     2
+             2842 POP_TOP
+  
+  219        2844 SWAP                     2
+             2846 STORE_FAST              11 (t)
+             2848 RERAISE                  0
+          >> 2850 SWAP                     2
+             2852 POP_TOP
+  
+  222        2854 SWAP                     3
+             2856 STORE_FAST              20 (e)
+             2858 STORE_FAST              11 (t)
+             2860 RERAISE                  0
+          >> 2862 SWAP                     2
+             2864 POP_TOP
+  
+  225        2866 SWAP                     3
+             2868 STORE_FAST              20 (e)
+             2870 STORE_FAST              22 (x)
+             2872 RERAISE                  0
+          >> 2874 SWAP                     2
+             2876 POP_TOP
+  
+  239        2878 SWAP                     2
+             2880 STORE_FAST              11 (t)
+             2882 RERAISE                  0
+          >> 2884 SWAP                     2
+             2886 POP_TOP
+  
+  243        2888 SWAP                     2
+             2890 STORE_FAST              27 (d)
+             2892 RERAISE                  0
+  ExceptionTable:
+    382 to 430 -> 2800 [2]
+    1070 to 1094 -> 2810 [2]
+    1098 to 1104 -> 2810 [2]
+    1282 to 1324 -> 2820 [2]
+    1328 to 1334 -> 2820 [2]
+    1410 to 1464 -> 2830 [2]
+    1468 to 1480 -> 2830 [2]
+    1494 to 1540 -> 2840 [2]
+    1614 to 1686 -> 2850 [3]
+    1690 to 1696 -> 2850 [3]
+    1784 to 1814 -> 2862 [3]
+    1818 to 1824 -> 2862 [3]
+    2138 to 2186 -> 2874 [2]
+    2190 to 2196 -> 2874 [2]
+    2290 to 2318 -> 2884 [2]
+
+    # ===== <module>.pick_side.judge  args=('t',)  stack=9 flags=0x13
+    # consts: None, 'listen', 0.3, (99, 99)
+    # names: ('cut', 'min', 'end', 'max', 'src', 'len', 'SR', 'edge', 'hear', 'want')
+    # varnames: ('t', 'x')
+    # freevars: ('cfg', 'ear', 'head', 'judged', 'k')  cellvars: ()
+                  0 COPY_FREE_VARS           5
+    
+    191           2 RESUME                   0
+    
+    192           4 LOAD_FAST                0 (t)
+                  6 LOAD_DEREF               5 (judged)
+                  8 CONTAINS_OP              1
+                 10 POP_JUMP_IF_FALSE      154 (to 320)
+    
+    193          12 LOAD_DEREF               4 (head)
+                 14 POP_JUMP_IF_FALSE       44 (to 104)
+                 16 LOAD_DEREF               6 (k)
+                 18 LOAD_ATTR                1 (NULL|self + cut)
+                 38 LOAD_FAST                0 (t)
+                 40 LOAD_GLOBAL              3 (NULL + min)
+                 50 LOAD_DEREF               6 (k)
+                 52 LOAD_ATTR                4 (end)
+                 72 LOAD_FAST                0 (t)
+                 74 LOAD_DEREF               2 (cfg)
+                 76 LOAD_CONST               1 ('listen')
+                 78 BINARY_SUBSCR
+                 82 BINARY_OP                0 (+)
+                 86 CALL                     2
+                 94 CALL                     2
+                102 JUMP_FORWARD            43 (to 190)
+            >>  104 LOAD_DEREF               6 (k)
+                106 LOAD_ATTR                1 (NULL|self + cut)
+                126 LOAD_GLOBAL              7 (NULL + max)
+                136 LOAD_DEREF               6 (k)
+                138 LOAD_ATTR                8 (src)
+                158 LOAD_FAST                0 (t)
+                160 LOAD_DEREF               2 (cfg)
+                162 LOAD_CONST               1 ('listen')
+                164 BINARY_SUBSCR
+                168 BINARY_OP               10 (-)
+                172 CALL                     2
+                180 LOAD_FAST                0 (t)
+                182 CALL                     2
+            >>  190 STORE_FAST               1 (x)
+    
+    194         192 LOAD_GLOBAL             11 (NULL + len)
+                202 LOAD_FAST                1 (x)
+                204 CALL                     1
+                212 LOAD_GLOBAL             12 (SR)
+                222 LOAD_CONST               2 (0.3)
+                224 BINARY_OP                5 (*)
+                228 COMPARE_OP              68 (>)
+                232 POP_JUMP_IF_FALSE       38 (to 310)
+                234 LOAD_GLOBAL             15 (NULL + edge)
+                244 LOAD_DEREF               3 (ear)
+                246 LOAD_ATTR               17 (NULL|self + hear)
+                266 LOAD_FAST                1 (x)
+                268 CALL                     1
+                276 LOAD_DEREF               6 (k)
+                278 LOAD_ATTR               18 (want)
+                298 LOAD_DEREF               4 (head)
+                300 CALL                     3
+                308 JUMP_FORWARD             1 (to 312)
+            >>  310 LOAD_CONST               3 ((99, 99))
+            >>  312 LOAD_DEREF               5 (judged)
+                314 LOAD_FAST                0 (t)
+                316 STORE_SUBSCR
+    
+    195     >>  320 LOAD_DEREF               5 (judged)
+                322 LOAD_FAST                0 (t)
+                324 BINARY_SUBSCR
+                328 RETURN_VALUE
+
+    # ===== <module>.pick_side.<genexpr>  args=('.0',)  stack=5 flags=0x33
+    # consts: 0, (0, 0), None
+    # names: ('len', 'get')
+    # varnames: ('.0', 'j')
+    # freevars: ('grid', 'judged')  cellvars: ()
+                  0 COPY_FREE_VARS           2
+    
+    201           2 RETURN_GENERATOR
+                  4 POP_TOP
+                  6 RESUME                   0
+                  8 LOAD_FAST                0 (.0)
+            >>   10 FOR_ITER                51 (to 116)
+                 14 STORE_FAST               1 (j)
+                 16 LOAD_CONST               0 (0)
+                 18 LOAD_FAST                1 (j)
+                 20 SWAP                     2
+                 22 COPY                     2
+                 24 COMPARE_OP              26 (<=)
+                 28 POP_JUMP_IF_FALSE       15 (to 60)
+                 30 LOAD_GLOBAL              1 (NULL + len)
+                 40 LOAD_DEREF               2 (grid)
+                 42 CALL                     1
+                 50 COMPARE_OP               2 (<)
+                 54 POP_JUMP_IF_TRUE         1 (to 58)
+                 56 JUMP_BACKWARD           24 (to 10)
+            >>   58 JUMP_FORWARD             2 (to 64)
+            >>   60 POP_TOP
+                 62 JUMP_FORWARD            25 (to 114)
+            >>   64 LOAD_DEREF               3 (judged)
+                 66 LOAD_ATTR                3 (NULL|self + get)
+                 86 LOAD_DEREF               2 (grid)
+                 88 LOAD_FAST                1 (j)
+                 90 BINARY_SUBSCR
+                 94 CALL                     1
+                102 LOAD_CONST               1 ((0, 0))
+                104 COMPARE_OP              40 (==)
+                108 YIELD_VALUE              1
+                110 RESUME                   1
+                112 POP_TOP
+            >>  114 JUMP_BACKWARD           53 (to 10)
+            >>  116 END_FOR
+                118 RETURN_CONST             2 (None)
+            >>  120 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                122 RERAISE                  1
+    ExceptionTable:
+      6 to 54 -> 120 [0] lasti
+      58 to 118 -> 120 [0] lasti
+
+    # ===== <module>.pick_side.<lambda>  args=('r',)  stack=5 flags=0x13
+    # consts: None, <code <genexpr>>, 0.02
+    # names: ('min', 'len')
+    # varnames: ('r',)
+    # freevars: ('ref',)  cellvars: ()
+                  0 COPY_FREE_VARS           1
+    
+    215           2 RESUME                   0
+                  4 LOAD_GLOBAL              1 (NULL + min)
+                 14 LOAD_CLOSURE             1 (ref)
+                 16 BUILD_TUPLE              1
+                 18 LOAD_CONST               1 (<code object <genexpr> at 0x0000022670F65330, file "cutsnap.py", line 215>)
+                 20 MAKE_FUNCTION            8 (closure)
+                 22 LOAD_FAST                0 (r)
+                 24 GET_ITER
+                 26 CALL                     0
+                 34 CALL                     1
+                 42 LOAD_CONST               2 (0.02)
+                 44 LOAD_GLOBAL              3 (NULL + len)
+                 54 LOAD_FAST                0 (r)
+                 56 CALL                     1
+                 64 BINARY_OP                5 (*)
+                 68 BINARY_OP               10 (-)
+                 72 RETURN_VALUE
+
+      # ===== <module>.pick_side.<lambda>.<genexpr>  args=('.0',)  stack=5 flags=0x33
+      # consts: None
+      # names: ('abs',)
+      # varnames: ('.0', 'x')
+      # freevars: ('ref',)  cellvars: ()
+                    0 COPY_FREE_VARS           1
+      
+      215           2 RETURN_GENERATOR
+                    4 POP_TOP
+                    6 RESUME                   0
+                    8 LOAD_FAST                0 (.0)
+              >>   10 FOR_ITER                18 (to 50)
+                   14 STORE_FAST               1 (x)
+                   16 LOAD_GLOBAL              1 (NULL + abs)
+                   26 LOAD_FAST                1 (x)
+                   28 LOAD_DEREF               2 (ref)
+                   30 BINARY_OP               10 (-)
+                   34 CALL                     1
+                   42 YIELD_VALUE              1
+                   44 RESUME                   1
+                   46 POP_TOP
+                   48 JUMP_BACKWARD           20 (to 10)
+              >>   50 END_FOR
+                   52 RETURN_CONST             0 (None)
+              >>   54 CALL_INTRINSIC_1         3 (INTRINSIC_STOPITERATION_ERROR)
+                   56 RERAISE                  1
+      ExceptionTable:
+        6 to 52 -> 54 [0] lasti
+
+    # ===== <module>.pick_side.<lambda>  args=('x',)  stack=4 flags=0x13
+    # consts: None
+    # names: ('abs',)
+    # varnames: ('x',)
+    # freevars: ('ref',)  cellvars: ()
+                  0 COPY_FREE_VARS           1
+    
+    223           2 RESUME                   0
+                  4 LOAD_GLOBAL              1 (NULL + abs)
+                 14 LOAD_FAST                0 (x)
+                 16 LOAD_DEREF               1 (ref)
+                 18 BINARY_OP               10 (-)
+                 22 CALL                     1
+                 30 RETURN_VALUE
+
+    # ===== <module>.pick_side.<lambda>  args=('x',)  stack=6 flags=0x13
+    # consts: None, 'free_pull'
+    # names: ('db', 'abs')
+    # varnames: ('x',)
+    # freevars: ('cfg', 'k', 'ref')  cellvars: ()
+                  0 COPY_FREE_VARS           3
+    
+    240           2 RESUME                   0
+                  4 LOAD_DEREF               2 (k)
+                  6 LOAD_ATTR                1 (NULL|self + db)
+                 26 LOAD_FAST                0 (x)
+                 28 CALL                     1
+                 36 LOAD_DEREF               1 (cfg)
+                 38 LOAD_CONST               1 ('free_pull')
+                 40 BINARY_SUBSCR
+                 44 LOAD_GLOBAL              3 (NULL + abs)
+                 54 LOAD_FAST                0 (x)
+                 56 LOAD_DEREF               3 (ref)
+                 58 BINARY_OP               10 (-)
+                 62 CALL                     1
+                 70 BINARY_OP                5 (*)
+                 74 BINARY_OP                0 (+)
+                 78 RETURN_VALUE
+
+    # ===== <module>.pick_side.<lambda>  args=('x',)  stack=3 flags=0x13
+    # consts: None
+    # names: ('db',)
+    # varnames: ('x',)
+    # freevars: ('k',)  cellvars: ()
+                  0 COPY_FREE_VARS           1
+    
+    244           2 RESUME                   0
+                  4 LOAD_DEREF               1 (k)
+                  6 LOAD_ATTR                1 (NULL|self + db)
+                 26 LOAD_FAST                0 (x)
+                 28 CALL                     1
+                 36 RETURN_VALUE
+
+    # ===== <module>.pick_side.reach  args=('d',)  stack=5 flags=0x13
+    # consts: None, 0, 0.6, 0.01, 1, 5
+    # names: ('abs', 'db')
+    # varnames: ('d', 'x', 'gap')
+    # freevars: ('k', 't', 'thr')  cellvars: ()
+                  0 COPY_FREE_VARS           3
+    
+    248           2 RESUME                   0
+    
+    249           4 LOAD_DEREF               4 (t)
+                  6 LOAD_CONST               1 (0)
+                  8 STORE_FAST               2 (gap)
+                 10 STORE_FAST               1 (x)
+    
+    250          12 LOAD_GLOBAL              1 (NULL + abs)
+                 22 LOAD_FAST                1 (x)
+                 24 LOAD_DEREF               4 (t)
+                 26 BINARY_OP               10 (-)
+                 30 CALL                     1
+                 38 LOAD_CONST               2 (0.6)
+                 40 COMPARE_OP               2 (<)
+                 44 POP_JUMP_IF_FALSE       66 (to 178)
+    
+    251     >>   46 LOAD_DEREF               3 (k)
+                 48 LOAD_ATTR                3 (NULL|self + db)
+                 68 LOAD_FAST                1 (x)
+                 70 LOAD_FAST                0 (d)
+                 72 LOAD_CONST               3 (0.01)
+                 74 BINARY_OP                5 (*)
+                 78 BINARY_OP                0 (+)
+                 82 CALL                     1
+                 90 LOAD_DEREF               5 (thr)
+                 92 COMPARE_OP               2 (<)
+                 96 POP_JUMP_IF_FALSE        3 (to 104)
+    
+    252          98 LOAD_CONST               1 (0)
+                100 STORE_FAST               2 (gap)
+                102 JUMP_FORWARD            11 (to 126)
+    
+    254     >>  104 LOAD_FAST                2 (gap)
+                106 LOAD_CONST               4 (1)
+                108 BINARY_OP               13 (+=)
+                112 STORE_FAST               2 (gap)
+    
+    255         114 LOAD_FAST                2 (gap)
+                116 LOAD_CONST               5 (5)
+                118 COMPARE_OP              68 (>)
+                122 POP_JUMP_IF_FALSE        1 (to 126)
+    
+    256         124 JUMP_FORWARD            26 (to 178)
+    
+    257     >>  126 LOAD_FAST                1 (x)
+                128 LOAD_FAST                0 (d)
+                130 LOAD_CONST               3 (0.01)
+                132 BINARY_OP                5 (*)
+                136 BINARY_OP               13 (+=)
+                140 STORE_FAST               1 (x)
+    
+    250         142 LOAD_GLOBAL              1 (NULL + abs)
+                152 LOAD_FAST                1 (x)
+                154 LOAD_DEREF               4 (t)
+                156 BINARY_OP               10 (-)
+                160 CALL                     1
+                168 LOAD_CONST               2 (0.6)
+                170 COMPARE_OP               2 (<)
+                174 POP_JUMP_IF_FALSE        1 (to 178)
+                176 JUMP_BACKWARD           66 (to 46)
+    
+    258     >>  178 LOAD_FAST                1 (x)
+                180 LOAD_FAST                0 (d)
+                182 LOAD_CONST               3 (0.01)
+                184 BINARY_OP                5 (*)
+                188 LOAD_FAST                2 (gap)
+                190 BINARY_OP                5 (*)
+                194 BINARY_OP               10 (-)
+                198 RETURN_VALUE
+
+  # ===== <module>.run  args=('a', 'cfg', 'ear', 'progress')  stack=10 flags=0x3
+  # consts: None, 'cfg', 'asr', True, 'prefer', 'clips', 1, 3, '修剪口 ', '/', ('progress', 'msg'), 0.3, 2, 1e-12, 0.003, 'id', '这段没有声音', ('id', 'skip'), 'head', 'keep', ('t', 'how'), 'tail', False, 't', 0.25, '挪完太短了，没动', ('id', 'src', 'end', 'want', 'head', 'tail'), 120, ('clips', 'ear', 'pinyin')
+  # names: ('CFG', 'get', 'Ear', 'len', 'enumerate', 'say', 'round', 'max', 'Clip', 'pcm', 'SR', 'float', 'np', 'sqrt', 'cut', 'src', 'end', 'mean', 'append', 'pick_side', 'want', 'Exception', 'str', 'kind', 'bool', 'lazy_pinyin')
+  # varnames: ('a', 'cfg', 'ear', 'progress', 'out', 'n', 'i', 'c', 'k', 'h', 't', 'e')
+  # freevars: ()  cellvars: ()
+  268           0 RESUME                   0
+  
+  269           2 BUILD_MAP                0
+                4 LOAD_GLOBAL              0 (CFG)
+               14 DICT_UPDATE              1
+               16 LOAD_FAST                1 (cfg)
+               18 COPY                     1
+               20 POP_JUMP_IF_TRUE         2 (to 26)
+               22 POP_TOP
+               24 BUILD_MAP                0
+          >>   26 DICT_UPDATE              1
+               28 LOAD_FAST                0 (a)
+               30 LOAD_ATTR                3 (NULL|self + get)
+               50 LOAD_CONST               1 ('cfg')
+               52 CALL                     1
+               60 COPY                     1
+               62 POP_JUMP_IF_TRUE         2 (to 68)
+               64 POP_TOP
+               66 BUILD_MAP                0
+          >>   68 DICT_UPDATE              1
+               70 STORE_FAST               1 (cfg)
+  
+  270          72 LOAD_FAST                2 (ear)
+               74 POP_JUMP_IF_NOT_NONE    44 (to 164)
+               76 LOAD_FAST                0 (a)
+               78 LOAD_ATTR                3 (NULL|self + get)
+               98 LOAD_CONST               2 ('asr')
+              100 LOAD_CONST               3 (True)
+              102 CALL                     2
+              110 POP_JUMP_IF_FALSE       26 (to 164)
+  
+  271         112 LOAD_GLOBAL              5 (NULL + Ear)
+              122 LOAD_FAST                0 (a)
+              124 LOAD_ATTR                3 (NULL|self + get)
+              144 LOAD_CONST               4 ('prefer')
+              146 CALL                     1
+              154 CALL                     1
+              162 STORE_FAST               2 (ear)
+  
+  272     >>  164 BUILD_LIST               0
+              166 STORE_FAST               4 (out)
+  
+  273         168 LOAD_GLOBAL              7 (NULL + len)
+              178 LOAD_FAST                0 (a)
+              180 LOAD_CONST               5 ('clips')
+              182 BINARY_SUBSCR
+              186 CALL                     1
+              194 STORE_FAST               5 (n)
+  
+  274         196 LOAD_GLOBAL              9 (NULL + enumerate)
+              206 LOAD_FAST                0 (a)
+              208 LOAD_CONST               5 ('clips')
+              210 BINARY_SUBSCR
+              214 CALL                     1
+              222 GET_ITER
+          >>  224 EXTENDED_ARG             1
+              226 FOR_ITER               385 (to 1000)
+              230 UNPACK_SEQUENCE          2
+              234 STORE_FAST               6 (i)
+              236 STORE_FAST               7 (c)
+  
+  275         238 LOAD_FAST                3 (progress)
+              240 POP_JUMP_IF_FALSE       45 (to 332)
+  
+  276         242 LOAD_GLOBAL             11 (NULL + say)
+              252 LOAD_GLOBAL             13 (NULL + round)
+              262 LOAD_FAST                6 (i)
+              264 LOAD_GLOBAL             15 (NULL + max)
+              274 LOAD_CONST               6 (1)
+              276 LOAD_FAST                5 (n)
+              278 CALL                     2
+              286 BINARY_OP               11 (/)
+              290 LOAD_CONST               7 (3)
+              292 CALL                     2
+              300 LOAD_CONST               8 ('修剪口 ')
+              302 LOAD_FAST                6 (i)
+              304 LOAD_CONST               6 (1)
+              306 BINARY_OP                0 (+)
+              310 FORMAT_VALUE             0
+              312 LOAD_CONST               9 ('/')
+              314 LOAD_FAST                5 (n)
+              316 FORMAT_VALUE             0
+              318 BUILD_STRING             4
+              320 KW_NAMES                10 (('progress', 'msg'))
+              322 CALL                     2
+              330 POP_TOP
+  
+  277     >>  332 NOP
+  
+  278         334 LOAD_GLOBAL             17 (NULL + Clip)
+              344 LOAD_FAST                7 (c)
+              346 CALL                     1
+              354 STORE_FAST               8 (k)
+  
+  279         356 LOAD_GLOBAL              7 (NULL + len)
+              366 LOAD_FAST                8 (k)
+              368 LOAD_ATTR               18 (pcm)
+              388 CALL                     1
+              396 LOAD_GLOBAL             20 (SR)
+              406 LOAD_CONST              11 (0.3)
+              408 BINARY_OP                5 (*)
+              412 COMPARE_OP               2 (<)
+              416 POP_JUMP_IF_TRUE        89 (to 596)
+              418 LOAD_GLOBAL             23 (NULL + float)
+              428 LOAD_GLOBAL             25 (NULL + np)
+              438 LOAD_ATTR               26 (sqrt)
+              458 LOAD_FAST                8 (k)
+              460 LOAD_ATTR               29 (NULL|self + cut)
+              480 LOAD_FAST                8 (k)
+              482 LOAD_ATTR               30 (src)
+              502 LOAD_FAST                8 (k)
+              504 LOAD_ATTR               32 (end)
+              524 CALL                     2
+              532 LOAD_CONST              12 (2)
+              534 BINARY_OP                8 (**)
+              538 LOAD_ATTR               35 (NULL|self + mean)
+              558 CALL                     0
+              566 LOAD_CONST              13 (1e-12)
+              568 BINARY_OP                0 (+)
+              572 CALL                     1
+              580 CALL                     1
+              588 LOAD_CONST              14 (0.003)
+              590 COMPARE_OP               2 (<)
+              594 POP_JUMP_IF_FALSE       24 (to 644)
+  
+  280     >>  596 LOAD_FAST                4 (out)
+              598 LOAD_ATTR               37 (NULL|self + append)
+              618 LOAD_FAST                7 (c)
+              620 LOAD_CONST              15 ('id')
+              622 BINARY_SUBSCR
+              626 LOAD_CONST              16 ('这段没有声音')
+              628 LOAD_CONST              17 (('id', 'skip'))
+              630 BUILD_CONST_KEY_MAP      2
+              632 CALL                     1
+              640 POP_TOP
+              642 JUMP_BACKWARD          210 (to 224)
+  
+  281     >>  644 LOAD_FAST                7 (c)
+              646 LOAD_ATTR                3 (NULL|self + get)
+              666 LOAD_CONST              18 ('head')
+              668 LOAD_CONST               3 (True)
+              670 CALL                     2
+              678 POP_JUMP_IF_FALSE       14 (to 708)
+              680 LOAD_GLOBAL             39 (NULL + pick_side)
+              690 LOAD_FAST                8 (k)
+              692 LOAD_CONST               3 (True)
+              694 LOAD_FAST                2 (ear)
+              696 LOAD_FAST                1 (cfg)
+              698 CALL                     4
+              706 JUMP_FORWARD            14 (to 736)
+          >>  708 LOAD_FAST                8 (k)
+              710 LOAD_ATTR               30 (src)
+              730 LOAD_CONST              19 ('keep')
+              732 LOAD_CONST              20 (('t', 'how'))
+              734 BUILD_CONST_KEY_MAP      2
+          >>  736 STORE_FAST               9 (h)
+  
+  282         738 LOAD_FAST                7 (c)
+              740 LOAD_ATTR                3 (NULL|self + get)
+              760 LOAD_CONST              21 ('tail')
+              762 LOAD_CONST               3 (True)
+              764 CALL                     2
+              772 POP_JUMP_IF_FALSE       14 (to 802)
+              774 LOAD_GLOBAL             39 (NULL + pick_side)
+              784 LOAD_FAST                8 (k)
+              786 LOAD_CONST              22 (False)
+              788 LOAD_FAST                2 (ear)
+              790 LOAD_FAST                1 (cfg)
+              792 CALL                     4
+              800 JUMP_FORWARD            14 (to 830)
+          >>  802 LOAD_FAST                8 (k)
+              804 LOAD_ATTR               32 (end)
+              824 LOAD_CONST              19 ('keep')
+              826 LOAD_CONST              20 (('t', 'how'))
+              828 BUILD_CONST_KEY_MAP      2
+          >>  830 STORE_FAST              10 (t)
+  
+  283         832 LOAD_FAST               10 (t)
+              834 LOAD_CONST              23 ('t')
+              836 BINARY_SUBSCR
+              840 LOAD_FAST                9 (h)
+              842 LOAD_CONST              23 ('t')
+              844 BINARY_SUBSCR
+              848 BINARY_OP               10 (-)
+              852 LOAD_CONST              24 (0.25)
+              854 COMPARE_OP               2 (<)
+              858 POP_JUMP_IF_FALSE       25 (to 910)
+  
+  284         860 LOAD_FAST                4 (out)
+              862 LOAD_ATTR               37 (NULL|self + append)
+              882 LOAD_FAST                7 (c)
+              884 LOAD_CONST              15 ('id')
+              886 BINARY_SUBSCR
+              890 LOAD_CONST              25 ('挪完太短了，没动')
+              892 LOAD_CONST              17 (('id', 'skip'))
+              894 BUILD_CONST_KEY_MAP      2
+              896 CALL                     1
+              904 POP_TOP
+              906 EXTENDED_ARG             1
+              908 JUMP_BACKWARD          343 (to 224)
+  
+  285     >>  910 LOAD_FAST                4 (out)
+              912 LOAD_ATTR               37 (NULL|self + append)
+              932 LOAD_FAST                7 (c)
+              934 LOAD_CONST              15 ('id')
+              936 BINARY_SUBSCR
+              940 LOAD_FAST                9 (h)
+              942 LOAD_CONST              23 ('t')
+              944 BINARY_SUBSCR
+              948 LOAD_FAST               10 (t)
+              950 LOAD_CONST              23 ('t')
+              952 BINARY_SUBSCR
+              956 LOAD_FAST                8 (k)
+              958 LOAD_ATTR               40 (want)
+              978 LOAD_FAST                9 (h)
+              980 LOAD_FAST               10 (t)
+              982 LOAD_CONST              26 (('id', 'src', 'end', 'want', 'head', 'tail'))
+              984 BUILD_CONST_KEY_MAP      6
+              986 CALL                     1
+              994 POP_TOP
+              996 EXTENDED_ARG             1
+              998 JUMP_BACKWARD          388 (to 224)
+  
+  274     >> 1000 END_FOR
+  
+  288        1002 LOAD_FAST                4 (out)
+             1004 LOAD_FAST                2 (ear)
+             1006 POP_JUMP_IF_FALSE       12 (to 1032)
+             1008 LOAD_FAST                2 (ear)
+             1010 LOAD_ATTR               46 (kind)
+             1030 JUMP_FORWARD             1 (to 1034)
+          >> 1032 LOAD_CONST               0 (None)
+          >> 1034 LOAD_GLOBAL             49 (NULL + bool)
+             1044 LOAD_GLOBAL             50 (lazy_pinyin)
+             1054 CALL                     1
+             1062 LOAD_CONST              28 (('clips', 'ear', 'pinyin'))
+             1064 BUILD_CONST_KEY_MAP      3
+             1066 RETURN_VALUE
+          >> 1068 PUSH_EXC_INFO
+  
+  286        1070 LOAD_GLOBAL             42 (Exception)
+             1080 CHECK_EXC_MATCH
+             1082 POP_JUMP_IF_FALSE       46 (to 1176)
+             1084 STORE_FAST              11 (e)
+  
+  287        1086 LOAD_FAST                4 (out)
+             1088 LOAD_ATTR               37 (NULL|self + append)
+             1108 LOAD_FAST                7 (c)
+             1110 LOAD_CONST              15 ('id')
+             1112 BINARY_SUBSCR
+             1116 LOAD_GLOBAL             45 (NULL + str)
+             1126 LOAD_FAST               11 (e)
+             1128 CALL                     1
+             1136 LOAD_CONST               0 (None)
+             1138 LOAD_CONST              27 (120)
+             1140 BINARY_SLICE
+             1142 LOAD_CONST              17 (('id', 'skip'))
+             1144 BUILD_CONST_KEY_MAP      2
+             1146 CALL                     1
+             1154 POP_TOP
+             1156 POP_EXCEPT
+             1158 LOAD_CONST               0 (None)
+             1160 STORE_FAST              11 (e)
+             1162 DELETE_FAST             11 (e)
+             1164 EXTENDED_ARG             1
+             1166 JUMP_BACKWARD          472 (to 224)
+          >> 1168 LOAD_CONST               0 (None)
+             1170 STORE_FAST              11 (e)
+             1172 DELETE_FAST             11 (e)
+             1174 RERAISE                  1
+  
+  286     >> 1176 RERAISE                  0
+          >> 1178 COPY                     3
+             1180 POP_EXCEPT
+             1182 RERAISE                  1
+  ExceptionTable:
+    334 to 640 -> 1068 [1]
+    644 to 904 -> 1068 [1]
+    910 to 994 -> 1068 [1]
+    1068 to 1084 -> 1178 [2] lasti
+    1086 to 1154 -> 1168 [2] lasti
+    1168 to 1176 -> 1178 [2] lasti
